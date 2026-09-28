@@ -2,25 +2,25 @@
 
 [Home](Home) / [Technical documentation](Technical-documentation) / [Developing CARLOS](Developer-guide)
 
-Set up a workspace for exploring and changing CARLOS.
+Build and run CARLOS on a development machine.
 
 **For:** Developers, testers, and contributors.
 
 **Planned format:** Guided setup.
 
-> **Starter page** · Detailed instructions and examples are being prepared.
+> **Starter page:** This guide is an outline. Detailed instructions still need to be written.
 
 ## Planned coverage
 
-- Development-container setup.
-- Synthetic data.
-- Building and running locally.
-- Configuration.
-- Debugging and common setup issues.
+- Set up the development container.
+- Load fictional patient data for testing.
+- Build and run CARLOS locally.
+- Adjust development settings and connect a debugger.
+- Resolve common setup problems.
 
 ## Existing project references
 
-These links open technical documentation on the project's `develop` branch. Check the documentation for your installed release before applying operational instructions.
+These references describe the `develop` branch. Check that they match your CARLOS version before using them.
 
 - [Development-container guide](https://github.com/carlos-emr/carlos/blob/develop/.devcontainer/README.md)
 

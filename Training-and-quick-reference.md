@@ -2,13 +2,13 @@
 
 [Home](Home) / [Use CARLOS](Using-CARLOS) / [Getting started](Getting-started)
 
-Find short learning materials for everyday work.
+Short guides, practice exercises, and printable reminders for everyday tasks.
 
 **For:** Everyone learning to use CARLOS in a clinic.
 
 **Planned format:** Learning and quick-reference index.
 
-> **Starter page** · Detailed instructions and examples are being prepared.
+> **Starter page:** This guide is an outline. Detailed instructions still need to be written.
 
 ## Planned coverage
 

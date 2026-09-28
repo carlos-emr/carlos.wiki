@@ -2,26 +2,26 @@
 
 [Home](Home) / [Technical documentation](Technical-documentation) / [Running CARLOS](System-administration)
 
-Find the starting point for investigating service problems.
+Check whether CARLOS is running properly and investigate problems.
 
-**For:** People running CARLOS, including junior technical staff.
+**For:** System administrators and junior technical staff.
 
 **Planned format:** Troubleshooting.
 
-> **Starter page** · Detailed instructions and examples are being prepared.
+> **Starter page:** This guide is an outline. Detailed instructions still need to be written.
 
 ## Planned coverage
 
-- Recognize service symptoms and identify their effect on clinic work.
-- Run health checks and compare the result with a healthy installation.
-- Investigate service, storage, performance, and integration failures.
-- Collect relevant logs while removing sensitive information.
-- For each problem, record the symptom, likely causes, checks, remedy, and verification.
-- Escalate unresolved incidents and coordinate the return to service.
+- Work out what has failed and how it affects the clinic.
+- Run health checks and compare the results with a working installation.
+- Investigate service failures, slow responses, storage problems, and failed connections.
+- Collect useful logs and remove sensitive information before sharing them.
+- Check possible causes, try the appropriate fix, and confirm the result.
+- Get further help when needed and keep clinic staff informed.
 
 ## Existing project references
 
-These links open technical documentation on the project's `develop` branch. Check the documentation for your installed release before applying operational instructions.
+These references describe the `develop` branch. Check that they match your CARLOS version before using them.
 
 - [Administration command reference](https://github.com/carlos-emr/carlos/blob/develop/docs/carlos-ctl.md)
 - [Runtime directories](https://github.com/carlos-emr/carlos/blob/develop/docs/runtime-directories.md)

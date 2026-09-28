@@ -2,13 +2,13 @@
 
 [Home](Home) / Using CARLOS
 
-Welcome to your everyday CARLOS guides. Start with the work you do. No server or programming knowledge is needed for these guides.
+Find help with the tasks you do in your clinic. You don’t need a technical background to use these guides.
 
 **New to CARLOS?** Begin with [Getting started](Getting-started) and [Your first day](Your-first-day).
 
 ## Learn a complete workflow
 
-The planned [patient visit walkthrough](Patient-visit-walkthrough) connects booking, chart work, and follow-up using a fictional patient. For a single task, choose your role below.
+The [patient visit walkthrough](Patient-visit-walkthrough) will use a fictional patient to show how booking, chart work, and follow-up fit together. For help with a particular task, choose your role below.
 
 ## Find your work
 
@@ -20,7 +20,7 @@ The planned [patient visit walkthrough](Patient-visit-walkthrough) connects book
 
 ### Clinical staff and doctors
 
-[Open the clinical guide](Clinical-staff) for patient records and care workflows.
+[Open the clinical guide](Clinical-staff) for charting, results, prescriptions, and follow-up.
 
 [Work with a chart](Patient-chart-and-encounters) · [Find results](Laboratory-results-and-reports) · [Work with prescriptions](Medications-and-allergies)
 
@@ -39,7 +39,7 @@ These topics are shared across clinic roles:
 - [Forms and eForms](Forms-and-eForms)
 - [Training and quick reference](Training-and-quick-reference)
 
-> **Starter guides:** Detailed steps and screenshots are being prepared. Your clinic’s support contact can help with current local workflows.
+> **These guides are still outlines.** For help with your clinic’s current setup, contact your usual support person.
 
 ## Need a hand?
 

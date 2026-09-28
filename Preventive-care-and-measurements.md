@@ -2,13 +2,13 @@
 
 [Home](Home) / [Use CARLOS](Using-CARLOS) / [Clinical staff and doctors](Clinical-staff)
 
-Find documentation for recording observations and tracking preventive care.
+Record measurements, immunizations, and preventive care.
 
 **For:** Doctors, nurses, allied health professionals, and clinical support staff.
 
-**Planned format:** Topic overview with task guides.
+**Planned format:** Overview and how-to guides.
 
-> **Starter page** · Detailed instructions and examples are being prepared.
+> **Starter page:** This guide is an outline. Detailed instructions still need to be written.
 
 ## Planned coverage
 

@@ -2,7 +2,7 @@
 
 [Home](Home) / [Use CARLOS](Using-CARLOS)
 
-A starting point for reception, medical office assistants, booking teams, and billing staff. Find guides for the work that keeps a clinic’s day moving.
+Help with reception, booking, billing, and the paperwork that comes with a busy clinic.
 
 **For:** Reception, office staff, and billing teams.
 
@@ -10,20 +10,20 @@ A starting point for reception, medical office assistants, booking teams, and bi
 
 Begin with [Appointments and schedules](Appointments-and-schedules). If you are new to CARLOS, visit [Getting started](Getting-started) for an introduction.
 
-To see how your work connects with colleagues’ tasks, follow the planned [patient visit walkthrough](Patient-visit-walkthrough).
+The planned [patient visit walkthrough](Patient-visit-walkthrough) will show how office and clinical tasks fit together.
 
 ## In this guide
 
-All topics below are **starter pages**. Detailed walkthroughs are planned.
+These are **starter pages**, with an outline of what each guide will cover.
 
-| Topic | What you will find here |
+| Topic | What it covers |
 | --- | --- |
-| [Appointments and schedules](Appointments-and-schedules) | Manage the flow of the clinic’s day. |
-| [Patient registration and demographics](Patient-registration) | Find and maintain the patient details your team relies on. |
-| [Billing and payments](Billing-and-payments) | Find guidance for your clinic’s billing workflow. |
-| [Documents and faxes](Documents-and-faxes) | Find guidance for receiving, organizing, and sending clinic documents. |
-| [Messages, tasks, and reminders](Messages-and-ticklers) | Coordinate work and follow-up across the team. |
+| [Appointments and schedules](Appointments-and-schedules) | Book appointments, update the schedule, and record patient arrivals. |
+| [Patient registration and demographics](Patient-registration) | Find a patient, register someone new, or update their details. |
+| [Billing and payments](Billing-and-payments) | Prepare claims, follow up rejections, and record payments. |
+| [Documents and faxes](Documents-and-faxes) | Receive documents, send faxes, and make sure they reach the right person. |
+| [Messages, tasks, and reminders](Messages-and-ticklers) | Send messages, assign tasks, and keep track of follow-up. |
 
-## Keep exploring
+## Related pages
 
 [Common problems](Common-problems) · [All documentation](Contents) · [Help and support](Help-and-support) · [Glossary](Glossary)

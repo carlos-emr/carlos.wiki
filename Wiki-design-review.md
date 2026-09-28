@@ -10,29 +10,29 @@
 
 ## Findings and changes
 
-The initial structure had a home page, contents, sidebar, footer, and topic stubs. It needed a clearer audience hierarchy and stronger guidance for writing approachable technical procedures.
+The initial structure had a home page, contents, sidebar, footer, and topic stubs. The next step was to make it easier to choose a section and to set a clear standard for beginner-friendly technical guides.
 
 | Finding | Change |
 | --- | --- |
-| Several roles appeared at the same level, while running and developing shared one sidebar section. | Two audience entrances: **Using CARLOS** and **Technical documentation**. Technical material has distinct **Running CARLOS** and **Developing CARLOS** sections. |
+| Several roles appeared at the same level, while running and developing shared one sidebar section. | Two main sections: **Using CARLOS** and **Technical documentation**. Technical material has distinct **Running CARLOS** and **Developing CARLOS** sections. |
 | Technical overviews sent new readers to clinic sign-in material. | Each technical section now has its own learning path and prerequisites. |
 | Junior technicians needed an explicit starting point. | Added Server basics and a standard for explaining commands, effects, success checks, failures, and recovery. |
-| End-user pages could lead into technical detail without explanation. | Added audience labels and breadcrumbs; labelled technical handoffs on shared workflow pages. |
+| End-user pages could lead into technical detail without explanation. | Added audience labels and links back to each section. Marked links meant for technical support staff. |
 | Shared information needed to remain easy to find. | Kept common help, glossary, release information, and task guides linked across relevant sections. |
 | Future authors needed reusable patterns. | Added audience-specific templates, accessibility guidance, and a review checklist. |
 
-These are design decisions for this wiki. The GitHub sources below establish platform support; they do not certify the usability of the finished guides.
+The links below explain GitHub’s wiki features. The guides themselves will also need to be tried by the people who use them.
 
 ## Outline improvements
 
-The outline provides learning paths, focused task guides, reference material, and explanations within the two audience sections. Each stub identifies its planned format.
+Both sections include practice guides, task instructions, reference material, and explanations. Each stub says which format is planned.
 
 ### Gaps addressed
 
-- **Learning:** a patient visit and a first code change connect individual tasks into a complete example.
-- **Clinic preparation:** a launch outline connects configuration, training, validation, and support responsibilities.
-- **Problem handling:** common application problems have a plain-language entry point; interruption coordination is shared with the technical team.
-- **Operations:** requirements, routine maintenance, server configuration, and data transfers have explicit homes.
+- **Learning:** the patient-visit and first-code-change guides will let readers work through a complete example.
+- **Clinic preparation:** a guide covers setup, staff training, checks before live use, and who provides support.
+- **Problems and outages:** staff can start with the problem they see. Clinic and technical teams share the guide to handling an outage.
+- **Server work:** requirements, regular maintenance, configuration, and data transfers each have a place in the outline.
 
 Keep shared tasks in one place and cross-link them. Verify capabilities against the relevant CARLOS release before documenting them. An outline for a data transfer or integration is not a promise that a given format or connection is supported.
 
@@ -40,7 +40,7 @@ Keep shared tasks in one place and cross-link them. Verify capabilities against 
 
 | Feature | Use in this wiki |
 | --- | --- |
-| Custom sidebar and footer | Persistent audience menus and shared help links, using GitHub’s special files. See [GitHub’s sidebar and footer documentation](https://docs.github.com/en/communities/documenting-your-project-with-wikis/creating-a-footer-or-sidebar-for-your-wiki). |
+| Custom sidebar and footer | Section menus and help links that appear throughout the wiki. See [GitHub’s sidebar and footer documentation](https://docs.github.com/en/communities/documenting-your-project-with-wikis/creating-a-footer-or-sidebar-for-your-wiki). |
 | Headings and section links | Hierarchical headings, explicit “On this page” links on longer pages, and return links. See [section-link syntax](https://docs.github.com/en/get-started/writing-on-github/getting-started-with-writing-and-formatting-on-github/basic-writing-and-formatting-syntax#section-links). |
 | Tables and task lists | Compact comparisons and editorial checklists. They support the text without turning long procedures into wide tables. |
 | Collapsible sections | Optional author templates in the [writing guide](Writing-guide). Main navigation and essential instructions stay visible. See [GitHub’s collapsed-section documentation](https://docs.github.com/en/get-started/writing-on-github/working-with-advanced-formatting/organizing-information-with-collapsed-sections). |
@@ -63,8 +63,8 @@ The topic pages remain stubs. The templates define what completed guides must de
 
 Local checks cover page and section links, contents coverage, reachability from Home, heading structure, whitespace, and balanced code fences and collapsible sections. Source-file references are checked against the neighbouring CARLOS checkout.
 
-After publication, inspect the actual GitHub rendering for sidebar, footer, tables, template expansion, and Mermaid. Check narrow-screen layout, light and dark themes, and keyboard navigation. Local source checks cannot establish these visual and interaction results.
+After publication, inspect the actual GitHub rendering for sidebar, footer, tables, template expansion, and Mermaid. Check narrow-screen layout, light and dark themes, and keyboard navigation. These checks need a browser; checking the Markdown files alone is not enough.
 
-As guides are written, ask an office or clinical reader to try a clinic task and a junior technician to follow a technical walkthrough. Record confusing terms and missing prerequisites before marking the guide reviewed.
+As guides are written, ask an office or clinical reader to try a clinic task and a junior technician to follow a technical walkthrough. Fix confusing terms and missing steps before marking the guide reviewed.
 
 [Writing guide and templates](Writing-guide) · [Documentation roadmap](Documentation-roadmap)

@@ -2,7 +2,7 @@
 
 [Home](Home) / [Technical documentation](Technical-documentation) / Running CARLOS
 
-A starting point for installing CARLOS and keeping it available for your clinic. New to looking after a server? Begin with the basics and work through the guides in order.
+Start here to install CARLOS and look after the server it runs on. If this is your first server, begin with the basics below.
 
 **For:** Junior technical staff, system administrators, hosting teams, and technical support staff.
 
@@ -12,15 +12,15 @@ A starting point for installing CARLOS and keeping it available for your clinic.
 
 1. [Learn the server basics](Server-basics): understand the parts of an installation and where you will run commands.
 2. [Check requirements and compatibility](Requirements-and-compatibility), then [install CARLOS](Installation-and-deployment): prepare an environment, follow the setup steps, and check that it works.
-3. [Set up backups and practise recovery](Backups-and-recovery): establish how you will recover data and service.
-4. Coordinate [clinic readiness](Preparing-your-clinic) and [data transfer](Data-import-and-export), where needed, before live use.
-5. Establish [routine maintenance](Routine-maintenance) and learn [troubleshooting](Monitoring-and-troubleshooting): recognize a healthy system and know where to look when something fails.
+3. [Set up backups and practise recovery](Backups-and-recovery): make sure you can restore the data and get CARLOS running again.
+4. Work with the clinic on [getting ready to use CARLOS](Preparing-your-clinic) and any [data transfer](Data-import-and-export) before live use.
+5. Plan [regular maintenance](Routine-maintenance) and learn [how to investigate problems](Monitoring-and-troubleshooting).
 
 ## What to expect from these guides
 
-Each completed walkthrough will explain prerequisites, where to perform each step, what commands mean, and what success looks like. Changes affecting data or availability will include preparation and recovery guidance. Advanced reference material will be clearly labelled.
+Each walkthrough will explain what you need, where to run commands, what they do, and how to check the result. If a step changes data or takes CARLOS offline, the guide will explain how to prepare and recover.
 
-> **Starter guides:** The walkthroughs are still being written. Existing technical references are linked from the topic pages; those references may assume more experience.
+> **These guides are still outlines.** The linked technical references are available now, though some assume more experience.
 
 ## Learn and prepare
 

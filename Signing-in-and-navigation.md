@@ -8,7 +8,7 @@ Get comfortable moving around CARLOS.
 
 **Planned format:** Task guides.
 
-> **Starter page** · Detailed instructions and examples are being prepared.
+> **Starter page:** This guide is an outline. Detailed instructions still need to be written.
 
 ## Planned coverage
 

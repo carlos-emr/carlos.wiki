@@ -2,13 +2,13 @@
 
 [Home](Home) / [Use CARLOS](Using-CARLOS) / [Office staff](Office-staff)
 
-Find and maintain the patient details your team relies on.
+Find a patient, register someone new, or update their details.
 
-**For:** Office staff; also useful to clinical teams sharing these tasks.
+**For:** Office and clinical staff.
 
-**Planned format:** Topic overview with task guides.
+**Planned format:** Overview and how-to guides.
 
-> **Starter page** · Detailed instructions and examples are being prepared.
+> **Starter page:** This guide is an outline. Detailed instructions still need to be written.
 
 ## Planned coverage
 

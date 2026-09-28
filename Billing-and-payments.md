@@ -2,22 +2,22 @@
 
 [Home](Home) / [Use CARLOS](Using-CARLOS) / [Office staff](Office-staff)
 
-Find guidance for your clinic’s billing workflow.
+Prepare claims, follow up rejections, and record payments.
 
-**For:** Office staff; also useful to clinical teams sharing these tasks.
+**For:** Office and clinical staff.
 
-**Planned format:** Topic overview with task guides.
+**Planned format:** Overview and how-to guides.
 
-> **Starter page** · Detailed instructions and examples are being prepared.
+> **Starter page:** This guide is an outline. Detailed instructions still need to be written.
 
 ## Planned coverage
 
-- Identify the clinic’s province, payer workflow, configuration, and required access.
-- Prepare and check a claim using the applicable workflow.
+- Check the billing setup for your province and the access your account needs.
+- Prepare and check a claim.
 - Submit claims through the configured service and follow their status.
 - Review rejections, corrections, and remittances.
 - Record private billing and payments where configured.
-- Separate everyday tasks from code, field, and regional reference material.
+- Look up billing codes, required fields, and guidance for your province.
 
 ## Related pages
 

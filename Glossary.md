@@ -13,8 +13,8 @@ A short reference for terms used in this wiki. More terms will be added as the g
 | **Encounter** | A patient interaction, such as a visit or telephone consultation, documented in the chart. |
 | **Patient chart** | The patient’s collection of clinical records in the EMR. |
 | **Permissions** | The actions and information an account is allowed to access. |
-| **Provider** | A healthcare professional associated with care or clinic workflows. |
-| **Superuser** | A staff member with additional application knowledge who helps colleagues use the system. The term does not by itself specify access permissions. |
+| **Provider** | A healthcare professional involved in a patient’s care. |
+| **Superuser** | A staff member with additional application knowledge who helps colleagues use the system. Being called a superuser doesn’t necessarily mean having extra account permissions. |
 | **Tickler** | A task or reminder used to track work that needs attention or follow-up. |
 | **API** | Application programming interface: a defined way for software components to communicate. |
 | **Development environment** | A separate setup used to build and test software changes. |

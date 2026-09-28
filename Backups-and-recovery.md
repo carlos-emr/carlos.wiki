@@ -2,25 +2,25 @@
 
 [Home](Home) / [Technical documentation](Technical-documentation) / [Running CARLOS](System-administration)
 
-Plan documentation for protecting clinic data and restoring service.
+Back up clinic data and practise restoring it when something goes wrong.
 
-**For:** People running CARLOS, including junior technical staff.
+**For:** System administrators and junior technical staff.
 
-**Planned format:** Operational task guides.
+**Planned format:** Step-by-step procedures.
 
-> **Starter page** · Detailed instructions and examples are being prepared.
+> **Starter page:** This guide is an outline. Detailed instructions still need to be written.
 
 ## Planned coverage
 
-- Backup scope and scheduling.
-- Encryption and key handling.
-- Retention.
-- Restore exercises.
-- Recovery verification and responsibilities.
+- Choose what to back up and set a schedule.
+- Protect backup passwords and encryption keys.
+- Decide how long to keep backups.
+- Practise restoring data in a separate environment.
+- Check the restored system and agree who is responsible for recovery.
 
 ## Existing project references
 
-These links open technical documentation on the project's `develop` branch. Check the documentation for your installed release before applying operational instructions.
+These references describe the `develop` branch. Check that they match your CARLOS version before using them.
 
 - [Administration command reference](https://github.com/carlos-emr/carlos/blob/develop/docs/carlos-ctl.md)
 

@@ -2,15 +2,15 @@
 
 [Home](Home) / [Contents](Contents)
 
-This wiki begins with navigation, section overviews, and short topic stubs. The proposed sequence below prioritizes daily work and operating the application, then expands into deeper reference material.
+The wiki’s structure is in place; most of the guides still need writing. The order below starts with everyday clinic tasks and the work needed to run CARLOS.
 
 **On this page:** [Writing order](#proposed-writing-order) · [Page status](#page-status) · [Completion standard](#what-a-completed-guide-should-include)
 
-The two main audiences are [Using CARLOS](Using-CARLOS) and [Technical documentation](Technical-documentation). Technical guides have separate paths for running the application and developing it. Each stage below can draw on contributors from either audience.
+The guides are grouped under [Using CARLOS](Using-CARLOS) and [Technical documentation](Technical-documentation). Technical guides have separate paths for running the application and developing it. Clinic staff and technical contributors can work on these stages together.
 
 ## Proposed writing order
 
-| Stage | Focus | Initial deliverables |
+| Stage | Focus | Guides to write |
 | --- | --- | --- |
 | **1 · First steps and daily work** | Help staff get oriented and complete common tasks. | [First-day checklist](Your-first-day), [patient visit walkthrough](Patient-visit-walkthrough), [sign-in and navigation](Signing-in-and-navigation), [patient registration](Patient-registration), [appointments](Appointments-and-schedules), and [chart and encounter basics](Patient-chart-and-encounters). |
 | **2 · Running a clinic** | Document shared workflows and local administration. | [Clinic launch preparation](Preparing-your-clinic), [results review](Laboratory-results-and-reports), [messages and ticklers](Messages-and-ticklers), [documents and faxes](Documents-and-faxes), [billing](Billing-and-payments), and [staff access](Accounts-roles-and-access). |
@@ -18,9 +18,9 @@ The two main audiences are [Using CARLOS](Using-CARLOS) and [Technical documenta
 | **4 · Clinical and technical depth** | Complete the remaining topic guides and contributor references. | [Clinical guides](Clinical-staff), [clinic configuration](Clinic-configuration), [integrations](Integrations-and-services), [configuration reference](Server-configuration-reference), [data transfer](Data-import-and-export), and the [first code change](Your-first-code-change). |
 | **5 · Learning and ongoing maintenance** | Help teams train colleagues and keep guidance current. | [Quick-reference sheets](Training-and-quick-reference), illustrated examples, [release summaries](Release-notes), glossary additions, and recurring documentation review. |
 
-This is a proposed order, not a release commitment. Clinic needs and contributor availability can guide what is written next.
+This order can change as clinics raise questions and contributors take on topics.
 
-Write [common-problem guidance](Common-problems) alongside each daily-work guide. Prepare [downtime and return-to-service coordination](Downtime-and-return-to-service) alongside clinic launch and recovery material.
+Add [help with common problems](Common-problems) as each task guide is written. Work on [outage guidance](Downtime-and-return-to-service) alongside clinic setup and recovery guides.
 
 Use tutorials for initial learning, focused task guides for daily work, and separate reference or explanation pages for deeper information. The [design review](Wiki-design-review#outline-improvements) records the reasons for this structure.
 
@@ -41,10 +41,10 @@ flowchart LR
 
 A page moves from scope to draft, then through reader review. Record the checked version and review date when it is ready. Recheck the guide when relevant application behaviour changes.
 
-The topic guides currently remain at the starter stage. The home page, contents, and section overviews provide the navigation; help and reference pages contain initial supporting material.
+The topic guides are currently starter pages.
 
 ## What a completed guide should include
 
-A clear audience and outcome, prerequisites and permissions, verified steps, expected results, common problems, and related links. Screenshots and examples should use fictional data. Record the checked version, configuration, and review date.
+Say who the guide is for, what they need, and what they’ll be able to do. Include checked steps, the expected result, common problems, and related links. Screenshots and examples should use fictional data. Record the checked version, configuration, and review date.
 
 For the writing and review process, see [Contributing to the wiki](Contributing-to-the-wiki) and the [writing guide](Writing-guide). The [design review](Wiki-design-review) records navigation decisions and remaining publication checks.

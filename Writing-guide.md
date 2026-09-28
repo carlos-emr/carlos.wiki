@@ -2,7 +2,7 @@
 
 [Home](Home) / [Contributing to the wiki](Contributing-to-the-wiki)
 
-Use this guide to turn a starter page into documentation that its intended reader can follow.
+Use these notes and templates when writing a CARLOS guide.
 
 **On this page:** [Audience](#write-for-the-reader) · [Guide types](#choose-a-guide-type) · [Page structure](#structure-a-helpful-page) · [Templates](#page-templates) · [Presentation](#presentation-and-accessibility) · [Review](#review-checklist)
 
@@ -20,7 +20,7 @@ Write for a junior technician who is learning the environment. State the knowled
 
 Before a command, explain its purpose and effects. Identify values the reader must replace. After it, show the expected output or another way to check success. Explain likely failures and when to stop for help. For changes to data or availability, include backup requirements, service impact, and a verified recovery path.
 
-An unexplained command sequence is not a walkthrough. Experienced-reader reference links can follow the guided steps.
+Explain the commands as you go. Put detailed reference links after the walkthrough.
 
 ### Technical documentation: developing CARLOS
 
@@ -30,23 +30,29 @@ State language and tool prerequisites, then explain CARLOS-specific conventions.
 
 Keep a single guide for a task used by several roles, and link to it from each relevant overview. Help, definitions, release information, and contribution guidance are shared. Where the actions differ by audience, use clearly labelled sections or separate task guides with cross-links.
 
+### Tone
+
+Write as you would explain a task to a colleague. Name the task directly: “Book an appointment” is clearer than “Manage the flow of the clinic’s day”. Use familiar words and natural contractions where they fit.
+
+Keep useful details and cut sentences that only announce what the page will explain. Be friendly without adding slogans or repeated encouragement. Read the draft aloud; if a sentence sounds stiff, simplify it. Keep labels, warnings, and technical terms consistent across pages.
+
 ## Choose a guide type
 
-Keep the audience as the main navigation choice. Within that audience, distinguish the reader’s immediate need:
+Once you know who you’re writing for, choose the format that fits what they need:
 
 | Need | Guide type | What to write |
 | --- | --- | --- |
-| Learn through practice | Tutorial | A complete example, a practice setup, ordered milestones, and a clear finish. |
+| Learn through practice | Tutorial | A complete example, somewhere to practise, and a clear result. |
 | Complete a job | Task guide | One outcome, prerequisites, steps, and a success check. |
-| Look up a detail | Reference | Consistent fields, values, defaults, constraints, and version applicability. |
-| Understand the system | Explanation | Concepts, relationships, rationale, and links to practical tasks. |
-| Resolve a problem | Troubleshooting | Recognizable symptom, possible causes, checks, remedy, verification, and escalation. |
+| Look up a detail | Reference | Fields, allowed values, defaults, limits, and the versions they apply to. |
+| Understand the system | Explanation | How something works, why it works that way, and links to related tasks. |
+| Resolve a problem | Troubleshooting | The problem, possible causes, checks, fixes, and when to ask for help. |
 
 A tutorial can link several task guides; an explanation can link a reference. Make the purpose clear instead of combining every kind of detail into one long procedure.
 
 ### Grow the stubs carefully
 
-The **Planned format** and **Planned coverage** on each starter page define its writing scope. Broad module pages, such as appointments or billing, will become short topic overviews linking focused task guides as those guides are written. Keep their existing URLs.
+Use **Planned format** and **Planned coverage** on each starter page to see what needs writing. Broad module pages, such as appointments or billing, will become short topic overviews linking focused task guides as those guides are written. Keep their existing URLs.
 
 Create a separate task page when it has a distinct outcome and enough verified content to be useful. Keep small variations together. Do not generate a separate empty page for every planned bullet.
 
@@ -56,7 +62,7 @@ Before documenting behaviour, verify that the feature exists in the relevant CAR
 
 Start with a descriptive title, links back to its section, the audience, and the outcome. Keep prerequisites and essential cautions visible. Use numbered steps for a procedure and bullets for independent items.
 
-Add an **On this page** list to longer guides. Finish with expected results, troubleshooting, and the next useful task. Completed guides record the verified CARLOS version, relevant configuration, and review date. A changed file is not automatically a newly verified guide.
+Add an **On this page** list to longer guides. Finish with expected results, troubleshooting, and the next useful task. Completed guides record the verified CARLOS version, relevant configuration, and review date. Only update the review date after checking the instructions again.
 
 ## Page templates
 

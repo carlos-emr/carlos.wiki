@@ -2,9 +2,7 @@
 
 [Home](Home) / [Contents](Contents)
 
-Help make CARLOS easier to learn, use, and maintain. Contributions from office staff, clinicians, administrators, and developers are welcome.
-
-A corrected term, a clearer explanation, or a description of a confusing task is a useful contribution.
+You can help by correcting a term, explaining a task, or pointing out something confusing. Contributions from clinic staff and technical readers are welcome.
 
 **On this page:** [Choose a topic](#choose-something-to-improve) · [Write a guide](#turn-a-starter-into-a-guide) · [Examples](#use-clear-safe-examples) · [Navigation](#keep-navigation-consistent) · [Review](#review-before-marking-a-guide-ready)
 
@@ -16,7 +14,7 @@ If you cannot edit the wiki, [open a documentation issue](https://github.com/car
 
 ## Turn a starter into a guide
 
-Use the [writing guide and audience-specific templates](Writing-guide). It distinguishes everyday clinic tasks from technical procedures, with separate patterns for running CARLOS and developing it.
+Use the [writing guide and audience-specific templates](Writing-guide). There are templates for clinic tasks, server procedures, and developer guides.
 
 1. State who the guide is for and what the reader will accomplish.
 2. Identify the CARLOS version, relevant configuration, and permissions used to verify it.

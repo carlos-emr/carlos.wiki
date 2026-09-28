@@ -2,13 +2,13 @@
 
 [Home](Home) / [Technical documentation](Technical-documentation) / [Developing CARLOS](Developer-guide)
 
-Prepare a change for review by the CARLOS project.
+Prepare and submit a code change for review.
 
 **For:** Developers, testers, and contributors.
 
 **Planned format:** Contribution task guide.
 
-> **Starter page** · Detailed instructions and examples are being prepared.
+> **Starter page:** This guide is an outline. Detailed instructions still need to be written.
 
 ## Planned coverage
 
@@ -21,7 +21,7 @@ Prepare a change for review by the CARLOS project.
 
 ## Existing project references
 
-These links open technical documentation on the project's `develop` branch. Check the documentation for your installed release before applying operational instructions.
+These references describe the `develop` branch. Check that they match your CARLOS version before using them.
 
 - [Contribution guide](https://github.com/carlos-emr/carlos/blob/develop/CONTRIBUTING.md)
 - [Release and branching process](https://github.com/carlos-emr/carlos/blob/develop/docs/release-process.md)

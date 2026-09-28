@@ -2,28 +2,28 @@
 
 [Home](Home) / [Use CARLOS](Using-CARLOS)
 
-Guides for the people who configure CARLOS for their clinic and support their colleagues. Server maintenance has its own home in [Running CARLOS](System-administration).
+Help with staff accounts, clinic settings, reports, and supporting your colleagues. For server maintenance, see [Running CARLOS](System-administration).
 
 **For:** Clinic managers, application administrators, and superusers.
 
 ## Start here
 
-For a new implementation, start with [Prepare your clinic for CARLOS](Preparing-your-clinic). For an established clinic, begin with [Accounts, roles, and access](Accounts-roles-and-access). If you are new to CARLOS, visit [Getting started](Getting-started) for an introduction.
+If your clinic is about to start using CARLOS, start with [Prepare your clinic for CARLOS](Preparing-your-clinic). For an established clinic, begin with [Accounts, roles, and access](Accounts-roles-and-access). If you are new to CARLOS, visit [Getting started](Getting-started) for an introduction.
 
 ## In this guide
 
-All topics below are **starter pages**. Detailed walkthroughs are planned.
+These are **starter pages**, with an outline of what each guide will cover.
 
-| Topic | What you will find here |
+| Topic | What it covers |
 | --- | --- |
-| [Prepare your clinic for CARLOS](Preparing-your-clinic) | Coordinate setup, training, readiness checks, and the first days of use. |
-| [Accounts, roles, and access](Accounts-roles-and-access) | Plan how your clinic manages staff access to CARLOS. |
-| [Clinic configuration](Clinic-configuration) | Find guidance for maintaining the settings used by your team. |
-| [Reporting and data quality](Reporting-and-data-quality) | Find guidance for clinic reporting and maintaining useful records. |
-| [Privacy and audit](Privacy-and-audit) | Find guidance for the application tasks that support your clinic’s privacy practices. |
+| [Prepare your clinic for CARLOS](Preparing-your-clinic) | Plan setup, training, and support for your clinic’s first days with CARLOS. |
+| [Accounts, roles, and access](Accounts-roles-and-access) | Set up staff accounts and manage who can see and change information in CARLOS. |
+| [Clinic configuration](Clinic-configuration) | Maintain clinic details, schedules, forms, and shared settings. |
+| [Reporting and data quality](Reporting-and-data-quality) | Run reports and check the records behind them. |
+| [Privacy and audit](Privacy-and-audit) | Review access to patient information and investigate privacy concerns. |
 
-Shared planning: [When CARLOS is unavailable](Downtime-and-return-to-service). For your technical team: [Data import and export](Data-import-and-export).
+For outage planning, see [When CARLOS is unavailable](Downtime-and-return-to-service). Your technical team can use [Data import and export](Data-import-and-export) when planning a transfer.
 
-## Keep exploring
+## Related pages
 
 [All documentation](Contents) · [Help and support](Help-and-support) · [Glossary](Glossary)

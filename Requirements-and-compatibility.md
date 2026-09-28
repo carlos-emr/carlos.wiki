@@ -2,22 +2,22 @@
 
 [Home](Home) / [Technical documentation](Technical-documentation) / [Running CARLOS](System-administration)
 
-Check which environment and release a deployment guide applies to.
+Check what you need to run the CARLOS version you plan to install.
 
 **For:** People planning or maintaining an installation.
 
 **Planned format:** Technical reference.
 
-> **Starter page** · This is a scope outline; detailed instructions and examples still need to be written and verified.
+> **Starter page:** This guide is an outline. Detailed instructions still need to be written.
 
 ## Planned coverage
 
-- Distinguish evaluation, development, prerelease, and supported deployment guidance.
-- Record requirements by CARLOS release and installation method.
-- Document verified operating system, hardware, database, runtime, and browser requirements.
-- Explain storage, network, domain-name, and certificate prerequisites.
-- Identify regional configuration and external-service dependencies.
-- Link release-specific evidence and identify combinations that have not been verified.
+- Choose guidance for a practice system, development setup, or clinic installation.
+- Check whether a release is a prerelease and which installation methods it supports.
+- Look up operating system, hardware, database, runtime, and browser requirements.
+- Prepare storage, network access, domain names, and certificates.
+- Check settings for your province and any external services.
+- Identify requirements that have been tested and combinations that remain unverified.
 
 ## Existing project reference
 

@@ -2,7 +2,7 @@
 
 [Home](Home) / [Technical documentation](Technical-documentation) / [Running CARLOS](System-administration)
 
-Learn the terms and tools used when you install and look after CARLOS. This will be the starting point for readers who are new to server administration.
+New to server administration? This guide will explain the terms and tools you’ll meet when installing and looking after CARLOS.
 
 **For:** Junior technical staff and anyone preparing to run CARLOS themselves.
 

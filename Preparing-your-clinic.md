@@ -2,22 +2,22 @@
 
 [Home](Home) / [Use CARLOS](Using-CARLOS) / [Clinic administration](Clinic-administration)
 
-Plan the people, settings, training, and checks needed before your team starts using CARLOS.
+Get your clinic ready to start using CARLOS, from staff accounts to training and support.
 
 **For:** Clinic managers, superusers, and the technical staff supporting a launch.
 
 **Planned format:** Task guide and readiness checklist.
 
-> **Starter page** · This is a scope outline; detailed instructions and examples still need to be written and verified.
+> **Starter page:** This guide is an outline. Detailed instructions still need to be written.
 
 ## Planned coverage
 
-- Agree on clinic workflows, responsibilities, and a support contact.
-- Coordinate accounts, provider details, appointment setup, forms, and local billing needs.
-- Arrange role-based training and rehearse a fictional patient visit.
-- Agree with the technical team how any transferred records will be checked.
-- Review readiness, open issues, downtime arrangements, and the decision to begin live use.
-- Plan the handover and support available during the first days.
+- Agree how the team will use CARLOS and who to contact for help.
+- Set up staff accounts, provider details, schedules, forms, and billing.
+- Arrange training for each role and practise a fictional patient visit.
+- Agree with the technical team how to check any transferred records.
+- Check outstanding problems and outage plans before deciding to start live use.
+- Make sure staff know where to get help during the first days.
 
 ## Related pages
 

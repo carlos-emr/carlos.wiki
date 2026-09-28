@@ -2,13 +2,13 @@
 
 [Home](Home) / [Use CARLOS](Using-CARLOS) / [Clinical staff and doctors](Clinical-staff)
 
-Follow the documentation path for incoming clinical results.
+Find results, review reports, and keep track of follow-up.
 
 **For:** Doctors, nurses, allied health professionals, and clinical support staff.
 
-**Planned format:** Topic overview with task guides.
+**Planned format:** Overview and how-to guides.
 
-> **Starter page** · Detailed instructions and examples are being prepared.
+> **Starter page:** This guide is an outline. Detailed instructions still need to be written.
 
 ## Planned coverage
 

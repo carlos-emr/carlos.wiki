@@ -2,13 +2,13 @@
 
 [Home](Home) / [Technical documentation](Technical-documentation) / [Developing CARLOS](Developer-guide)
 
-Find your bearings in the application and its source tree.
+Understand how CARLOS is organized and where to find the code you need.
 
 **For:** Developers, testers, and contributors.
 
 **Planned format:** Explanation.
 
-> **Starter page** · Detailed instructions and examples are being prepared.
+> **Starter page:** This guide is an outline. Detailed instructions still need to be written.
 
 ## Planned coverage
 
@@ -20,7 +20,7 @@ Find your bearings in the application and its source tree.
 
 ## Existing project references
 
-These links open technical documentation on the project's `develop` branch. Check the documentation for your installed release before applying operational instructions.
+These references describe the `develop` branch. Check that they match your CARLOS version before using them.
 
 - [Technical documentation index](https://github.com/carlos-emr/carlos/blob/develop/docs/README.md)
 - [Web endpoint conventions](https://github.com/carlos-emr/carlos/blob/develop/docs/struts-web-endpoints.md)

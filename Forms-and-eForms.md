@@ -2,13 +2,13 @@
 
 [Home](Home) / [Use CARLOS](Using-CARLOS) / [Clinical staff and doctors](Clinical-staff)
 
-Find the right starting point for completing and managing forms.
+Complete, save, print, and share forms.
 
 **For:** Doctors, nurses, allied health professionals, and clinical support staff.
 
-**Planned format:** Topic overview with task guides.
+**Planned format:** Overview and how-to guides.
 
-> **Starter page** · Detailed instructions and examples are being prepared.
+> **Starter page:** This guide is an outline. Detailed instructions still need to be written.
 
 ## Planned coverage
 
@@ -17,7 +17,7 @@ Find the right starting point for completing and managing forms.
 - Create a printout or PDF and confirm the output.
 - Share a completed form through the clinic’s configured workflow.
 - Resolve common display or printing problems.
-- Distinguish using a form from maintaining its template.
+- Know who to contact when a form template needs updating.
 
 ## Related pages
 

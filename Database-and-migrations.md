@@ -2,25 +2,24 @@
 
 [Home](Home) / [Technical documentation](Technical-documentation) / [Developing CARLOS](Developer-guide)
 
-Find guidance for understanding and changing the data model.
+Understand the database structure and how to change it.
 
 **For:** Developers, testers, and contributors.
 
 **Planned format:** Explanation and task guides.
 
-> **Starter page** · Detailed instructions and examples are being prepared.
+> **Starter page:** This guide is an outline. Detailed instructions still need to be written.
 
 ## Planned coverage
 
-- Schema organization.
-- Migration conventions.
-- Database changes in development.
-- Compatibility.
-- Migration verification.
+- Understand how the tables and relationships are organized.
+- Follow the project’s migration conventions.
+- Make and test a database change in a development environment.
+- Check compatibility with the versions affected by the change.
 
 ## Existing project references
 
-These links open technical documentation on the project's `develop` branch. Check the documentation for your installed release before applying operational instructions.
+These references describe the `develop` branch. Check that they match your CARLOS version before using them.
 
 - [Database schema management](https://github.com/carlos-emr/carlos/blob/develop/docs/database-schema-management.md)
 

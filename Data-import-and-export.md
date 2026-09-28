@@ -2,22 +2,22 @@
 
 [Home](Home) / [Technical documentation](Technical-documentation) / [Running CARLOS](System-administration)
 
-Plan a data transfer and verify its outcome with the clinic team.
+Move data into or out of CARLOS and check the results with your clinic team.
 
 **For:** Technical staff coordinating data transfer with clinic administrators.
 
 **Planned format:** Task guides and format reference.
 
-> **Starter page** · This is a scope outline; detailed instructions and examples still need to be written and verified.
+> **Starter page:** This guide is an outline. Detailed instructions still need to be written.
 
 ## Planned coverage
 
-- Identify supported tools, source and destination versions, formats, and limitations.
-- Separate one-time clinic migration, authorized exports, and backup restoration.
-- Plan scope, access, record matching, field mapping, and exception handling.
-- Rehearse the transfer and compare records, documents, counts, and representative workflows.
-- Agree on acceptance checks, cutover, recovery, and responsibility for unresolved items.
-- Link verified format references; mark experimental paths explicitly.
+- Check the available tools, supported formats, and version requirements.
+- Choose the right process for a clinic migration, an export, or a backup restore.
+- Decide which records to move and how fields and patient records will be matched.
+- Practise the transfer and check records, documents, totals, and everyday tasks.
+- Agree when to switch systems, how to recover if the transfer fails, and who will resolve any remaining problems.
+- Check which transfer methods are experimental.
 
 ## Related pages
 

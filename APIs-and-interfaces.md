@@ -2,26 +2,25 @@
 
 [Home](Home) / [Technical documentation](Technical-documentation) / [Developing CARLOS](Developer-guide)
 
-Find documentation for application interfaces and integration development.
+Connect to CARLOS through its APIs and other interfaces.
 
 **For:** Developers, testers, and contributors.
 
 **Planned format:** Interface reference with worked examples.
 
-> **Starter page** · Detailed instructions and examples are being prepared.
+> **Starter page:** This guide is an outline. Detailed instructions still need to be written.
 
 ## Planned coverage
 
-- Identify interfaces available in the documented CARLOS release.
-- Explain authentication, authorization, and required configuration.
-- Provide a small request-and-response example using fictional data.
-- Document endpoints, fields, error responses, and version constraints.
-- Verify integration behaviour and explain common failures.
-- Link interface reference material separately from implementation tutorials.
+- Check which interfaces are available in your CARLOS version.
+- Set up authentication and the required permissions.
+- Try a request and read the response using fictional data.
+- Look up endpoints, fields, errors, and version requirements.
+- Test a connection and resolve common failures.
 
 ## Existing project references
 
-These links open technical documentation on the project's `develop` branch. Check the documentation for your installed release before applying operational instructions.
+These references describe the `develop` branch. Check that they match your CARLOS version before using them.
 
 - [API collections index](https://github.com/carlos-emr/carlos/blob/develop/docs/api-collections-index.md)
 

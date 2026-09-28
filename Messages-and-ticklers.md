@@ -2,13 +2,13 @@
 
 [Home](Home) / [Use CARLOS](Using-CARLOS) / [Office staff](Office-staff)
 
-Coordinate work and follow-up across the team.
+Send messages, assign tasks, and keep track of follow-up.
 
-**For:** Office staff; also useful to clinical teams sharing these tasks.
+**For:** Office and clinical staff.
 
-**Planned format:** Topic overview with task guides.
+**Planned format:** Overview and how-to guides.
 
-> **Starter page** · Detailed instructions and examples are being prepared.
+> **Starter page:** This guide is an outline. Detailed instructions still need to be written.
 
 ## Planned coverage
 

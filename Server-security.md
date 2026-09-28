@@ -2,13 +2,13 @@
 
 [Home](Home) / [Technical documentation](Technical-documentation) / [Running CARLOS](System-administration)
 
-Plan security documentation for a CARLOS deployment.
+Manage server access, protect credentials, and keep security settings up to date.
 
-**For:** People running CARLOS, including junior technical staff.
+**For:** System administrators and junior technical staff.
 
-**Planned format:** Topic overview with task guides.
+**Planned format:** Overview and how-to guides.
 
-> **Starter page** · Detailed instructions and examples are being prepared.
+> **Starter page:** This guide is an outline. Detailed instructions still need to be written.
 
 ## Planned coverage
 
@@ -21,7 +21,7 @@ Plan security documentation for a CARLOS deployment.
 
 ## Existing project references
 
-These links open technical documentation on the project's `develop` branch. Check the documentation for your installed release before applying operational instructions.
+These references describe the `develop` branch. Check that they match your CARLOS version before using them.
 
 - [Installation guide](https://github.com/carlos-emr/carlos/blob/develop/docs/install-deb.md)
 - [Project security policy](https://github.com/carlos-emr/carlos/blob/develop/SECURITY.md)

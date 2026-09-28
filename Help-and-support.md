@@ -2,11 +2,11 @@
 
 [Home](Home) / [Contents](Contents)
 
-Start with the route that matches the help you need.
+Your clinic’s support contact is usually the best place to start with an account or day-to-day problem. The links below cover other kinds of help.
 
 **On this page:** [Choose a support route](#choose-a-support-route) · [Prepare a report](#prepare-a-useful-problem-report) · [Clinic contacts](#find-your-clinics-support-details)
 
-For application symptoms, start with [Help with common problems](Common-problems). For an interruption affecting clinic work, see [When CARLOS is unavailable](Downtime-and-return-to-service).
+For problems on screen, see [Help with common problems](Common-problems). If CARLOS is unavailable, see [When CARLOS is unavailable](Downtime-and-return-to-service).
 
 For help navigating these pages, see [Finding your way around this wiki](Using-this-wiki).
 
@@ -30,11 +30,11 @@ Include the task you were trying to complete, what you expected, and what happen
 - The exact error text, after removing sensitive details.
 - Whether the problem affects one person or several, and when it began.
 
-Keep patient information, passwords, access tokens, and confidential clinic details out of public issues, screenshots, and logs. Use your clinic’s approved private support process when investigation requires sensitive information.
+Keep patient information, passwords, access tokens, and confidential clinic details out of public issues, screenshots, and logs. Use your clinic’s approved private support process if the support team needs sensitive information to investigate.
 
 ## Find your clinic’s support details
 
-Ask your clinic where it keeps its support contact, after-hours escalation instructions, and downtime procedure. Keep those local details in your clinic’s internal documentation.
+Ask your clinic where to find its support number, after-hours contact, and instructions for working during an outage. Keep those local details in your clinic’s internal documentation.
 
 ## Related pages
 

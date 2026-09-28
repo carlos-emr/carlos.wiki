@@ -2,22 +2,21 @@
 
 [Home](Home) / [Technical documentation](Technical-documentation) / [Developing CARLOS](Developer-guide)
 
-Work through one small change from a working development environment to review.
+Try a small code change, test it, and prepare it for review.
 
 **For:** Developers new to the CARLOS codebase.
 
 **Planned format:** Guided practice.
 
-> **Starter page** · This is a scope outline; detailed instructions and examples still need to be written and verified.
+> **Starter page:** This guide is an outline. Detailed instructions still need to be written.
 
 ## Planned coverage
 
-- Start from the documented development setup and synthetic data.
-- Choose a small example and explain its effect on a clinic workflow.
-- Find the relevant code and trace how the behaviour is produced.
-- Make the change and run the appropriate build and checks.
-- Inspect the result, update documentation, and prepare the change for review.
-- Link contribution rules and next learning steps.
+- Start with a working development setup and fictional test data.
+- Choose a small example and understand what it changes for the user.
+- Find the code responsible for that behaviour.
+- Make the change and run the relevant build and tests.
+- Check the result, update the documentation, and submit the change for review.
 
 ## Related pages
 

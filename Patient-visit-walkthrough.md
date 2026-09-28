@@ -2,21 +2,21 @@
 
 [Home](Home) / [Use CARLOS](Using-CARLOS) / [Getting started](Getting-started)
 
-Follow one fictional patient from booking to follow-up, with the handoffs between team members explained.
+Follow a fictional patient from booking to follow-up and see how office and clinical staff work together.
 
 **For:** Office and clinical staff learning how their work connects.
 
 **Planned format:** Guided practice.
 
-> **Starter page** · This is a scope outline; detailed instructions and examples still need to be written and verified.
+> **Starter page:** This guide is an outline. Detailed instructions still need to be written.
 
 ## Planned coverage
 
-- Prepare a practice environment and a fictional patient with your trainer.
-- Follow booking, registration, and arrival, linking to the individual task guides.
-- Move into chart review and encounter documentation from the clinical team’s perspective.
-- Connect forms, test requests, results, and follow-up where configured.
-- Finish with the office handoff and a check of outstanding work.
+- Set up a practice session and fictional patient with your trainer.
+- Book an appointment, register the patient, and record their arrival.
+- Review the chart and record the visit.
+- Work through forms, test requests, results, and follow-up using the clinic’s setup.
+- Return to the office tasks and check for unfinished work.
 
 ## Related pages
 

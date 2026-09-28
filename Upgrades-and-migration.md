@@ -2,26 +2,25 @@
 
 [Home](Home) / [Technical documentation](Technical-documentation) / [Running CARLOS](System-administration)
 
-Plan changes to an existing CARLOS environment.
+Upgrade CARLOS or move an existing installation to another server.
 
-**For:** People running CARLOS, including junior technical staff.
+**For:** System administrators and junior technical staff.
 
-**Planned format:** Operational task guides.
+**Planned format:** Step-by-step procedures.
 
-> **Starter page** · Detailed instructions and examples are being prepared.
+> **Starter page:** This guide is an outline. Detailed instructions still need to be written.
 
 ## Planned coverage
 
 - Identify the source and target versions, compatibility requirements, and release status.
 - Rehearse the upgrade or server move in a separate environment.
-- Confirm backups, service impact, and a tested recovery path.
+- Check backups, plan for downtime, and test how to recover if the change fails.
 - Apply release-specific application and database changes.
-- Verify representative clinic workflows and integrations before handover.
-- Keep importing records from another system in the separate data-transfer guide.
+- Check everyday clinic tasks and external connections before handing the system back.
 
 ## Existing project references
 
-These links open technical documentation on the project's `develop` branch. Check the documentation for your installed release before applying operational instructions.
+These references describe the `develop` branch. Check that they match your CARLOS version before using them.
 
 - [Installation and upgrade reference](https://github.com/carlos-emr/carlos/blob/develop/docs/install-deb.md)
 - [Database schema management](https://github.com/carlos-emr/carlos/blob/develop/docs/database-schema-management.md)

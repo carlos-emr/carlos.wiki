@@ -2,7 +2,7 @@
 
 [Home](Home) / [Help and support](Help-and-support)
 
-This wiki brings CARLOS help together in one place. Choose a path based on what you need today; you can move between paths at any time.
+Start with the section that matches your work, or use [All topics](Contents) to find a particular guide.
 
 ## Choose a path
 
@@ -13,9 +13,9 @@ Help, the glossary, training resources, and release information are shared. A ta
 
 ## Find a topic or return home
 
-The sidebar groups links into these same audiences and technical sections. You can also use [All topics](Contents), which lists every guide.
+The sidebar uses the same sections. You can also use [All topics](Contents), which lists every guide.
 
-At the top of each guide, the links beginning with **Home** show where you are and let you return to its section. The footer offers both audiences and a help link, so you can keep moving after finishing a page.
+At the top of each guide, the links beginning with **Home** show where you are and let you return to its section. At the bottom, you’ll find links to both sections and to help.
 
 If the sidebar is not visible on a smaller screen, use the links within the page and the footer.
 
@@ -27,7 +27,7 @@ A link to a particular section can be bookmarked or shared with a colleague.
 
 ## Choose the right kind of guide
 
-A **guided practice** page will take you through a complete example. A **task guide** will help you do one job. A **reference** will help you look up a setting or detail. An **explanation** will help you understand the system. **Troubleshooting** will start with a problem you can recognize.
+Choose **guided practice** to work through an example, or a **task guide** for a particular job. Use a **reference** to look up details and an **explanation** to understand how something works. **Troubleshooting** starts with the problem you’re having.
 
 Starter pages show their planned format so you know what to expect as the documentation grows.
 

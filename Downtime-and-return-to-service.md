@@ -2,22 +2,22 @@
 
 [Home](Home) / [Help and support](Help-and-support)
 
-Find the planned guidance for coordinating an interruption and returning to normal work.
+Help your team keep track of work during an outage and catch up when CARLOS is available again.
 
 **For:** Clinic teams and their technical support contact.
 
-**Planned format:** Shared coordination guide.
+**Planned format:** Guide for clinic and support staff.
 
-> **Starter page** · This is a scope outline; detailed instructions and examples still need to be written and verified.
+> **Starter page:** This guide is an outline. Detailed instructions still need to be written.
 
 ## Planned coverage
 
-- Recognize and report an interruption using the clinic’s local support route.
-- Identify who coordinates the response and updates staff.
-- Follow the clinic’s approved temporary working arrangements.
-- Agree how the technical team confirms service recovery and how staff are notified.
-- Reconcile work recorded during the interruption and check outstanding follow-up.
-- Review the interruption and update local contact and recovery instructions.
+- Report an outage to the clinic’s support contact.
+- Decide who will coordinate the response and keep staff informed.
+- Follow the clinic’s procedure for working while CARLOS is unavailable.
+- Confirm that service has been restored and let staff know.
+- Enter or check work recorded during the outage and follow up anything outstanding.
+- Review what happened and update the clinic’s instructions.
 
 ## Related pages
 

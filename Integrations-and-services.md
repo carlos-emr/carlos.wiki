@@ -2,13 +2,13 @@
 
 [Home](Home) / [Technical documentation](Technical-documentation) / [Running CARLOS](System-administration)
 
-Find technical documentation for connecting CARLOS to supporting services.
+Set up the services CARLOS uses for results, faxing, drug information, and billing.
 
-**For:** People running CARLOS, including junior technical staff.
+**For:** System administrators and junior technical staff.
 
-**Planned format:** Topic overview with task guides.
+**Planned format:** Overview and how-to guides.
 
-> **Starter page** · Detailed instructions and examples are being prepared.
+> **Starter page:** This guide is an outline. Detailed instructions still need to be written.
 
 ## Planned coverage
 
@@ -20,7 +20,7 @@ Find technical documentation for connecting CARLOS to supporting services.
 
 ## Existing project references
 
-These links open technical documentation on the project's `develop` branch. Check the documentation for your installed release before applying operational instructions.
+These references describe the `develop` branch. Check that they match your CARLOS version before using them.
 
 - [Fax provider configuration](https://github.com/carlos-emr/carlos/blob/develop/docs/fax-provider-configuration-and-ux.md)
 - [Drug-reference service](https://github.com/carlos-emr/carlos/blob/develop/docs/drugref-service.md)

@@ -2,7 +2,7 @@
 
 [Home](Home) / [Use CARLOS](Using-CARLOS)
 
-Find your way through documentation for patient care workflows, from reviewing a chart to recording an encounter and arranging follow-up.
+Guides for reviewing charts, documenting visits, and following up with patients.
 
 **For:** Doctors, nurses, allied health professionals, and clinical support staff.
 
@@ -10,21 +10,21 @@ Find your way through documentation for patient care workflows, from reviewing a
 
 Begin with [Patient charts and encounter notes](Patient-chart-and-encounters). If you are new to CARLOS, visit [Getting started](Getting-started) for an introduction.
 
-To see how your work connects with colleagues’ tasks, follow the planned [patient visit walkthrough](Patient-visit-walkthrough).
+The planned [patient visit walkthrough](Patient-visit-walkthrough) will show how office and clinical tasks fit together.
 
 ## In this guide
 
-All topics below are **starter pages**. Detailed walkthroughs are planned.
+These are **starter pages**, with an outline of what each guide will cover.
 
-| Topic | What you will find here |
+| Topic | What it covers |
 | --- | --- |
-| [Patient charts and encounter notes](Patient-chart-and-encounters) | Find guidance for reviewing a chart and documenting a visit. |
-| [Medications, prescriptions, and allergies](Medications-and-allergies) | Find documentation for medication-related tasks in CARLOS. |
-| [Laboratory results and reports](Laboratory-results-and-reports) | Follow the documentation path for incoming clinical results. |
-| [Referrals and consultations](Referrals-and-consultations) | Find guidance for coordinating referrals and consultation records. |
-| [Forms and eForms](Forms-and-eForms) | Find the right starting point for completing and managing forms. |
-| [Preventive care and measurements](Preventive-care-and-measurements) | Find documentation for recording observations and tracking preventive care. |
+| [Patient charts and encounter notes](Patient-chart-and-encounters) | Review a patient’s chart and record a visit. |
+| [Medications, prescriptions, and allergies](Medications-and-allergies) | Review medications and allergies, and prepare or renew prescriptions. |
+| [Laboratory results and reports](Laboratory-results-and-reports) | Find results, review reports, and keep track of follow-up. |
+| [Referrals and consultations](Referrals-and-consultations) | Prepare referrals, track outstanding requests, and record consultation reports. |
+| [Forms and eForms](Forms-and-eForms) | Complete, save, print, and share forms. |
+| [Preventive care and measurements](Preventive-care-and-measurements) | Record measurements, immunizations, and preventive care. |
 
-## Keep exploring
+## Related pages
 
 [Common problems](Common-problems) · [All documentation](Contents) · [Help and support](Help-and-support) · [Glossary](Glossary)

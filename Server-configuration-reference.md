@@ -2,21 +2,21 @@
 
 [Home](Home) / [Technical documentation](Technical-documentation) / [Running CARLOS](System-administration)
 
-Look up where a setting belongs, what it means, and how a change takes effect.
+Look up a server setting, what it does, and how to change it.
 
-**For:** Operators who need to look up a setting after following a walkthrough.
+**For:** Staff who maintain the CARLOS server.
 
 **Planned format:** Technical reference.
 
-> **Starter page** · This is a scope outline; detailed instructions and examples still need to be written and verified.
+> **Starter page:** This guide is an outline. Detailed instructions still need to be written.
 
 ## Planned coverage
 
-- Separate application settings, service settings, and clinic settings.
-- For each setting, record its location, purpose, valid values, default, and release applicability.
-- Identify secrets and settings managed by installation tools.
-- Explain restart or reload requirements and how to verify a change.
-- Link the guided task that uses each group of settings and its recovery instructions.
+- Find the right place for application, service, and clinic settings.
+- Look up each setting’s purpose, allowed values, default, and applicable versions.
+- Identify passwords, keys, and settings managed by installation tools.
+- Check whether a change needs a restart or reload.
+- Follow the relevant procedure to change a setting, check the result, or undo it.
 
 ## Existing project reference
 

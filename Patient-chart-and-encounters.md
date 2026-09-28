@@ -2,20 +2,20 @@
 
 [Home](Home) / [Use CARLOS](Using-CARLOS) / [Clinical staff and doctors](Clinical-staff)
 
-Find guidance for reviewing a chart and documenting a visit.
+Review a patient’s chart and record a visit.
 
 **For:** Doctors, nurses, allied health professionals, and clinical support staff.
 
-**Planned format:** Topic overview with task guides.
+**Planned format:** Overview and how-to guides.
 
-> **Starter page** · Detailed instructions and examples are being prepared.
+> **Starter page:** This guide is an outline. Detailed instructions still need to be written.
 
 ## Planned coverage
 
 - Open the correct patient chart and understand its main sections.
 - Review history, problems, and existing documentation.
 - Start and complete an encounter note, including templates where available.
-- Understand saving, signing, and correction behaviour for the verified release.
+- Save, sign, and correct a note, with any differences between versions explained.
 - Hand over follow-up work and confirm that documentation is complete.
 
 ## Related pages

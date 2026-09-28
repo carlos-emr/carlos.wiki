@@ -2,7 +2,7 @@
 
 [Home](Home) / [Use CARLOS](Using-CARLOS)
 
-Welcome to CARLOS. Start here to get oriented, prepare for your first day, and find the right guide for your work.
+New to CARLOS? Start here for your first sign-in, a tour of the screens, and practice with everyday tasks.
 
 **For:** Office staff, clinical teams, and clinic managers using CARLOS for the first time. No technical experience is needed.
 
@@ -12,15 +12,15 @@ Begin with [Your first day](Your-first-day). Continue with the [patient visit wa
 
 ## In this guide
 
-All topics below are **starter pages**. Detailed walkthroughs are planned.
+These are **starter pages**, with an outline of what each guide will cover.
 
-| Topic | What you will find here |
+| Topic | What it covers |
 | --- | --- |
 | [Your first day](Your-first-day) | Prepare for your first day with CARLOS. |
 | [Signing in and finding your way](Signing-in-and-navigation) | Get comfortable moving around CARLOS. |
 | [Follow a patient visit](Patient-visit-walkthrough) | Practise a complete workflow with a fictional patient and your trainer. |
-| [Training and quick reference](Training-and-quick-reference) | Find short learning materials for everyday work. |
+| [Training and quick reference](Training-and-quick-reference) | Short guides, practice exercises, and printable reminders for everyday tasks. |
 
-## Keep exploring
+## Related pages
 
 [All documentation](Contents) · [Help and support](Help-and-support) · [Glossary](Glossary)

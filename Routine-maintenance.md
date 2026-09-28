@@ -2,22 +2,22 @@
 
 [Home](Home) / [Technical documentation](Technical-documentation) / [Running CARLOS](System-administration)
 
-Plan the regular checks that keep an installation ready for clinic work.
+Keep up with server checks, backups, and maintenance.
 
-**For:** Junior technical staff and system administrators responsible for ongoing operation.
+**For:** System administrators and junior technical staff.
 
-**Planned format:** Task guides and operational checklist.
+**Planned format:** How-to guides and a maintenance checklist.
 
-> **Starter page** · This is a scope outline; detailed instructions and examples still need to be written and verified.
+> **Starter page:** This guide is an outline. Detailed instructions still need to be written.
 
 ## Planned coverage
 
-- Agree who owns routine checks, responds to failures, and provides cover.
-- Check service health, available storage, and backup status.
-- Review certificate renewal, scheduled jobs, and integration health where configured.
-- Schedule updates and recovery exercises with the clinic team.
-- Record checks, unresolved issues, and handover information.
-- Link each check to expected results and the relevant troubleshooting guide.
+- Assign regular checks and arrange cover when the usual person is away.
+- Check services, free storage, and recent backups.
+- Review certificate renewals, scheduled jobs, and external connections.
+- Arrange updates and recovery exercises with the clinic team.
+- Keep a record of checks and unresolved problems.
+- Know what each result means and where to look if a check fails.
 
 ## Existing project reference
 

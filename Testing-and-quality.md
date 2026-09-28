@@ -2,13 +2,13 @@
 
 [Home](Home) / [Technical documentation](Technical-documentation) / [Developing CARLOS](Developer-guide)
 
-Find the checks and practices that support a reliable change.
+Write tests and check your changes before submitting them.
 
 **For:** Developers, testers, and contributors.
 
 **Planned format:** Task guides and reference.
 
-> **Starter page** · Detailed instructions and examples are being prepared.
+> **Starter page:** This guide is an outline. Detailed instructions still need to be written.
 
 ## Planned coverage
 
@@ -21,7 +21,7 @@ Find the checks and practices that support a reliable change.
 
 ## Existing project references
 
-These links open technical documentation on the project's `develop` branch. Check the documentation for your installed release before applying operational instructions.
+These references describe the `develop` branch. Check that they match your CARLOS version before using them.
 
 - [Testing documentation](https://github.com/carlos-emr/carlos/blob/develop/docs/test/README.md)
 - [Test-writing guide](https://github.com/carlos-emr/carlos/blob/develop/docs/test/test-writing-guide.md)
