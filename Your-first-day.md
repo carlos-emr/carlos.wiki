@@ -1,0 +1,19 @@
+# Your first day
+
+[Home](Home) / [Use CARLOS](Using-CARLOS) / [Getting started](Getting-started)
+
+Prepare for your first day with CARLOS.
+
+**For:** Everyone learning to use CARLOS in a clinic.
+
+> **Starter page** · Detailed instructions and examples are being prepared.
+
+## Planned coverage
+
+- Confirming your clinic’s sign-in address and support contact.
+- Arranging an account and training.
+- Choosing the right role guide.
+
+## Related pages
+
+[Signing in and finding your way](Signing-in-and-navigation) · [Training and quick reference](Training-and-quick-reference)

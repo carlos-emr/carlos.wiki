@@ -1,0 +1,23 @@
+# Release notes
+
+[Home](Home) / [Contents](Contents)
+
+Find published CARLOS versions and plan for changes that affect your team.
+
+> **Starter page** · A staff-friendly summary of changes is planned.
+
+## Available now
+
+Visit [CARLOS releases](https://github.com/carlos-emr/carlos/releases) for published release information and downloads. Choose the version relevant to your installation.
+
+## Planned coverage
+
+- Changes to everyday clinical and office workflows.
+- New features and configuration changes.
+- Known issues and available workarounds.
+- Upgrade considerations for administrators.
+- Links to guides that have changed with each release.
+
+## Related pages
+
+[Upgrades and migration](Upgrades-and-migration) · [Training and quick reference](Training-and-quick-reference) · [Help and support](Help-and-support)

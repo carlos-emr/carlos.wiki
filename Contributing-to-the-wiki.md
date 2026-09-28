@@ -1,0 +1,50 @@
+# Contributing to the wiki
+
+[Home](Home) / [Contents](Contents)
+
+Help make CARLOS easier to learn, use, and maintain. Contributions from office staff, clinicians, administrators, and developers are welcome.
+
+A corrected term, a clearer explanation, or a description of a confusing task is a useful contribution.
+
+**On this page:** [Choose a topic](#choose-something-to-improve) · [Write a guide](#turn-a-starter-into-a-guide) · [Examples](#use-clear-safe-examples) · [Navigation](#keep-navigation-consistent) · [Review](#review-before-marking-a-guide-ready)
+
+## Choose something to improve
+
+Use the [documentation roadmap](Documentation-roadmap) to find priorities, or choose a starter page from the [contents](Contents). Keep each guide focused on a task and its intended audience.
+
+If you cannot edit the wiki, [open a documentation issue](https://github.com/carlos-emr/carlos/issues/new/choose) with the page title, the proposed correction, and the reason for it. Follow the project’s [contribution guide](https://github.com/carlos-emr/carlos/blob/develop/CONTRIBUTING.md) and [code of conduct](https://github.com/carlos-emr/carlos/blob/develop/CODE_OF_CONDUCT.md).
+
+## Turn a starter into a guide
+
+Use the [writing guide and audience-specific templates](Writing-guide). It distinguishes everyday clinic tasks from technical procedures, with separate patterns for running CARLOS and developing it.
+
+1. State who the guide is for and what the reader will accomplish.
+2. Identify the CARLOS version, relevant configuration, and permissions used to verify it.
+3. List what the reader needs before starting.
+4. Write numbered steps using the labels people see in the application.
+5. Describe the expected result and common problems.
+6. Link related tasks and record the review date.
+
+Use plain language, explain unfamiliar terms, and keep clinical workflows distinct from server commands. Describe application behaviour without introducing treatment advice.
+
+## Use clear, safe examples
+
+Use fictional patients and synthetic data in examples and screenshots. Check the entire image, including browser tabs and background windows, for identifying details. Add useful alternative text to images, and write out essential instructions so readers do not have to rely on a screenshot.
+
+Technical guides should state which environment a command is intended for and explain the effect of actions that change data or service availability.
+
+## Keep navigation consistent
+
+- Give each topic a descriptive title and a stable filename, such as `Patient-registration.md`.
+- Link wiki pages by their page name without the file extension: `[Patient registration](Patient-registration)`.
+- Include a link back to the relevant section overview and add related pages.
+- Add new topics to [Contents](Contents) and the relevant overview. Keep the sidebar grouped by the two audiences, with running and developing as clear technical sections.
+- Link to maintained project references where appropriate. Identify the branch or release so readers can judge whether the instructions apply.
+
+## Review before marking a guide ready
+
+Have someone familiar with the task check it against the stated CARLOS version and configuration. Verify links, steps, terminology, and examples. Replace the starter notice when the page contains reviewed instructions; include the verified version and review date.
+
+## Related pages
+
+[Writing guide](Writing-guide) · [Wiki design review](Wiki-design-review) · [Documentation roadmap](Documentation-roadmap) · [Contributing code](Contributing-code) · [Help and support](Help-and-support)
