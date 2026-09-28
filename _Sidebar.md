@@ -70,7 +70,7 @@
 
 - [Server basics](Server-basics)
 - [Requirements and compatibility](Requirements-and-compatibility)
-- [Installation and deployment](Installation-and-deployment)
+- [Install CARLOS on Ubuntu](Installation-and-deployment)
 - [Data import and export](Data-import-and-export)
 - [Configuration reference](Server-configuration-reference)
 - [Administration commands](Administration-command-reference)

@@ -22,6 +22,6 @@ All operator-owned files for the Debian installation live under `/etc/carlos-emr
 
 ## Related pages
 
-[Installation and deployment](Installation-and-deployment) · [Clinic configuration](Clinic-configuration) · [Server security](Server-security)
+[Install CARLOS on Ubuntu](Installation-and-deployment) · [Clinic configuration](Clinic-configuration) · [Server security](Server-security)
 
 [Administration commands](Administration-command-reference)

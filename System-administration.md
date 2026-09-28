@@ -7,7 +7,7 @@ If you look after the server that runs CARLOS, begin here. You can start with ba
 ## Start here
 
 1. [Learn the server basics](Server-basics): understand the parts of an installation and where you will run commands.
-2. [Check requirements and compatibility](Requirements-and-compatibility), then [install CARLOS](Installation-and-deployment): prepare an environment, follow the setup steps, and check that it works.
+2. [Check requirements and compatibility](Requirements-and-compatibility), then [install CARLOS on Ubuntu](Installation-and-deployment): prepare the host, install the matching packages, and check the result.
 3. [Set up backups and practise recovery](Backups-and-recovery): make sure you can restore the data and get CARLOS running again.
 4. Work with the clinic on [getting ready to use CARLOS](Preparing-your-clinic) and any [data transfer](Data-import-and-export) before live use.
 5. Plan [regular maintenance](Routine-maintenance) and learn [how to investigate problems](Monitoring-and-troubleshooting).
@@ -22,7 +22,7 @@ The guides use the 2026.08 release source and link to the maintained operator re
 
 - [Server basics](Server-basics) — an introduction to the environment.
 - [Requirements and compatibility](Requirements-and-compatibility) — reference for choosing and checking a setup.
-- [Installation and deployment](Installation-and-deployment) — the guided setup path.
+- [Install CARLOS on Ubuntu](Installation-and-deployment) — the guided setup path, from preflight checks through first sign-in.
 - [Data import and export](Data-import-and-export) — planning and validating a transfer.
 
 ## Operate and maintain

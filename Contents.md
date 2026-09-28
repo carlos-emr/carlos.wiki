@@ -70,7 +70,7 @@ The guides cover the 2026.08 release line. Pages with a **SCREENSHOT NEEDED** ma
 
 - [Server basics](Server-basics) — Learn the tools and terms used to run an installation.
 - [Requirements and compatibility](Requirements-and-compatibility) — Check release and environment requirements.
-- [Installation and deployment](Installation-and-deployment) — Install CARLOS and check that it is ready for clinic setup.
+- [Install CARLOS on Ubuntu](Installation-and-deployment) — Download the matching packages, answer installer questions, and verify the new site.
 - [Data import and export](Data-import-and-export) — Plan and verify a data transfer.
 
 #### Operate and maintain

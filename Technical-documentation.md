@@ -8,7 +8,7 @@ CARLOS needs two kinds of technical work. One is keeping a clinic installation h
 
 **[Open the guide to running CARLOS](System-administration)**
 
-For junior technical staff, administrators, and hosting teams. Start with [Server basics](Server-basics), check [Requirements and compatibility](Requirements-and-compatibility), then move to [Installation and deployment](Installation-and-deployment). Continue with backups, upgrades, security, and troubleshooting.
+For junior technical staff, administrators, and hosting teams. Start with [Server basics](Server-basics), check [Requirements and compatibility](Requirements-and-compatibility), then [install CARLOS on Ubuntu](Installation-and-deployment). Continue with backups, upgrades, security, and troubleshooting.
 
 The guides explain where to run each command, what it does, and how to check that it worked.
 

@@ -11,6 +11,7 @@ Run `carlos-ctl` on a Debian-package CARLOS server with an account allowed to us
 | Need | Command | Expected check |
 | --- | --- | --- |
 | Deployment health | `sudo carlos-ctl check` | Read each probe and investigate failures. |
+| Incomplete new installation | `sudo carlos-ctl finish-install` | Resume provisioning only after `check` or the install log reports unfinished steps; read its result before retrying. |
 | Service state | `sudo carlos-ctl status` | Confirm application and timers are active. |
 | Recent application logs | `sudo carlos-ctl logs -n 200` | Note the time and error before sharing a redacted extract. |
 | Schema state | `sudo carlos-ctl db-info` | Compare migration state with the installed release. |
