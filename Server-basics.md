@@ -14,7 +14,8 @@ A *terminal* is a text interface for commands. The prompt may be on your laptop 
 
 On a Debian-package installation, `sudo carlos-ctl check` reports service, schema, TLS, drug-reference, and backup health. `sudo carlos-ctl status` shows services and timers; `sudo carlos-ctl logs -n 200` shows recent application messages. Run these on the server in a terminal with an account allowed to use `sudo`. A clean check is a starting point; ask clinic staff to confirm their actual task works too.
 
-> **SCREENSHOT NEEDED — OP-SERVER-BASICS:** Capture a terminal on a synthetic release/2026.08 installation showing the command prompt, `hostname`, and a successful `sudo carlos-ctl check`. Hide addresses, tokens, and patient data.
+<img width="1024" height="672" alt="allChecks-1024x672" src="https://github.com/user-attachments/assets/87c6a0f1-767c-4914-ba3e-da2bc69231eb" />
+
 
 When you take over an existing installation, ask where the clinic records its host details, support contacts, backup destination, and maintenance window. Those details make the commands in the next guides meaningful.
 
