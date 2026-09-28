@@ -1,14 +1,12 @@
 # Clinic administration
 
-[Home](Home) / [Use CARLOS](Using-CARLOS)
+[Home](Home) / [Using CARLOS](Using-CARLOS)
 
-Help with staff accounts, clinic settings, reports, and supporting your colleagues. For server maintenance, see [Running CARLOS](System-administration).
-
-**For:** Clinic managers, application administrators, and superusers.
+The settings inside CARLOS shape the work everyone else sees. This section is for the people who manage staff access, shared forms, schedules, reports, and the clinic’s use of the application. Begin with the issue in front of you, and check a change from a staff account after saving it. Server maintenance has its own [Running CARLOS](System-administration) section.
 
 ## Start here
 
-If your clinic is about to start using CARLOS, start with [Prepare your clinic for CARLOS](Preparing-your-clinic). For an established clinic, begin with [Accounts, roles, and access](Accounts-roles-and-access). If you are new to CARLOS, visit [Getting started](Getting-started) for an introduction.
+For a new clinic, start with [Prepare your clinic for CARLOS](Preparing-your-clinic) so the staff, schedules, forms, and support arrangements are ready together. In an established clinic, [Accounts, roles, and access](Accounts-roles-and-access) is often the first place to look when someone’s work or access changes.
 
 ## In this guide
 
@@ -16,7 +14,7 @@ Use these guides for the settings and shared work your clinic manages inside CAR
 
 | Topic | What it covers |
 | --- | --- |
-| [Prepare your clinic for CARLOS](Preparing-your-clinic) | Plan setup, training, and support for your clinic’s first days with CARLOS. |
+| [Prepare your clinic for CARLOS](Preparing-your-clinic) | Coordinate setup, staff preparation, launch checks, and support. |
 | [Accounts, roles, and access](Accounts-roles-and-access) | Set up staff accounts and manage who can see and change information in CARLOS. |
 | [Clinic configuration](Clinic-configuration) | Maintain clinic details, schedules, forms, and shared settings. |
 | [Reporting and data quality](Reporting-and-data-quality) | Run reports and check the records behind them. |

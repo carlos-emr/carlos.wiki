@@ -2,7 +2,7 @@
 
 [Home](Home) / Technical documentation
 
-Start here if you install, maintain, or develop CARLOS.
+CARLOS needs two kinds of technical work. One is keeping a clinic installation healthy; the other is changing the application itself. Choose the path that fits the job in front of you. The server guides begin with the basics and explain commands as they go, while the development guides connect code changes to real clinic tasks.
 
 ## Running CARLOS
 
@@ -24,7 +24,7 @@ For settings, commands, interface details, and release rules, use the [Technical
 
 ## Choose the kind of help you need
 
-- **Learn:** follow the guided setup or first-change walkthrough.
+- **Get started:** follow the installation or first-change guide.
 - **Complete a task:** use the maintenance, upgrade, testing, or contribution guides.
 - **Look something up:** use [Server configuration reference](Server-configuration-reference), [Requirements and compatibility](Requirements-and-compatibility), or [APIs and interfaces](APIs-and-interfaces).
 - **Understand why:** read [Server basics](Server-basics) or [Architecture and codebase](Architecture-and-codebase).

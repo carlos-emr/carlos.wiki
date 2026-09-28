@@ -2,11 +2,7 @@
 
 [Home](Home) / [Technical documentation](Technical-documentation) / [Developing CARLOS](Developer-guide)
 
-Connect to CARLOS through its APIs and other interfaces.
-
-**For:** Developers, testers, and contributors.
-
-**Release:** 2026.08 · **Review:** Source reviewed; live checks and screenshots pending.
+Before using an interface, identify the job it needs to do and which account is allowed to do it. The same patient data can appear through a browser workflow, an import, or an API, but their permissions and error handling may differ. This page helps you locate the maintained interface and verify its behavior against a fictional record.
 
 ## Choose an interface for a real task
 
@@ -17,6 +13,8 @@ An interface entry should show method and path, authentication, required fields,
 > **SCREENSHOT NEEDED — DEV-API:** Capture a release/2026.08 API client request against fictional data, showing authentication method without the secret, response status, and a matching application record. Include the exact endpoint version.
 
 If an older integration guide describes a different protocol or endpoint, use the current release's code and tests to settle the difference. A route present in source is not a promise of unrestricted access or a public compatibility guarantee.
+
+Treat an API response as part of a workflow, not as proof by itself. Check that the application shows the expected record and status, and that a failed request leaves the right audit trail. Keep tokens and payloads with patient information out of examples and public issues.
 
 ## Related pages
 

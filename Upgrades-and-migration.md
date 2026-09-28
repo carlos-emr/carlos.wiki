@@ -2,11 +2,7 @@
 
 [Home](Home) / [Technical documentation](Technical-documentation) / [Running CARLOS](System-administration)
 
-Upgrade CARLOS or move an existing installation to another server.
-
-**For:** System administrators and junior technical staff.
-
-**Release:** 2026.08 · **Review:** Source reviewed; live checks and screenshots pending.
+An upgrade affects people who may be in the middle of care, even when the package change itself is short. Agree on a maintenance window and a way to tell staff when the system is available again. Before changing software or data, identify the exact build now installed and the exact build you intend to install.
 
 ## Plan the change
 
@@ -18,7 +14,11 @@ Download and verify all selected companion packages from the *same exact version
 
 After apt finishes, run `sudo carlos-ctl check`. Verify sign-in, a chart, a saved form or PDF, a drug lookup if used, and each local connection with the clinic. Record the new version and any outstanding issue. If the upgrade fails, use the installed point-in-time restore procedure and the backup taken before the change; reversing packages alone may leave a newer database schema behind.
 
-> **SCREENSHOT NEEDED — OP-UPGRADE:** Capture synthetic before and after About-page build identity plus the final `carlos-ctl check`. Keep the exact version visible and credentials hidden.
+> **SCREENSHOT NEEDED — OP-UPGRADE-VERSIONS:** Show the exact build identity on the fictional site’s About page before and after the upgrade as two labelled images. Hide staff details.
+
+> **SCREENSHOT NEEDED — OP-UPGRADE-CHECK:** Show a redacted final `carlos-ctl check` result for the upgraded synthetic site.
+
+Once the service is back, ask a clinic representative to check a small set of everyday tasks as well as the server checks. Record the result and keep the rollback plan until the clinic accepts the upgrade. A migration needs an additional reconciliation of people, encounters, documents, and follow-up work.
 
 ## Related pages
 

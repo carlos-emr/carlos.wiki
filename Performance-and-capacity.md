@@ -2,11 +2,7 @@
 
 [Home](Home) / [Technical documentation](Technical-documentation) / [Running CARLOS](System-administration)
 
-Find out where a slowdown comes from and plan for growth in clinic activity and stored records.
-
-**For:** Technical staff investigating slow responses or planning server resources.
-
-**Release:** 2026.08 · **Review:** Source reviewed; live checks and screenshots pending.
+Capacity planning starts with how the clinic actually uses CARLOS. A small office with heavy document scans can run into a different limit from a larger clinic with few attachments. Use several observations over time, especially during the busiest hours, before deciding that a single slow request means the server needs more hardware.
 
 ## Find the slow part
 
@@ -17,6 +13,8 @@ Document storage and backups grow alongside the database. Watch `/var`, which ho
 > **SCREENSHOT NEEDED — OP-CAPACITY:** Capture a synthetic slow request's timestamp beside server memory, disk, and application log summaries. Show the measurement period and units, not just a single unlabelled number.
 
 Agree on a baseline with the clinic before changing a setting. Change one factor, repeat the same task, and check other work for regression. Keep the before and after measurements with the change record.
+
+After any capacity change, compare the same measures over a similar period and ask staff whether the task improved. Record the old and new values with units and dates. That gives the next operator a baseline and avoids repeating a change that did not solve the problem.
 
 ## Related pages
 

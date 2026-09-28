@@ -2,11 +2,7 @@
 
 [Home](Home) / [Technical documentation](Technical-documentation) / [Developing CARLOS](Developer-guide)
 
-Understand how CARLOS identifies the user and checks whether a request is allowed.
-
-**For:** Developers changing sign-in, sessions, or access to records.
-
-**Release:** 2026.08 · **Review:** Source reviewed; live checks and screenshots pending.
+Permission work begins with a concrete question: who should be able to see or change this record? Find the application check that answers it, then trace how the UI responds when access is allowed or denied. A hidden menu item is only one part of the answer; the server must enforce the rule as well.
 
 ## Trace a protected request
 
@@ -15,6 +11,8 @@ Begin at the sign-in flow and follow how the session identifies the user. Then i
 When changing a protected path, test an allowed role, a denied role, an expired session, and a request for the wrong patient. Check both the HTTP result and database state. Keep errors useful without disclosing protected data. The [session guide](https://github.com/carlos-emr/carlos/blob/release/2026.08/docs/session-management-and-logout-broadcast.md) and [request protection guide](https://github.com/carlos-emr/carlos/blob/release/2026.08/docs/csrf-protection-architecture.md) describe the release's design; [Accounts, roles, and access](Accounts-roles-and-access) explains the clinic administrator's view.
 
 > **SCREENSHOT NEEDED — DEV-AUTH:** Capture a fictional release/2026.08 role configuration and the corresponding allowed and denied application outcomes. Show no passwords, session cookies, or tokens.
+
+Test with fictional accounts that have different roles, including one that should be denied. Document the expected outcome for each. This makes a permission change reviewable by both developers and the clinic administrator who manages staff access.
 
 ## Related pages
 

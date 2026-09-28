@@ -2,11 +2,7 @@
 
 [Home](Home) / [Technical documentation](Technical-documentation) / [Developing CARLOS](Developer-guide)
 
-Follow a change from review into a release and the documentation that goes with it.
-
-**For:** Contributors preparing fixes and maintainers publishing releases.
-
-**Release:** 2026.08 · **Review:** Source reviewed; live checks and screenshots pending.
+A release is more than a tag or package file. Operators need to know which build they are installing, how to verify an asset, what changed for clinics, and how to recover if something goes wrong. This page connects the development checks to the information a clinic needs on upgrade day.
 
 ## Know which branch receives a change
 
@@ -17,6 +13,8 @@ A release preparation changes version metadata, runs required checks, creates an
 > **SCREENSHOT NEEDED — DEV-RELEASE:** Capture a fictional GitHub release page showing exact version, assets, checksums, and provenance labels. Include the matching About-page build identity; do not imply this capture is a publication approval.
 
 When a release changes staff workflow, configuration, or migration behavior, update [Release notes](Release-notes), operator guides, and clinic pages together. The release process document remains authoritative for actual branch and publication steps.
+
+Keep the release record specific: exact version, assets, checksums, upgrade notes, and the checks performed. Once an issue is fixed after publication, document which build contains the fix rather than quietly changing the description of an older one.
 
 ## Related pages
 

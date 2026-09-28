@@ -2,17 +2,13 @@
 
 [Home](Home) / [Technical documentation](Technical-documentation) / Developing CARLOS
 
-Start here to get CARLOS running locally, learn your way around the code, and make your first contribution.
-
-**For:** Developers, testers, technical contributors, and maintainers.
+Start with a clinic task, then follow it into the code. The guides here help you set up a local environment, find the code behind a screen, make a small change, and check its behavior before review. Basic programming and Git experience are enough to begin; the pages explain the CARLOS parts as you reach them. The [clinic guides](Using-CARLOS) show the work your change needs to support.
 
 ## Start here
 
-Begin with [Development environment](Development-environment), then follow [Make your first code change](Your-first-code-change). Read [Architecture and codebase](Architecture-and-codebase) when you need the wider picture. Use [Testing and quality](Testing-and-quality) and [Contributing code](Contributing-code) for ongoing work.
+Set up a local copy with [Development environment](Development-environment), then take one task through [Make your first code change](Your-first-code-change). The [architecture guide](Architecture-and-codebase) helps when you need to trace a request; [Testing and quality](Testing-and-quality) and [Contributing code](Contributing-code) cover the checks and review that follow.
 
-**Starting knowledge:** Basic programming and Git. The guides explain CARLOS tools and conventions, with checks to help you tell whether each step worked.
-
-To understand how clinic staff use the application, see [Using CARLOS](Using-CARLOS). To operate an installation, visit [Running CARLOS yourself](System-administration).
+To see the clinic work behind a feature, use [Using CARLOS](Using-CARLOS). If you maintain a server, [Running CARLOS yourself](System-administration) covers that work.
 
 ## In this guide
 

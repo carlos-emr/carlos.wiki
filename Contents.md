@@ -51,7 +51,7 @@ The guides cover the 2026.08 release line. Pages with a **SCREENSHOT NEEDED** ma
 
 [Open the clinic administration overview](Clinic-administration).
 
-- [Prepare your clinic for CARLOS](Preparing-your-clinic) — Coordinate setup, training, launch checks, and support.
+- [Prepare your clinic for CARLOS](Preparing-your-clinic) — Coordinate setup, staff preparation, launch checks, and support.
 - [Accounts, roles, and access](Accounts-roles-and-access) — Set up staff accounts and manage who can see and change information in CARLOS.
 - [Clinic configuration](Clinic-configuration) — Maintain clinic details, schedules, forms, and shared settings.
 - [Reporting and data quality](Reporting-and-data-quality) — Run reports and check the records behind them.

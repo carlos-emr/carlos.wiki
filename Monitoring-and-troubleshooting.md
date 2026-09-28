@@ -2,11 +2,7 @@
 
 [Home](Home) / [Technical documentation](Technical-documentation) / [Running CARLOS](System-administration)
 
-Check whether CARLOS is running properly and investigate problems.
-
-**For:** System administrators and junior technical staff.
-
-**Release:** 2026.08 · **Review:** Source reviewed; live checks and screenshots pending.
+Start with what the person at the screen experienced. “The site is slow” and “the PDF did not open” lead to different checks, even if both happen on the same server. Note the time, account role, page, and visible error before searching logs. Those clues let you narrow the issue without asking anyone to share patient details.
 
 ## Start with what the person saw
 
@@ -24,6 +20,8 @@ Ask which task failed, when it last worked, who is affected, and whether a messa
 > **SCREENSHOT NEEDED — OP-TROUBLESHOOT:** Capture synthetic failed `carlos-ctl check` output and the relevant journal or WAF result. Show the same timestamp across the two views; redact addresses and record content.
 
 Change one thing at a time, repeat the original task, and run `check` again. If the clinic cannot work, use [When CARLOS is unavailable](Downtime-and-return-to-service) while technical staff investigate. The [package troubleshooting guide](https://github.com/carlos-emr/carlos/blob/release/2026.08/docs/install-deb.md) has release-specific causes and recovery steps.
+
+When you find a cause, verify the fix in the same workflow that failed and tell the clinic what changed. Keep the original symptom and the command output in the incident record. This makes a recurring issue easier to recognize and prevents a green service status from being mistaken for a working clinic task.
 
 ## Related pages
 

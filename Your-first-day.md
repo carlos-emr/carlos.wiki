@@ -1,12 +1,8 @@
 # Your first day
 
-[Home](Home) / [Use CARLOS](Using-CARLOS) / [Getting started](Getting-started)
+[Home](Home) / [Using CARLOS](Using-CARLOS) / [Getting started](Getting-started)
 
-Prepare for your first day with CARLOS.
-
-**For:** Everyone learning to use CARLOS in a clinic.
-
-**Release:** 2026.08 · **Screen review:** Pending capture on a running installation.
+On your first day with CARLOS, the useful things to know are where today's work appears, how to recognize the right patient, and whom to ask when a task does not fit the usual path. Your clinic may arrange schedules and inboxes differently from another clinic. Ask a colleague to show you which ones belong to your role before the day becomes busy.
 
 ## Before your first patient
 
@@ -22,6 +18,8 @@ Get the clinic's CARLOS address, your own account, your role, and the name of th
 > **SCREENSHOT NEEDED — CL-FIRST-DAY:** Capture the release/2026.08 landing view with the schedule date, provider selector, and routes to Inbox and patient search visible. All patient and staff details must be fictional.
 
 Keep [Clinic workflows](Clinic-workflows) close at hand for the work that follows a visit. Ask a colleague before completing a task whose ownership or clinical meaning is unclear.
+
+You do not need to memorize every screen. Keep the [quick reference](Training-and-quick-reference) nearby and follow the linked task guide when something is unfamiliar. If a task is already in progress, ask who owns the next action before changing its status.
 
 ## Related pages
 

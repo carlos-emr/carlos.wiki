@@ -1,16 +1,14 @@
 # Medications, prescriptions, and allergies
 
-[Home](Home) / [Use CARLOS](Using-CARLOS) / [Clinical staff and doctors](Clinical-staff)
+[Home](Home) / [Using CARLOS](Using-CARLOS) / [Clinical staff and doctors](Clinical-staff)
 
-Review medications and allergies, and prepare or renew prescriptions.
-
-**For:** Doctors, nurses, allied health professionals, and clinical support staff.
-
-**Release:** 2026.08 · **Screen review:** Pending capture on a running installation.
+Prescribing combines information from the patient, the chart, the drug reference, and the clinician's decision. Before entering a new prescription or renewal, bring those pieces together. An old medication list may no longer match what the patient takes, and a missing allergy entry deserves a question rather than an assumption.
 
 ## Review the medication record
 
 Confirm the patient before opening the prescribing area. Review recorded medications and allergies, including reactions and uncertainty, with the patient and the responsible clinician. A blank allergy field is not evidence that no allergy exists. Record a change in the appropriate part of the chart and check it was saved.
+
+> **SCREENSHOT NEEDED — CL-RX-RECORD:** Show a fictional patient’s current medication and allergy record, including how an uncertain or recorded reaction appears. Avoid a real prescription.
 
 ## Prepare a prescription or renewal
 
@@ -19,9 +17,13 @@ Confirm the patient before opening the prescribing area. Review recorded medicat
 3. Save the prescription, then check whether printing, faxing, or another delivery step is required. Confirm its result separately.
 4. For a renewal request, record the request and send it to the clinician; do not treat the previous prescription as a new authorization.
 
-> **SCREENSHOT NEEDED — CL-RX:** Capture the release/2026.08 prescribing screen for a fictional patient, showing the medication search, dose fields, pharmacy, alerts area, and save/delivery controls. Use a harmless fictional prescription example approved by a clinician.
+> **SCREENSHOT NEEDED — CL-RX-EDITOR:** Show the prescription editor for a fictional patient, with the drug search, dose and directions, pharmacy, alerts, and save control readable. Use a clinician-approved harmless example.
 
 If drug search returns nothing, check with technical support; the drug reference is a separate service. For a prescription that was saved but not delivered, check its status before trying again to avoid duplicates.
+
+> **SCREENSHOT NEEDED — CL-RX-STATUS:** Show the saved fictional prescription in the chart and its delivery or fax status, including a pending state if available.
+
+The last check happens after the prescription is saved. Look for the intended record in the chart and confirm whether the chosen delivery method actually completed. If a fax failed or a printout was not produced, resolve that failure before trying again; otherwise a second attempt can create confusing duplicate instructions.
 
 ## Related pages
 

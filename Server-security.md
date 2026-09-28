@@ -2,11 +2,7 @@
 
 [Home](Home) / [Technical documentation](Technical-documentation) / [Running CARLOS](System-administration)
 
-Manage server access, protect credentials, and keep security settings up to date.
-
-**For:** System administrators and junior technical staff.
-
-**Release:** 2026.08 · **Review:** Source reviewed; live checks and screenshots pending.
+The server holds clinical information, so security work should be part of ordinary operation rather than an occasional emergency. Start with the exposed entry points, named administrator access, updates, certificate status, and backups. Keep a safe route for support staff to investigate a problem without sharing an account.
 
 ## Protect the entry points
 
@@ -17,6 +13,8 @@ Give each administrator an individual account. Keep `/etc/carlos-emr/` credentia
 > **SCREENSHOT NEEDED — OP-SECURITY:** Capture synthetic `carlos-ctl cert status` and `waf status` output, plus browser certificate details for the site name. Do not include private keys or real administrative users.
 
 For a blocked page, inspect `sudo carlos-ctl waf tail` before changing policy. For a suspected disclosure or compromise, preserve logs and follow the clinic's incident process; do not erase evidence by repeatedly reinstalling the system. The [installed operator guide](https://github.com/carlos-emr/carlos/blob/release/2026.08/docs/install-deb.md) describes the package's access model and site decisions.
+
+Review changes with the clinic when they affect access or availability. A stricter setting that blocks a needed workflow still needs a plan for the people using it. Record exceptions, their owner, and when they will be revisited; do not leave temporary access in place indefinitely.
 
 ## Related pages
 

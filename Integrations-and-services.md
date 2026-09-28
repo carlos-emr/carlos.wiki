@@ -2,11 +2,7 @@
 
 [Home](Home) / [Technical documentation](Technical-documentation) / [Running CARLOS](System-administration)
 
-Set up the services CARLOS uses for results, faxing, drug information, and billing.
-
-**For:** System administrators and junior technical staff.
-
-**Release:** 2026.08 · **Review:** Source reviewed; live checks and screenshots pending.
+A successful connection test does not always mean a message reached the right chart or destination. Treat each integration as a path with a sender, an application handoff, and a place where staff can see the outcome. This page helps you find that path for lab, fax, drug, and rendering services.
 
 ## Set up one connection at a time
 
@@ -14,9 +10,13 @@ Start with the clinic task: receiving a lab, sending a fax, looking up a medicat
 
 DrugRef is a companion package to the Debian installation; without it, prescription search may return nothing. The fax service has its own provider setup and delivery states. Lab and report feeds must preserve patient matching and route incoming material to the right Inbox. Billing services vary by province and local arrangement. A successful connection test is only the first check: follow a synthetic item from receipt or submission through the staff screen and its final status.
 
-> **SCREENSHOT NEEDED — OP-INTEGRATIONS:** Capture fictional release/2026.08 fax provider settings and a synthetic delivery status. For a lab feed, capture a synthetic result in the destination Inbox. Hide tokens, endpoints, and real patient identifiers.
+> **SCREENSHOT NEEDED — OP-INTEGRATIONS-FAX:** Show fictional fax provider settings with credentials and endpoints hidden, plus a synthetic delivery status.
+
+> **SCREENSHOT NEEDED — OP-INTEGRATIONS-LAB:** Show a synthetic lab result in the destination Inbox with its patient match and route to clinical review visible.
 
 Use the [fax configuration guide](https://github.com/carlos-emr/carlos/blob/release/2026.08/docs/fax-provider-configuration-and-ux.md) and [drug-reference guide](https://github.com/carlos-emr/carlos/blob/release/2026.08/docs/drugref-service.md) for release details. Keep credentials out of screenshots and issue reports. If a service fails, identify whether CARLOS accepted the item, whether the provider accepted it, and who owns the retry.
+
+When you change a connection, use fictional records or an agreed safe test and ask the receiving team to confirm the result. Record the time, message identifier, and status without copying sensitive payloads. Give staff a clear contact when an external service is delayed.
 
 ## Related pages
 

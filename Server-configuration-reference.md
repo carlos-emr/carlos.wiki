@@ -2,11 +2,7 @@
 
 [Home](Home) / [Technical documentation](Technical-documentation) / [Running CARLOS](System-administration)
 
-Look up a server setting, what it does, and how to change it.
-
-**For:** Staff who maintain the CARLOS server.
-
-**Release:** 2026.08 · **Review:** Source reviewed; live checks and screenshots pending.
+Configuration is easier to manage when you first identify which service owns the setting. A browser-facing address, a database connection, and an application preference may live in different places and take effect in different ways. Use this reference to find the right file or control, then make one deliberate change at a time.
 
 ## Find the setting to change
 

@@ -2,11 +2,7 @@
 
 [Home](Home) / [Technical documentation](Technical-documentation) / [Developing CARLOS](Developer-guide)
 
-Understand the database structure and how to change it.
-
-**For:** Developers, testers, and contributors.
-
-**Release:** 2026.08 · **Review:** Source reviewed; live checks and screenshots pending.
+A schema change can outlive the code change that introduced it. Begin by finding the existing table, its callers, and any province-specific behavior before creating a migration. Think through old records, new installs, and upgrades from an earlier release; each path needs to end in a usable database.
 
 ## Understand the data before changing it
 
@@ -17,6 +13,8 @@ CARLOS uses Flyway migrations. Add a new migration following the numbering and p
 > **SCREENSHOT NEEDED — DEV-DB:** Capture an editor view of the release/2026.08 migration directories and one short migration header, with a synthetic `db-info` result. Show common and province-specific paths without database credentials.
 
 A failed migration needs investigation of the exact error and a recovery plan. `db-repair` changes migration history; it is not a general fix for data that did not migrate.
+
+Test the migration with representative fictional data and inspect the result, not only the process exit code. Include a rollback or repair plan for a partially applied change. Reviewers should be able to see why the new field or index is needed and how older data will behave.
 
 ## Related pages
 

@@ -2,11 +2,7 @@
 
 [Home](Home) / [Using CARLOS](Using-CARLOS) / [Office staff](Office-staff)
 
-Handle a request for a copy of a patient’s record, from receiving the request to recording what was sent.
-
-**For:** Office staff and clinic staff responsible for releasing records.
-
-**Release:** 2026.08 · **Screen review:** Pending capture on a running installation.
+A request for records is different from the ordinary flow of documents between staff. It has a defined scope, a recipient, and a release decision. Before preparing files, find out which patient and dates are covered and who in your clinic is authorized to approve the release. The request may need clarification before any export begins.
 
 ## Receive and review a request
 
@@ -16,7 +12,9 @@ Record who requested the chart, the patient concerned, the date range or materia
 
 Use the print or export tools available for this CARLOS release. Check the output for the requested notes, documents, lab results, forms, and other records; these may live in different parts of the chart. Ask the authorized reviewer to resolve omissions or material outside the request. Confirm the recipient and approved delivery method before sending.
 
-> **SCREENSHOT NEEDED — CL-RECORD-REQUEST:** Capture the release/2026.08 chart print or export choices for a fictional patient, plus a preview showing how included sections can be checked. Do not capture a complete identifiable chart.
+> **SCREENSHOT NEEDED — CL-RECORD-REQUEST-OPTIONS:** Show chart print or export choices for a fictional patient, including how the requested sections and dates are selected.
+
+> **SCREENSHOT NEEDED — CL-RECORD-REQUEST-PREVIEW:** Show the preview of the fictional requested copy, with enough pages or section headings to verify its scope. Do not show a complete identifiable chart.
 
 Record what was released, to whom, how, and when. Handle temporary copies under your clinic's policy. For a move between systems rather than one patient's requested copy, technical staff should use [Data import and export](Data-import-and-export).
 

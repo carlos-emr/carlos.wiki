@@ -2,11 +2,7 @@
 
 [Home](Home) / [Technical documentation](Technical-documentation) / [Running CARLOS](System-administration)
 
-Look up a server command, what it changes, and how to read its output.
-
-**For:** System administrators and junior technical staff.
-
-**Release:** 2026.08 · **Review:** Source reviewed; live checks and screenshots pending.
+Use this page when you know what you need to check but cannot remember the command. The commands here run on the server, so confirm the host before using `sudo` and read the output before taking the next action. Each command has a different purpose: a service can be running while an application check still fails.
 
 ## Where commands run
 
@@ -25,6 +21,8 @@ Run `carlos-ctl` on a Debian-package CARLOS server with an account allowed to us
 `restart` interrupts the application while it redeploys; allow roughly two minutes and run `check` afterward. `db-migrate`, `db-repair`, `rotate`, and `destroy-data` change persistent state and need their own procedure, backup, and approval from the site's operator. `backup verify` restores the newest database dump into a scratch database; it does not replace a full recovery rehearsal.
 
 > **SCREENSHOT NEEDED — OP-COMMANDS:** Capture a synthetic terminal showing `carlos-ctl --help` and a redacted successful `carlos-ctl check`. Keep the command and result in the same frame.
+
+Keep the command output with the time of the incident when you ask for help. Remove credentials and patient information first. If a command changes the system, read its help text and the procedure linked from this reference; the reference is a map, while the procedure explains the sequence and checks.
 
 ## Related pages
 

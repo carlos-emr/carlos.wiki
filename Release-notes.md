@@ -2,9 +2,7 @@
 
 [Home](Home) / [Contents](Contents)
 
-Find published CARLOS versions and plan for changes that affect your team.
-
-**Release:** 2026.08 · **Screen review:** Pending capture on a running installation.
+Use the release notes to answer two practical questions: which build is running here, and what changed for the people using it? Start with the exact build shown in the application, then find the matching published release. A shared release-train name alone is not enough to identify a package.
 
 ## Find your CARLOS version
 
@@ -17,6 +15,8 @@ Clinic leads should look for changes to scheduling, charting, prescriptions, res
 > **SCREENSHOT NEEDED — SH-RELEASE:** Capture the release/2026.08 About page showing exact build identity and a matching GitHub release page showing the same version and asset list. Hide signed-in staff details.
 
 This wiki describes the 2026.08 release line. Use [Upgrades and migration](Upgrades-and-migration) for the installation procedure and [Release process](Release-and-maintenance-process) for contributor rules. When a later release changes a guide, update its instructions and screenshot together.
+
+If you find a difference between the note and what the clinic sees, record the exact build and the affected workflow. That makes it possible to correct the note or investigate a configuration difference. Keep local upgrade decisions with the clinic’s change record.
 
 ## Related pages
 

@@ -2,11 +2,7 @@
 
 [Home](Home) / [Technical documentation](Technical-documentation) / Running CARLOS
 
-Start here to install CARLOS and look after the server it runs on. If this is your first server, begin with the basics below.
-
-**For:** Junior technical staff, system administrators, hosting teams, and technical support staff.
-
-**Starting knowledge:** Basic computer use. [Server basics](Server-basics) introduces terminals, services, permissions, and logs before the installation walkthrough.
+If you look after the server that runs CARLOS, begin here. You can start with basic computer experience: [Server basics](Server-basics) explains the services, terminal, and first checks before you install or change anything. The guides then take you through preparation, installation, backups, upgrades, and troubleshooting. Work with the clinic when a change affects care or availability.
 
 ## Start here
 
@@ -18,7 +14,7 @@ Start here to install CARLOS and look after the server it runs on. If this is yo
 
 ## What to expect from these guides
 
-Each walkthrough explains what you need, where to run commands, what they do, and how to check the result. For a step that changes data or takes CARLOS offline, use its preparation and recovery guidance.
+Procedures say where to run a command, what result to expect, and what to check in the browser afterward. Reference pages collect settings and commands when you need a quick answer. For work that changes data or takes CARLOS offline, agree on a recovery path before starting.
 
 The guides use the 2026.08 release source and link to the maintained operator reference for exact commands and restore procedures. Live checks and marked screenshots remain for a later pass.
 

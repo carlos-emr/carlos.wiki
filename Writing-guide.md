@@ -74,7 +74,7 @@ Add an **On this page** list to longer guides. Finish with expected results, tro
 
 ## Page templates
 
-Copy the appropriate outline and replace the drafting instructions. Keep **Draft guide** until verification is complete. Expand a template below to view it.
+Choose the shape that fits the reader’s work, then replace every drafting note with useful prose. A short procedure needs steps; a screen explanation may need headings and a labelled image instead. Record the exact build and review date when you verify the page on a running installation. Expand a template below to view it.
 
 <details>
 <summary>Template: everyday clinic task</summary>
@@ -84,33 +84,30 @@ Copy the appropriate outline and replace the drafting instructions. Keep **Draft
 
 [Home](Home) / [Using CARLOS](Using-CARLOS)
 
-State the outcome in one sentence.
-
-**For:** Name the clinic roles.
-**Status:** Draft guide.
-**Verified version and setup:** Not yet verified.
-**Last reviewed:** Not yet reviewed.
+Describe the situation that brings someone to this task, what they need to know before acting, and why the result matters. Write to the person doing the work.
 
 ## Before you begin
 
-Explain the account access and information needed.
+Explain the patient context, account access, and information needed in connected prose.
 
 ## Complete the task
 
-1. Name the screen and the control to select.
-2. Describe the next action and what the reader should see.
+1. Name the screen and the first action, with the check that prevents a mistake.
+2. Continue in the order the work happens. Explain a decision or handoff where it belongs.
+
+Add a separate **SCREENSHOT NEEDED** marker beside each view that would help the reader recognize a control or state. Describe the fictional data and the exact part of the screen to show.
 
 ## Check the result
 
-Explain how to confirm the task is complete.
+Explain how to confirm the task was saved, sent, or assigned, whichever applies. Those are different outcomes.
 
 ## If something looks different
 
-Describe common problems and when to contact clinic support.
+Describe the exception a reader is likely to meet and when to contact clinic support.
 
 ## Next steps
 
-Link the next task and relevant shared help.
+Link the next task and relevant shared help. Leave the reader knowing who owns any unfinished work.
 ```
 
 </details>
@@ -123,23 +120,17 @@ Link the next task and relevant shared help.
 
 [Home](Home) / [Technical documentation](Technical-documentation) / [Running CARLOS](System-administration)
 
-Explain the goal and when to use this procedure.
-
-**For:** Name the reader and assumed skills.
-**Status:** Draft guide.
-**Verified version and environment:** Not yet verified.
-**Last reviewed:** Not yet reviewed.
+Explain the situation that calls for this procedure and what the operator and clinic need to agree on before it begins. Write so a junior technician can understand the first check.
 
 ## Before you begin
 
-List tools, access, machine, working directory, and prerequisites.
-Explain service impact, backup needs, and recovery preparation.
+Explain tools, access, machine, working directory, and prerequisites. Describe the service impact, backup needs, and recovery preparation before any command that changes the system.
 
 ## Follow the procedure
 
 1. Explain the purpose and effect of the step.
-2. Supply a command with its language identified.
-3. Explain replacement values, expected output, and failure handling.
+2. Supply the command and identify values the reader must replace.
+3. Describe the expected output and what to do if the check fails.
 
 Repeat this pattern for each step. Keep commands separate from output.
 
@@ -166,12 +157,7 @@ Link the next task and maintained technical reference.
 
 [Home](Home) / [Technical documentation](Technical-documentation) / [Developing CARLOS](Developer-guide)
 
-Explain the problem, outcome, and relevant application workflow.
-
-**For:** Name the reader and prerequisite knowledge.
-**Status:** Draft guide.
-**Verified version and setup:** Not yet verified.
-**Last reviewed:** Not yet reviewed.
+Begin with the clinic behavior or developer question that makes this topic useful. Explain the result the reader is trying to understand or change.
 
 ## Before you begin
 
@@ -179,12 +165,11 @@ Link environment setup and required concepts.
 
 ## How it works
 
-Explain the components and their responsibilities.
-Add a small diagram if it clarifies the relationships.
+Explain the components and their responsibilities in prose. Add a small diagram only if it clarifies relationships; describe it in words too.
 
 ## Work through an example
 
-Explain the code or change, its location, and expected behaviour.
+Explain the code or change, its location, and expected behavior. Use a fictional clinic example when one helps.
 
 ## Verify your work
 
@@ -193,6 +178,33 @@ Give the relevant build or test steps and success criteria.
 ## Troubleshooting and next steps
 
 Explain likely problems and link source references and related guides.
+```
+
+</details>
+
+<details>
+<summary>Template: screen explanation</summary>
+
+```markdown
+# Screen or work area
+
+[Home](Home) / [Using CARLOS](Using-CARLOS)
+
+Explain when someone opens this screen and what question it helps them answer.
+
+## What you see
+
+Describe the important areas in the order a reader is likely to scan them. Explain labels, statuses, and the patient context that should be checked before acting.
+
+Add a `SCREENSHOT NEEDED` marker here. Describe one fictional screen with the labels or states to identify. Use another marker if a second state needs its own image.
+
+## What to do from here
+
+Link to the task guide for an action that needs its own sequence. Explain what happens when the screen is empty, filtered, or unavailable to this role.
+
+## Related pages
+
+Link nearby tasks and help.
 ```
 
 </details>

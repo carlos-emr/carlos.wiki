@@ -1,16 +1,12 @@
 # Clinical staff and doctors
 
-[Home](Home) / [Use CARLOS](Using-CARLOS)
+[Home](Home) / [Using CARLOS](Using-CARLOS)
 
-Guides for reviewing charts, documenting visits, and following up with patients.
-
-**For:** Doctors, nurses, allied health professionals, and clinical support staff.
+Use these guides when you are seeing a patient, reviewing work that arrived later, or covering a colleague. The chart gives you the patient context; the Inbox and task lists show what still needs a decision. Each topic explains where to start, what to review, and how to leave a clear record for the next person. Follow your clinic’s clinical policies when making care decisions.
 
 ## Start here
 
-Begin with [Patient charts and encounter notes](Patient-chart-and-encounters). If you are new to CARLOS, visit [Getting started](Getting-started) for an introduction.
-
-Use [Clinic workflows](Clinic-workflows) to find a complete process, or start with the [patient visit walkthrough](Patient-visit-walkthrough).
+Begin with [Patient charts and encounter notes](Patient-chart-and-encounters) for the current visit. If you are responding to a result or covering another clinician, the relevant task guide below will take you from the item you received to its follow-up. [Clinic workflows](Clinic-workflows) connects the tasks when you need the wider picture.
 
 ## In this guide
 

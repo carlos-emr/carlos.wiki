@@ -1,16 +1,12 @@
 # Office staff
 
-[Home](Home) / [Use CARLOS](Using-CARLOS)
+[Home](Home) / [Using CARLOS](Using-CARLOS)
 
-Help with reception, booking, billing, and the paperwork that comes with a busy clinic.
-
-**For:** Reception, office staff, and billing teams.
+A lot of clinic work begins or ends at the front desk. The schedule, patient details, documents, billing, and messages all need to agree about who is being helped and what happens next. These guides follow that work in the order you meet it, with a check at the end of each task so you can see whether it was saved or handed off.
 
 ## Start here
 
-Begin with [Appointments and schedules](Appointments-and-schedules). If you are new to CARLOS, visit [Getting started](Getting-started) for an introduction.
-
-Use [Clinic workflows](Clinic-workflows) to find a complete process, or start with the [patient visit walkthrough](Patient-visit-walkthrough).
+If a patient is arriving, begin with [Appointments and schedules](Appointments-and-schedules). If you are finding your way around CARLOS for the first time, [Getting started](Getting-started) will orient you. [Clinic workflows](Clinic-workflows) helps when one request crosses several tasks or people.
 
 ## In this guide
 

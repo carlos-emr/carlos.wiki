@@ -2,11 +2,7 @@
 
 [Home](Home) / [Using CARLOS](Using-CARLOS) / [Clinical staff and doctors](Clinical-staff)
 
-Keep results, referrals, and patient requests moving when work passes between colleagues.
-
-**For:** Clinical staff, office staff, and clinic managers sharing follow-up work.
-
-**Release:** 2026.08 · **Screen review:** Pending capture on a running installation.
+Results, referrals, and patient questions often outlast the visit that created them. A team can manage that work safely when every open item has an owner, a due time, and a visible next action. Reading an item is useful, but it does not tell a colleague that the patient was contacted or the referral was resolved.
 
 ## Keep work visible
 
@@ -17,6 +13,8 @@ Before a colleague is away, agree which Inbox and task lists the covering person
 > **SCREENSHOT NEEDED — CL-COVER:** Capture release/2026.08 fictional Inbox and tickler views that show assignee, date, read or acknowledged state, and an unresolved task. Highlight where the team can confirm completion.
 
 For a result requiring patient contact, link the result review to the contact attempts. Escalate work that has passed its agreed deadline using the clinic's process.
+
+Cover should be an explicit handover, especially before leave. The covering person needs access to the right lists and enough context to act; the returning person needs to know what was completed and what remains. If no one can finish an item yet, leave it open with a clear reason and a new point of review.
 
 ## Related pages
 

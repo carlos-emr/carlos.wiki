@@ -2,11 +2,7 @@
 
 [Home](Home) / [Technical documentation](Technical-documentation) / [Developing CARLOS](Developer-guide)
 
-Write tests and check your changes before submitting them.
-
-**For:** Developers, testers, and contributors.
-
-**Release:** 2026.08 · **Review:** Source reviewed; live checks and screenshots pending.
+A useful test checks a behavior someone relies on, not merely that a method runs. Start with the clinic task affected by the change, then choose the smallest automated check that would catch the failure. Some changes also need a browser check because the saved state or visible status is what matters.
 
 ## Pick checks that match the change
 
@@ -14,9 +10,11 @@ A pure Java rule can use a unit test. Database behavior needs an integration tes
 
 The current test suite is under `src/test/` and uses JUnit Jupiter. The [test guide](https://github.com/carlos-emr/carlos/blob/release/2026.08/docs/test/README.md) documents local commands such as `mvn test` and focused test patterns. Browser checks under `scripts/` cover appointments, charting, messaging, labs, prevention, prescribing, forms, and billing. The [clinical browser-check guide](https://github.com/carlos-emr/carlos/blob/release/2026.08/docs/ui-tests/clinical-workflow-browser-checks.md) explains their entry-point and database assertions. Run these commands only in an appropriate development environment.
 
-> **SCREENSHOT NEEDED — DEV-TESTS:** Capture a focused test result and a browser check's fictional patient view for release/2026.08. Show the command, test name, and pass/fail summary without secrets.
+> **SCREENSHOT NEEDED — DEV-TESTS-FOCUSED:** Show a focused test command, test name, and pass or fail summary without secrets.
 
-Record the tested branch and environment in the pull request. If a check cannot run, explain why and what manual verification remains; do not mark it passed. No CARLOS build or test was run in preparing this wiki.
+> **SCREENSHOT NEEDED — DEV-TESTS-BROWSER:** Show the same behavior checked in a fictional patient’s browser view, including the saved result.
+
+Record the tested branch and environment in the pull request. If a check cannot run, explain why and what manual verification remains; do not mark it passed.
 
 ## Related pages
 

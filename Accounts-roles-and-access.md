@@ -1,12 +1,8 @@
 # Accounts, roles, and access
 
-[Home](Home) / [Use CARLOS](Using-CARLOS) / [Clinic administration](Clinic-administration)
+[Home](Home) / [Using CARLOS](Using-CARLOS) / [Clinic administration](Clinic-administration)
 
-Set up staff accounts and manage who can see and change information in CARLOS.
-
-**For:** Clinic managers and staff who look after CARLOS settings and accounts.
-
-**Release:** 2026.08 · **Screen review:** Pending capture on a running installation.
+Staff need enough access to do their work without sharing an account or seeing functions that do not belong to their role. Begin with the person's actual duties, then decide whether they need a provider record, a sign-in account, and which permissions should come with it. Those are related parts of setup, but they are not the same thing.
 
 ## Add or change a staff account
 
@@ -17,6 +13,8 @@ When duties change, review access to schedules, charts, billing, reports, and ad
 > **SCREENSHOT NEEDED — CL-ACCESS:** Capture the release/2026.08 Administration user and security views with fictional staff accounts. Show account status, provider association, role or privilege controls, and where changes are saved. Blur any credential fields.
 
 For server or database accounts, use [Server security](Server-security); application roles belong here.
+
+Access needs review when someone changes roles or leaves. Before disabling an account, check whether results, messages, or tasks still belong to that person and arrange a handover. Keep the clinical record and audit trail intact, then confirm that the former account can no longer sign in.
 
 ## Related pages
 

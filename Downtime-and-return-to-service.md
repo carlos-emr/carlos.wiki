@@ -2,11 +2,7 @@
 
 [Home](Home) / [Help and support](Help-and-support)
 
-Help your team keep track of work during an outage and catch up when CARLOS is available again.
-
-**For:** Clinic teams and their technical support contact.
-
-**Release:** 2026.08 · **Screen review:** Pending capture on a running installation.
+When CARLOS is unavailable, care and office work still need a coordinated plan. Use your clinic’s approved downtime process, keep track of what is written or arranged outside the system, and make sure someone owns the return to service. This guide is about the handoff between that temporary work and the live record.
 
 ## During an interruption
 
@@ -20,7 +16,11 @@ Technical support confirms service health with the applicable checks. Clinic sta
 
 Enter or reconcile downtime work in the correct patient records. Have a second person check high-impact entries where the clinic's policy requires it. Mark each temporary item resolved only after confirming the saved result and any required follow-up. Retain or dispose of temporary records under clinic policy.
 
-> **SCREENSHOT NEEDED — SH-DOWNTIME:** Capture a synthetic release/2026.08 return-to-service check: successful sign-in, a fictional chart, a saved form or PDF, and a resolved follow-up item. Do not photograph real downtime records.
+> **SCREENSHOT NEEDED — SH-DOWNTIME-ACCESS:** Show a successful sign-in and fictional chart header during a return-to-service check.
+
+> **SCREENSHOT NEEDED — SH-DOWNTIME-OUTPUT:** Show a saved fictional form and its PDF or print preview after service returns.
+
+> **SCREENSHOT NEEDED — SH-DOWNTIME-FOLLOWUP:** Show a fictional follow-up item after reconciliation, with its owner and resolved state. Do not use real downtime records.
 
 Afterward, record the cause, timeline, work affected, and one change that would help next time. Technical staff can use [Monitoring and troubleshooting](Monitoring-and-troubleshooting) and [Backups and recovery](Backups-and-recovery).
 

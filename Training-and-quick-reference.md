@@ -1,12 +1,8 @@
 # Quick reference for clinic work
 
-[Home](Home) / [Use CARLOS](Using-CARLOS) / [Getting started](Getting-started)
+[Home](Home) / [Using CARLOS](Using-CARLOS) / [Getting started](Getting-started)
 
-Keep the steps for common tasks close at hand while you work.
-
-**For:** Office and clinical staff using CARLOS during the clinic day.
-
-**Release:** 2026.08 · **Screen review:** Pending capture on a running installation.
+Keep this page close during clinic work when you need a route to the right guide. It groups the actions staff ask about most often without turning a clinical task into a practice exercise. Open the linked guide when you need the full sequence or an explanation of what a status means.
 
 ## At the desk
 
@@ -23,9 +19,17 @@ Keep the steps for common tasks close at hand while you work.
 
 Check whether you saved a draft or completed the action, whether a separate print or send step remains, and who will watch for the result. A read message, saved form, or submitted claim can each have further work attached. When the screen differs from a guide, note the CARLOS version and ask your clinic's support person.
 
-> **SCREENSHOT NEEDED — SH-QUICK:** Capture a compact fictional release/2026.08 schedule, chart header, Inbox, and tickler list as four small labelled images. Each must leave enough context to recognize the screen.
+> **SCREENSHOT NEEDED — SH-QUICK-SCHEDULE:** Show a fictional schedule with date, provider, patient row, and route to the chart.
+
+> **SCREENSHOT NEEDED — SH-QUICK-CHART:** Show the fictional chart header and current encounter state.
+
+> **SCREENSHOT NEEDED — SH-QUICK-INBOX:** Show a fictional Inbox item with patient context and its review state.
+
+> **SCREENSHOT NEEDED — SH-QUICK-TICKLER:** Show a fictional tickler with assignee, due date, and completion state.
 
 Keep this page available during the clinic day; use the linked guide when a task has an exception. For a complete visit, see [Follow a patient visit](Patient-visit-walkthrough).
+
+If the quick route is no longer how your clinic works, tell the person who maintains the documentation. The safest quick reference is one that leads to the current workflow and makes the next responsible person clear.
 
 ## Related pages
 

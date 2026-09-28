@@ -2,11 +2,7 @@
 
 [Home](Home) / [Technical documentation](Technical-documentation) / [Running CARLOS](System-administration)
 
-Move data into or out of CARLOS and check the results with your clinic team.
-
-**For:** Technical staff coordinating data transfer with clinic administrators.
-
-**Release:** 2026.08 · **Review:** Source reviewed; live checks and screenshots pending.
+Moving data is a clinic project as well as a technical one. Before writing a file or running an import, decide which records are in scope, who will review them, and how staff will work during the cutover. A small sample that includes difficult records often tells you more than a large count of easy ones.
 
 ## Define the transfer before moving data
 
@@ -17,6 +13,8 @@ For a migration, inventory patients, encounters, documents, forms, results, medi
 > **SCREENSHOT NEEDED — OP-TRANSFER:** Capture a synthetic source-to-target reconciliation sheet and the release/2026.08 destination chart showing a matching patient, encounter, and document. Use only fictional records.
 
 The project's migration tooling has specific scope and assumptions. Use a maintained release procedure for the exact source system; do not run a legacy database script on a live CARLOS database because its filename seems relevant. Protect exported files and record when temporary copies are removed.
+
+Reconciliation should include attachments, relationships, and open work, not only the number of patient rows. Ask the clinic to sign off on the records they rely on in daily practice. Keep import files and temporary exports in controlled storage and agree on when they will be removed.
 
 ## Related pages
 

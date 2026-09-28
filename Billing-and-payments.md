@@ -1,12 +1,8 @@
 # Billing and payments
 
-[Home](Home) / [Use CARLOS](Using-CARLOS) / [Office staff](Office-staff)
+[Home](Home) / [Using CARLOS](Using-CARLOS) / [Office staff](Office-staff)
 
-Prepare claims, follow up rejections, and record payments.
-
-**For:** Office and clinical staff.
-
-**Release:** 2026.08 · **Screen review:** Pending capture on a running installation.
+Billing follows the care that was actually documented. Before preparing a claim, bring together the patient, service date, provider, and the clinician's record of the encounter. The choices available in CARLOS depend on the clinic's province and billing configuration, so use the rules your billing team maintains for the site.
 
 ## Prepare and submit a claim
 
@@ -14,7 +10,11 @@ Check the clinic's province, billing method, and your account permissions. Open 
 
 Use the configured submission process, then check the claim or batch status. A submitted claim is not a paid claim. Review returned reports and remittances, correct rejected items, and reconcile payments against the right claim. Avoid sending the same claim twice while a result is still pending.
 
-> **SCREENSHOT NEEDED — CL-BILLING:** Capture the release/2026.08 billing screen for a fictional encounter, including province-specific claim fields, service code, diagnostic code, submission status, and a separate rejection or remittance view. Do not use real identifiers.
+> **SCREENSHOT NEEDED — CL-BILLING-CLAIM:** Show a fictional encounter’s billing form with patient context, service date, provider, service and diagnostic codes, and the save or submit control. Use the province configured for the capture site.
+
+> **SCREENSHOT NEEDED — CL-BILLING-STATUS:** Show the fictional claim or batch after submission, with its status and identifier visible.
+
+> **SCREENSHOT NEEDED — CL-BILLING-REMITTANCE:** Show a separate fictional rejection or remittance entry and the control used to reconcile or correct it.
 
 Private invoices and payment types depend on clinic setup. Check the invoice, receipt, and outstanding balance after recording a payment. If the code or fee schedule is unclear, ask the clinic's billing lead before submission.
 

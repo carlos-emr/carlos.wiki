@@ -2,11 +2,7 @@
 
 [Home](Home) / [Using CARLOS](Using-CARLOS) / [Office staff](Office-staff)
 
-Record why a patient contacted the clinic, pass the request to the right person, and keep track of the reply.
-
-**For:** Office and clinical staff handling patient calls and messages.
-
-**Release:** 2026.08 · **Screen review:** Pending capture on a running installation.
+Patients contact the clinic for many reasons: an appointment, a result, a form, or a question for a clinician. Your first job is to make sure the request belongs to the right patient and to learn what response is expected. The record should show what the caller said, when they called, and how the team can safely reach them.
 
 ## Handle a patient call or message
 
@@ -17,6 +13,8 @@ Route the request to the right clinician or office colleague using the appropria
 > **SCREENSHOT NEEDED — CL-CONTACT:** Capture a fictional release/2026.08 patient message or tickler from its normal chart entry point, with assignee, due date, and completion status visible. Use a neutral appointment-related request.
 
 A result, prescription renewal, or referral may need its own workflow. Link or reference that work so the request does not disappear when the initial call is recorded.
+
+Once you have passed the request on, it should remain easy to find. Check the assignee and due date, then record the response or each unsuccessful contact attempt. If the request leads to a result review, renewal, or referral, connect those pieces of work rather than leaving a free-standing message with no outcome.
 
 ## Related pages
 

@@ -1,12 +1,8 @@
 # Privacy and audit
 
-[Home](Home) / [Use CARLOS](Using-CARLOS) / [Clinic administration](Clinic-administration)
+[Home](Home) / [Using CARLOS](Using-CARLOS) / [Clinic administration](Clinic-administration)
 
-Review access to patient information and investigate privacy concerns.
-
-**For:** Clinic managers and staff who look after CARLOS settings and accounts.
-
-**Release:** 2026.08 · **Screen review:** Pending capture on a running installation.
+An audit question often starts with a specific concern: who opened a chart, when a record changed, or whether an item went to the wrong person. Define that question before looking through logs. It keeps the review focused and limits how much patient information needs to be shared with those helping investigate.
 
 ## Review access to a record
 
@@ -17,6 +13,8 @@ A log entry needs context. Do not treat one access event alone as proof of misus
 > **SCREENSHOT NEEDED — CL-AUDIT:** Capture the release/2026.08 security or audit report with synthetic user and patient identifiers. Show its filters and event columns, while hiding IP addresses and any real account information.
 
 For routine access changes, see [Accounts, roles, and access](Accounts-roles-and-access). Technical staff handle server logs and incident response through [Server security](Server-security).
+
+Read an event in context of the person's role and the work taking place at that time. Record the evidence and the conclusion without drawing more from a log entry than it can show. If the concern involves a disclosure or wrong-patient record, use the clinic's privacy process so that corrections and notifications are coordinated.
 
 ## Related pages
 

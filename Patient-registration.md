@@ -1,12 +1,8 @@
 # Patient registration and demographics
 
-[Home](Home) / [Use CARLOS](Using-CARLOS) / [Office staff](Office-staff)
+[Home](Home) / [Using CARLOS](Using-CARLOS) / [Office staff](Office-staff)
 
-Find a patient, register someone new, or update their details.
-
-**For:** Office and clinical staff.
-
-**Release:** 2026.08 · **Screen review:** Pending capture on a running installation.
+A patient record often exists before the person first meets the staff member serving them today. Search carefully before you register someone, particularly when a patient has changed names or has been seen at another clinic location. A second record can split history, results, and messages across two charts, so uncertainty is a reason to pause and ask for a review.
 
 ## Find the right record
 
@@ -22,6 +18,8 @@ Search before creating a patient. Compare name, date of birth, and another avail
 > **SCREENSHOT NEEDED — CL-REGISTRATION:** Capture the release/2026.08 demographic edit view with fictional values. Highlight patient identifiers, contact fields, provider assignment, and the save action. Include enough surrounding navigation to show how the screen was reached.
 
 If an existing record was edited in error, use [Correct a chart entry](Chart-corrections) or ask the clinic administrator for help. Do not create another record to hide the mistake.
+
+When the demographic record is correct, the schedule and clinical team can use it with confidence. If the patient gives you new contact information during a visit, update the record or pass it to the person responsible, then check that the team knows which number or address to use for follow-up.
 
 ## Related pages
 
