@@ -6,7 +6,7 @@ The settings inside CARLOS shape the work everyone else sees. This section is fo
 
 ## Start here
 
-For a new clinic, start with [Prepare your clinic for CARLOS](Preparing-your-clinic) so the staff, schedules, forms, and support arrangements are ready together. In an established clinic, [Accounts, roles, and access](Accounts-roles-and-access) is often the first place to look when someone’s work or access changes.
+For a new installation, [Prepare your clinic for CARLOS](Preparing-your-clinic) maps the shared settings to the screens staff use. For an account or access question, [Accounts, roles, and access](Accounts-roles-and-access) shows the Administration views involved.
 
 ## In this guide
 
@@ -14,12 +14,12 @@ Use these guides for the settings and shared work your clinic manages inside CAR
 
 | Topic | What it covers |
 | --- | --- |
-| [Prepare your clinic for CARLOS](Preparing-your-clinic) | Coordinate setup, staff preparation, launch checks, and support. |
+| [Prepare your clinic for CARLOS](Preparing-your-clinic) | Find the shared settings and the staff screens that reflect them. |
 | [Accounts, roles, and access](Accounts-roles-and-access) | Set up staff accounts and manage who can see and change information in CARLOS. |
 | [Clinic configuration](Clinic-configuration) | Maintain clinic details, schedules, forms, and shared settings. |
 | [Reporting and data quality](Reporting-and-data-quality) | Run reports and check the records behind them. |
-| [Privacy and audit](Privacy-and-audit) | Review access to patient information and investigate privacy concerns. |
-| [Maintain forms and templates](Form-template-management) | Review form changes and keep the clinic’s form library current. |
+| [Privacy and audit](Privacy-and-audit) | Find audit events and understand what the report can show. |
+| [Maintain forms and templates](Form-template-management) | Find template versions and compare them with the form opened from a chart. |
 
 For outage planning, see [When CARLOS is unavailable](Downtime-and-return-to-service). Your technical team can use [Data import and export](Data-import-and-export) when planning a transfer.
 

@@ -2,19 +2,17 @@
 
 [Home](Home) / [Using CARLOS](Using-CARLOS) / [Clinic administration](Clinic-administration)
 
-An audit question often starts with a specific concern: who opened a chart, when a record changed, or whether an item went to the wrong person. Define that question before looking through logs. It keeps the review focused and limits how much patient information needs to be shared with those helping investigate.
+CARLOS audit and security views can show when an account accessed or changed information. The report is a source of event details, including user, patient, time, and action; it does not by itself explain why an event happened. Your clinic’s privacy process determines who may review the report and how a concern is investigated.
 
-## Review access to a record
+## Find an event
 
-Use your clinic's privacy process when a patient or staff member raises a concern about who viewed or changed information. Record the question, patient, date range, and reason for review without circulating unnecessary chart details. An authorized person can check the available audit or security report and compare events with staff duties and the relevant encounter.
-
-A log entry needs context. Do not treat one access event alone as proof of misuse. Preserve the information reviewed, document the conclusion and any required follow-up, and restrict the report to people involved in the investigation. Escalate a suspected disclosure or wrong-patient entry promptly under the clinic's policy.
+Open the audit or security report with an account authorized for that view. Use its available filters to narrow the user, patient, date range, or event type, then read the matching entries. A row may give an account, timestamp, and action. Where the application offers a detail view, open it to see what the event describes before comparing it with another record.
 
 > **SCREENSHOT NEEDED — CL-AUDIT:** Capture the release/2026.08 security or audit report with synthetic user and patient identifiers. Show its filters and event columns, while hiding IP addresses and any real account information.
 
-For routine access changes, see [Accounts, roles, and access](Accounts-roles-and-access). Technical staff handle server logs and incident response through [Server security](Server-security).
+## Understand what the report can show
 
-Read an event in context of the person's role and the work taking place at that time. Record the evidence and the conclusion without drawing more from a log entry than it can show. If the concern involves a disclosure or wrong-patient record, use the clinic's privacy process so that corrections and notifications are coordinated.
+The audit report records application events; it cannot establish a person’s purpose from one row. Chart history, account role, and surrounding events can provide more context for an authorized review. [Accounts, roles, and access](Accounts-roles-and-access) explains the application permissions shown to an administrator. Technical staff use [Server security](Server-security) for server-side logs, which are separate from the application audit view.
 
 ## Related pages
 

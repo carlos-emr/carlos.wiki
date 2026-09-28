@@ -6,13 +6,13 @@ Find help with the tasks you do in your clinic. You don’t need a technical bac
 
 **New to CARLOS?** Begin with [Getting started](Getting-started) and [Your first day](Your-first-day).
 
-## Find a complete workflow
+## See how the screens connect
 
-[Clinic workflows](Clinic-workflows) brings together visits, incoming results, referrals, patient calls, and work passed between colleagues.
+[Clinic workflows](Clinic-workflows) maps visits, results, referrals, patient calls, and tasks to the CARLOS screens that hold them. It helps you move between related records without deciding how your clinic should organize the work.
 
 ## Follow a patient visit
 
-The [patient visit walkthrough](Patient-visit-walkthrough) follows the work in the order it happens: booking, arrival, the encounter, and follow-up. It explains what to do in CARLOS at each stage and when to pass work to a colleague. For a particular task, choose your role below.
+The [patient visit guide](Patient-visit-walkthrough) follows the application from a schedule row into the chart, encounter note, and related lists. It explains what each screen shows and how its status differs from the others. For a particular tool, choose your role below.
 
 ## Find your work
 
@@ -34,7 +34,7 @@ The [patient visit walkthrough](Patient-visit-walkthrough) follows the work in t
 
 [Manage staff access](Accounts-roles-and-access) · [Maintain clinic settings](Clinic-configuration) · [Find reports](Reporting-and-data-quality)
 
-## Work together
+## Shared tools
 
 These topics are shared across clinic roles:
 

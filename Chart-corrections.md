@@ -2,19 +2,19 @@
 
 [Home](Home) / [Using CARLOS](Using-CARLOS) / [Clinical staff and doctors](Clinical-staff)
 
-Everyone makes an occasional entry mistake. What matters is that the right patient record is corrected in a way another person can understand. First identify the entry and its state: an unfinished draft may be editable, while a signed note, sent prescription, or received result can have a different process.
+CARLOS displays different edit options for a draft, a signed note, a form, a prescription, or an imported result. This page helps you find the state of an entry and the correction or amendment control available to your role. The clinic’s documentation and privacy processes determine which change is appropriate.
 
-## Correct the right record
+## See the entry’s state
 
-Confirm the patient and the exact entry that needs correction. Check whether it is a draft, signed note, form, prescription, or imported result; each may have a different correction path and permission requirement. Tell the responsible clinician or clinic administrator when the change affects clinical decisions or a document already sent.
+Open the patient chart and the exact entry in question. Its displayed status can tell you whether it is still a draft or has been finalized. A draft may have an edit control; a finalized note may offer an amendment or a different route that preserves history. Forms, prescriptions, and imported results can have their own controls and restrictions.
 
-Use the supported edit or amendment action for that record type. Explain what was wrong and what is now correct in the record, following your clinic's policy. Reopen the entry and check that the correction and any edit history are visible. Do not overwrite a signed statement with an unexplained replacement.
+## Use the available correction view
+
+If your account has a supported edit or amendment action, open it and inspect the fields CARLOS allows you to change. After saving, reopen the entry to see the current text, status, and history where available. An edit to one record does not alter copies already printed or sent, or a separate entry in another chart section.
 
 > **SCREENSHOT NEEDED — CL-CORRECTION:** Capture a fictional release/2026.08 draft note and the correction option available for a finalized note. Show status and history if available; if the role cannot amend the note, capture that limit and update the guide.
 
-If information was entered in the wrong patient's chart, stop further changes and contact the clinic's privacy or records lead. They can coordinate corrections to both charts and any recipients of a document already sent.
-
-After a correction, look at the record the way the next reader will see it. They should be able to tell what changed and why. If information reached the wrong chart or an outside recipient, involve the clinic's records or privacy lead promptly; a quiet edit in one screen may not address every place the information went.
+If the entry is in the wrong patient chart or a control is unavailable, the screen can still provide the entry type, date, and status needed by the clinic’s records or privacy lead. [Privacy and audit](Privacy-and-audit) explains where authorized staff find access history.
 
 ## Related pages
 

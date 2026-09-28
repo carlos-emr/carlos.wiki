@@ -10,7 +10,7 @@ The authenticated About page identifies the build running at your clinic. Record
 
 ## What to check before adopting an update
 
-Clinic leads should look for changes to scheduling, charting, prescriptions, results, forms, billing, and staff permissions. Technical staff should review package requirements, database changes, configuration, backup, and connection changes. Agree who will test each affected workflow after the update. Keep a local record of the old and new version, change window, checks, and issues still open.
+The release note can describe changes to scheduling, charting, prescriptions, results, forms, billing, and staff permissions. Its technical details cover package requirements, database changes, configuration, backups, and connections. The note and the application’s About page let you compare published and installed build identities; the clinic’s own update process determines how it evaluates a new version.
 
 > **SCREENSHOT NEEDED — SH-RELEASE:** Capture the release/2026.08 About page showing exact build identity and a matching GitHub release page showing the same version and asset list. Hide signed-in staff details.
 

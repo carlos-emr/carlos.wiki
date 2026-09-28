@@ -12,11 +12,11 @@ Use these notes and templates when writing a CARLOS guide.
 
 Assume the reader knows their clinic work but is new to the application. Use familiar task titles such as “Book an appointment”. Explain unfamiliar application terms on first use. Write one action per step, name the on-screen control, and describe what happens next.
 
-Write walkthroughs for someone doing the work in clinic. Start with the situation they face, then follow the actions in order: what to check, what to enter, how to confirm it saved, and who handles the next step. Include the branches that matter, such as an existing patient versus a new registration or follow-up that remains outstanding.
+Write walkthroughs around the CARLOS screens someone uses for a real task. Start with the situation, then show the navigation, fields, save action, and displayed result. Explain how related records fit together, such as an Inbox result and a tickler, without setting the clinic’s rules for who reviews them or when.
 
-Keep trainer instructions and practice-session setup out of clinical workflows. Use fictional details in screenshots and examples to protect patient privacy, while keeping the procedure itself true to everyday work.
+Keep trainer instructions and practice-session setup out of clinic guides. Use fictional details in screenshots and examples to protect patient privacy, while describing the controls as people use them during ordinary work.
 
-Address the reader as the person doing the task: “Open the patient’s chart” or “Arrange the follow-up appointment”. A fictional patient can give the example context, but the steps should read as instructions for the reader’s own work.
+Address the reader as the person using the tool: “Open the patient’s chart” or “Check the tickler’s assignee and date.” A fictional patient can give the example context, but leave care decisions, staffing, coverage, escalation, and local office processes to the clinic.
 
 Keep server commands and code out of these guides. If a task requires technical help, explain when to contact support and link a separately labelled technical guide.
 
@@ -48,7 +48,7 @@ Once you know who you’re writing for, choose the format that fits what they ne
 
 | Need | Guide type | What to write |
 | --- | --- | --- |
-| Follow work from start to finish | Walkthrough | A real workflow in order, including decisions, checks, and handoffs between staff. |
+| Move through related screens | Walkthrough | A real use case showing navigation, records, and status changes without prescribing a clinic process. |
 | Complete a job | Task guide | One outcome, prerequisites, steps, and a success check. |
 | Look up a detail | Reference | Fields, allowed values, defaults, limits, and the versions they apply to. |
 | Understand the system | Explanation | How something works, why it works that way, and links to related tasks. |
@@ -93,7 +93,7 @@ Explain the patient context, account access, and information needed in connected
 ## Complete the task
 
 1. Name the screen and the first action, with the check that prevents a mistake.
-2. Continue in the order the work happens. Explain a decision or handoff where it belongs.
+2. Continue through the relevant CARLOS screens. Explain what each one records and how its status is displayed.
 
 Add a separate **SCREENSHOT NEEDED** marker beside each view that would help the reader recognize a control or state. Describe the fictional data and the exact part of the screen to show.
 
@@ -107,7 +107,7 @@ Describe the exception a reader is likely to meet and when to contact clinic sup
 
 ## Next steps
 
-Link the next task and relevant shared help. Leave the reader knowing who owns any unfinished work.
+Link related tools and shared help. Explain where an unfinished item remains visible in CARLOS.
 ```
 
 </details>

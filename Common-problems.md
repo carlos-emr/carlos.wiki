@@ -10,11 +10,11 @@ Check that you are using your clinic's CARLOS address and your own account. Conf
 
 ## You cannot find a patient or appointment
 
-Check spelling, previous names, date, provider, and schedule location. Compare at least two identifiers before changing a patient record. Do not create another record simply because a search is empty. Ask reception or the record administrator to check for a duplicate or inactive record.
+Check spelling, previous names, date, provider, and schedule location. Compare the identifiers shown before changing a patient record. An empty search does not show whether an inactive or duplicate record exists; an authorized person may need to inspect those views before a new record is created.
 
 ## A result, document, or message seems missing
 
-Check the right patient's chart, Inbox or work list, date range, assignee, and read or archived state. If a result is expected from an external service, note when it was sent and ask the responsible person to check the connection. Do not mark a task complete until its work is confirmed.
+Check the patient chart, Inbox or work list, date range, assignee, and read or archived state. An item’s read state and a related task’s completion state are separate; inspect both views when they are relevant. If an external item is expected but absent, the [integration guide](Integrations-and-services) shows what technical staff can check about the connection.
 
 ## Printing or saving did not behave as expected
 
@@ -26,7 +26,7 @@ Reopen the item to see whether it saved. Preview the PDF before sending; check p
 
 > **SCREENSHOT NEEDED — SH-PROBLEMS-PDF:** Show a fictional eForm PDF failure or missing preview and the place staff can check whether the form itself saved.
 
-If many staff cannot work, use [When CARLOS is unavailable](Downtime-and-return-to-service).
+If the application is unavailable, [When CARLOS is unavailable](Downtime-and-return-to-service) explains the screens to check when it returns.
 
 If the problem continues, tell your clinic support person the time, the screen, and the message you saw. Use your clinic’s approved channel for any patient details. A clear description of the task that failed is usually enough to begin troubleshooting.
 

@@ -2,19 +2,23 @@
 
 [Home](Home) / [Using CARLOS](Using-CARLOS) / [Clinical staff and doctors](Clinical-staff)
 
-Results, referrals, and patient questions often outlast the visit that created them. A team can manage that work safely when every open item has an owner, a due time, and a visible next action. Reading an item is useful, but it does not tell a colleague that the patient was contacted or the referral was resolved.
+CARLOS has more than one place to see unfinished work. Results and documents can appear in the Inbox; ticklers keep tasks on a dated list. This page explains what those views show and how they can help someone working from another colleague’s list. Your clinic decides who covers which work and when.
 
-## Keep work visible
+## Find work in the Inbox
 
-Review outstanding results, referrals, ticklers, and patient requests in the lists your team uses. Each item needs a person who owns the next action and a way to tell when it is due. Record the action in the patient record or task, then update its state. Opening or acknowledging an item does not necessarily finish the clinical work.
+Open the Inbox available to your account and check its provider or assignment context, date, and item type. The list gives you a route into the result or document and may show whether it has been read or acknowledged. Open the item to see its patient and report details. A read or acknowledged state is a status in CARLOS; it does not describe every action taken outside that screen.
 
-Before a colleague is away, agree which Inbox and task lists the covering person will watch, what access they need, and how urgent items will be handed over. Review unresolved items together when cover starts and ends. If a task cannot be finished, leave the reason and next step visible rather than clearing it from the list.
+If you have access to a colleague’s Inbox, use the displayed provider or assignment information to tell which list you are viewing. The available lists and controls depend on your account permissions. [Accounts, roles, and access](Accounts-roles-and-access) explains where an administrator checks those permissions.
 
-> **SCREENSHOT NEEDED — CL-COVER:** Capture release/2026.08 fictional Inbox and tickler views that show assignee, date, read or acknowledged state, and an unresolved task. Highlight where the team can confirm completion.
+> **SCREENSHOT NEEDED — CL-COVER-INBOX:** Show a fictional Inbox available to a covering account, with the provider or assignment context, item date, and read or acknowledged state visible.
 
-For a result requiring patient contact, link the result review to the contact attempts. Escalate work that has passed its agreed deadline using the clinic's process.
+## Find and update a tickler
 
-Cover should be an explicit handover, especially before leave. The covering person needs access to the right lists and enough context to act; the returning person needs to know what was completed and what remains. If no one can finish an item yet, leave it open with a clear reason and a new point of review.
+A tickler records a task with patient context, an assignee, a date, and a status. Use its list to find items assigned to you or another provider you are permitted to view. Open a tickler to read its details and history. If your role allows an edit, the assignee, date, note, or completion control can record a change in the task; save and return to the list to check how it now appears.
+
+> **SCREENSHOT NEEDED — CL-COVER-TICKLER:** Show a fictional tickler list available to the same covering account, with assignee, due date, an open item, and its completion state or control visible.
+
+The Inbox and tickler list can show different parts of the same situation. A result may be acknowledged while a linked tickler remains open, and a task may be completed without changing the original report. Use the chart and the item histories to see which record was updated. [Messages and ticklers](Messages-and-ticklers) explains the controls for creating and editing a task.
 
 ## Related pages
 

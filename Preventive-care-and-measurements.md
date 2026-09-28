@@ -2,23 +2,21 @@
 
 [Home](Home) / [Using CARLOS](Using-CARLOS) / [Clinical staff and doctors](Clinical-staff)
 
-Measurements and preventive-care records become useful when someone can compare them over time. The value alone is not enough: date, unit, and context matter. Review what has already been recorded before adding an immunization, screening, or new measurement so that the history remains understandable.
+CARLOS can store measurements, immunizations, and other prevention entries in chart sections that show both individual records and history. A value is easier to interpret on screen when its date and unit are visible, and some views plot saved values over time. Which prevention tools appear depends on clinic configuration.
 
-## Record a measurement
+## See measurements and trends
 
-Open the patient's chart and the appropriate measurement group. Enter the value with its date, unit, and any context the form requests. Check the value before saving, then reopen the measurement or trend view to confirm it appears where expected. If CARLOS refuses a value, inspect the allowed format and ask the responsible clinician about an unexpected result; do not change a clinical measurement merely to pass validation.
+Open the patient chart’s measurement area and select the relevant group. The entry form shows the value, date, unit, and any extra context configured for that measure. Once saved, the history or trend view displays the new record alongside earlier entries. If a value is rejected by the form, the field format or allowed range shown by CARLOS is the first thing to inspect.
 
 > **SCREENSHOT NEEDED — CL-PREVENTION-MEASUREMENT:** Show a fictional measurement entry with date and units, followed by its saved trend view.
 
-## Record prevention work
+## See prevention history
 
-Review the existing immunization or screening history first. Record what was given or completed, including date and available product details. Check the saved history and any due or recall information. A due indicator supports follow-up; it does not replace a clinician's decision about whether care is appropriate.
+The immunization or screening view shows entries already in the chart and any available add or edit controls. A saved entry appears with its date and other recorded details. Due or recall indicators may also appear, depending on the configured rules; the indicator is a display of recorded information and rules, not a clinical decision.
 
 > **SCREENSHOT NEEDED — CL-PREVENTION-HISTORY:** Show a fictional prevention or immunization entry and its saved history, using only features enabled for the capture clinic.
 
-Some flowsheets appear only when enabled or when a matching diagnosis is recorded. If you cannot see one expected by your clinic, check configuration with your administrator before assuming the data is gone.
-
-After saving, return to the history or trend rather than assuming the entry is there. If a reminder appears inconsistent with the chart, ask the responsible clinician or administrator to review it. The reminder may depend on configured rules or a missing earlier record, and it should not be treated as an independent clinical decision.
+Some flowsheets are available only when enabled or when a matching chart condition is recorded. If a section is absent, [Clinic configuration](Clinic-configuration) shows where an administrator can check shared settings.
 
 ## Related pages
 

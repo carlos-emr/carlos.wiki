@@ -2,19 +2,19 @@
 
 [Home](Home) / [Using CARLOS](Using-CARLOS) / [Office staff](Office-staff)
 
-Patients contact the clinic for many reasons: an appointment, a result, a form, or a question for a clinician. Your first job is to make sure the request belongs to the right patient and to learn what response is expected. The record should show what the caller said, when they called, and how the team can safely reach them.
+A patient call or message can be recorded in CARLOS so the information stays connected to the right chart. Depending on the purpose, staff may use a patient message, a chart entry, or a tickler. This guide explains what each tool records and where the saved item can be found.
 
-## Handle a patient call or message
+## Record the contact
 
-Confirm which patient the caller is asking about and follow the clinic's identity checks before discussing chart information. Record when contact was made, the reason, a safe callback method, and any time sensitivity. Use neutral wording for an unverified report; do not turn a caller's account into a confirmed clinical finding.
+Start from the patient record and choose the contact or messaging tool your clinic uses. The entry can hold the date, what the caller reported or requested, and a contact method. The patient context shown on the screen matters because a free-standing message can be difficult to match later. Save the entry and reopen it from the chart or message list to see what CARLOS retained.
 
-Route the request to the right clinician or office colleague using the appropriate message or tickler. Name who owns the next step and when it is due. Record each contact attempt and the response. Once the request is resolved, check that the chart or task list shows the outcome and close the item.
+## Use a message or tickler for related work
 
-> **SCREENSHOT NEEDED — CL-CONTACT:** Capture a fictional release/2026.08 patient message or tickler from its normal chart entry point, with assignee, due date, and completion status visible. Use a neutral appointment-related request.
+A message has a recipient and read state. A tickler has an assignee, due date, task text, and completion state. Where either tool is used for the request, open the saved item to check those fields. Additional contact attempts or a response can be recorded in the relevant item or chart entry; a separate result, prescription, or referral remains in its own section of the chart.
 
-A result, prescription renewal, or referral may need its own workflow. Link or reference that work so the request does not disappear when the initial call is recorded.
+> **SCREENSHOT NEEDED — CL-CONTACT:** Show a fictional tickler linked to a patient contact, with its chart entry point, assignee, due date, and completion state visible. Use a neutral appointment-related request.
 
-Once you have passed the request on, it should remain easy to find. Check the assignee and due date, then record the response or each unsuccessful contact attempt. If the request leads to a result review, renewal, or referral, connect those pieces of work rather than leaving a free-standing message with no outcome.
+For a question about an incoming result or a prescription renewal, the [result](Laboratory-results-and-reports) or [prescribing](Medications-and-allergies) screen shows the clinical record. The contact entry shows the communication. Keeping those distinct makes it easier to see what was recorded in each part of CARLOS.
 
 ## Related pages
 

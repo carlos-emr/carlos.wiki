@@ -2,19 +2,19 @@
 
 [Home](Home) / [Using CARLOS](Using-CARLOS) / [Clinical staff and doctors](Clinical-staff)
 
-The chart brings together information recorded over many visits and by several people. Before writing today's note, make sure the chart belongs to the patient in front of you and look at the history that matters for this encounter. A previous note can be helpful context, but it does not confirm that a medicine, symptom, or plan is still current.
+The eChart collects information from many visits in one patient record. Its header identifies the patient; the cumulative patient profile (CPP), notes, medications, results, and other sections provide different views of that record. This page explains where to find those areas and what a saved encounter note looks like in CARLOS.
 
-## Review and document a visit
+## Read the chart screen
 
-Open the chart from the patient's schedule or demographic record, then confirm the identifiers shown in the chart header. Review the cumulative patient profile (CPP), relevant history, allergies, medications, previous notes, and recent results before documenting the current encounter. What you need to review depends on the care being provided.
+Open the chart from a schedule row or demographic record. The header stays important as you move between sections because it shows which patient is open. The CPP holds a longitudinal summary, while the encounter area shows notes for particular visits. Medications, allergies, results, documents, and forms have their own sections; a note may refer to them without replacing those records.
 
-Record the encounter in the note editor. Keep the history, findings, decisions, and follow-up clear enough that another clinician can understand what happened. Use an available template if it helps, but review its carried-forward text and remove anything that does not apply. Save the note, then check whether the workflow requires a separate signature or completion action.
+## Use the encounter note editor
+
+Open the relevant encounter and its note editor. Depending on your role and clinic setup, a template may add headings or carried-forward text. The editor shows what will be saved for this encounter. After saving, return to the note list to see whether the entry is a draft, signed, or otherwise completed; signing can be a separate control from saving.
 
 > **SCREENSHOT NEEDED — CL-CHART:** Capture the release/2026.08 eChart for a fictional patient, with chart header, CPP, note editor, and save/sign controls identified. Do not expose seeded credentials or real chart data.
 
-A prescription, form, referral, and note can have separate completion states. Check each one before leaving the chart. Assign outstanding work to a colleague who can act on it. For an incorrect note, use [Correct a chart entry](Chart-corrections) and preserve the record of the change.
-
-A clear note should let the next clinician see what happened today without guessing which parts came from an old template. If you leave a draft to return to later, make that state visible to your team. Check related prescriptions, forms, and referrals separately, because completing the note does not send or sign those items for you.
+A prescription, form, and referral can be opened from the same chart but each has its own record and status. [Correct a chart entry](Chart-corrections) explains where an edit or amendment option may appear if a note needs correction. The availability of controls depends on the entry state and the signed-in account.
 
 ## Related pages
 

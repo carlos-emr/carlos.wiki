@@ -19,8 +19,8 @@ The guides cover the 2026.08 release line. Pages with a **SCREENSHOT NEEDED** ma
 - [Your first day](Your-first-day) — Prepare for your first day with CARLOS.
 - [Signing in and finding your way](Signing-in-and-navigation) — Get comfortable moving around CARLOS.
 - [Clinic workflows](Clinic-workflows) — Find the guides for a visit, result, referral, or patient request.
-- [Follow a patient visit](Patient-visit-walkthrough) — Work through booking, the encounter, and follow-up as they happen in clinic.
-- [Quick reference for clinic work](Training-and-quick-reference) — Short instructions and checklists to use during the clinic day.
+- [Follow a patient visit](Patient-visit-walkthrough) — See how the schedule, chart, and related lists connect during a visit.
+- [Quick reference for clinic work](Training-and-quick-reference) — Find the screen that shows a record or status.
 
 ### Office staff
 
@@ -28,11 +28,11 @@ The guides cover the 2026.08 release line. Pages with a **SCREENSHOT NEEDED** ma
 
 - [Appointments and schedules](Appointments-and-schedules) — Book appointments, update the schedule, and record patient arrivals.
 - [Patient registration and demographics](Patient-registration) — Find a patient, register someone new, or update their details.
-- [Billing and payments](Billing-and-payments) — Prepare claims, follow up rejections, and record payments.
-- [Documents and faxes](Documents-and-faxes) — Receive documents, send faxes, and make sure they reach the right person.
+- [Billing and payments](Billing-and-payments) — Use claim, status, remittance, and payment views.
+- [Documents and faxes](Documents-and-faxes) — View document intake, fax previews, and delivery states.
 - [Messages, tasks, and reminders](Messages-and-ticklers) — Send messages, assign tasks, and keep track of follow-up.
-- [Patient contact and follow-up](Patient-contact-and-follow-up) — Record calls and requests, pass them on, and record the response.
-- [Requests for patient records](Patient-record-requests) — Prepare an authorized copy and record what was sent.
+- [Patient contact and follow-up](Patient-contact-and-follow-up) — See where calls, messages, tasks, and responses are recorded.
+- [Requests for patient records](Patient-record-requests) — Use chart print and export choices, then inspect the preview.
 
 ### Clinical staff and doctors
 
@@ -40,22 +40,22 @@ The guides cover the 2026.08 release line. Pages with a **SCREENSHOT NEEDED** ma
 
 - [Patient charts and encounter notes](Patient-chart-and-encounters) — Review a patient’s chart and record a visit.
 - [Medications, prescriptions, and allergies](Medications-and-allergies) — Review medications and allergies, and prepare or renew prescriptions.
-- [Laboratory results and reports](Laboratory-results-and-reports) — Find results, review reports, and keep track of follow-up.
-- [Referrals and consultations](Referrals-and-consultations) — Prepare referrals, track outstanding requests, and record consultation reports.
+- [Laboratory results and reports](Laboratory-results-and-reports) — Find incoming results, report versions, and review states.
+- [Referrals and consultations](Referrals-and-consultations) — Find requests, send states, and incoming reports.
 - [Forms and eForms](Forms-and-eForms) — Complete, save, print, and share forms.
 - [Preventive care and measurements](Preventive-care-and-measurements) — Record measurements, immunizations, and preventive care.
-- [Follow-up and team coverage](Follow-up-and-team-coverage) — Keep outstanding work moving between colleagues.
+- [Follow-up and team coverage](Follow-up-and-team-coverage) — View Inbox and tickler items available during colleague coverage.
 - [Correct a chart entry](Chart-corrections) — Correct documentation and check what changed.
 
 ### Clinic administration
 
 [Open the clinic administration overview](Clinic-administration).
 
-- [Prepare your clinic for CARLOS](Preparing-your-clinic) — Coordinate setup, staff preparation, launch checks, and support.
+- [Prepare your clinic for CARLOS](Preparing-your-clinic) — Find shared settings and see where they appear to staff.
 - [Accounts, roles, and access](Accounts-roles-and-access) — Set up staff accounts and manage who can see and change information in CARLOS.
 - [Clinic configuration](Clinic-configuration) — Maintain clinic details, schedules, forms, and shared settings.
 - [Reporting and data quality](Reporting-and-data-quality) — Run reports and check the records behind them.
-- [Privacy and audit](Privacy-and-audit) — Review access to patient information and investigate privacy concerns.
+- [Privacy and audit](Privacy-and-audit) — Find audit events and understand what the report can show.
 - [Maintain forms and templates](Form-template-management) — Review and update the clinic’s form library.
 
 ## Technical documentation

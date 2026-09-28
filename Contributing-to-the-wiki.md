@@ -23,9 +23,9 @@ Use the [writing guide and audience-specific templates](Writing-guide). There ar
 5. Describe the expected result and common problems.
 6. Link related tasks and record the review date.
 
-Use plain language, explain unfamiliar terms, and keep clinical workflows distinct from server commands. Describe application behaviour without introducing treatment advice.
+Use plain language and explain unfamiliar terms. Clinic guides should describe CARLOS screens and records in the context of real work, while server commands stay in the technical section.
 
-For a clinical walkthrough, write the steps as staff would carry them out during a visit. Include the checks, decisions, and handoffs needed to finish the work.
+For a visit example, follow the related CARLOS screens and show what the application records at each point. It is fine to explain how an Inbox, tickler, or message can support a clinic’s process. Do not tell clinics which process to adopt, who must cover work, when to escalate, or how to make a clinical decision.
 
 ## Use clear, safe examples
 

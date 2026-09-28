@@ -2,19 +2,21 @@
 
 [Home](Home) / [Using CARLOS](Using-CARLOS) / [Clinical staff and doctors](Clinical-staff)
 
-Forms can carry details from the chart into a document that a patient or another service will use. Choose the version your clinic currently uses, then read the prefilled information as carefully as the fields you type yourself. A familiar template can still contain an old address, provider, or instruction that no longer belongs in this patient's form.
+Forms in CARLOS can pull patient details from the chart and save a completed copy back to it. The form editor, saved chart entry, and print or PDF view are related but distinct. This guide shows where each appears so you can tell what the application has recorded.
 
-## Complete a form
+## Open and save a form
 
-Find the form approved by your clinic for this purpose. Confirm you are in the right chart and check any information prefilled from it. Enter the remaining details, review the final form, and save it. Reopen the saved copy to confirm it is attached to the right patient and has the expected content.
-
-If the form needs to leave the clinic, inspect the printed or PDF version before printing or sending it. Check signatures, page breaks, and attachments. Send it through the clinic's configured process and verify delivery separately. A saved eForm is not automatically a sent document.
+From the patient chart, open the form library and choose the form used by your clinic. The editor may prefill patient or provider details; those are visible fields in the current form, not a guarantee that every source record is up to date. Enter the remaining information, save, and reopen the chart entry to see the stored copy.
 
 > **SCREENSHOT NEEDED — CL-EFORM-EDITOR:** Show a fictional patient’s eForm before saving, including the form title, patient context, prefilled fields, and save control.
 
+## See the output and delivery state
+
+The print or PDF view shows the pages CARLOS generated from the saved form, including any signature area or page breaks. A saved form can exist without a printed copy or sent fax. If the clinic sends the output through its fax service, the fax status is another place to look for the delivery result.
+
 > **SCREENSHOT NEEDED — CL-EFORM-OUTPUT:** Show the saved fictional form and its print or PDF preview, with page breaks and any signature area visible.
 
-For a letter, review any inserted chart details and edit the text for the current request. If the form or letter template itself is wrong, ask the person who [maintains templates](Form-template-management); do not change the shared version during patient work unless that is your assigned role.
+Letters can also insert chart details into a template. The [template guide](Form-template-management) explains where an administrator finds the shared version; editing one patient’s saved form does not change that library entry.
 
 ## Related pages
 

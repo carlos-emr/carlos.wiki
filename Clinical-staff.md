@@ -2,15 +2,15 @@
 
 [Home](Home) / [Using CARLOS](Using-CARLOS)
 
-Use these guides when you are seeing a patient, reviewing work that arrived later, or covering a colleague. The chart gives you the patient context; the Inbox and task lists show what still needs a decision. Each topic explains where to start, what to review, and how to leave a clear record for the next person. Follow your clinic’s clinical policies when making care decisions.
+These guides explain the CARLOS screens used during a visit and when information arrives later. The chart gives patient context; the Inbox shows incoming items; ticklers show dated tasks. Each page focuses on the fields and states the application displays, while clinical decisions and work arrangements remain with your clinic.
 
 ## Start here
 
-Begin with [Patient charts and encounter notes](Patient-chart-and-encounters) for the current visit. If you are responding to a result or covering another clinician, the relevant task guide below will take you from the item you received to its follow-up. [Clinic workflows](Clinic-workflows) connects the tasks when you need the wider picture.
+Begin with [Patient charts and encounter notes](Patient-chart-and-encounters) to learn the eChart. For a result, referral, or colleague’s list, open the relevant guide below. [Clinic workflows](Clinic-workflows) maps the connections between those screens.
 
 ## In this guide
 
-Choose the part of care you are documenting or following up. The guides connect related work across the chart, Inbox, and colleagues.
+Choose the record or screen you need. The guides show how it relates to the chart, Inbox, and task lists.
 
 | Topic | What it covers |
 | --- | --- |
@@ -20,7 +20,7 @@ Choose the part of care you are documenting or following up. The guides connect 
 | [Referrals and consultations](Referrals-and-consultations) | Prepare referrals, track outstanding requests, and record consultation reports. |
 | [Forms and eForms](Forms-and-eForms) | Complete, save, print, and share forms. |
 | [Preventive care and measurements](Preventive-care-and-measurements) | Record measurements, immunizations, and preventive care. |
-| [Follow-up and team coverage](Follow-up-and-team-coverage) | Track outstanding work and cover for colleagues. |
+| [Follow-up and team coverage](Follow-up-and-team-coverage) | See the Inbox and tickler views available during colleague coverage. |
 | [Correct a chart entry](Chart-corrections) | Correct documentation and check the record of the change. |
 
 ## Related pages

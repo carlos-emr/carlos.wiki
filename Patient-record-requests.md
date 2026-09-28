@@ -2,21 +2,21 @@
 
 [Home](Home) / [Using CARLOS](Using-CARLOS) / [Office staff](Office-staff)
 
-A request for records is different from the ordinary flow of documents between staff. It has a defined scope, a recipient, and a release decision. Before preparing files, find out which patient and dates are covered and who in your clinic is authorized to approve the release. The request may need clarification before any export begins.
+CARLOS can help assemble a copy of the material held in a patient chart. Its print and export views let authorized staff choose sections and inspect the output. The clinic’s records process determines whether a request may be fulfilled, what belongs in the copy, and how it is released.
 
-## Receive and review a request
+## Locate the material in the chart
 
-Record who requested the chart, the patient concerned, the date range or material requested, and the intended recipient. Follow your clinic's process for identity, authority, consent, and any review before release. If the request is unclear, ask for clarification before preparing a copy.
-
-## Prepare and release the copy
-
-Use the print or export tools available for this CARLOS release. Check the output for the requested notes, documents, lab results, forms, and other records; these may live in different parts of the chart. Ask the authorized reviewer to resolve omissions or material outside the request. Confirm the recipient and approved delivery method before sending.
+Open the patient chart and use the print or export choices available to your role. Notes, documents, laboratory results, and forms can live in different chart sections, so the selection view matters: it shows which material will be included and, where supported, the date range. A request for one part of the chart does not mean every section is selected automatically.
 
 > **SCREENSHOT NEEDED — CL-RECORD-REQUEST-OPTIONS:** Show chart print or export choices for a fictional patient, including how the requested sections and dates are selected.
 
+## Check the generated copy
+
+Open the print or export preview to see the sections and pages CARLOS generated. A preview can reveal a missing attachment, unexpected page, or wrong date range before any copy leaves the application. The output is a separate artifact from the underlying chart, so returning to the chart does not change an already generated copy.
+
 > **SCREENSHOT NEEDED — CL-RECORD-REQUEST-PREVIEW:** Show the preview of the fictional requested copy, with enough pages or section headings to verify its scope. Do not show a complete identifiable chart.
 
-Record what was released, to whom, how, and when. Handle temporary copies under your clinic's policy. For a move between systems rather than one patient's requested copy, technical staff should use [Data import and export](Data-import-and-export).
+If the request leads to an outgoing fax or another document, [Documents and faxes](Documents-and-faxes) explains its preview and delivery status. Technical staff planning a move between systems can use [Data import and export](Data-import-and-export); that is a different kind of transfer.
 
 ## Related pages
 

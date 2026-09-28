@@ -2,22 +2,20 @@
 
 [Home](Home) / [Using CARLOS](Using-CARLOS) / [Getting started](Getting-started)
 
-Keep this page close during clinic work when you need a route to the right guide. It groups the actions staff ask about most often without turning a clinical task into a practice exercise. Open the linked guide when you need the full sequence or an explanation of what a status means.
+Use this page to find the CARLOS screen for a common task and the state to look for afterward. It is a map of application controls, not a checklist for clinical decisions. Open a linked guide for the fields, filters, and possible states on that screen.
 
-## At the desk
+## Find the screen you need
 
-| Need | Check before finishing | Full guide |
+| In CARLOS | What the screen shows | Full guide |
 | --- | --- | --- |
-| Book a visit | Right patient, provider, date, and slot; booking visible afterward. | [Appointments](Appointments-and-schedules) |
-| Register a patient | Search first; confirm identifiers and saved contact details. | [Patient registration](Patient-registration) |
-| Document a visit | Right chart, relevant history, saved note, signature or unfinished state. | [Charts and notes](Patient-chart-and-encounters) |
-| Review a result | Right patient and version; responsible clinician and next action recorded. | [Results](Laboratory-results-and-reports) |
-| Send a referral or fax | Correct recipient and attachments; delivery checked separately. | [Referrals](Referrals-and-consultations) and [documents](Documents-and-faxes) |
-| Hand over work | Named owner, due date, visible unfinished item. | [Follow-up](Follow-up-and-team-coverage) |
+| Schedule | Provider, date, patient row, appointment type, and booking status. | [Appointments](Appointments-and-schedules) |
+| Demographics | Patient identifiers, contact fields, provider association, and saved details. | [Patient registration](Patient-registration) |
+| eChart | Chart header, profile, encounter note, and draft or signed state. | [Charts and notes](Patient-chart-and-encounters) |
+| Inbox | Incoming result or document, patient context, date, and read or review state. | [Results](Laboratory-results-and-reports) and [documents](Documents-and-faxes) |
+| Consultation request | Recipient, attached material, saved request, and any send status. | [Referrals](Referrals-and-consultations) |
+| Tickler list | Patient context, assignee, due date, and completion state. | [Follow-up lists](Follow-up-and-team-coverage) |
 
-## Before you leave a chart
-
-Check whether you saved a draft or completed the action, whether a separate print or send step remains, and who will watch for the result. A read message, saved form, or submitted claim can each have further work attached. When the screen differs from a guide, note the CARLOS version and ask your clinic's support person.
+The same patient may appear in several of these places. A status in one view does not automatically update a different record. For example, a saved form and a sent fax have separate states, as do an acknowledged result and its related tickler.
 
 > **SCREENSHOT NEEDED — SH-QUICK-SCHEDULE:** Show a fictional schedule with date, provider, patient row, and route to the chart.
 
@@ -27,9 +25,7 @@ Check whether you saved a draft or completed the action, whether a separate prin
 
 > **SCREENSHOT NEEDED — SH-QUICK-TICKLER:** Show a fictional tickler with assignee, due date, and completion state.
 
-Keep this page available during the clinic day; use the linked guide when a task has an exception. For a complete visit, see [Follow a patient visit](Patient-visit-walkthrough).
-
-If the quick route is no longer how your clinic works, tell the person who maintains the documentation. The safest quick reference is one that leads to the current workflow and makes the next responsible person clear.
+For a connected example of these screens, open [Follow a patient visit](Patient-visit-walkthrough). [Common problems](Common-problems) helps when a screen or item is missing.
 
 ## Related pages
 

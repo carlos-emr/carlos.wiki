@@ -2,33 +2,32 @@
 
 [Home](Home) / [Using CARLOS](Using-CARLOS)
 
-Choose the work you need to complete. These guides follow the task from the first action through the record, reply, or handover that finishes it.
+A patient’s information can appear in more than one CARLOS screen. The schedule connects to the chart; the chart has separate areas for notes, prescriptions, forms, and documents; the Inbox and task lists show incoming or outstanding items. Use this map to find the tool that holds the record you need. Your clinic decides when and by whom each tool is used.
 
-The linked guides describe the work as you do it in clinic. Screenshot markers identify views that still need a live review; examples use fictional details.
+## During a visit
 
-## Before and during the visit
-
-| What you’re doing | Start here | Continue with |
+| If you are looking for | Open | Related view |
 | --- | --- | --- |
-| Booking or changing a visit | [Appointments and schedules](Appointments-and-schedules) | [Patient registration](Patient-registration) |
-| Checking a patient in | [Patient registration](Patient-registration) | [The patient visit](Patient-visit-walkthrough) |
-| Reviewing the chart and recording care | [Charts and encounter notes](Patient-chart-and-encounters) | [Medications and allergies](Medications-and-allergies), [forms](Forms-and-eForms), or [measurements](Preventive-care-and-measurements) |
-| Working through the whole visit | [Follow a patient visit](Patient-visit-walkthrough) | [Billing and payments](Billing-and-payments) and [follow-up](Follow-up-and-team-coverage) |
+| Booking or arrival status | [Appointments and schedules](Appointments-and-schedules) | [Patient registration](Patient-registration) for demographics. |
+| The current encounter | [Charts and encounter notes](Patient-chart-and-encounters) | [Follow a patient visit](Patient-visit-walkthrough) for the route from schedule to chart. |
+| A prescription or allergy entry | [Medications and allergies](Medications-and-allergies) | The patient chart for saved history. |
+| A completed form or measurement | [Forms and eForms](Forms-and-eForms) or [measurements](Preventive-care-and-measurements) | The saved chart entry and its history. |
+| A claim | [Billing and payments](Billing-and-payments) | The encounter and returned claim status. |
 
-## Work that continues after the visit
+## When other work appears
 
-| What you’re doing | Start here | Continue with |
+| If you are looking for | Open | Related view |
 | --- | --- | --- |
-| Reviewing an incoming result | [Laboratory results and reports](Laboratory-results-and-reports) | [Patient contact](Patient-contact-and-follow-up) and [follow-up](Follow-up-and-team-coverage) |
-| Sending a referral and tracking the response | [Referrals and consultations](Referrals-and-consultations) | [Documents and faxes](Documents-and-faxes) |
-| Handling a call or message | [Patient contact and follow-up](Patient-contact-and-follow-up) | [Messages and ticklers](Messages-and-ticklers) |
-| Preparing a copy of a patient’s record | [Requests for patient records](Patient-record-requests) | [Documents and faxes](Documents-and-faxes) |
-| Covering a colleague’s outstanding work | [Follow-up and team coverage](Follow-up-and-team-coverage) | [Messages and ticklers](Messages-and-ticklers) |
-| Correcting an entry | [Correct a chart entry](Chart-corrections) | [Privacy and audit](Privacy-and-audit), if further review is needed |
+| An incoming result | [Laboratory results and reports](Laboratory-results-and-reports) | The patient chart or a linked [tickler](Follow-up-and-team-coverage). |
+| A consultation request or report | [Referrals and consultations](Referrals-and-consultations) | [Documents and faxes](Documents-and-faxes) for outgoing and incoming copies. |
+| A patient call or staff message | [Patient contact](Patient-contact-and-follow-up) or [messages](Messages-and-ticklers) | The chart or tickler list, if an item was saved there. |
+| A requested copy of a record | [Requests for patient records](Patient-record-requests) | The chart print or export preview. |
+| Items visible during colleague coverage | [Follow-up and team coverage](Follow-up-and-team-coverage) | The Inbox and tickler list for the permitted account or provider. |
+| An entry’s edit history | [Correct a chart entry](Chart-corrections) | [Privacy and audit](Privacy-and-audit) for authorized event views. |
 
-## When the usual steps don’t fit
+## If a screen or item is missing
 
-[Common problems](Common-problems) covers missing options and unexpected results. [When CARLOS is unavailable](Downtime-and-return-to-service) covers outages. Your clinic’s [support contact](Help-and-support) can help with local procedures and access.
+[Common problems](Common-problems) covers missing options and unexpected results. [When CARLOS is unavailable](Downtime-and-return-to-service) covers the application checks available after an outage. Your clinic’s [support contact](Help-and-support) can help with access or local configuration.
 
 For settings used by the whole team, see [Clinic administration](Clinic-administration).
 

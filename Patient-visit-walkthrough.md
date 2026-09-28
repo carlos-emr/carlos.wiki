@@ -2,39 +2,37 @@
 
 [Home](Home) / [Using CARLOS](Using-CARLOS) / [Getting started](Getting-started)
 
-A visit moves through several people and several parts of CARLOS. Reception arranges the time and records arrival. Clinical staff review the chart and document care. Some work, such as a result or consultation report, comes back after the patient has left. Follow these stages in order, keeping track of who owns the next action at each handoff.
+CARLOS connects a booked appointment to the patient chart, encounter note, and related records. This page follows those screens during a visit so you can see where information is entered and where its status appears. It shows what CARLOS records at each point; your clinic determines who uses those tools.
 
-## A visit from booking to follow-up
+## Move from the schedule to the chart
 
-### 1. Book the appointment
+### 1. Find the appointment
 
-When the patient contacts the clinic, search for their record and confirm at least two identifiers. [Register a new patient](Patient-registration) only after checking that a record does not already exist. Choose the right provider, date, location, and appointment type on the [schedule](Appointments-and-schedules). Save the booking, look for it in the intended schedule, and give the patient the details your clinic normally provides.
+Open the schedule for the relevant date and provider. The appointment row shows the patient and booking status; open it for booking details or use its chart link to move to the patient record. The [appointments guide](Appointments-and-schedules) shows how to create, move, or cancel a booking.
 
 > **SCREENSHOT NEEDED — CL-VISIT-SCHEDULE:** Show a fictional patient’s booked appointment on the correct provider and date, with the route into the chart visible.
 
-### 2. Record arrival and pass on changes
+### 2. See the arrival state
 
-At arrival, confirm that the person matches the booking and record the arrival using your clinic’s schedule status. If the patient gives a new phone number or other contact detail, update the demographic record or pass it to the colleague responsible. Let the clinician know about information that affects today’s visit through your clinic’s usual process; a schedule note is not a substitute for a clinical handoff.
+When arrival is recorded in the schedule, the row’s status changes. Return to the schedule to see that status and distinguish the booked appointment from an arrived or completed one. The labels depend on the statuses configured by your clinic; the record is still tied to the same patient and time.
 
 > **SCREENSHOT NEEDED — CL-VISIT-ARRIVAL:** Show that fictional appointment after the patient’s arrival is recorded, including the schedule status that tells colleagues the patient is ready.
 
-### 3. Review the chart and document care
+### 3. Open the encounter
 
-Open the [chart](Patient-chart-and-encounters) from the appointment and confirm the patient again in the chart header. Review the history, medications, allergies, and recent results that matter for this visit. Record the encounter in the note editor, then save it and check whether a separate signature or completion action remains. If the clinician orders a prescription, form, test, or [referral](Referrals-and-consultations), check each item’s own save or send state. A saved note does not finish those other actions.
+The chart header identifies the patient. From there, the eChart gives access to the cumulative patient profile, notes, medications, results, and other chart sections. Open the current encounter to enter or read its note. Saving a draft and signing or completing a note can produce different states; check the one shown in the chart. The [chart guide](Patient-chart-and-encounters) explains those areas in more detail.
 
 > **SCREENSHOT NEEDED — CL-VISIT-CHART:** Show the fictional patient’s chart header and current encounter after opening it from the appointment. Make the patient context and note state readable.
 
-### 4. Arrange the work before the patient leaves
+### 4. Find related items
 
-Agree who books the next appointment, prepares billing, contacts the patient, and watches for ordered results or consultation reports. Record a [task or tickler](Messages-and-ticklers) when work must remain on someone’s list, with a named owner and a useful due date. Check that the patient has the instructions or documents the clinician intended to give them. If the visit stops partway through, leave the unfinished note and follow-up visible to the responsible colleague.
+Prescriptions, forms, referrals, billing, and messages have their own screens and statuses. A note saved in the encounter does not automatically show whether one of those items was printed, sent, or reviewed. Open the relevant section to see its record and use the focused guide for its controls. For example, a tickler can hold a task connected to the patient and show its assignee, due date, and completion state.
 
-> **SCREENSHOT NEEDED — CL-VISIT-FOLLOWUP:** Show the fictional visit’s unfinished follow-up item in its work list, including its owner and due date.
+> **SCREENSHOT NEEDED — CL-VISIT-FOLLOWUP:** Show a fictional task linked to the visit in its work list, including its assignee, due date, and open state.
 
-### 5. Close the loop when work comes back
+### 5. Return to later work
 
-When a [result](Laboratory-results-and-reports) or consultation report arrives, match it to the right patient and route it to the responsible clinician. Complete patient contact or another action as directed, and close the associated task only after its work is done. A signed note can still have an unsent referral, an unreviewed result, or an appointment left to book. The visit’s remaining work should always have a place and a person responsible for it.
-
-If the patient cancels or does not attend, use your clinic’s schedule status and billing rules. Do not document care that did not occur; record any follow-up that still needs attention.
+An incoming [result](Laboratory-results-and-reports) or [consultation report](Referrals-and-consultations) may appear after the encounter. The Inbox shows the arriving item; the chart shows its connection to the patient. A related tickler or message has a separate status in its own list. These views let you find what has been recorded at each stage without treating the visit note as the status of every other item.
 
 ## Related pages
 

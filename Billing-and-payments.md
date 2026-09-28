@@ -2,21 +2,23 @@
 
 [Home](Home) / [Using CARLOS](Using-CARLOS) / [Office staff](Office-staff)
 
-Billing follows the care that was actually documented. Before preparing a claim, bring together the patient, service date, provider, and the clinician's record of the encounter. The choices available in CARLOS depend on the clinic's province and billing configuration, so use the rules your billing team maintains for the site.
+CARLOS billing screens draw on the patient, provider, service date, and the clinic’s provincial setup. A claim can be saved, submitted, rejected, or paid at different times. This guide explains where those details and states appear; the clinic’s billing rules determine which codes and claims to use.
 
-## Prepare and submit a claim
+## Enter and inspect a claim
 
-Check the clinic's province, billing method, and your account permissions. Open the correct patient's encounter and confirm the service date, provider, and information needed for the claim. Select the service and diagnostic codes directed by the billing rules and the clinician's documentation. Review the claim before saving or submitting it.
-
-Use the configured submission process, then check the claim or batch status. A submitted claim is not a paid claim. Review returned reports and remittances, correct rejected items, and reconcile payments against the right claim. Avoid sending the same claim twice while a result is still pending.
+Open billing from the relevant encounter. The form shows the patient and provider context, date of service, and the code fields available for the configured province. Enter the codes and other claim details supplied by your clinic’s billing process, then use the save or submit control appropriate to your account. Reopen the claim to see what CARLOS retained.
 
 > **SCREENSHOT NEEDED — CL-BILLING-CLAIM:** Show a fictional encounter’s billing form with patient context, service date, provider, service and diagnostic codes, and the save or submit control. Use the province configured for the capture site.
+
+## Follow the displayed claim status
+
+The claim or batch list shows whether a submission is pending or has returned a response. Open the item to see its identifier and current state. A submitted state means CARLOS recorded the submission; it does not itself mean payment. Returned reports, rejections, and remittances have their own entries, which can be compared with the original claim.
 
 > **SCREENSHOT NEEDED — CL-BILLING-STATUS:** Show the fictional claim or batch after submission, with its status and identifier visible.
 
 > **SCREENSHOT NEEDED — CL-BILLING-REMITTANCE:** Show a separate fictional rejection or remittance entry and the control used to reconcile or correct it.
 
-Private invoices and payment types depend on clinic setup. Check the invoice, receipt, and outstanding balance after recording a payment. If the code or fee schedule is unclear, ask the clinic's billing lead before submission.
+For private invoices or payments, the available screens depend on clinic configuration. The invoice, receipt, and balance views show what CARLOS recorded; questions about codes, fees, or reconciliation belong with the clinic’s billing lead.
 
 ## Related pages
 

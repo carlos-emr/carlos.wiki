@@ -2,22 +2,19 @@
 
 [Home](Home) / [Using CARLOS](Using-CARLOS) / [Clinic administration](Clinic-administration)
 
-A working installation is only one part of getting a clinic ready. Staff accounts, schedules, billing rules, forms, incoming results, and support arrangements all have to fit the people who will use them. Give each area an owner early so the final week before launch is spent checking real workflows instead of discovering who was meant to configure them.
+The Administration screens hold many of the settings that shape a clinic’s CARLOS installation. This page points to the places where those settings appear and the everyday screens that reflect them. It is useful when you are checking how a configured feature looks to staff.
 
-## Get the clinic ready
+## See the shared settings
 
-Name a clinic owner for each decision: staff accounts, provider records, schedules, billing setup, forms, results routing, faxing, backups, and support. Technical staff handle installation and service checks; the clinic team checks that daily work fits its actual process.
-
-1. Confirm the installation and the intended CARLOS address with the technical team.
-2. Add staff accounts and verify access for each role. Set up providers, appointment types, locations, and shared forms.
-3. Use fictional records to walk through booking, arrival, charting, prescribing, results, referrals, billing, and follow-up. Record gaps and assign an owner.
-4. Agree how staff contact support, how urgent patient work is handled during an outage, and who decides when the system is ready for live use.
+The Administration navigation provides routes to staff accounts, provider records, appointment types, locations, forms, and reports. A change to an appointment type is visible in the schedule editor; a form library change appears when a form is opened from a chart. Those paired views help distinguish a saved setting from the way staff actually see it.
 
 > **SCREENSHOT NEEDED — CL-LAUNCH:** Capture a fictional release/2026.08 Administration overview and a configured schedule. Show the route to user access, appointment settings, forms, and reports. Do not expose live clinic settings.
 
-After launch, review the first day's unanswered tasks, failed deliveries, and reports with the people responsible. Keep a record of local choices so new staff know which guide applies.
+## Check where each setting appears
 
-The first days of use deserve their own review. Ask staff which tasks were slower or unclear, check for unmatched documents and overdue work, and send technical failures to the operator with enough detail to reproduce them. Keep local decisions written down; they become the guide for the next person joining the clinic.
+Use fictional records in a suitable environment to see how the configured schedule, chart, forms, billing, and incoming work lists look from the relevant account roles. The [clinic configuration](Clinic-configuration) and [accounts](Accounts-roles-and-access) guides explain the controls behind those views. The [patient visit](Patient-visit-walkthrough) guide connects the schedule to the chart and related records, while [technical installation](Installation-and-deployment) covers the server that hosts them.
+
+If a feature is absent, note the account role, clinic configuration, and exact CARLOS build before treating it as a missing installation component. The [help page](Help-and-support) shows where to take a local access or configuration question.
 
 ## Related pages
 

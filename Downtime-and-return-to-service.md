@@ -2,27 +2,23 @@
 
 [Home](Home) / [Help and support](Help-and-support)
 
-When CARLOS is unavailable, care and office work still need a coordinated plan. Use your clinic’s approved downtime process, keep track of what is written or arranged outside the system, and make sure someone owns the return to service. This guide is about the handoff between that temporary work and the live record.
+When CARLOS is unavailable, the application cannot show current chart and task states. Your clinic’s downtime plan governs care and temporary records. This page concentrates on what staff and technical support can check in CARLOS when service returns, and where work entered afterward can be found.
 
-## During an interruption
+## See what is working again
 
-Tell the clinic's designated support contact what failed, when, and who is affected. Name one person to coordinate updates to staff. Follow your clinic's approved downtime procedure for urgent patient care, bookings, orders, prescriptions, and incoming results. Use the paper or other approved temporary records your clinic supplies; do not put patient information in personal notes or unapproved messaging tools.
-
-Keep a numbered list of work that must be entered or checked later: patient, date, task, person responsible, and where the temporary record is kept. If only one feature is down, confirm which tasks still work before changing the whole clinic to downtime mode.
-
-## Return to CARLOS
-
-Technical support confirms service health with the applicable checks. Clinic staff then verify sign-in and representative tasks, including charts, results, forms or PDFs, and the connections they rely on. The coordinator tells everyone when ordinary work may resume.
-
-Enter or reconcile downtime work in the correct patient records. Have a second person check high-impact entries where the clinic's policy requires it. Mark each temporary item resolved only after confirming the saved result and any required follow-up. Retain or dispose of temporary records under clinic policy.
+Technical staff can use [Monitoring and troubleshooting](Monitoring-and-troubleshooting) to check service health. A successful server check does not show whether the screens staff use have recovered. Sign in with an authorized account and open a fictional or approved test chart, then check an area that was affected, such as the schedule, Inbox, form output, or document view. The exact screens to check depend on the interruption.
 
 > **SCREENSHOT NEEDED — SH-DOWNTIME-ACCESS:** Show a successful sign-in and fictional chart header during a return-to-service check.
 
 > **SCREENSHOT NEEDED — SH-DOWNTIME-OUTPUT:** Show a saved fictional form and its PDF or print preview after service returns.
 
+## Find work recorded after service returns
+
+Temporary work entered into CARLOS appears in its usual place: appointments on the schedule, notes and forms in the chart, incoming items in the Inbox, and tasks in the tickler list. The saved record and its displayed date or status are the application checks; your clinic’s downtime process determines what must be reconciled and by whom. An item should be checked in the relevant screen rather than assumed present because sign-in works.
+
 > **SCREENSHOT NEEDED — SH-DOWNTIME-FOLLOWUP:** Show a fictional follow-up item after reconciliation, with its owner and resolved state. Do not use real downtime records.
 
-Afterward, record the cause, timeline, work affected, and one change that would help next time. Technical staff can use [Monitoring and troubleshooting](Monitoring-and-troubleshooting) and [Backups and recovery](Backups-and-recovery).
+If a view still fails or an entry is missing, record the screen, time, and visible error for support without copying patient information into a public issue. The [backup guide](Backups-and-recovery) covers technical recovery when data itself must be restored.
 
 ## Related pages
 

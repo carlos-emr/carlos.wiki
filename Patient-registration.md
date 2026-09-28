@@ -2,24 +2,19 @@
 
 [Home](Home) / [Using CARLOS](Using-CARLOS) / [Office staff](Office-staff)
 
-A patient record often exists before the person first meets the staff member serving them today. Search carefully before you register someone, particularly when a patient has changed names or has been seen at another clinic location. A second record can split history, results, and messages across two charts, so uncertainty is a reason to pause and ask for a review.
+The demographic record is the patient identity CARLOS uses across the schedule, chart, documents, and messages. The search view can find an existing record before a new one is created; the demographic editor shows the identifying and contact fields that will be saved. This page explains those two screens and how to check their result.
 
-## Find the right record
+## Search for a patient
 
-Search before creating a patient. Compare name, date of birth, and another available identifier. Similar names and changed surnames are common; do not assume the first result is correct. If two records appear to belong to one person, stop and use your clinic's duplicate-record process.
+Use the patient search with the available name or identifier fields. Results can include similar names or earlier names, so inspect the identifiers displayed with each match before opening it. If more than one result might be the same person, the search results themselves do not merge or resolve those records; your clinic’s record process determines what happens next.
 
-## Register or update a patient
+## Enter or change demographics
 
-1. Open the demographic record or the new-patient form from the appropriate screen.
-2. Enter the identifying and contact information supplied by the patient, including preferred contact details and any required health coverage information. Leave uncertain information for review rather than guessing.
-3. Check the assigned provider, patient status, and contacts against the clinic's process.
-4. Save, reopen the record, and confirm the fields you changed. Tell the clinical team about information that affects today's care or follow-up.
+Open the existing demographic record or the new-patient form. The editor contains identifiers, contact information, health coverage fields where configured, patient status, and provider association. Enter the information available for this record, save it, and reopen the demographic view to see what CARLOS retained. A change here becomes the current information other screens may display for the patient.
 
 > **SCREENSHOT NEEDED — CL-REGISTRATION:** Capture the release/2026.08 demographic edit view with fictional values. Highlight patient identifiers, contact fields, provider assignment, and the save action. Include enough surrounding navigation to show how the screen was reached.
 
-If an existing record was edited in error, use [Correct a chart entry](Chart-corrections) or ask the clinic administrator for help. Do not create another record to hide the mistake.
-
-When the demographic record is correct, the schedule and clinical team can use it with confidence. If the patient gives you new contact information during a visit, update the record or pass it to the person responsible, then check that the team knows which number or address to use for follow-up.
+If an edit was made to the wrong record, the demographic view shows which fields changed, while [Correct a chart entry](Chart-corrections) explains where other record types expose edit history. Creating another patient record would not repair the original entry or connect its chart history.
 
 ## Related pages
 

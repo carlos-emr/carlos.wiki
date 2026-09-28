@@ -29,7 +29,7 @@ A link to a particular section can be bookmarked or shared with a colleague.
 
 ## Choose the right kind of guide
 
-Choose a **walkthrough** to follow a complete workflow, such as a patient visit, or a **task guide** for a particular job. Use a **reference** to look up details and an **explanation** to understand how something works. **Troubleshooting** starts with the problem you’re having.
+Choose a **walkthrough** to move through related CARLOS screens, such as the schedule, chart, and task list during a visit. A **task guide** explains one tool or action. Use a **reference** to look up details and an **explanation** to understand how something works. **Troubleshooting** starts with the problem you’re having. The clinic guides describe what the application can do within a workflow; they do not set that workflow for your clinic.
 
 The task guides include a **SCREENSHOT NEEDED** marker wherever an image still has to be captured and checked on a running 2026.08 installation.
 

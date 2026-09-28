@@ -2,21 +2,21 @@
 
 [Home](Home) / [Using CARLOS](Using-CARLOS) / [Office staff](Office-staff)
 
-A message lets a colleague know something; a tickler keeps a piece of work on someone's list. Choose the one that fits what needs to happen next. When you send an item, include enough patient context and a clear action so the recipient does not have to reconstruct the request from several screens.
+CARLOS offers messages for communication between staff and ticklers for tasks that remain on a list. Both can carry patient context, but they show different states: a message can be read, while a tickler has an assignee, date, and completion state. That difference helps you choose the tool your clinic uses for the situation.
 
-## Send a message or assign a task
+## Compose and find a message
 
-Use a message when a colleague needs information, and a tickler when work must be tracked to completion. Choose the right patient context and recipient. Write the action needed, a useful due date, and enough context to find the chart. Keep sensitive information within the authorized CARLOS workflow.
-
-After sending, check that the item appears in the appropriate sent or task view. The recipient may mark a message read, but reading does not prove the work was completed. When you act on a tickler, record the outcome and update its status; pass unfinished work to a named colleague when cover changes.
+Open Messenger from the available navigation, choose a recipient, and add the patient context if the message concerns a chart. Write the information or request in the message body and send it. The sent and received views let you check where the message appears and whether it has been read. A read state describes the message, not the outcome of any work described in it.
 
 > **SCREENSHOT NEEDED — CL-TASKS-MESSAGE:** Show a fictional message in the compose view, with patient context and recipient visible.
 
+## Create and update a tickler
+
+The tickler entry includes the patient, assignee, date, and task text. After saving it, open the tickler list to see the item and its current status. If your role permits, open the item again to change its note, date, assignee, or completion state, then check the list for the saved result. The item history, where shown, helps distinguish a change to the task from a change to the chart itself.
+
 > **SCREENSHOT NEEDED — CL-TASKS-TICKLER:** Show a fictional tickler entry and its saved list state, with assignee, due date, and completion control visible.
 
-For an urgent patient issue, follow your clinic's immediate communication process as well as recording the task. If a message went to the wrong recipient, contact the clinic's privacy or support lead promptly.
-
-The item has served its purpose only when the work it represents is done or handed over. Check the recipient, due date, and status after saving it. If the matter cannot wait for routine inbox review, speak to the appropriate colleague through the clinic's immediate communication process and record the outcome afterward.
+For a patient call, [Record patient contact and follow-up](Patient-contact-and-follow-up) shows where the contact details can be kept. [Follow-up and team coverage](Follow-up-and-team-coverage) explains how the Inbox and tickler lists can be viewed together. If a message goes to the wrong recipient, the message record and your clinic’s privacy process are both relevant; a second message does not erase the first.
 
 ## Related pages
 

@@ -2,21 +2,21 @@
 
 [Home](Home) / [Using CARLOS](Using-CARLOS) / [Clinic administration](Clinic-administration)
 
-A shared setting changes the experience of more than one person. An appointment type, document category, or provider detail may look like a small administrative edit, yet it can affect what colleagues see during a busy clinic day. Talk to the people who use the setting before changing it and keep a note of the previous value.
+Administration settings can change what people see elsewhere in CARLOS. An appointment type appears in the booking editor; a document category appears during filing. The most useful way to understand a setting is to look at both its Administration view and the staff screen where it is used.
 
-## Change a shared setting
+## Find and change a setting
 
-Start with the clinic task the setting supports. Identify who owns the schedule, provider directory, document categories, measurement groups, or shared preferences concerned. Record the current value before changing it. If the setting affects patient records or several staff, review it with those staff first.
-
-Make the change with an authorized administrator account. Check it from the relevant everyday screen, ideally with a fictional patient in a suitable environment. Tell staff what changed and when. If the result is wrong, restore the previous value or ask technical support for help before continuing.
+Open Administration with an account that can edit the relevant area. Locate the existing value before changing an appointment type, provider detail, document category, measurement group, or shared preference. The edit screen shows the fields CARLOS stores and the save control. What appears will depend on your role and the clinic’s installed features.
 
 > **SCREENSHOT NEEDED — CL-CONFIG-ADMIN:** Show Administration navigation and one shared setting, such as appointment types or document categories, before the change is saved.
 
+## See the result in a staff screen
+
+After saving, open the corresponding everyday screen in a suitable environment. The booking editor, document view, or chart control shows how the new value appears to staff. If the value is absent, compare the saved Administration entry, account role, and any filter or location before changing it again.
+
 > **SCREENSHOT NEEDED — CL-CONFIG-STAFF:** Show the same setting reflected in the corresponding fictional staff workflow after saving.
 
-Forms and eForms have their own [template guide](Form-template-management). Changes to files or services on the server belong in [Server configuration](Server-configuration-reference).
-
-Check the result from the staff screen that uses the setting, not only from the Administration page where it was saved. Tell the team what changed and who to contact if it behaves differently from expected. For a change that touches the server or an external service, work with the technical operator rather than making a clinic setting carry that responsibility.
+Forms and eForms have their own [template guide](Form-template-management). Settings in files or services on the server are covered by [Server configuration](Server-configuration-reference).
 
 ## Related pages
 
