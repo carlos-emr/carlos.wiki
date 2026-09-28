@@ -8,21 +8,25 @@ The Inbox is usually where a new lab report first catches your eye. Its row give
 
 Open the Inbox available to your account and use its provider, patient, date, or item filters where available. The row identifies the incoming item and its current list state. Open it to see the report rather than relying on the row alone, especially when more than one report or version exists for the patient.
 
-> **SCREENSHOT NEEDED — CL-LAB-INBOX:** Show a fictional incoming result in the Inbox with patient, provider, received date, and its unread or outstanding state.
+<img width="1292" height="644" alt="Screenshot 2026-09-28 at 12 16 12 PM" src="https://github.com/user-attachments/assets/a7eddca4-f3b0-41cd-bcc8-bbb842eac0a3" />
 
 ## Read the report and record its status
 
 The opened view gives the patient and ordering-provider context, report date, and result text. If a corrected or later version is present, use the version information to tell which report you are reading. The review or acknowledgment control records a state in CARLOS; merely opening an item may also change its read state. Check the displayed state after using the control so you know what the application recorded.
 
-> **SCREENSHOT NEEDED — CL-LAB-REPORT:** Show the opened fictional report, including its patient context, report date, version if available, and the review or acknowledgment control.
+## Unmatched reports
+
+The report may be highlighed in yellow.  If so that indicates that the report has not been matched to a demographic.  A popup will appear that will let you search for the correct patient or use the lab data to start a new patients chart.
+
+<img width="1024" height="619" alt="CA_unmatchedLab-1024x619" src="https://github.com/user-attachments/assets/59a0c837-0737-4eae-a889-d100c14428eb" />
 
 ## See related tasks
 
 When your clinic uses a tickler for work associated with a result, the task is a separate record with an assignee, date, note, and status. Open the patient chart or task list to find it. Changing a tickler does not replace the report, and acknowledging the report does not automatically complete a tickler.
 
-> **SCREENSHOT NEEDED — CL-LAB-FOLLOWUP:** Show a fictional tickler associated with a result, with its assignee, due date, and open state visible.
+<img width="1292" height="644" alt="Screenshot 2026-09-28 at 12 19 09 PM" src="https://github.com/user-attachments/assets/094e1c52-a94d-490e-ac59-0f6d38580af8" />
 
-If an expected report is absent, the Inbox filters and patient chart are useful first places to check. A suspected wrong-patient match or duplicate needs review through your clinic’s established process; the [integration guide](Integrations-and-services) shows where technical staff investigate a feed. A corrected report should be read as its own version rather than assumed to be identical to the earlier one.
+If an expected report is absent check the U link at the top of the main pages.  You can also use the Inbox filters and patient chart are useful first places to check. A suspected wrong-patient match or duplicate needs review through your clinic’s established process; the [integration guide](Integrations-and-services) shows where technical staff investigate a feed. A corrected report should be read as its own version rather than assumed to be identical to the earlier one.
 
 ## Related pages
 
