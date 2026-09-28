@@ -22,7 +22,7 @@ This is a proposed order, not a release commitment. Clinic needs and contributor
 
 Write [common-problem guidance](Common-problems) alongside each daily-work guide. Prepare [downtime and return-to-service coordination](Downtime-and-return-to-service) alongside clinic launch and recovery material.
 
-Use tutorials for initial learning, focused task guides for daily work, and separate reference or explanation pages for deeper information. The [comparison review](Wiki-design-review#comparison-with-other-documentation) records the sources and reasons for this structure.
+Use tutorials for initial learning, focused task guides for daily work, and separate reference or explanation pages for deeper information. The [design review](Wiki-design-review#outline-improvements) records the reasons for this structure.
 
 ## Page status
 

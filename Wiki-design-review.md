@@ -6,7 +6,7 @@
 
 **Scope:** Navigation, audience design, GitHub wiki features, and the starter documentation structure.
 
-**On this page:** [Findings](#findings-and-changes) · [Comparison](#comparison-with-other-documentation) · [Features](#github-features-and-how-we-use-them) · [Limits](#design-boundaries) · [Validation](#validation-and-publication-checks)
+**On this page:** [Findings](#findings-and-changes) · [Outline improvements](#outline-improvements) · [Features](#github-features-and-how-we-use-them) · [Limits](#design-boundaries) · [Validation](#validation-and-publication-checks)
 
 ## Findings and changes
 
@@ -23,17 +23,9 @@ The initial structure had a home page, contents, sidebar, footer, and topic stub
 
 These are design decisions for this wiki. The GitHub sources below establish platform support; they do not certify the usability of the finished guides.
 
-## Comparison with other documentation
+## Outline improvements
 
-The outline was also compared with official EMR and software documentation on 2026-09-27. The following are adaptations for CARLOS; they are not claims that CARLOS shares another system’s features or operating procedures.
-
-| Source and observed pattern | Adaptation in this outline |
-| --- | --- |
-| [OpenEMR’s versioned user guide](https://www.open-emr.org/wiki/index.php/OpenEMR_7.0.3_Users_Guide) links new-user walkthroughs, encounter workflows, individual tasks, and version-specific material. | Added a fictional patient-visit tutorial alongside the role guides. Keep verified version and configuration visible on completed guides. |
-| [Bahmni’s implementer guide](https://bahmni.atlassian.net/wiki/spaces/BAH/pages/2392073) separates implementation planning, configuration, administration, and troubleshooting, and points to a distinct user guide. | Added clinic launch preparation and an operator sequence covering preparation, installation, ongoing operation, and configuration lookup. Its older guidance is used as a structural example only. |
-| [OpenMRS documentation](https://openmrs.atlassian.net/wiki/spaces/docs/overview) offers user/admin, implementer, and developer material, with newcomer and support routes. | Retained the two CARLOS audiences, with clearly separated operating and developing sections inside Technical documentation. Shared help stays reachable from both. |
-| [GitLab’s topic types](https://docs.gitlab.com/development/documentation/topic_types/) distinguish concepts, tasks, reference, and troubleshooting; its [tutorial guidance](https://docs.gitlab.com/development/documentation/topic_types/tutorial/) describes complete working examples. | Added planned-format labels, symptom-led help, and a first-code-change tutorial. Broad topics will grow into focused guides when verified content is available. |
-| [Diátaxis](https://diataxis.fr/) distinguishes tutorials, how-to guides, reference, and explanation according to reader needs. | Added guide-type guidance for authors and learning, task, reference, and explanation routes within the existing audience structure. |
+The outline provides learning paths, focused task guides, reference material, and explanations within the two audience sections. Each stub identifies its planned format.
 
 ### Gaps addressed
 
@@ -42,7 +34,7 @@ The outline was also compared with official EMR and software documentation on 20
 - **Problem handling:** common application problems have a plain-language entry point; interruption coordination is shared with the technical team.
 - **Operations:** requirements, routine maintenance, server configuration, and data transfers have explicit homes.
 
-Keep shared tasks in one place and cross-link them. Do not copy other systems’ feature catalogues into CARLOS. In particular, an outline for a data transfer or integration is not a promise that a given format or connection is supported.
+Keep shared tasks in one place and cross-link them. Verify capabilities against the relevant CARLOS release before documenting them. An outline for a data transfer or integration is not a promise that a given format or connection is supported.
 
 ## GitHub features and how we use them
 

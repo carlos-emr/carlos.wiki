@@ -42,7 +42,7 @@ Keep the audience as the main navigation choice. Within that audience, distingui
 | Understand the system | Explanation | Concepts, relationships, rationale, and links to practical tasks. |
 | Resolve a problem | Troubleshooting | Recognizable symptom, possible causes, checks, remedy, verification, and escalation. |
 
-This adapts [Diátaxis](https://diataxis.fr/) and [GitLab’s topic types](https://docs.gitlab.com/development/documentation/topic_types/) to the wiki. A tutorial can link several task guides; an explanation can link a reference. Make the purpose clear instead of combining every kind of detail into one long procedure.
+A tutorial can link several task guides; an explanation can link a reference. Make the purpose clear instead of combining every kind of detail into one long procedure.
 
 ### Grow the stubs carefully
 
@@ -50,7 +50,7 @@ The **Planned format** and **Planned coverage** on each starter page define its 
 
 Create a separate task page when it has a distinct outcome and enough verified content to be useful. Keep small variations together. Do not generate a separate empty page for every planned bullet.
 
-Before documenting behaviour, verify that the feature exists in the relevant CARLOS release and configuration. Another EMR’s documentation can inform structure but is not evidence of a CARLOS capability. Add province, external service, and permission prerequisites where they affect the task.
+Before documenting behaviour, verify that the feature exists in the relevant CARLOS release and configuration. Add province, external service, and permission prerequisites where they affect the task.
 
 ## Structure a helpful page
 
