@@ -12,11 +12,21 @@ Set up the services CARLOS uses for results, faxing, drug information, and billi
 
 ## Planned coverage
 
-- Laboratory and report feeds.
-- Fax services.
-- Drug-reference services.
-- Billing connections.
-- Credentials, configuration, and connection checks.
+### Choose and prepare a connection
+
+- Identify the clinical task, the external service, and the people responsible on each side.
+- Check the CARLOS release, installation method, region, supported format, and required credentials.
+
+### Service-specific guides
+
+- Laboratory and report feeds: configure receipt, check patient matching, and investigate missing or rejected reports.
+- Fax services: configure sending and receiving where supported, check delivery, and handle failures.
+- Drug-reference and billing services: document required setup, updates, and checks for the relevant region.
+
+### Verify and operate
+
+- Follow a test item from the external connection through to the expected screen or record.
+- Record normal status, useful logs, common errors, and the escalation contact.
 
 ## Existing project references
 

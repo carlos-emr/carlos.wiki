@@ -13,9 +13,11 @@ Understand the database structure and how to change it.
 ## Planned coverage
 
 - Understand how the tables and relationships are organized.
+- Explain how database records relate to documents stored outside the database.
 - Follow the project’s migration conventions.
 - Make and test a database change in a development environment.
 - Check compatibility with the versions affected by the change.
+- Check migration state, diagnose a failed migration, and distinguish a fresh schema from an upgraded one.
 
 ## Existing project references
 

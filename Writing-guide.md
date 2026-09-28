@@ -58,6 +58,8 @@ A walkthrough can link several task guides; an explanation can link a reference.
 
 ### Grow the stubs carefully
 
+Keep a stub short: a purpose, audience, status, and the main topics to cover. Group those topics when it makes the scope easier to scan. Screen-by-screen steps, commands, and worked examples belong in the later draft, after checking the application.
+
 Use **Planned format** and **Planned coverage** on each starter page to see what needs writing. Broad module pages, such as appointments or billing, will become short topic overviews linking focused task guides as those guides are written. Keep their existing URLs.
 
 Create a separate task page when it has a distinct outcome and enough verified content to be useful. Keep small variations together. Do not generate a separate empty page for every planned bullet.
@@ -201,7 +203,7 @@ Use descriptive links, short paragraphs, and headings in order. Use small tables
 
 Keep instructions available as text. Give screenshots meaningful alternative text and a caption identifying the screen and verified version. Store approved images with the wiki, use fictional data, and check both the main screen and surrounding browser content. Add printable reference files only when the equivalent guidance is also readable in the wiki.
 
-Use labelled blockquotes for notes that must stand out. Never make meaning depend on colour or an icon. Keep prerequisites, warnings, and recovery instructions outside collapsed sections; reserve those sections for optional examples or deeper explanations.
+Use labelled blockquotes for notes that must stand out. Never make meaning depend on colour or an icon. Within a guide, keep prerequisites, warnings, and recovery instructions outside collapsed sections; reserve those sections for optional examples or deeper explanations. In the sidebar, expandable topic groups can hold links, with section overviews and the full contents always visible.
 
 Use language-labelled code fences for commands, code, and output. Use Mermaid when a diagram clarifies a process or relationship, and include a text explanation beside it. Keep the diagram small and readable in light and dark themes.
 
@@ -213,6 +215,7 @@ Follow the [wiki design review](Wiki-design-review) for supported features and p
 - [ ] Steps and examples have been verified against the stated version and setup.
 - [ ] Success checks and common failures are explained.
 - [ ] Sensitive data is absent from text, screenshots, and output.
+- [ ] Reused material has compatible terms and the required [attribution](License).
 - [ ] Links, headings, code blocks, and optional sections render correctly.
 - [ ] Essential information is visible on a narrow screen and usable with a keyboard.
 - [ ] Related guides and the contents page link to the finished page.

@@ -23,3 +23,5 @@ Review access to patient information and investigate privacy concerns.
 [Accounts, roles, and access](Accounts-roles-and-access)
 
 **For your technical support team:** [Server security](Server-security).
+
+[Correct a chart entry](Chart-corrections)

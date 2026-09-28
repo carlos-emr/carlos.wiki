@@ -13,9 +13,11 @@ Upgrade CARLOS or move an existing installation to another server.
 ## Planned coverage
 
 - Identify the source and target versions, compatibility requirements, and release status.
+- Match the application build, database changes, configuration, and document storage to the chosen upgrade path.
 - Rehearse the upgrade or server move in a separate environment.
 - Check backups, plan for downtime, and test how to recover if the change fails.
 - Apply release-specific application and database changes.
+- Explain recovery after a partial upgrade and any limits on returning to an older version.
 - Check everyday clinic tasks and external connections before handing the system back.
 
 ## Existing project references

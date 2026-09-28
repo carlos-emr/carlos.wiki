@@ -14,6 +14,7 @@ Complete, save, print, and share forms.
 
 - Find the appropriate form and understand clinic-specific versions.
 - Complete, save, reopen, and check a form.
+- Prepare a letter from an available template and check the patient details and final text.
 - Create a printout or PDF and confirm the output.
 - Share a completed form through the clinic’s configured workflow.
 - Resolve common display or printing problems.
@@ -22,3 +23,5 @@ Complete, save, print, and share forms.
 ## Related pages
 
 [Documents and faxes](Documents-and-faxes) · [Clinic configuration](Clinic-configuration)
+
+[Maintain forms and templates](Form-template-management)

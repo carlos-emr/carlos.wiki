@@ -23,3 +23,5 @@ Visit [CARLOS releases](https://github.com/carlos-emr/carlos/releases) for publi
 ## Related pages
 
 [Upgrades and migration](Upgrades-and-migration) · [Quick reference for clinic work](Training-and-quick-reference) · [Help and support](Help-and-support)
+
+[Release process for contributors](Release-and-maintenance-process)

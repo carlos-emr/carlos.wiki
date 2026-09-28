@@ -7,10 +7,12 @@ A short reference for terms used in this wiki. More terms will be added as the g
 | Term | Meaning |
 | --- | --- |
 | **Clinic administrator** | A person responsible for application settings and staff access within a clinic. |
+| **CPP** | Cumulative patient profile: a summary of important history and ongoing problems in the patient chart. |
 | **Demographics** | Identifying and administrative patient details, such as name, date of birth, and contact information. |
 | **eForm** | An electronic form used to collect or present information in the application. |
 | **EMR** | Electronic medical record; also used to describe the software that manages those records. |
 | **Encounter** | A patient interaction, such as a visit or telephone consultation, documented in the chart. |
+| **Flowsheet** | A structured view of measurements and other observations over time. |
 | **Patient chart** | The patient’s collection of clinical records in the EMR. |
 | **Permissions** | The actions and information an account is allowed to access. |
 | **Provider** | A healthcare professional involved in a patient’s care. |

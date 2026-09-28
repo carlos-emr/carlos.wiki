@@ -25,7 +25,7 @@ The links below explain GitHub’s wiki features. The guides themselves will als
 
 ## Outline improvements
 
-Both sections include walkthroughs, task instructions, reference material, and explanations. Each stub says which format is planned. Clinical walkthroughs follow the work as staff do it during a patient visit, including decisions, documentation, and handoffs.
+Both sections have outlines for walkthroughs, task instructions, reference material, and explanations. Each stub says which format is planned. Clinical walkthroughs follow the work as staff do it during a patient visit, including decisions, documentation, and handoffs.
 
 ### Gaps addressed
 
@@ -36,6 +36,24 @@ Both sections include walkthroughs, task instructions, reference material, and e
 
 Keep shared tasks in one place and cross-link them. Verify capabilities against the relevant CARLOS release before documenting them. An outline for a data transfer or integration is not a promise that a given format or connection is supported.
 
+### Sidebar and topic depth
+
+The sidebar now includes topic links inside expandable groups. Its two main sections remain **Using CARLOS** and **Technical documentation**, with running and developing kept separate. Home, contents, help, and section overviews remain visible. The complete contents page provides the same destinations as an ordinary list.
+
+Clinic topics are grouped by the work staff do. The workflow index connects a visit to results, referrals, patient contact, and follow-up. Technical references have a separate index for readers looking up a setting, command, or interface.
+
+The topic pages remain short scope outlines. Expanded coverage identifies the stages, handoffs, and common exceptions that a finished guide should explain.
+
+### Coverage review
+
+The outline includes waiting lists, ongoing chart summaries, measurements and flowsheets, document delivery, record requests, reusable templates, and reporting. These belong with the staff tasks they support. Clinic setup stays separate from server administration; using a form stays separate from maintaining its template.
+
+Use familiar screen terms alongside plain-language descriptions, and explain abbreviations in the glossary. Keep release-specific features and local services conditional until their behaviour has been checked in CARLOS. Add a separate page only when a task needs its own audience, starting point, or outcome.
+
+Technical coverage follows the life of an installation: choose a release and method, install, verify, maintain, recover, and upgrade. Developer coverage follows a change from source checkout through build, testing, review, and release. Recovery includes both database records and stored documents; deployment guidance identifies responsibilities for certificates, credentials, and external connections.
+
+The shared footer carries the documentation copyright and links to the [license and attribution guidance](License). Contributor guidance explains the terms for new documentation and how to credit reused material.
+
 ## GitHub features and how we use them
 
 | Feature | Use in this wiki |
@@ -43,7 +61,7 @@ Keep shared tasks in one place and cross-link them. Verify capabilities against 
 | Custom sidebar and footer | Section menus and help links that appear throughout the wiki. See [GitHub’s sidebar and footer documentation](https://docs.github.com/en/communities/documenting-your-project-with-wikis/creating-a-footer-or-sidebar-for-your-wiki). |
 | Headings and section links | Hierarchical headings, explicit “On this page” links on longer pages, and return links. See [section-link syntax](https://docs.github.com/en/get-started/writing-on-github/getting-started-with-writing-and-formatting-on-github/basic-writing-and-formatting-syntax#section-links). |
 | Tables and task lists | Compact comparisons and editorial checklists. They support the text without turning long procedures into wide tables. |
-| Collapsible sections | Optional author templates in the [writing guide](Writing-guide). Main navigation and essential instructions stay visible. See [GitHub’s collapsed-section documentation](https://docs.github.com/en/get-started/writing-on-github/working-with-advanced-formatting/organizing-information-with-collapsed-sections). |
+| Collapsible sections | Topic groups in the sidebar and optional author templates in the [writing guide](Writing-guide). Section links and essential instructions stay visible. See [GitHub’s collapsed-section documentation](https://docs.github.com/en/get-started/writing-on-github/working-with-advanced-formatting/organizing-information-with-collapsed-sections). |
 | Fenced code blocks | Language-labelled examples in templates; command and output conventions for future technical guides. See [GitHub’s code-block documentation](https://docs.github.com/en/get-started/writing-on-github/working-with-advanced-formatting/creating-and-highlighting-code-blocks). |
 | Mermaid diagrams | A documentation lifecycle diagram in the [roadmap](Documentation-roadmap), with equivalent text. Future diagrams should explain real workflows or component relationships. [GitHub explicitly supports diagrams in wikis](https://docs.github.com/en/get-started/writing-on-github/working-with-advanced-formatting/creating-diagrams). |
 | Images and linked resources | Authoring guidance for accessible screenshots and printable resources. Actual application images will accompany verified walkthroughs. See [editing wiki content](https://docs.github.com/en/communities/documenting-your-project-with-wikis/editing-wiki-content). |

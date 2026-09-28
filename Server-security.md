@@ -12,12 +12,20 @@ Manage server access, protect credentials, and keep security settings up to date
 
 ## Planned coverage
 
-- Network and HTTPS configuration.
-- Service accounts.
-- Secrets.
-- Patching.
-- Administrative access.
-- Monitoring and incident response.
+### Control access
+
+- Configure the public entry point, network restrictions, and approved remote administration method.
+- Set service-account and file permissions appropriate to each component.
+
+### Protect connections and credentials
+
+- Configure HTTPS, check certificate trust and renewal, and explain the role of any reverse proxy or web application firewall.
+- Store and rotate credentials using the supported tools, including any initial administrator credentials.
+
+### Maintain and respond
+
+- Plan security updates, review access, and check relevant logs and alerts.
+- Document the first response to a suspected compromise and how to contact the responsible team.
 
 ## Existing project references
 

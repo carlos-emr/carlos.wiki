@@ -12,11 +12,20 @@ Build and run CARLOS on a development machine.
 
 ## Planned coverage
 
-- Set up the development container.
-- Load fictional patient data for testing.
-- Build and run CARLOS locally.
-- Adjust development settings and connect a debugger.
-- Resolve common setup problems.
+### Prepare the workspace
+
+- Get the source, choose the branch, and check the required tools and versions.
+- Set up the development container and explain the services it starts.
+
+### Build and run
+
+- Load fictional test data, build CARLOS, and confirm a local sign-in works.
+- Explain the build output and how to rebuild after a code change.
+
+### Debug and reset
+
+- Find application logs, adjust local settings, and connect a debugger.
+- Resolve common setup failures and explain which local data a reset removes.
 
 ## Existing project references
 

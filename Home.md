@@ -12,7 +12,7 @@ For office staff, doctors, nurses, other clinical staff, and clinic managers.
 
 Help with appointments, patient charts, and the other tasks you handle each day.
 
-[Getting started](Getting-started) · [Follow a patient visit](Patient-visit-walkthrough) · [Office tasks](Office-staff) · [Clinical tasks](Clinical-staff) · [Clinic settings and staff access](Clinic-administration)
+[Getting started](Getting-started) · [Clinic workflows](Clinic-workflows) · [Follow a patient visit](Patient-visit-walkthrough) · [Office tasks](Office-staff) · [Clinical tasks](Clinical-staff) · [Clinic settings and staff access](Clinic-administration)
 
 ## Technical documentation
 

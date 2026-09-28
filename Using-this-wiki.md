@@ -13,7 +13,9 @@ Help, the glossary, quick-reference sheets, and release information are shared. 
 
 ## Find a topic or return home
 
-The sidebar uses the same sections. You can also use [All topics](Contents), which lists every guide.
+The sidebar uses the same sections. Select a topic group, such as **Office staff** or **Install and configure**, to show its links. The section overviews, contents, and help links stay visible.
+
+You can also use [All topics](Contents), which lists every guide without needing to expand a menu. [Clinic workflows](Clinic-workflows) groups guides by the work you’re doing; [Technical reference](Technical-reference) groups the details you may need to look up.
 
 At the top of each guide, the links beginning with **Home** show where you are and let you return to its section. At the bottom, you’ll find links to both sections and to help.
 

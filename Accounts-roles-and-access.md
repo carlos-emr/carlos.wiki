@@ -12,11 +12,23 @@ Set up staff accounts and manage who can see and change information in CARLOS.
 
 ## Planned coverage
 
-- Create an account and give a staff member the access they need.
-- Set up and update provider records.
-- Check roles and permissions.
-- Review existing access and disable accounts when staff leave.
+### Bring a staff member into the clinic
+
+- Create the account and any required provider record.
+- Choose the permissions needed for the person’s work.
+
+### Change responsibilities
+
+- Review access when a role changes or temporary cover is arranged.
+- Explain the difference between a provider record, a sign-in account, and permissions.
+
+### Remove access and review
+
+- Disable access when a staff member leaves, following the supported process.
+- Reassign outstanding work and preserve the records that need to remain available.
 
 ## Related pages
 
 [Privacy and audit](Privacy-and-audit) · [Clinic configuration](Clinic-configuration)
+
+[Follow-up and team coverage](Follow-up-and-team-coverage)

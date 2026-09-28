@@ -22,3 +22,5 @@ Move data into or out of CARLOS and check the results with your clinic team.
 ## Related pages
 
 [Prepare your clinic for CARLOS](Preparing-your-clinic) · [Reporting and data quality](Reporting-and-data-quality) · [Upgrades and migration](Upgrades-and-migration)
+
+For the office workflow when someone requests a copy of a chart, see [Requests for patient records](Patient-record-requests).

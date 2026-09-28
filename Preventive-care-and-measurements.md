@@ -12,10 +12,10 @@ Record measurements, immunizations, and preventive care.
 
 ## Planned coverage
 
-- Entering measurements.
-- Reviewing trends.
-- Recording immunizations and prevention items.
-- Using configured reminders and follow-up workflows.
+- Enter measurements with their dates, units, and source.
+- Review trends and available flowsheets when following ongoing conditions.
+- Record immunizations and prevention items, including relevant history.
+- Review configured reminders and record the follow-up plan.
 
 ## Related pages
 

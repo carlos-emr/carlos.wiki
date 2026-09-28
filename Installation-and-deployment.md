@@ -14,10 +14,27 @@ New to servers? Start with [Server basics](Server-basics). The walkthrough will 
 
 ## Planned coverage
 
-- Check requirements and choose an installation method.
-- Install CARLOS and complete the initial settings.
-- Check that the application and its supporting services work.
-- Hand over to the staff responsible for clinic setup.
+### Plan the installation
+
+- Choose the release and installation method, and check their current status.
+- Explain which tasks the package handles and which need separate setup; link other methods only when maintained for that release.
+- Confirm the server, storage, network, domain name, and access requirements.
+
+### Install and configure
+
+- Explain where to run each command and what it changes.
+- Install the required components and complete the initial settings.
+- Obtain the matching release files, verify available checksums, and identify the database, document, and configuration locations.
+
+### Check before clinic setup
+
+- Check services, the sign-in page, database access, and the configured supporting services.
+- Set up backups and verify the recovery procedure.
+
+### If setup stops partway through
+
+- Explain how to recognize the failed stage and collect useful output.
+- Identify what can be retried and when recovery or a fresh installation is required.
 
 ## Existing project references
 

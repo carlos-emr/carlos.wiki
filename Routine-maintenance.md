@@ -26,3 +26,5 @@ Keep up with server checks, backups, and maintenance.
 ## Related pages
 
 [Monitoring and troubleshooting](Monitoring-and-troubleshooting) · [Backups and recovery](Backups-and-recovery) · [Upgrades and migration](Upgrades-and-migration)
+
+[Administration commands](Administration-command-reference) · [Performance and capacity](Performance-and-capacity)

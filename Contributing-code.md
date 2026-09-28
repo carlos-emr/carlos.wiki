@@ -29,3 +29,5 @@ These references describe the `develop` branch. Check that they match your CARLO
 ## Related pages
 
 [Contributing to the wiki](Contributing-to-the-wiki) · [Testing and quality](Testing-and-quality)
+
+[Releases and maintenance](Release-and-maintenance-process)

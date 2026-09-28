@@ -20,6 +20,8 @@ For developers, testers, and contributors. Start with [Development environment](
 
 The development guides will explain the code and how changes affect the people using CARLOS.
 
+For settings, commands, interface details, and release rules, use the [Technical reference](Technical-reference) index.
+
 ## Choose the kind of help you need
 
 - **Learn:** follow the guided setup or first-change walkthrough.

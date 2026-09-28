@@ -12,12 +12,25 @@ Check whether CARLOS is running properly and investigate problems.
 
 ## Planned coverage
 
-- Work out what has failed and how it affects the clinic.
-- Run health checks and compare the results with a working installation.
-- Investigate service failures, slow responses, storage problems, and failed connections.
-- Collect useful logs and remove sensitive information before sharing them.
-- Check possible causes, try the appropriate fix, and confirm the result.
-- Get further help when needed and keep clinic staff informed.
+### Start with the symptom
+
+- Record the affected task, users, time, and recent changes.
+- Check whether the problem concerns sign-in, slow responses, document output, a background job, or an external connection.
+
+### Check the system
+
+- Run the supported health checks and explain each result.
+- Locate relevant service status, logs, storage, and database checks.
+
+### Resolve and verify
+
+- Give problem-specific checks and remedies, including required access and service impact.
+- Change one thing at a time and repeat the original task to check the result.
+
+### Get further help
+
+- Collect the version, installation method, timing, and relevant output with sensitive data removed.
+- Identify the responsible support contact and hand over unresolved work.
 
 ## Existing project references
 
@@ -31,3 +44,5 @@ These references describe the `develop` branch. Check that they match your CARLO
 [Help and support](Help-and-support) · [Backups and recovery](Backups-and-recovery)
 
 [Routine server maintenance](Routine-maintenance) · [When CARLOS is unavailable](Downtime-and-return-to-service)
+
+[Performance and capacity](Performance-and-capacity) · [Administration commands](Administration-command-reference)

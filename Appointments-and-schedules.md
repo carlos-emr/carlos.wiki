@@ -16,6 +16,7 @@ Book appointments, update the schedule, and record patient arrivals.
 - Change, cancel, or rebook an appointment.
 - Record arrival and understand appointment statuses.
 - Work with provider schedules and appointment types.
+- Manage waiting lists where available, including booking and removing completed requests.
 - Resolve common booking problems and identify settings managed by the clinic.
 
 ## Related pages

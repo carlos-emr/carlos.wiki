@@ -12,11 +12,25 @@ Understand how CARLOS is organized and where to find the code you need.
 
 ## Planned coverage
 
-- Major components.
-- Request flow.
-- Server-rendered pages.
-- Business logic and persistence.
-- Configuration and source layout.
+### Find the code
+
+- Map the main source directories to the features they contain.
+- Explain page rendering, request handling, business logic, and database access.
+
+### Follow a request
+
+- Trace a clinic action from the browser to the server and back.
+- Show where user context, permission checks, validation, and persistence occur.
+
+### Follow work beyond the request
+
+- Describe document storage, PDF output, scheduled work, and external connections where used.
+- Explain which components share data and which communicate through a service boundary.
+
+### Plan a change
+
+- Locate the tests and configuration affected by a change.
+- Connect the implementation to the clinic workflow it supports.
 
 ## Existing project references
 
@@ -28,3 +42,5 @@ These references describe the `develop` branch. Check that they match your CARLO
 ## Related pages
 
 [Database and migrations](Database-and-migrations) · [APIs and interfaces](APIs-and-interfaces)
+
+[Authentication and permissions](Authentication-and-permissions)

@@ -12,12 +12,25 @@ Prepare claims, follow up rejections, and record payments.
 
 ## Planned coverage
 
-- Check the billing setup for your province and the access your account needs.
-- Prepare and check a claim.
-- Submit claims through the configured service and follow their status.
-- Review rejections, corrections, and remittances.
-- Record private billing and payments where configured.
-- Look up billing codes, required fields, and guidance for your province.
+### Prepare the claim
+
+- Identify the clinic’s province, billing setup, and the access your role needs.
+- Check the patient, provider, encounter, and required claim details.
+
+### Submit and reconcile
+
+- Prepare and submit claims through the configured service.
+- Follow batch or claim status and locate returned reports.
+
+### Resolve exceptions
+
+- Investigate rejected claims and record corrections before resubmission.
+- Avoid treating a submission as payment or a retry as a new claim.
+
+### Private billing
+
+- Prepare an invoice and record payment where configured.
+- Review outstanding balances and corrections using the clinic’s process.
 
 ## Related pages
 

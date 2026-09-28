@@ -35,12 +35,16 @@ Each walkthrough will explain what you need, where to run commands, what they do
 - [Backups and recovery](Backups-and-recovery) — backup and restore procedures.
 - [Upgrades and migration](Upgrades-and-migration) — changing a release or moving an installation.
 - [Monitoring and troubleshooting](Monitoring-and-troubleshooting) — investigating symptoms and failures.
+- [Performance and capacity](Performance-and-capacity) — slow responses, resource use, and growth.
 - [Server security](Server-security) — deployment access, updates, and security practices.
 
 ## Look up configuration
 
+- [Administration commands](Administration-command-reference) — what to run, what it changes, and how to read the result.
 - [Server configuration reference](Server-configuration-reference) — settings, defaults, and how changes take effect.
 - [Integrations and services](Integrations-and-services) — configuration and checks for supporting services.
+
+For the full reference list, see [Technical reference](Technical-reference).
 
 ## Work with your clinic team
 

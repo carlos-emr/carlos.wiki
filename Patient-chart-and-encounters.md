@@ -13,7 +13,8 @@ Review a patient’s chart and record a visit.
 ## Planned coverage
 
 - Open the correct patient chart and understand its main sections.
-- Review history, problems, and existing documentation.
+- Review history, the cumulative patient profile (CPP), and existing documentation.
+- Keep ongoing problems and care plans current across visits.
 - Start and complete an encounter note, including templates where available.
 - Save, sign, and correct a note, with any differences between versions explained.
 - Hand over follow-up work and confirm that documentation is complete.
@@ -21,3 +22,5 @@ Review a patient’s chart and record a visit.
 ## Related pages
 
 [Medications, prescriptions, and allergies](Medications-and-allergies) · [Forms and eForms](Forms-and-eForms)
+
+[Correct a chart entry](Chart-corrections)

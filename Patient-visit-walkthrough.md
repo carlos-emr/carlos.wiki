@@ -12,16 +12,30 @@ Work through a patient visit in CARLOS, from booking and arrival to documenting 
 
 ## Planned coverage
 
-- Book the appointment and check the patient’s registration details.
-- Confirm the patient’s identity and record their arrival.
-- Open the chart, review the relevant history, and document the encounter.
-- Record prescriptions, forms, test requests, or referrals as needed for the visit, using the clinic’s configured tools.
-- Complete the visit documentation and pass any remaining tasks to the appropriate staff member.
-- Arrange follow-up appointments and complete the billing or other office work for the visit.
-- Review incoming results and consultation reports, record follow-up, and track outstanding work.
+### Book and check in
+
+- Find the patient’s record or complete a new registration.
+- Book the visit, check contact details, and record arrival.
+
+### Document the encounter
+
+- Confirm the chart, review the relevant history, and record the encounter.
+- Record medications, forms, test requests, or referrals needed for the visit using the configured tools.
+
+### Complete the visit
+
+- Pass booking, billing, and other remaining work to the appropriate colleague.
+- Arrange follow-up and record who is responsible for outstanding results or referrals.
+
+### When the visit changes
+
+- Cover a new registration, a changed appointment, and a visit that is cancelled or not attended.
+- Explain what to do with unfinished documentation or a task passed to another staff member.
 
 Examples will use fictional patient details. The instructions will follow the work you do for a patient in your clinic.
 
 ## Related pages
 
 [Appointments and schedules](Appointments-and-schedules) · [Patient charts and encounter notes](Patient-chart-and-encounters) · [Quick reference for clinic work](Training-and-quick-reference)
+
+[Clinic workflows](Clinic-workflows) · [Follow-up and team coverage](Follow-up-and-team-coverage)

@@ -10,7 +10,7 @@ Help with reception, booking, billing, and the paperwork that comes with a busy 
 
 Begin with [Appointments and schedules](Appointments-and-schedules). If you are new to CARLOS, visit [Getting started](Getting-started) for an introduction.
 
-The planned [patient visit walkthrough](Patient-visit-walkthrough) will show how office and clinical tasks fit together.
+Use [Clinic workflows](Clinic-workflows) to find a complete process, or start with the [patient visit walkthrough](Patient-visit-walkthrough).
 
 ## In this guide
 
@@ -23,6 +23,8 @@ These are **starter pages**, with an outline of what each guide will cover.
 | [Billing and payments](Billing-and-payments) | Prepare claims, follow up rejections, and record payments. |
 | [Documents and faxes](Documents-and-faxes) | Receive documents, send faxes, and make sure they reach the right person. |
 | [Messages, tasks, and reminders](Messages-and-ticklers) | Send messages, assign tasks, and keep track of follow-up. |
+| [Patient contact and follow-up](Patient-contact-and-follow-up) | Record a call or request and follow it through to a reply. |
+| [Requests for patient records](Patient-record-requests) | Prepare an authorized copy and record what was sent. |
 
 ## Related pages
 

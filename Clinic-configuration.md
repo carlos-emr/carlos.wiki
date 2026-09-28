@@ -15,8 +15,11 @@ Maintain clinic details, schedules, forms, and shared settings.
 - Update clinic and provider details.
 - Set up scheduling templates and shared preferences.
 - Maintain the clinic’s form library.
+- Maintain shared directories, document categories, and measurement groups where available.
 - Check a settings change before the team starts using it.
 
 ## Related pages
 
 [Appointments and schedules](Appointments-and-schedules) · [Forms and eForms](Forms-and-eForms)
+
+[Maintain forms and templates](Form-template-management)

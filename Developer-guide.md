@@ -27,6 +27,8 @@ These are **starter pages**, with an outline of what each guide will cover.
 | [APIs and interfaces](APIs-and-interfaces) | Connect to CARLOS through its APIs and other interfaces. |
 | [Testing and quality](Testing-and-quality) | Write tests and check your changes before submitting them. |
 | [Contributing code](Contributing-code) | Prepare and submit a code change for review. |
+| [Authentication and permissions](Authentication-and-permissions) | Trace sign-in, sessions, and access checks in the code. |
+| [Releases and maintenance](Release-and-maintenance-process) | Prepare changes for release and maintain supported versions. |
 
 ## Related pages
 

@@ -12,11 +12,20 @@ Back up clinic data and practise restoring it when something goes wrong.
 
 ## Planned coverage
 
-- Choose what to back up and set a schedule.
-- Protect backup passwords and encryption keys.
-- Decide how long to keep backups.
-- Practise restoring data in a separate environment.
-- Check the restored system and agree who is responsible for recovery.
+### Plan what to protect
+
+- Identify the database, document store, configuration, and credentials needed for a complete recovery.
+- Agree how much recent work the clinic could afford to lose and how long recovery may take.
+
+### Keep recoverable copies
+
+- Schedule backups, check failures, and define retention and storage away from the application server.
+- Protect encryption keys and explain why a synchronized copy alone does not preserve earlier versions.
+
+### Restore and verify
+
+- Rehearse a restore in an isolated environment, with outbound clinic connections disabled.
+- Check records, documents, permissions, and clinic tasks before agreeing to return to service.
 
 ## Existing project references
 

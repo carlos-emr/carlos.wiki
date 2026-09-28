@@ -25,3 +25,5 @@ Look up a server setting, what it does, and how to change it.
 ## Related pages
 
 [Installation and deployment](Installation-and-deployment) · [Clinic configuration](Clinic-configuration) · [Server security](Server-security)
+
+[Administration commands](Administration-command-reference)

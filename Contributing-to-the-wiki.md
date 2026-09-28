@@ -4,7 +4,7 @@
 
 You can help by correcting a term, explaining a task, or pointing out something confusing. Contributions from clinic staff and technical readers are welcome.
 
-**On this page:** [Choose a topic](#choose-something-to-improve) · [Write a guide](#turn-a-starter-into-a-guide) · [Examples](#use-clear-safe-examples) · [Navigation](#keep-navigation-consistent) · [Review](#review-before-marking-a-guide-ready)
+**On this page:** [Choose a topic](#choose-something-to-improve) · [Write a guide](#turn-a-starter-into-a-guide) · [Examples](#use-clear-safe-examples) · [License](#license-your-contribution) · [Navigation](#keep-navigation-consistent) · [Review](#review-before-marking-a-guide-ready)
 
 ## Choose something to improve
 
@@ -32,6 +32,12 @@ For a clinical walkthrough, write the steps as staff would carry them out during
 Use fictional patients and synthetic data in examples and screenshots. Check the entire image, including browser tabs and background windows, for identifying details. Add useful alternative text to images, and write out essential instructions so readers do not have to rely on a screenshot.
 
 Technical guides should state which environment a command is intended for and explain the effect of actions that change data or service availability.
+
+## License your contribution
+
+Original wiki contributions are shared under **CC BY-SA 4.0**, with copyright retained by their contributors. Read [Documentation license and attribution](License) before adding material.
+
+Write in your own words. When reusing text, diagrams, or images, check that their terms permit the reuse and preserve all required attribution and notices. A link to a reference does not give permission to copy it. Code excerpts retain their original software license.
 
 ## Keep navigation consistent
 

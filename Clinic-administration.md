@@ -21,6 +21,7 @@ These are **starter pages**, with an outline of what each guide will cover.
 | [Clinic configuration](Clinic-configuration) | Maintain clinic details, schedules, forms, and shared settings. |
 | [Reporting and data quality](Reporting-and-data-quality) | Run reports and check the records behind them. |
 | [Privacy and audit](Privacy-and-audit) | Review access to patient information and investigate privacy concerns. |
+| [Maintain forms and templates](Form-template-management) | Review form changes and keep the clinic’s form library current. |
 
 For outage planning, see [When CARLOS is unavailable](Downtime-and-return-to-service). Your technical team can use [Data import and export](Data-import-and-export) when planning a transfer.
 

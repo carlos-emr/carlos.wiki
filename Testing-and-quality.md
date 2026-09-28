@@ -12,12 +12,12 @@ Write tests and check your changes before submitting them.
 
 ## Planned coverage
 
-- Unit and integration tests.
-- Browser checks.
-- Synthetic fixtures.
-- Static analysis.
-- Accessibility.
-- Verifying changes to clinical workflows.
+- Choose unit, integration, and browser checks for the change being made.
+- Set up fictional fixtures and isolate external services during tests.
+- Run the relevant checks locally and read failures from the project’s automated checks.
+- Use static analysis and accessibility checks, including keyboard access.
+- Verify the affected clinic workflow, permission limits, and saved results.
+- Record the tested environment, expected outcome, and remaining gaps for review.
 
 ## Existing project references
 

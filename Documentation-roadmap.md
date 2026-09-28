@@ -4,7 +4,7 @@
 
 The wiki’s structure is in place; most of the guides still need writing. The order below starts with everyday clinic tasks and the work needed to run CARLOS.
 
-**On this page:** [Writing order](#proposed-writing-order) · [Page status](#page-status) · [Completion standard](#what-a-completed-guide-should-include)
+**On this page:** [Writing order](#proposed-writing-order) · [Next areas](#next-areas-to-cover) · [Page status](#page-status) · [Completion standard](#what-a-completed-guide-should-include)
 
 The guides are grouped under [Using CARLOS](Using-CARLOS) and [Technical documentation](Technical-documentation). Technical guides have separate paths for running the application and developing it. Clinic staff and technical contributors can work on these stages together.
 
@@ -24,6 +24,16 @@ Add [help with common problems](Common-problems) as each task guide is written. 
 
 Write walkthroughs in the order work happens in clinic, with focused task guides for individual jobs. Keep reference material and longer explanations on separate pages. The [design review](Wiki-design-review#outline-improvements) records the reasons for this structure.
 
+## Next areas to cover
+
+- **Work between visits:** [patient contact](Patient-contact-and-follow-up), [follow-up and cover](Follow-up-and-team-coverage), and [chart corrections](Chart-corrections).
+- **Patient records:** [requests for copies](Patient-record-requests), including review, preparation, delivery, and a record of the release.
+- **Clinic setup:** [forms and templates](Form-template-management), alongside accounts, scheduling, and reporting.
+- **Server reference:** [administration commands](Administration-command-reference) and [performance](Performance-and-capacity).
+- **Development:** [authentication and permissions](Authentication-and-permissions) and [release maintenance](Release-and-maintenance-process).
+
+Use [Clinic workflows](Clinic-workflows) and [Technical reference](Technical-reference) to keep these topics connected to the existing guides.
+
 ## Page status
 
 - **Starter page:** scope and related links exist; detailed instructions still need to be written.
@@ -41,7 +51,7 @@ flowchart LR
 
 A page moves from scope to draft, then through reader review. Record the checked version and review date when it is ready. Recheck the guide when relevant application behaviour changes.
 
-The topic guides are currently starter pages.
+The topic guides are currently starter pages. The expanded outlines name the work to document; they do not contain verified procedures.
 
 ## What a completed guide should include
 

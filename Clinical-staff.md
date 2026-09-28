@@ -10,7 +10,7 @@ Guides for reviewing charts, documenting visits, and following up with patients.
 
 Begin with [Patient charts and encounter notes](Patient-chart-and-encounters). If you are new to CARLOS, visit [Getting started](Getting-started) for an introduction.
 
-The planned [patient visit walkthrough](Patient-visit-walkthrough) will show how office and clinical tasks fit together.
+Use [Clinic workflows](Clinic-workflows) to find a complete process, or start with the [patient visit walkthrough](Patient-visit-walkthrough).
 
 ## In this guide
 
@@ -24,6 +24,8 @@ These are **starter pages**, with an outline of what each guide will cover.
 | [Referrals and consultations](Referrals-and-consultations) | Prepare referrals, track outstanding requests, and record consultation reports. |
 | [Forms and eForms](Forms-and-eForms) | Complete, save, print, and share forms. |
 | [Preventive care and measurements](Preventive-care-and-measurements) | Record measurements, immunizations, and preventive care. |
+| [Follow-up and team coverage](Follow-up-and-team-coverage) | Track outstanding work and cover for colleagues. |
+| [Correct a chart entry](Chart-corrections) | Correct documentation and check the record of the change. |
 
 ## Related pages
 

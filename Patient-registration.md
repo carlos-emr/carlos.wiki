@@ -14,7 +14,7 @@ Find a patient, register someone new, or update their details.
 
 - Search for a patient and confirm the correct record before making changes.
 - Register a new patient and understand required demographic fields.
-- Update contact details and other administrative information.
+- Update contact details, patient contacts, assigned providers, and other administrative information.
 - Recognize possible duplicate records and follow the clinic’s review process.
 - Handle missing information and access limitations.
 

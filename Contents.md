@@ -20,6 +20,7 @@ Each starter page says what kind of guide is planned, from complete clinic workf
 
 - [Your first day](Your-first-day) — Prepare for your first day with CARLOS.
 - [Signing in and finding your way](Signing-in-and-navigation) — Get comfortable moving around CARLOS.
+- [Clinic workflows](Clinic-workflows) — Find the guides for a visit, result, referral, or patient request.
 - [Follow a patient visit](Patient-visit-walkthrough) — Work through booking, the encounter, and follow-up as they happen in clinic.
 - [Quick reference for clinic work](Training-and-quick-reference) — Short instructions and checklists to use during the clinic day.
 
@@ -32,6 +33,8 @@ Each starter page says what kind of guide is planned, from complete clinic workf
 - [Billing and payments](Billing-and-payments) — Prepare claims, follow up rejections, and record payments.
 - [Documents and faxes](Documents-and-faxes) — Receive documents, send faxes, and make sure they reach the right person.
 - [Messages, tasks, and reminders](Messages-and-ticklers) — Send messages, assign tasks, and keep track of follow-up.
+- [Patient contact and follow-up](Patient-contact-and-follow-up) — Record calls and requests, pass them on, and record the response.
+- [Requests for patient records](Patient-record-requests) — Prepare an authorized copy and record what was sent.
 
 ### Clinical staff and doctors
 
@@ -43,6 +46,8 @@ Each starter page says what kind of guide is planned, from complete clinic workf
 - [Referrals and consultations](Referrals-and-consultations) — Prepare referrals, track outstanding requests, and record consultation reports.
 - [Forms and eForms](Forms-and-eForms) — Complete, save, print, and share forms.
 - [Preventive care and measurements](Preventive-care-and-measurements) — Record measurements, immunizations, and preventive care.
+- [Follow-up and team coverage](Follow-up-and-team-coverage) — Keep outstanding work moving between colleagues.
+- [Correct a chart entry](Chart-corrections) — Correct documentation and check what changed.
 
 ### Clinic administration
 
@@ -53,10 +58,11 @@ Each starter page says what kind of guide is planned, from complete clinic workf
 - [Clinic configuration](Clinic-configuration) — Maintain clinic details, schedules, forms, and shared settings.
 - [Reporting and data quality](Reporting-and-data-quality) — Run reports and check the records behind them.
 - [Privacy and audit](Privacy-and-audit) — Review access to patient information and investigate privacy concerns.
+- [Maintain forms and templates](Form-template-management) — Review and update the clinic’s form library.
 
 ## Technical documentation
 
-[Open the technical overview](Technical-documentation).
+[Open the technical overview](Technical-documentation) or [look up a technical reference](Technical-reference).
 
 ### Running CARLOS
 
@@ -76,9 +82,11 @@ Each starter page says what kind of guide is planned, from complete clinic workf
 - [Upgrades and migration](Upgrades-and-migration) — Upgrade CARLOS or move an existing installation to another server.
 - [Monitoring and troubleshooting](Monitoring-and-troubleshooting) — Check whether CARLOS is running properly and investigate problems.
 - [Server security](Server-security) — Manage server access, protect credentials, and keep security settings up to date.
+- [Performance and capacity](Performance-and-capacity) — Investigate slow responses and plan server resources.
 
 #### Look up configuration
 
+- [Administration commands](Administration-command-reference) — Look up command syntax, effects, and output.
 - [Server configuration reference](Server-configuration-reference) — Look up settings and how changes take effect.
 - [Integrations and services](Integrations-and-services) — Configure and check supporting services.
 
@@ -93,6 +101,8 @@ Each starter page says what kind of guide is planned, from complete clinic workf
 - [APIs and interfaces](APIs-and-interfaces) — Connect to CARLOS through its APIs and other interfaces.
 - [Testing and quality](Testing-and-quality) — Write tests and check your changes before submitting them.
 - [Contributing code](Contributing-code) — Prepare and submit a code change for review.
+- [Authentication and permissions](Authentication-and-permissions) — Understand and test access checks in the code.
+- [Releases and maintenance](Release-and-maintenance-process) — Follow the contribution and release process.
 
 ## Shared resources
 
@@ -102,6 +112,7 @@ Each starter page says what kind of guide is planned, from complete clinic workf
 - [Help and support](Help-and-support)
 - [Glossary](Glossary)
 - [Release notes](Release-notes)
+- [Documentation license and attribution](License)
 
 ## Improve the documentation
 
