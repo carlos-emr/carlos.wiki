@@ -6,31 +6,22 @@ Review medications and allergies, and prepare or renew prescriptions.
 
 **For:** Doctors, nurses, allied health professionals, and clinical support staff.
 
-**Planned format:** Overview and how-to guides.
+**Release:** 2026.08 · **Screen review:** Pending capture on a running installation.
 
-> **Starter page:** This guide is an outline. Detailed instructions still need to be written.
+## Review the medication record
 
-## Planned coverage
+Confirm the patient before opening the prescribing area. Review recorded medications and allergies, including reactions and uncertainty, with the patient and the responsible clinician. A blank allergy field is not evidence that no allergy exists. Record a change in the appropriate part of the chart and check it was saved.
 
-### Review the record
+## Prepare a prescription or renewal
 
-- Confirm the patient and review the recorded medication and allergy information.
-- Record changes identified by the responsible clinician using the appropriate chart tools.
+1. Find the intended drug in the available drug reference and confirm strength, form, dose, route, frequency, quantity, and instructions with the prescriber.
+2. Check the patient, prescriber, pharmacy, and any alerts or interaction information shown by CARLOS. The clinician decides the treatment and handles alerts according to clinical judgment.
+3. Save the prescription, then check whether printing, faxing, or another delivery step is required. Confirm its result separately.
+4. For a renewal request, record the request and send it to the clinician; do not treat the previous prescription as a new authorization.
 
-### Prepare or renew a prescription
+> **SCREENSHOT NEEDED — CL-RX:** Capture the release/2026.08 prescribing screen for a fictional patient, showing the medication search, dose fields, pharmacy, alerts area, and save/delivery controls. Use a harmless fictional prescription example approved by a clinician.
 
-- Open the prescribing tools and enter the clinician’s prescription details.
-- Check the patient, drug entry, instructions, prescriber, and pharmacy details.
-
-### Handle changes and follow-up
-
-- Document a renewal request and pass it to the appropriate clinician.
-- Explain how to correct or update an entry, including any limits after it has been issued.
-
-### Check the result
-
-- Confirm that the intended entry appears in the patient record.
-- Distinguish saving the prescription from successful printing or delivery.
+If drug search returns nothing, check with technical support; the drug reference is a separate service. For a prescription that was saved but not delivered, check its status before trying again to avoid duplicates.
 
 ## Related pages
 

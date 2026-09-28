@@ -12,7 +12,7 @@ If your clinic is about to start using CARLOS, start with [Prepare your clinic f
 
 ## In this guide
 
-These are **starter pages**, with an outline of what each guide will cover.
+Use these guides for the settings and shared work your clinic manages inside CARLOS.
 
 | Topic | What it covers |
 | --- | --- |

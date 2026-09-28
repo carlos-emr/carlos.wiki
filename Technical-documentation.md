@@ -10,7 +10,7 @@ Start here if you install, maintain, or develop CARLOS.
 
 For junior technical staff, administrators, and hosting teams. Start with [Server basics](Server-basics), check [Requirements and compatibility](Requirements-and-compatibility), then move to [Installation and deployment](Installation-and-deployment). Continue with backups, upgrades, security, and troubleshooting.
 
-The guides will explain where to run each command, what it does, and how to check that it worked.
+The guides explain where to run each command, what it does, and how to check that it worked.
 
 ## Developing CARLOS
 
@@ -18,7 +18,7 @@ The guides will explain where to run each command, what it does, and how to chec
 
 For developers, testers, and contributors. Start with [Development environment](Development-environment), follow [Make your first code change](Your-first-code-change), then explore the architecture, database, interfaces, testing, and contribution process.
 
-The development guides will explain the code and how changes affect the people using CARLOS.
+The development guides connect the code to the work people do in CARLOS.
 
 For settings, commands, interface details, and release rules, use the [Technical reference](Technical-reference) index.
 
@@ -38,7 +38,7 @@ These topics may be useful in either section:
 - [Upgrades and migration](Upgrades-and-migration) for upgrading an installation; [Database and migrations](Database-and-migrations) for schema development.
 - [Server security](Server-security) for deployment practices; [Accounts, roles, and access](Accounts-roles-and-access) for application access.
 
-> **These guides are still outlines.** Check the version when using a linked reference; it may describe a different release.
+The guides use `release/2026.08` source. Check the exact build before applying an operator command; marked screenshots and live workflow checks remain for the capture pass.
 
 ## Related pages
 

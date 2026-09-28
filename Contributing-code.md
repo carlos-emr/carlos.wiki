@@ -6,25 +6,15 @@ Prepare and submit a code change for review.
 
 **For:** Developers, testers, and contributors.
 
-**Planned format:** Contribution task guide.
+**Release:** 2026.08 · **Review:** Source reviewed; contributor workflow not run in this pass.
 
-> **Starter page:** This guide is an outline. Detailed instructions still need to be written.
+## Prepare a contribution
 
-## Planned coverage
+Read the project's [contribution guide](https://github.com/carlos-emr/carlos/blob/release/2026.08/CONTRIBUTING.md) and [release process](https://github.com/carlos-emr/carlos/blob/release/2026.08/docs/release-process.md) before choosing a branch. A feature normally belongs on the development line; a supported-release fix belongs on the affected maintenance line. Keep the change focused, preserve existing copyright notices, and sign off commits as the project requires.
 
-- Choosing an issue.
-- Contribution standards.
-- Branch selection.
-- Commit sign-off.
-- Pull requests.
-- Review and documentation updates.
+Explain the problem with a concrete staff or operator action, then describe the resulting behavior. Include tests, any database or configuration changes, and the expected effect on current installations. For interface changes, describe permission and error behavior. For visible changes, update the relevant wiki guide and mark any screenshot that must be recaptured.
 
-## Existing project references
-
-These references describe the `develop` branch. Check that they match your CARLOS version before using them.
-
-- [Contribution guide](https://github.com/carlos-emr/carlos/blob/develop/CONTRIBUTING.md)
-- [Release and branching process](https://github.com/carlos-emr/carlos/blob/develop/docs/release-process.md)
+A reviewer needs to reproduce the result. Include the exact commands you ran, their outcome, and anything you could not verify. Follow review comments on the same branch and check the final diff before merging. This wiki links to release/2026.08 source; a later code change may need a newer release-specific guide.
 
 ## Related pages
 

@@ -6,26 +6,17 @@ Keep the forms and reusable text your team uses current and easy to find.
 
 **For:** Clinic administrators and staff responsible for the form library.
 
-**Planned format:** How-to guides and review checklist.
+**Release:** 2026.08 · **Screen review:** Pending capture on a running installation.
 
-> **Starter page:** This guide is an outline. Detailed instructions still need to be written.
+## Keep a form current
 
-## Planned coverage
+Identify the form's owner, purpose, and intended users. Check the version supplied by its source and whether your clinic has changed it. Forms, eForms, encounter-note templates, and letter templates may be managed in different places. Make one change at a time in the supported editor or import process.
 
-### Choose and prepare a template
+Before staff use the new version, try it with fictional patient data. Check prefilled values, required fields, signatures, saved content, print or PDF output, and any fax copy. Obtain the clinic's approval, give the template a recognizable name or version, and tell staff which version to use. Retire the old version according to the clinic's retention process; already saved patient forms need to remain understandable.
 
-- Distinguish forms, eForms, encounter-note templates, and letter templates, and identify who maintains each.
-- Check its source, version, required fields, and suitability for the clinic.
+> **SCREENSHOT NEEDED — CL-TEMPLATE:** Capture the release/2026.08 eForm administration list and edit or import screen, with a fictional template and version name. Pair it with the resulting form opened from a fictional chart.
 
-### Check a change
-
-- Use the supported tools to add or update a template in a suitable test environment.
-- Check field values, saved content, page breaks, signatures where applicable, and printed or PDF output.
-
-### Make it available to staff
-
-- Agree who approves the template and how staff will recognize the current version.
-- Explain what a template change does to material already saved in charts, and how outdated templates are retired.
+For completing a patient's form, see [Forms and eForms](Forms-and-eForms). For HTML or code changes inside a template, involve a developer and review the effect on patient data.
 
 ## Related pages
 

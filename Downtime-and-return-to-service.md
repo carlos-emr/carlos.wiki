@@ -6,18 +6,23 @@ Help your team keep track of work during an outage and catch up when CARLOS is a
 
 **For:** Clinic teams and their technical support contact.
 
-**Planned format:** Guide for clinic and support staff.
+**Release:** 2026.08 · **Screen review:** Pending capture on a running installation.
 
-> **Starter page:** This guide is an outline. Detailed instructions still need to be written.
+## During an interruption
 
-## Planned coverage
+Tell the clinic's designated support contact what failed, when, and who is affected. Name one person to coordinate updates to staff. Follow your clinic's approved downtime procedure for urgent patient care, bookings, orders, prescriptions, and incoming results. Use the paper or other approved temporary records your clinic supplies; do not put patient information in personal notes or unapproved messaging tools.
 
-- Report an outage to the clinic’s support contact.
-- Decide who will coordinate the response and keep staff informed.
-- Follow the clinic’s procedure for working while CARLOS is unavailable.
-- Confirm that service has been restored and let staff know.
-- Enter or check work recorded during the outage and follow up anything outstanding.
-- Review what happened and update the clinic’s instructions.
+Keep a numbered list of work that must be entered or checked later: patient, date, task, person responsible, and where the temporary record is kept. If only one feature is down, confirm which tasks still work before changing the whole clinic to downtime mode.
+
+## Return to CARLOS
+
+Technical support confirms service health with the applicable checks. Clinic staff then verify sign-in and representative tasks, including charts, results, forms or PDFs, and the connections they rely on. The coordinator tells everyone when ordinary work may resume.
+
+Enter or reconcile downtime work in the correct patient records. Have a second person check high-impact entries where the clinic's policy requires it. Mark each temporary item resolved only after confirming the saved result and any required follow-up. Retain or dispose of temporary records under clinic policy.
+
+> **SCREENSHOT NEEDED — SH-DOWNTIME:** Capture a synthetic release/2026.08 return-to-service check: successful sign-in, a fictional chart, a saved form or PDF, and a resolved follow-up item. Do not photograph real downtime records.
+
+Afterward, record the cause, timeline, work affected, and one change that would help next time. Technical staff can use [Monitoring and troubleshooting](Monitoring-and-troubleshooting) and [Backups and recovery](Backups-and-recovery).
 
 ## Related pages
 

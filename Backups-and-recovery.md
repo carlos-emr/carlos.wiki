@@ -6,32 +6,21 @@ Back up clinic data and practise restoring it when something goes wrong.
 
 **For:** System administrators and junior technical staff.
 
-**Planned format:** Step-by-step procedures.
+**Release:** 2026.08 · **Review:** Source reviewed; live checks and screenshots pending.
 
-> **Starter page:** This guide is an outline. Detailed instructions still need to be written.
+## Know what the backup includes
 
-## Planned coverage
+The Debian installation uses restic for scheduled encrypted backups. A usable recovery must cover both database records and stored documents, as well as the configuration and credentials needed to read them. Keep the repository and `RESTIC_PASSWORD` away from the application server. A second synchronized server does not preserve an earlier clean state if bad data is copied to it.
 
-### Plan what to protect
+## Check the routine
 
-- Identify the database, document store, configuration, and credentials needed for a complete recovery.
-- Agree how much recent work the clinic could afford to lose and how long recovery may take.
+Run `sudo carlos-ctl backup status` on the server to see the latest backup and verification times. Run `sudo carlos-ctl backup full` before an upgrade or planned data change; `sudo carlos-ctl backup verify` checks the newest database dump in a scratch database. Confirm that scheduled jobs, retention, and off-host copies match the clinic's recovery needs. Record who receives failure notices.
 
-### Keep recoverable copies
+> **SCREENSHOT NEEDED — OP-BACKUP:** Capture synthetic `carlos-ctl backup status` output showing a recent backup and verification. Do not show repository credentials, patient filenames, or remote storage addresses.
 
-- Schedule backups, check failures, and define retention and storage away from the application server.
-- Protect encryption keys and explain why a synchronized copy alone does not preserve earlier versions.
+## Recover after an incident
 
-### Restore and verify
-
-- Rehearse a restore in an isolated environment, with outbound clinic connections disabled.
-- Check records, documents, permissions, and clinic tasks before agreeing to return to service.
-
-## Existing project references
-
-These references describe the `develop` branch. Check that they match your CARLOS version before using them.
-
-- [Administration command reference](https://github.com/carlos-emr/carlos/blob/develop/docs/carlos-ctl.md)
+First agree with the clinic what point in time to restore and what newer work would be lost. Preserve the failed system for investigation. Use the point-in-time restore procedure in the installed `/usr/share/doc/carlos-emr/README.Debian`; it covers the package's actual repository and document layout. Restore in an isolated environment first when possible. Check charts, documents, sign-in, reports, and external connections before reopening the service. The [package guide](https://github.com/carlos-emr/carlos/blob/release/2026.08/docs/install-deb.md) explains where to find the full restore instructions.
 
 ## Related pages
 

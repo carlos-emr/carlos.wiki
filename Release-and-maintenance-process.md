@@ -6,33 +6,17 @@ Follow a change from review into a release and the documentation that goes with 
 
 **For:** Contributors preparing fixes and maintainers publishing releases.
 
-**Planned format:** Contributor guide and release reference.
+**Release:** 2026.08 · **Review:** Source reviewed; live checks and screenshots pending.
 
-> **Starter page:** This guide is an outline. Detailed instructions still need to be written.
+## Know which branch receives a change
 
-## Planned coverage
+The [release process](https://github.com/carlos-emr/carlos/blob/release/2026.08/docs/release-process.md) defines `develop` for future work, `release/YYYY.MM` for stabilization and supported fixes, and `main` for published release commits. A fix should start from the oldest supported line it affects and then move forward through later lines. Keep release version metadata appropriate to each branch.
 
-### Choose where the change belongs
+A release preparation changes version metadata, runs required checks, creates an immutable tag, and publishes a WAR, Debian packages, checksums, and provenance. Maintainers verify the tag and assets before announcing the release. Do not reuse a published tag or edit a migration file already present in a published release.
 
-- Use the maintained release policy to choose the target branch.
-- Distinguish ongoing development, fixes for supported releases, and private security work.
+> **SCREENSHOT NEEDED — DEV-RELEASE:** Capture a fictional GitHub release page showing exact version, assets, checksums, and provenance labels. Include the matching About-page build identity; do not imply this capture is a publication approval.
 
-### Prepare and verify the release
-
-- Follow the project’s versioning, tagging, build, and artifact checks.
-- Record user-visible changes, configuration changes, migration needs, and known issues.
-
-### Maintain the published version
-
-- Explain how corrections reach affected release lines.
-- Keep release notes, compatibility information, and upgrade guides in agreement.
-
-## Existing project references
-
-These references describe the `develop` branch. Check that they match your CARLOS version before using them.
-
-- [Release process](https://github.com/carlos-emr/carlos/blob/develop/docs/release-process.md)
-- [Project security policy](https://github.com/carlos-emr/carlos/blob/develop/SECURITY.md)
+When a release changes staff workflow, configuration, or migration behavior, update [Release notes](Release-notes), operator guides, and clinic pages together. The release process document remains authoritative for actual branch and publication steps.
 
 ## Related pages
 

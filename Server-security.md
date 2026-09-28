@@ -6,33 +6,17 @@ Manage server access, protect credentials, and keep security settings up to date
 
 **For:** System administrators and junior technical staff.
 
-**Planned format:** Overview and how-to guides.
+**Release:** 2026.08 · **Review:** Source reviewed; live checks and screenshots pending.
 
-> **Starter page:** This guide is an outline. Detailed instructions still need to be written.
+## Protect the entry points
 
-## Planned coverage
+The package puts nginx and a web application firewall in front of a private application service. Permit only the intended HTTPS access and administrator SSH path. Choose a trusted certificate for staff browsers; `sudo carlos-ctl cert status` shows the served certificate and `cert acme <email>` can request one when public DNS and port 80 are available. Check a real browser connection after changing TLS.
 
-### Control access
+Give each administrator an individual account. Keep `/etc/carlos-emr/` credentials, backup keys, and initial administrator material restricted. After first sign-in, create named application accounts, disable the seeded administrator account, and remove the one-time credentials file. Apply OS and package security updates in a planned window, with a backup and a service check afterward.
 
-- Configure the public entry point, network restrictions, and approved remote administration method.
-- Set service-account and file permissions appropriate to each component.
+> **SCREENSHOT NEEDED — OP-SECURITY:** Capture synthetic `carlos-ctl cert status` and `waf status` output, plus browser certificate details for the site name. Do not include private keys or real administrative users.
 
-### Protect connections and credentials
-
-- Configure HTTPS, check certificate trust and renewal, and explain the role of any reverse proxy or web application firewall.
-- Store and rotate credentials using the supported tools, including any initial administrator credentials.
-
-### Maintain and respond
-
-- Plan security updates, review access, and check relevant logs and alerts.
-- Document the first response to a suspected compromise and how to contact the responsible team.
-
-## Existing project references
-
-These references describe the `develop` branch. Check that they match your CARLOS version before using them.
-
-- [Installation guide](https://github.com/carlos-emr/carlos/blob/develop/docs/install-deb.md)
-- [Project security policy](https://github.com/carlos-emr/carlos/blob/develop/SECURITY.md)
+For a blocked page, inspect `sudo carlos-ctl waf tail` before changing policy. For a suspected disclosure or compromise, preserve logs and follow the clinic's incident process; do not erase evidence by repeatedly reinstalling the system. The [installed operator guide](https://github.com/carlos-emr/carlos/blob/release/2026.08/docs/install-deb.md) describes the package's access model and site decisions.
 
 ## Related pages
 

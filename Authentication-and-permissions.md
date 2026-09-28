@@ -6,34 +6,15 @@ Understand how CARLOS identifies the user and checks whether a request is allowe
 
 **For:** Developers changing sign-in, sessions, or access to records.
 
-**Planned format:** Explanation and implementation guides.
+**Release:** 2026.08 · **Review:** Source reviewed; live checks and screenshots pending.
 
-> **Starter page:** This guide is an outline. Detailed instructions still need to be written.
+## Trace a protected request
 
-## Planned coverage
+Begin at the sign-in flow and follow how the session identifies the user. Then inspect the request handler for an operation such as opening a chart or changing an appointment. Find the authorization check, patient context, and any request forgery protection before modifying the action. Avoid inferring permission behavior from a hidden button: the server must enforce it.
 
-### Trace a request
+When changing a protected path, test an allowed role, a denied role, an expired session, and a request for the wrong patient. Check both the HTTP result and database state. Keep errors useful without disclosing protected data. The [session guide](https://github.com/carlos-emr/carlos/blob/release/2026.08/docs/session-management-and-logout-broadcast.md) and [request protection guide](https://github.com/carlos-emr/carlos/blob/release/2026.08/docs/csrf-protection-architecture.md) describe the release's design; [Accounts, roles, and access](Accounts-roles-and-access) explains the clinic administrator's view.
 
-- Follow sign-in, session handling, and the user context passed through a request.
-- Locate the permission checks for the operation and the patient or record involved.
-
-### Change protected behaviour
-
-- Use the project’s existing permission checks and request protections.
-- Handle missing, expired, or insufficient access without exposing patient information.
-
-### Test access
-
-- Test both permitted and denied requests with appropriate test accounts.
-- Check that users cannot act on records outside their allowed access.
-
-## Existing project references
-
-These references describe the `develop` branch. Check that they match your CARLOS version before using them.
-
-- [Project security policy](https://github.com/carlos-emr/carlos/blob/develop/SECURITY.md)
-- [Session management](https://github.com/carlos-emr/carlos/blob/develop/docs/session-management-and-logout-broadcast.md)
-- [Request forgery protection](https://github.com/carlos-emr/carlos/blob/develop/docs/csrf-protection-architecture.md)
+> **SCREENSHOT NEEDED — DEV-AUTH:** Capture a fictional release/2026.08 role configuration and the corresponding allowed and denied application outcomes. Show no passwords, session cookies, or tokens.
 
 ## Related pages
 

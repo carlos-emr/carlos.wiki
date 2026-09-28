@@ -6,22 +6,17 @@ Keep up with server checks, backups, and maintenance.
 
 **For:** System administrators and junior technical staff.
 
-**Planned format:** How-to guides and a maintenance checklist.
+**Release:** 2026.08 · **Review:** Source reviewed; live checks and screenshots pending.
 
-> **Starter page:** This guide is an outline. Detailed instructions still need to be written.
+## A short routine that catches trouble early
 
-## Planned coverage
+Each day, check `sudo carlos-ctl check` and `sudo carlos-ctl backup status`. Review failed scheduled jobs and enough application or web logs to spot a new error. Ask the clinic whether results, prescriptions, printing, and faxing are behaving normally; a green service check cannot prove every clinical task works.
 
-- Assign regular checks and arrange cover when the usual person is away.
-- Check services, free storage, and recent backups.
-- Review certificate renewals, scheduled jobs, and external connections.
-- Arrange updates and recovery exercises with the clinic team.
-- Keep a record of checks and unresolved problems.
-- Know what each result means and where to look if a check fails.
+Each week, confirm backup verification and available disk space. Review certificate expiry with `sudo carlos-ctl cert status`, pending OS security updates, and alerts for the server and database. Before applying changes, tell the clinic about any interruption and take the required backup.
 
-## Existing project reference
+Each month, review account and administrative access with the clinic, storage growth, off-host backup custody, and the site's restore rehearsal schedule. Keep an operations log of changes, checks, and unresolved risks. Follow the installed operator guide for the package's exact service and file layout.
 
-[Administration reference](https://github.com/carlos-emr/carlos/blob/develop/docs/carlos-ctl.md) — technical documentation on `develop`. Check the matching release before applying it to an installation.
+> **SCREENSHOT NEEDED — OP-MAINTENANCE:** Capture a synthetic terminal with `carlos-ctl check`, `backup status`, and `cert status` summaries. Crop out keys, hostnames, and patient details.
 
 ## Related pages
 

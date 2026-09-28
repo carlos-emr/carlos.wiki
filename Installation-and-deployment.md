@@ -6,41 +6,25 @@ Install CARLOS and check that it is ready for clinic setup.
 
 **For:** System administrators and junior technical staff.
 
-**Planned format:** Guided setup.
+**Release:** 2026.08 · **Review:** Source reviewed; live checks and screenshots pending.
 
-> **Starter page:** This guide is an outline. Detailed instructions still need to be written.
+## Before installing
 
-New to servers? Start with [Server basics](Server-basics). The walkthrough will explain each command, where to run it, and how to confirm the result.
+Use a dedicated Ubuntu 26.04 LTS amd64 server or VM. Confirm DNS, storage, `universe`, access to the release assets, and an operator who can use `sudo`. Agree with the clinic whether this is a fresh installation or a migration. Take a VM snapshot before changing a prepared host. Download the matching `carlos-emr` package and `.sha256` file from the [2026.08 release assets](https://github.com/carlos-emr/carlos/releases); add the matching DrugRef package if the clinic prescribes. The eForm renderer is included in the main package for current 2026.08 builds.
 
-## Planned coverage
+## Install the matching packages
 
-### Plan the installation
+From the directory containing the downloaded files, verify each checksum with `sha256sum -c <matching-file>.sha256`. Read the result before continuing. Install all packages selected for the site in one `sudo apt install --no-remove ./<package>.deb ...` command. Replace the angle-bracketed filenames with the exact downloaded names. `--no-remove` stops apt if it would remove a companion package. The installer asks for site settings; record the choices and keep generated credentials protected.
 
-- Choose the release and installation method, and check their current status.
-- Explain which tasks the package handles and which need separate setup; link other methods only when maintained for that release.
-- Confirm the server, storage, network, domain name, and access requirements.
+The maintained [package installation guide](https://github.com/carlos-emr/carlos/blob/release/2026.08/docs/install-deb.md) gives the exact asset naming, installer questions, and version-specific upgrade exceptions. Follow it beside this guide. Do not invent a package version from the release-train name.
 
-### Install and configure
+## Prove the installation
 
-- Explain where to run each command and what it changes.
-- Install the required components and complete the initial settings.
-- Obtain the matching release files, verify available checksums, and identify the database, document, and configuration locations.
+Run `sudo carlos-ctl check` on the server and inspect every failed item. Check `sudo systemctl status carlos-emr-render-browser` and the renderer startup result in the application logs. Read the initial administrator credential from `/etc/carlos-emr/initial-admin.txt` using `sudo`, sign in, complete the forced password reset, create named staff accounts, disable the seeded account, and remove the credential file. Set up an off-host backup repository and test a full backup and verification before clinic use.
 
-### Check before clinic setup
+> **SCREENSHOT NEEDED — OP-INSTALL:** Capture a synthetic release/2026.08 installer dialog for hostname and certificate choice, followed by successful `carlos-ctl check` output. Do not show passwords, real DNS names, or certificate keys.
 
-- Check services, the sign-in page, database access, and the configured supporting services.
-- Set up backups and verify the recovery procedure.
-
-### If setup stops partway through
-
-- Explain how to recognize the failed stage and collect useful output.
-- Identify what can be retried and when recovery or a fresh installation is required.
-
-## Existing project references
-
-These references describe the `develop` branch. Check that they match your CARLOS version before using them.
-
-- [Installation guide](https://github.com/carlos-emr/carlos/blob/develop/docs/install-deb.md)
+If package setup stops, collect the exact error and use the troubleshooting section of the maintained installation guide. A command returning successfully does not replace checking CARLOS from the browser and with a representative clinic workflow.
 
 ## Related pages
 

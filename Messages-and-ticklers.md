@@ -6,26 +6,17 @@ Send messages, assign tasks, and keep track of follow-up.
 
 **For:** Office and clinical staff.
 
-**Planned format:** Overview and how-to guides.
+**Release:** 2026.08 · **Screen review:** Pending capture on a running installation.
 
-> **Starter page:** This guide is an outline. Detailed instructions still need to be written.
+## Send a message or assign a task
 
-## Planned coverage
+Use a message when a colleague needs information, and a tickler when work must be tracked to completion. Choose the right patient context and recipient. Write the action needed, a useful due date, and enough context to find the chart. Keep sensitive information within the authorized CARLOS workflow.
 
-### Send a message or assign work
+After sending, check that the item appears in the appropriate sent or task view. The recipient may mark a message read, but reading does not prove the work was completed. When you act on a tickler, record the outcome and update its status; pass unfinished work to a named colleague when cover changes.
 
-- Choose between an informational message and a task that needs follow-up.
-- Include the patient context and the action requested.
+> **SCREENSHOT NEEDED — CL-TASKS:** Capture the release/2026.08 messenger compose view and tickler entry view with fictional content. Show patient context, recipient or assignee, due date, and the list where completion can be checked.
 
-### Review and respond
-
-- Find work assigned to you and review items that are due or overdue.
-- Record the action taken and any reply.
-
-### Finish or hand over
-
-- Confirm the requested action is complete before closing the task.
-- Leave enough detail for another staff member to continue unfinished work.
+For an urgent patient issue, follow your clinic's immediate communication process as well as recording the task. If a message went to the wrong recipient, contact the clinic's privacy or support lead promptly.
 
 ## Related pages
 

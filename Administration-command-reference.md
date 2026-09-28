@@ -6,33 +6,25 @@ Look up a server command, what it changes, and how to read its output.
 
 **For:** System administrators and junior technical staff.
 
-**Planned format:** Command reference.
+**Release:** 2026.08 · **Review:** Source reviewed; live checks and screenshots pending.
 
-> **Starter page:** This guide is an outline. Detailed instructions still need to be written.
+## Where commands run
 
-## Planned coverage
+Run `carlos-ctl` on a Debian-package CARLOS server with an account allowed to use `sudo`. `man carlos-ctl` on the server and the [full command reference](https://github.com/carlos-emr/carlos/blob/release/2026.08/docs/carlos-ctl.md) explain arguments, files, and exit codes. The commands below are common entry points, not a substitute for their detailed reference.
 
-### Find the right command
+| Need | Command | Expected check |
+| --- | --- | --- |
+| Deployment health | `sudo carlos-ctl check` | Read each probe and investigate failures. |
+| Service state | `sudo carlos-ctl status` | Confirm application and timers are active. |
+| Recent application logs | `sudo carlos-ctl logs -n 200` | Note the time and error before sharing a redacted extract. |
+| Schema state | `sudo carlos-ctl db-info` | Compare migration state with the installed release. |
+| Backup history | `sudo carlos-ctl backup status` | Check the latest backup and verification times. |
+| Certificate | `sudo carlos-ctl cert status` | Check the certificate presented for the site name. |
+| Firewall blocks | `sudo carlos-ctl waf tail` | Inspect a blocked request that never reached CARLOS. |
 
-- Identify the command and subcommand for a particular job.
-- State the installation method and release the command applies to.
+`restart` interrupts the application while it redeploys; allow roughly two minutes and run `check` afterward. `db-migrate`, `db-repair`, `rotate`, and `destroy-data` change persistent state and need their own procedure, backup, and approval from the site's operator. `backup verify` restores the newest database dump into a scratch database; it does not replace a full recovery rehearsal.
 
-### Command entries
-
-- Record the purpose, syntax, required account, and working directory.
-- State effects on data and service availability before showing commands that make changes.
-- Explain arguments and replacement values beside a short example.
-
-### Check the result
-
-- Explain how to confirm success and what to do if the command stops partway through.
-- Link backup and recovery instructions for commands that need them.
-
-## Existing project references
-
-These references describe the `develop` branch. Check that they match your CARLOS version before using them.
-
-- [Administration command reference](https://github.com/carlos-emr/carlos/blob/develop/docs/carlos-ctl.md)
+> **SCREENSHOT NEEDED — OP-COMMANDS:** Capture a synthetic terminal showing `carlos-ctl --help` and a redacted successful `carlos-ctl check`. Keep the command and result in the same frame.
 
 ## Related pages
 

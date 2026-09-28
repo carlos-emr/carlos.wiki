@@ -6,26 +6,19 @@ Handle a request for a copy of a patient’s record, from receiving the request 
 
 **For:** Office staff and clinic staff responsible for releasing records.
 
-**Planned format:** How-to guides and completion checklist.
+**Release:** 2026.08 · **Screen review:** Pending capture on a running installation.
 
-> **Starter page:** This guide is an outline. Detailed instructions still need to be written.
+## Receive and review a request
 
-## Planned coverage
+Record who requested the chart, the patient concerned, the date range or material requested, and the intended recipient. Follow your clinic's process for identity, authority, consent, and any review before release. If the request is unclear, ask for clarification before preparing a copy.
 
-### Review the request
+## Prepare and release the copy
 
-- Confirm the patient, recipient, requested information, and authorization under the clinic’s process.
-- Identify questions that need review before preparing a copy.
+Use the print or export tools available for this CARLOS release. Check the output for the requested notes, documents, lab results, forms, and other records; these may live in different parts of the chart. Ask the authorized reviewer to resolve omissions or material outside the request. Confirm the recipient and approved delivery method before sending.
 
-### Prepare and check the copy
+> **SCREENSHOT NEEDED — CL-RECORD-REQUEST:** Capture the release/2026.08 chart print or export choices for a fictional patient, plus a preview showing how included sections can be checked. Do not capture a complete identifiable chart.
 
-- Use the available print or export tools for the relevant CARLOS version.
-- Check the requested date range, included documents, and any missing material with the person responsible for release.
-
-### Send and record the outcome
-
-- Use the clinic’s approved delivery method and confirm the recipient details.
-- Record what was released, when, and to whom, and handle working copies under the clinic’s policy.
+Record what was released, to whom, how, and when. Handle temporary copies under your clinic's policy. For a move between systems rather than one patient's requested copy, technical staff should use [Data import and export](Data-import-and-export).
 
 ## Related pages
 

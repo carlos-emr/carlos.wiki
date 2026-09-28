@@ -6,26 +6,19 @@ Receive documents, send faxes, and make sure they reach the right person.
 
 **For:** Office and clinical staff.
 
-**Planned format:** Overview and how-to guides.
+**Release:** 2026.08 · **Screen review:** Pending capture on a running installation.
 
-> **Starter page:** This guide is an outline. Detailed instructions still need to be written.
+## Receive and route a document
 
-## Planned coverage
+Check that every page arrived and the content is legible. Match the patient using identifiers on the document, not a similar name alone. Choose the right document type and assign it to the responsible provider or queue. Confirm the uploaded item appears in the patient's chart or Inbox. An unmatched document needs a visible owner until it can be resolved.
 
-### Receive and file
+## Send and check a fax
 
-- Receive, scan, or upload a document and confirm the patient match.
-- Choose the appropriate document type and check that all pages are present.
+Prepare the intended document or authorized copy, confirm the destination, and preview the output for missing pages and unrelated patient information. Send using the clinic's configured fax service. Check the delivery status; a request to send is not proof that the recipient received it. Record a failed attempt and follow the clinic's retry or alternate delivery process.
 
-### Prepare and send
+> **SCREENSHOT NEEDED — CL-DOCUMENTS:** Capture the release/2026.08 document Inbox or upload view with a fictional unmatched item and a matched item. Capture the fax status view showing sent and failed states with synthetic destinations.
 
-- Choose the document or authorized copy and confirm the recipient.
-- Review the output before printing or sending it through the configured fax service.
-
-### Review and finish
-
-- Record the review and any resulting task in the appropriate place.
-- Check delivery status and follow up failed faxes, unmatched documents, and missing pages.
+Clinical content should be reviewed by the responsible clinician before follow-up is closed. For a patient asking for a copy of their chart, use [Requests for patient records](Patient-record-requests).
 
 ## Related pages
 

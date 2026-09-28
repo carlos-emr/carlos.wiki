@@ -12,7 +12,7 @@ Begin with [Your first day](Your-first-day). Continue with the [patient visit wa
 
 ## In this guide
 
-These are **starter pages**, with an outline of what each guide will cover.
+Choose the task in front of you. Each page includes the checks that tell you when the work is finished.
 
 | Topic | What it covers |
 | --- | --- |

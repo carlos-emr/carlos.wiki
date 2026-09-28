@@ -4,7 +4,7 @@
 
 Choose the work you need to complete. These guides follow the task from the first action through the record, reply, or handover that finishes it.
 
-**The linked guides are outlines.** They describe the steps to document; verified screen-by-screen instructions will follow. Examples will use fictional details, but address you as the person doing the work.
+The linked guides describe the work as you do it in clinic. Screenshot markers identify views that still need a live review; examples use fictional details.
 
 ## Before and during the visit
 

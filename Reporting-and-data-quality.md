@@ -6,18 +6,17 @@ Run reports and check the records behind them.
 
 **For:** Clinic managers and staff who look after CARLOS settings and accounts.
 
-**Planned format:** Overview and how-to guides.
+**Release:** 2026.08 · **Screen review:** Pending capture on a running installation.
 
-> **Starter page:** This guide is an outline. Detailed instructions still need to be written.
+## Run a report you can explain
 
-## Planned coverage
+Choose a report that answers the clinic's question. Confirm who may see its output, then set the date range, provider, patient group, and other filters. Reports by Template may have their own parameters. Run the report and check the title and filters again before interpreting the numbers.
 
-- Choose an available report, including Reports by Template where configured.
-- Set dates, providers, and other filters, and understand which records are included.
-- Check totals and sample records before using results for clinic decisions or patient follow-up.
-- Review possible duplicates and missing information with the responsible team.
-- Print or export authorized results and handle the files under the clinic’s policy.
-- Identify who maintains report templates and when a change needs technical review.
+Compare totals and a few sample records with the underlying charts or schedule. A missing record may reflect a filter, incomplete data, or a workflow that did not save. Route possible duplicates or missing fields to the people who maintain those records. Export or print only when authorized, and handle the resulting file as patient information.
+
+> **SCREENSHOT NEEDED — CL-REPORT:** Capture the release/2026.08 report index, a fictional report's parameters, and its output. Show the date range and provider selection. Use a small synthetic dataset with no real patient rows.
+
+If a report template gives unexpected results, record its name, version, parameters, and example discrepancy. Ask the template owner or technical team to inspect it before relying on it for patient follow-up.
 
 ## Related pages
 

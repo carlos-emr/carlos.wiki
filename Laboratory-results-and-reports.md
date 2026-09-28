@@ -6,31 +6,19 @@ Find results, review reports, and keep track of follow-up.
 
 **For:** Doctors, nurses, allied health professionals, and clinical support staff.
 
-**Planned format:** Overview and how-to guides.
+**Release:** 2026.08 · **Screen review:** Pending capture on a running installation.
 
-> **Starter page:** This guide is an outline. Detailed instructions still need to be written.
+## Work through an incoming result
 
-## Planned coverage
+Open your assigned Inbox and confirm the patient, ordering provider, report date, and type before opening a result. A report may have corrected or later versions; review the version CARLOS displays and any earlier results needed for context. The responsible clinician interprets findings and chooses the next action.
 
-### Request and receive
+1. Record the review or acknowledgment using the available workflow. Opening a result may mark it as read; that alone does not complete clinical follow-up.
+2. Assign any patient contact, repeat test, visit, or other action to a named person with an appropriate due date.
+3. Check that the result and its follow-up can be found from the chart or work list. If you are covering a colleague, review their outstanding items before handing them back.
 
-- Prepare test requests or requisitions using the clinic’s configured forms.
-- Find incoming results and check the patient and requesting provider.
+> **SCREENSHOT NEEDED — CL-LAB:** Capture a fictional result opened from the release/2026.08 Inbox. Show patient and provider identifiers, received date, result version if present, acknowledgment control, and follow-up or tickler action. Use synthetic values.
 
-### Review and act
-
-- Open the report in the context of the chart and record the review using the verified workflow.
-- Assign the next action to the appropriate staff member.
-
-### Check outstanding work
-
-- Review results awaiting action and arrange cover for absent staff.
-- Keep track of requested reports that have not arrived.
-
-### When something is wrong
-
-- Handle an incorrect patient match, a duplicate, or an amended report through the clinic’s approved process.
-- Check whether a missing result is a clinic workflow issue or a problem with the external connection.
+For a result attached to the wrong patient, a missing report, or a suspected duplicate, stop ordinary processing and use the clinic's correction or escalation process. For a result expected but not received, check both the clinical request and the [technical connection](Integrations-and-services) through the people responsible for each.
 
 ## Related pages
 

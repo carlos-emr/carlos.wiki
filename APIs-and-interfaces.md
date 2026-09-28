@@ -6,37 +6,17 @@ Connect to CARLOS through its APIs and other interfaces.
 
 **For:** Developers, testers, and contributors.
 
-**Planned format:** Interface reference with worked examples.
+**Release:** 2026.08 · **Review:** Source reviewed; live checks and screenshots pending.
 
-> **Starter page:** This guide is an outline. Detailed instructions still need to be written.
+## Choose an interface for a real task
 
-## Planned coverage
+Identify the release and the data the client needs before choosing REST, SOAP, or another integration route. Check whether the endpoint is available and supported for that task, which account or token it needs, and what patient or provider scope applies. Use the project's [API collection index](https://github.com/carlos-emr/carlos/blob/release/2026.08/docs/api-collections-index.md) as an entry point; inspect the release source and endpoint tests for actual request and response behavior.
 
-### Choose the interface
+An interface entry should show method and path, authentication, required fields, response shape, errors, and repeat-request behavior. Test against fictional records. Confirm that a successful response refers to the intended patient and that a failed request did not partly change data. Never place a production token or patient record in an example or issue.
 
-- Identify the interfaces available in the release and the task each supports.
-- State authentication, permissions, and any configuration needed.
+> **SCREENSHOT NEEDED — DEV-API:** Capture a release/2026.08 API client request against fictional data, showing authentication method without the secret, response status, and a matching application record. Include the exact endpoint version.
 
-### Reference entries
-
-- Document method, path or action, request fields, response fields, and errors.
-- Explain identifiers, required and optional values, and version differences.
-
-### Read and change records
-
-- Show how to verify that a response belongs to the intended patient or record.
-- Explain validation errors and the effects of partial or repeated requests.
-
-### Test and troubleshoot
-
-- Check permitted and denied access, missing records, invalid inputs, and failed dependencies.
-- Keep credentials and patient data out of shared examples and logs.
-
-## Existing project references
-
-These references describe the `develop` branch. Check that they match your CARLOS version before using them.
-
-- [API collections index](https://github.com/carlos-emr/carlos/blob/develop/docs/api-collections-index.md)
+If an older integration guide describes a different protocol or endpoint, use the current release's code and tests to settle the difference. A route present in source is not a promise of unrestricted access or a public compatibility guarantee.
 
 ## Related pages
 

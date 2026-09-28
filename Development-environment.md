@@ -6,32 +6,17 @@ Build and run CARLOS on a development machine.
 
 **For:** Developers, testers, and contributors.
 
-**Planned format:** Guided setup.
+**Release:** 2026.08 · **Review:** Source reviewed; live checks and screenshots pending.
 
-> **Starter page:** This guide is an outline. Detailed instructions still need to be written.
+## Prepare a local workspace
 
-## Planned coverage
+Clone the CARLOS repository and select `release/2026.08` if you are working on this documentation baseline. Install the editor and container tooling required by the project's [development container guide](https://github.com/carlos-emr/carlos/blob/release/2026.08/.devcontainer/README.md). The container starts the application and database services needed for development; use only fictional data. Keep local credentials out of committed files.
 
-### Prepare the workspace
+Follow the container guide to start the environment and load its test data. Build and launch as described there, then sign in locally and check that a synthetic patient's chart opens. When changing code, rebuild the affected application, refresh the browser, and inspect the application logs. The first build can take longer because dependencies are downloaded.
 
-- Get the source, choose the branch, and check the required tools and versions.
-- Set up the development container and explain the services it starts.
+> **SCREENSHOT NEEDED — DEV-SETUP:** Capture the editor's container status, running services, and CARLOS sign-in page for a release/2026.08 local environment. Hide credentials and any host-specific paths.
 
-### Build and run
-
-- Load fictional test data, build CARLOS, and confirm a local sign-in works.
-- Explain the build output and how to rebuild after a code change.
-
-### Debug and reset
-
-- Find application logs, adjust local settings, and connect a debugger.
-- Resolve common setup failures and explain which local data a reset removes.
-
-## Existing project references
-
-These references describe the `develop` branch. Check that they match your CARLOS version before using them.
-
-- [Development-container guide](https://github.com/carlos-emr/carlos/blob/develop/.devcontainer/README.md)
+If setup fails, separate a container start problem from a build problem and a sign-in problem. Collect the command, error, and relevant log section. The local database can be reset, but check the guide first: reset removes test data and may clear cached build dependencies. This page describes how to prepare the environment; no build was run to write this wiki.
 
 ## Related pages
 

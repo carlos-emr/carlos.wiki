@@ -28,7 +28,7 @@ Choose **[Developing CARLOS](Developer-guide)** for development setup, architect
 
 [Find a topic](Contents) · [Common problems](Common-problems) · [Get help](Help-and-support) · [Understand a term](Glossary) · [See release information](Release-notes) · [Find your way around this wiki](Using-this-wiki)
 
-> **We’re building these guides.** Most pages are still outlines. They list the topics to cover and link to existing documentation where available.
+These guides describe the 2026.08 release line. Their text was checked against the release source; a later live review will check screens and add the [marked screenshots](Screenshot-capture-queue).
 
 Screens and available features may vary with your CARLOS version, clinic settings, and account permissions.
 

@@ -12,7 +12,7 @@ Find help with the tasks you do in your clinic. You don’t need a technical bac
 
 ## Follow a patient visit
 
-The [patient visit walkthrough](Patient-visit-walkthrough) follows the work in the order it happens: booking, arrival, the encounter, and follow-up. It will explain what to do in CARLOS at each stage and when to pass work to a colleague. For a particular task, choose your role below.
+The [patient visit walkthrough](Patient-visit-walkthrough) follows the work in the order it happens: booking, arrival, the encounter, and follow-up. It explains what to do in CARLOS at each stage and when to pass work to a colleague. For a particular task, choose your role below.
 
 ## Find your work
 
@@ -45,7 +45,7 @@ These topics are shared across clinic roles:
 - [Forms and eForms](Forms-and-eForms)
 - [Quick reference for clinic work](Training-and-quick-reference)
 
-> **These guides are still outlines.** For help with your clinic’s current setup, contact your usual support person.
+For help with your clinic’s current setup, contact your usual support person. The guides use the 2026.08 release line; screens still awaiting a live check have a screenshot marker.
 
 ## Need a hand?
 

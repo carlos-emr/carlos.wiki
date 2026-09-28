@@ -6,26 +6,19 @@ Upgrade CARLOS or move an existing installation to another server.
 
 **For:** System administrators and junior technical staff.
 
-**Planned format:** Step-by-step procedures.
+**Release:** 2026.08 · **Review:** Source reviewed; live checks and screenshots pending.
 
-> **Starter page:** This guide is an outline. Detailed instructions still need to be written.
+## Plan the change
 
-## Planned coverage
+Identify the installed exact version and the target release asset set. Read the target release notes, package guide, and database migration notes. Ask the clinic for a maintenance window and decide how staff will work during the interruption. Take a full backup, preserve credentials and configuration, and rehearse the change on a separate copy when the installation has important local customizations.
 
-- Identify the source and target versions, compatibility requirements, and release status.
-- Match the application build, database changes, configuration, and document storage to the chosen upgrade path.
-- Rehearse the upgrade or server move in a separate environment.
-- Check backups, plan for downtime, and test how to recover if the change fails.
-- Apply release-specific application and database changes.
-- Explain recovery after a partial upgrade and any limits on returning to an older version.
-- Check everyday clinic tasks and external connections before handing the system back.
+## Upgrade together
 
-## Existing project references
+Download and verify all selected companion packages from the *same exact version*. Install them in one `sudo apt install --no-remove ./<package>.deb ...` command, using the [package guide](https://github.com/carlos-emr/carlos/blob/release/2026.08/docs/install-deb.md) for the exact filenames and upgrade exceptions. The application and database schema move together. Do not substitute a WAR alone for a package upgrade or assume the old schema can serve a newer application.
 
-These references describe the `develop` branch. Check that they match your CARLOS version before using them.
+After apt finishes, run `sudo carlos-ctl check`. Verify sign-in, a chart, a saved form or PDF, a drug lookup if used, and each local connection with the clinic. Record the new version and any outstanding issue. If the upgrade fails, use the installed point-in-time restore procedure and the backup taken before the change; reversing packages alone may leave a newer database schema behind.
 
-- [Installation and upgrade reference](https://github.com/carlos-emr/carlos/blob/develop/docs/install-deb.md)
-- [Database schema management](https://github.com/carlos-emr/carlos/blob/develop/docs/database-schema-management.md)
+> **SCREENSHOT NEEDED — OP-UPGRADE:** Capture synthetic before and after About-page build identity plus the final `carlos-ctl check`. Keep the exact version visible and credentials hidden.
 
 ## Related pages
 

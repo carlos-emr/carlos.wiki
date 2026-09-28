@@ -4,7 +4,7 @@
 
 Use this index when you need to look up a detail. For a procedure to follow from start to finish, use [Running CARLOS](System-administration) or [Developing CARLOS](Developer-guide).
 
-Most wiki references are outlines. Where project documentation already exists, the topic page links to it.
+These pages provide a starting point and link to detailed project references for the 2026.08 release line.
 
 ## Running an installation
 
@@ -23,6 +23,6 @@ Most wiki references are outlines. Where project documentation already exists, t
 
 ## Check the version
 
-A reference should identify the release and installation method it describes. Links to the project’s `develop` branch can include changes that are not in your installation. Start with [Release notes](Release-notes) if you need to find the matching version.
+Check the exact build and installation method before using a reference. The project links here point to `release/2026.08`; your installation may need a more specific tagged version. Start with [Release notes](Release-notes) to identify it.
 
 [Glossary](Glossary) · [Help and support](Help-and-support)

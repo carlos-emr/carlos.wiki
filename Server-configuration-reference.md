@@ -6,21 +6,23 @@ Look up a server setting, what it does, and how to change it.
 
 **For:** Staff who maintain the CARLOS server.
 
-**Planned format:** Technical reference.
+**Release:** 2026.08 · **Review:** Source reviewed; live checks and screenshots pending.
 
-> **Starter page:** This guide is an outline. Detailed instructions still need to be written.
+## Find the setting to change
 
-## Planned coverage
+All operator-owned files for the Debian installation live under `/etc/carlos-emr/`. Record the current value and the reason for a change. Edit one setting at a time, apply it with the matching command, and check the affected clinic task. The package preserves operator files on upgrade; compare them with new shipped examples when upgrading.
 
-- Find the right place for application, service, and clinic settings.
-- Look up each setting’s purpose, allowed values, default, and applicable versions.
-- Identify passwords, keys, and settings managed by installation tools.
-- Check whether a change needs a restart or reload.
-- Follow the relevant procedure to change a setting, check the result, or undo it.
+| File | Holds | Apply or check |
+| --- | --- | --- |
+| `carlos-emr.env` | Hostname, listen address, heap, timezone, initial province | `sudo carlos-ctl init-config`; read any restart instruction it prints. |
+| `carlos.properties` | Application settings | `sudo carlos-ctl restart`, then `check`. |
+| `backup.env` | Restic repository and password | Run `sudo carlos-ctl backup full` and `backup verify`. |
+| `modsecurity/` | Web application firewall policy and exclusions | `sudo carlos-ctl waf reload`, then check a representative request. |
+| `tomcat/` | Private Tomcat configuration | Restart and check. |
 
-## Existing project reference
+`carlos-emr.env` is read by systemd, so shell expansions and command substitution are not evaluated. Keep secrets out of shared tickets and screenshots. The backup password must be stored away from this machine as well; losing it makes retained backups unreadable. Consult the [operator reference](https://github.com/carlos-emr/carlos/blob/release/2026.08/docs/carlos-ctl.md) before changing a setting whose effect is unclear.
 
-[Administration reference](https://github.com/carlos-emr/carlos/blob/develop/docs/carlos-ctl.md) — technical documentation on `develop`. Check the matching release before applying it to an installation.
+> **SCREENSHOT NEEDED — OP-CONFIG:** Capture a synthetic terminal with the names of these files and the relevant `carlos-ctl` apply command. Redact values; the image should teach which file controls which service.
 
 ## Related pages
 

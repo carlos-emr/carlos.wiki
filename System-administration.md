@@ -6,7 +6,7 @@ Start here to install CARLOS and look after the server it runs on. If this is yo
 
 **For:** Junior technical staff, system administrators, hosting teams, and technical support staff.
 
-**Starting knowledge:** Basic computer use. The planned server-basics guide will introduce terminals, services, permissions, and logs before the installation walkthrough.
+**Starting knowledge:** Basic computer use. [Server basics](Server-basics) introduces terminals, services, permissions, and logs before the installation walkthrough.
 
 ## Start here
 
@@ -18,9 +18,9 @@ Start here to install CARLOS and look after the server it runs on. If this is yo
 
 ## What to expect from these guides
 
-Each walkthrough will explain what you need, where to run commands, what they do, and how to check the result. If a step changes data or takes CARLOS offline, the guide will explain how to prepare and recover.
+Each walkthrough explains what you need, where to run commands, what they do, and how to check the result. For a step that changes data or takes CARLOS offline, use its preparation and recovery guidance.
 
-> **These guides are still outlines.** The linked technical references are available now, though some assume more experience.
+The guides use the 2026.08 release source and link to the maintained operator reference for exact commands and restore procedures. Live checks and marked screenshots remain for a later pass.
 
 ## Learn and prepare
 

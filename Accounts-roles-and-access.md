@@ -6,26 +6,17 @@ Set up staff accounts and manage who can see and change information in CARLOS.
 
 **For:** Clinic managers and staff who look after CARLOS settings and accounts.
 
-**Planned format:** Overview and how-to guides.
+**Release:** 2026.08 · **Screen review:** Pending capture on a running installation.
 
-> **Starter page:** This guide is an outline. Detailed instructions still need to be written.
+## Add or change a staff account
 
-## Planned coverage
+A clinic administrator should create an individual sign-in and, where needed, a separate provider record. Confirm the staff member's role and the information they need for their work. Grant the smallest set of permissions that supports that role. Sign in as the intended account in an approved test setting or review the resulting permissions with the staff member; a saved role does not prove the expected screens are available.
 
-### Bring a staff member into the clinic
+When duties change, review access to schedules, charts, billing, reports, and administration. Temporary cover needs an end date or a later review. Disable an account promptly when someone leaves, then reassign outstanding messages, results, and ticklers. Preserve the person's clinical documentation and audit history.
 
-- Create the account and any required provider record.
-- Choose the permissions needed for the person’s work.
+> **SCREENSHOT NEEDED — CL-ACCESS:** Capture the release/2026.08 Administration user and security views with fictional staff accounts. Show account status, provider association, role or privilege controls, and where changes are saved. Blur any credential fields.
 
-### Change responsibilities
-
-- Review access when a role changes or temporary cover is arranged.
-- Explain the difference between a provider record, a sign-in account, and permissions.
-
-### Remove access and review
-
-- Disable access when a staff member leaves, following the supported process.
-- Reassign outstanding work and preserve the records that need to remain available.
+For server or database accounts, use [Server security](Server-security); application roles belong here.
 
 ## Related pages
 

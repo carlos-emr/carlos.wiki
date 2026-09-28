@@ -6,17 +6,17 @@ Maintain clinic details, schedules, forms, and shared settings.
 
 **For:** Clinic managers and staff who look after CARLOS settings and accounts.
 
-**Planned format:** Overview and how-to guides.
+**Release:** 2026.08 · **Screen review:** Pending capture on a running installation.
 
-> **Starter page:** This guide is an outline. Detailed instructions still need to be written.
+## Change a shared setting
 
-## Planned coverage
+Start with the clinic task the setting supports. Identify who owns the schedule, provider directory, document categories, measurement groups, or shared preferences concerned. Record the current value before changing it. If the setting affects patient records or several staff, review it with those staff first.
 
-- Update clinic and provider details.
-- Set up scheduling templates and shared preferences.
-- Maintain the clinic’s form library.
-- Maintain shared directories, document categories, and measurement groups where available.
-- Check a settings change before the team starts using it.
+Make the change with an authorized administrator account. Check it from the relevant everyday screen, ideally with a fictional patient in a suitable environment. Tell staff what changed and when. If the result is wrong, restore the previous value or ask technical support for help before continuing.
+
+> **SCREENSHOT NEEDED — CL-CONFIG:** Capture the release/2026.08 Administration navigation and one shared setting, such as appointment types or document categories. Show how the corresponding staff screen reflects that setting using fictional data.
+
+Forms and eForms have their own [template guide](Form-template-management). Changes to files or services on the server belong in [Server configuration](Server-configuration-reference).
 
 ## Related pages
 

@@ -4,21 +4,19 @@
 
 Find published CARLOS versions and plan for changes that affect your team.
 
-**Planned format:** Release reference.
+**Release:** 2026.08 · **Screen review:** Pending capture on a running installation.
 
-> **Starter page** · A staff-friendly summary of changes is planned.
+## Find your CARLOS version
 
-## Available now
+The authenticated About page identifies the build running at your clinic. Record the exact version when reporting a problem; `2026.08` names the release train, while an installed build may have a longer version. The [CARLOS releases page](https://github.com/carlos-emr/carlos/releases) holds the published assets and release notes for each exact version.
 
-Visit [CARLOS releases](https://github.com/carlos-emr/carlos/releases) for published release information and downloads. Choose the version relevant to your installation.
+## What to check before adopting an update
 
-## Planned coverage
+Clinic leads should look for changes to scheduling, charting, prescriptions, results, forms, billing, and staff permissions. Technical staff should review package requirements, database changes, configuration, backup, and connection changes. Agree who will test each affected workflow after the update. Keep a local record of the old and new version, change window, checks, and issues still open.
 
-- Changes to everyday clinical and office workflows.
-- New features and configuration changes.
-- Known issues and available workarounds.
-- Upgrade considerations for administrators.
-- Links to guides that have changed with each release.
+> **SCREENSHOT NEEDED — SH-RELEASE:** Capture the release/2026.08 About page showing exact build identity and a matching GitHub release page showing the same version and asset list. Hide signed-in staff details.
+
+This wiki describes the 2026.08 release line. Use [Upgrades and migration](Upgrades-and-migration) for the installation procedure and [Release process](Release-and-maintenance-process) for contributor rules. When a later release changes a guide, update its instructions and screenshot together.
 
 ## Related pages
 

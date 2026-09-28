@@ -6,27 +6,17 @@ Keep results, referrals, and patient requests moving when work passes between co
 
 **For:** Clinical staff, office staff, and clinic managers sharing follow-up work.
 
-**Planned format:** Workflow guide and handover checklist.
+**Release:** 2026.08 · **Screen review:** Pending capture on a running installation.
 
-> **Starter page:** This guide is an outline. Detailed instructions still need to be written.
+## Keep work visible
 
-## Planned coverage
+Review outstanding results, referrals, ticklers, and patient requests in the lists your team uses. Each item needs a person who owns the next action and a way to tell when it is due. Record the action in the patient record or task, then update its state. Opening or acknowledging an item does not necessarily finish the clinical work.
 
-### Assign and track work
+Before a colleague is away, agree which Inbox and task lists the covering person will watch, what access they need, and how urgent items will be handed over. Review unresolved items together when cover starts and ends. If a task cannot be finished, leave the reason and next step visible rather than clearing it from the list.
 
-- Identify who is responsible for the next action and when it needs attention.
-- Link the relevant chart information and record what needs doing.
+> **SCREENSHOT NEEDED — CL-COVER:** Capture release/2026.08 fictional Inbox and tickler views that show assignee, date, read or acknowledged state, and an unresolved task. Highlight where the team can confirm completion.
 
-### Arrange cover
-
-- Agree who checks incoming work during leave or an unexpected absence.
-- Review outstanding items before transferring responsibility.
-
-### Finish or hand over
-
-- Record the action taken and anything still outstanding.
-- Explain the difference between reading an item, acknowledging it, and completing its follow-up.
-- Check that the next person can find the work and has the access they need.
+For a result requiring patient contact, link the result review to the contact attempts. Escalate work that has passed its agreed deadline using the clinic's process.
 
 ## Related pages
 

@@ -14,7 +14,7 @@ Use [Clinic workflows](Clinic-workflows) to find a complete process, or start wi
 
 ## In this guide
 
-These are **starter pages**, with an outline of what each guide will cover.
+Choose the task you need to finish. The guides include the checks and handoffs that follow it.
 
 | Topic | What it covers |
 | --- | --- |

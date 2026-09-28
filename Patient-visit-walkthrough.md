@@ -6,33 +6,19 @@ Work through a patient visit in CARLOS, from booking and arrival to documenting 
 
 **For:** Office and clinical staff handling a patient visit.
 
-**Planned format:** Clinical workflow walkthrough.
+**Release:** 2026.08 · **Screen review:** Pending capture on a running installation.
 
-> **Starter page:** This guide is an outline. Detailed instructions still need to be written.
+## A visit from booking to follow-up
 
-## Planned coverage
+A patient calls for an appointment. Find their record, confirm their details, and [book the visit](Appointments-and-schedules) with the correct provider. On arrival, confirm the patient again and record their arrival using your clinic's schedule statuses. Pass any changed contact details to the person who maintains demographics.
 
-### Book and check in
+The clinician opens the [chart](Patient-chart-and-encounters), reviews history, medications, allergies, and recent results, then records the encounter. Use the configured tools for a prescription, requisition, form, or referral when that work is needed. Save the note and check which items still require signing, sending, or review. Saving a draft is not the same as finishing the visit.
 
-- Find the patient’s record or complete a new registration.
-- Book the visit, check contact details, and record arrival.
+> **SCREENSHOT NEEDED — CL-VISIT:** Capture a fictional patient's release/2026.08 schedule row and the chart entry reached from it. Show only the navigation and record context; use separate crops if one image would make labels unreadable.
 
-### Document the encounter
+Before the patient leaves, agree who books follow-up, who prepares billing, and who watches for ordered results or consultation reports. Record that work in the appropriate lists. When new material arrives later, [review it](Laboratory-results-and-reports), contact the patient when directed, and close or hand over the associated task.
 
-- Confirm the chart, review the relevant history, and record the encounter.
-- Record medications, forms, test requests, or referrals needed for the visit using the configured tools.
-
-### Complete the visit
-
-- Pass booking, billing, and other remaining work to the appropriate colleague.
-- Arrange follow-up and record who is responsible for outstanding results or referrals.
-
-### When the visit changes
-
-- Cover a new registration, a changed appointment, and a visit that is cancelled or not attended.
-- Explain what to do with unfinished documentation or a task passed to another staff member.
-
-Examples will use fictional patient details. The instructions will follow the work you do for a patient in your clinic.
+If the appointment is cancelled or the patient does not attend, follow your clinic's status and billing rules. Do not complete an encounter for care that did not occur. If the visit stops partway through, leave unfinished documentation and follow-up visible to the responsible clinician.
 
 ## Related pages
 

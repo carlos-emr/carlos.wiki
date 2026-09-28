@@ -6,18 +6,17 @@ Review a patient’s chart and record a visit.
 
 **For:** Doctors, nurses, allied health professionals, and clinical support staff.
 
-**Planned format:** Overview and how-to guides.
+**Release:** 2026.08 · **Screen review:** Pending capture on a running installation.
 
-> **Starter page:** This guide is an outline. Detailed instructions still need to be written.
+## Review and document a visit
 
-## Planned coverage
+Open the chart from the patient's schedule or demographic record, then confirm the identifiers shown in the chart header. Review the cumulative patient profile (CPP), relevant history, allergies, medications, previous notes, and recent results before documenting the current encounter. What you need to review depends on the care being provided.
 
-- Open the correct patient chart and understand its main sections.
-- Review history, the cumulative patient profile (CPP), and existing documentation.
-- Keep ongoing problems and care plans current across visits.
-- Start and complete an encounter note, including templates where available.
-- Save, sign, and correct a note, with any differences between versions explained.
-- Hand over follow-up work and confirm that documentation is complete.
+Record the encounter in the note editor. Keep the history, findings, decisions, and follow-up clear enough that another clinician can understand what happened. Use an available template if it helps, but review its carried-forward text and remove anything that does not apply. Save the note, then check whether the workflow requires a separate signature or completion action.
+
+> **SCREENSHOT NEEDED — CL-CHART:** Capture the release/2026.08 eChart for a fictional patient, with chart header, CPP, note editor, and save/sign controls identified. Do not expose seeded credentials or real chart data.
+
+A prescription, form, referral, and note can have separate completion states. Check each one before leaving the chart. Assign outstanding work to a colleague who can act on it. For an incorrect note, use [Correct a chart entry](Chart-corrections) and preserve the record of the change.
 
 ## Related pages
 

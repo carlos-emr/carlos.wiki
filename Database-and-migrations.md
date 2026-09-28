@@ -6,24 +6,17 @@ Understand the database structure and how to change it.
 
 **For:** Developers, testers, and contributors.
 
-**Planned format:** Explanation and task guides.
+**Release:** 2026.08 · **Review:** Source reviewed; live checks and screenshots pending.
 
-> **Starter page:** This guide is an outline. Detailed instructions still need to be written.
+## Understand the data before changing it
 
-## Planned coverage
+Look up the relevant model and DAO in the source tree, then inspect the matching schema migration. Structured chart data and uploaded documents are stored differently; a database change alone may not cover files or generated PDFs. Write down the records a clinic task reads and writes before adding a column or changing a query.
 
-- Understand how the tables and relationships are organized.
-- Explain how database records relate to documents stored outside the database.
-- Follow the project’s migration conventions.
-- Make and test a database change in a development environment.
-- Check compatibility with the versions affected by the change.
-- Check migration state, diagnose a failed migration, and distinguish a fresh schema from an upgraded one.
+CARLOS uses Flyway migrations. Add a new migration following the numbering and province rules in [database schema management](https://github.com/carlos-emr/carlos/blob/release/2026.08/docs/database-schema-management.md). A migration already published in a release is checksum-frozen. Do not edit it; add a new migration for the correction. Test a fresh database and an upgrade from the previous supported state, including data already present. On a package installation, `sudo carlos-ctl db-info` and `db-validate` report schema state; `db-migrate` changes it and requires a backup.
 
-## Existing project references
+> **SCREENSHOT NEEDED — DEV-DB:** Capture an editor view of the release/2026.08 migration directories and one short migration header, with a synthetic `db-info` result. Show common and province-specific paths without database credentials.
 
-These references describe the `develop` branch. Check that they match your CARLOS version before using them.
-
-- [Database schema management](https://github.com/carlos-emr/carlos/blob/develop/docs/database-schema-management.md)
+A failed migration needs investigation of the exact error and a recovery plan. `db-repair` changes migration history; it is not a general fix for data that did not migrate.
 
 ## Related pages
 

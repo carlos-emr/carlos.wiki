@@ -6,34 +6,17 @@ Set up the services CARLOS uses for results, faxing, drug information, and billi
 
 **For:** System administrators and junior technical staff.
 
-**Planned format:** Overview and how-to guides.
+**Release:** 2026.08 · **Review:** Source reviewed; live checks and screenshots pending.
 
-> **Starter page:** This guide is an outline. Detailed instructions still need to be written.
+## Set up one connection at a time
 
-## Planned coverage
+Start with the clinic task: receiving a lab, sending a fax, looking up a medication, or submitting billing. Record the external provider, account owner, credentials, network destination, supported format, and staff member who sees failures. Confirm the connection is supported by this release and the clinic's region before enabling it.
 
-### Choose and prepare a connection
+DrugRef is a companion package to the Debian installation; without it, prescription search may return nothing. The fax service has its own provider setup and delivery states. Lab and report feeds must preserve patient matching and route incoming material to the right Inbox. Billing services vary by province and local arrangement. A successful connection test is only the first check: follow a synthetic item from receipt or submission through the staff screen and its final status.
 
-- Identify the clinical task, the external service, and the people responsible on each side.
-- Check the CARLOS release, installation method, region, supported format, and required credentials.
+> **SCREENSHOT NEEDED — OP-INTEGRATIONS:** Capture fictional release/2026.08 fax provider settings and a synthetic delivery status. For a lab feed, capture a synthetic result in the destination Inbox. Hide tokens, endpoints, and real patient identifiers.
 
-### Service-specific guides
-
-- Laboratory and report feeds: configure receipt, check patient matching, and investigate missing or rejected reports.
-- Fax services: configure sending and receiving where supported, check delivery, and handle failures.
-- Drug-reference and billing services: document required setup, updates, and checks for the relevant region.
-
-### Verify and operate
-
-- Follow a test item from the external connection through to the expected screen or record.
-- Record normal status, useful logs, common errors, and the escalation contact.
-
-## Existing project references
-
-These references describe the `develop` branch. Check that they match your CARLOS version before using them.
-
-- [Fax provider configuration](https://github.com/carlos-emr/carlos/blob/develop/docs/fax-provider-configuration-and-ux.md)
-- [Drug-reference service](https://github.com/carlos-emr/carlos/blob/develop/docs/drugref-service.md)
+Use the [fax configuration guide](https://github.com/carlos-emr/carlos/blob/release/2026.08/docs/fax-provider-configuration-and-ux.md) and [drug-reference guide](https://github.com/carlos-emr/carlos/blob/release/2026.08/docs/drugref-service.md) for release details. Keep credentials out of screenshots and issue reports. If a service fails, identify whether CARLOS accepted the item, whether the provider accepted it, and who owns the retry.
 
 ## Related pages
 

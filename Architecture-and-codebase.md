@@ -6,38 +6,26 @@ Understand how CARLOS is organized and where to find the code you need.
 
 **For:** Developers, testers, and contributors.
 
-**Planned format:** Explanation.
+**Release:** 2026.08 · **Review:** Source reviewed; live checks and screenshots pending.
 
-> **Starter page:** This guide is an outline. Detailed instructions still need to be written.
+## Follow a clinic action through the code
 
-## Planned coverage
+CARLOS is a Java web application. Browser pages and scripts live under `src/main/webapp/`. Java request handlers, services, managers, and data access code live under `src/main/java/`; tests are under `src/test/`. The application uses MariaDB for structured records, a document directory for files, and separate services for drug data and PDF rendering.
 
-### Find the code
+Start with a visible clinic action, such as saving an appointment. Find its page or form in `src/main/webapp/`, follow the request mapping to Java code, then locate the service and data-access methods it calls. Read the permission check and validation before changing persistence. Search for tests and other callers before editing a shared helper.
 
-- Map the main source directories to the features they contain.
-- Explain page rendering, request handling, business logic, and database access.
+```mermaid
+flowchart LR
+    Browser --> Front[nginx and WAF]
+    Front --> Handler[Tomcat request handler]
+    Handler --> Service[Service or manager]
+    Service --> Database[(MariaDB)]
+    Service --> Documents[(Document store)]
+```
 
-### Follow a request
+In words: the browser reaches the web front door, which passes an allowed request to a Tomcat handler. That handler calls application logic, which may read or write the database or document store. Individual actions can use other components. The [development environment](Development-environment) gets the code running locally; the [database guide](Database-and-migrations) covers persistent changes.
 
-- Trace a clinic action from the browser to the server and back.
-- Show where user context, permission checks, validation, and persistence occur.
-
-### Follow work beyond the request
-
-- Describe document storage, PDF output, scheduled work, and external connections where used.
-- Explain which components share data and which communicate through a service boundary.
-
-### Plan a change
-
-- Locate the tests and configuration affected by a change.
-- Connect the implementation to the clinic workflow it supports.
-
-## Existing project references
-
-These references describe the `develop` branch. Check that they match your CARLOS version before using them.
-
-- [Technical documentation index](https://github.com/carlos-emr/carlos/blob/develop/docs/README.md)
-- [Web endpoint conventions](https://github.com/carlos-emr/carlos/blob/develop/docs/struts-web-endpoints.md)
+> **SCREENSHOT NEEDED — DEV-ARCH:** Capture an editor showing one release/2026.08 request's web entry point, Java handler, and matching test in a compact file tree. Use an appointment or demographic example and label the links between files.
 
 ## Related pages
 

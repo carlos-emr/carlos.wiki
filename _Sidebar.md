@@ -129,6 +129,7 @@
 - [Documentation roadmap](Documentation-roadmap)
 - [Writing guide and templates](Writing-guide)
 - [Wiki design review](Wiki-design-review)
+- [Screenshot capture queue](Screenshot-capture-queue)
 - [Documentation license](License)
 
 </details>

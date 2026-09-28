@@ -6,26 +6,17 @@ Find the appropriate way to correct a note or other chart entry while preserving
 
 **For:** Staff who enter or review patient documentation.
 
-**Planned format:** How-to guides.
+**Release:** 2026.08 · **Screen review:** Pending capture on a running installation.
 
-> **Starter page:** This guide is an outline. Detailed instructions still need to be written.
+## Correct the right record
 
-## Planned coverage
+Confirm the patient and the exact entry that needs correction. Check whether it is a draft, signed note, form, prescription, or imported result; each may have a different correction path and permission requirement. Tell the responsible clinician or clinic administrator when the change affects clinical decisions or a document already sent.
 
-### Identify the correction
+Use the supported edit or amendment action for that record type. Explain what was wrong and what is now correct in the record, following your clinic's policy. Reopen the entry and check that the correction and any edit history are visible. Do not overwrite a signed statement with an unexplained replacement.
 
-- Confirm the patient and the entry that needs attention.
-- Distinguish an unfinished note from one that has been signed or finalized.
+> **SCREENSHOT NEEDED — CL-CORRECTION:** Capture a fictional release/2026.08 draft note and the correction option available for a finalized note. Show status and history if available; if the role cannot amend the note, capture that limit and update the guide.
 
-### Make and check the correction
-
-- Use the correction process available for that record type and CARLOS version.
-- Explain amendments, edit history, and any permission limits where supported.
-
-### When help is needed
-
-- Follow the clinic’s process if information was entered in the wrong patient’s chart.
-- Identify when a clinic administrator or privacy contact needs to review the issue.
+If information was entered in the wrong patient's chart, stop further changes and contact the clinic's privacy or records lead. They can coordinate corrections to both charts and any recipients of a document already sent.
 
 ## Related pages
 

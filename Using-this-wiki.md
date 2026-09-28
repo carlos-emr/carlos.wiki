@@ -31,11 +31,11 @@ A link to a particular section can be bookmarked or shared with a colleague.
 
 Choose a **walkthrough** to follow a complete workflow, such as a patient visit, or a **task guide** for a particular job. Use a **reference** to look up details and an **explanation** to understand how something works. **Troubleshooting** starts with the problem you’re having.
 
-Starter pages show their planned format so you know what to expect as the documentation grows.
+The task guides include a **SCREENSHOT NEEDED** marker wherever an image still has to be captured and checked on a running 2026.08 installation.
 
 ## Know what is ready
 
-A **starter page** describes the guide that will be written. A **draft guide** has instructions awaiting review. A **reviewed guide** identifies the CARLOS version and setup its instructions were checked against.
+The guides were checked against `release/2026.08` source. That gives a baseline for features and commands, while screen details still need a live check. When a page has been checked on a running installation, record the exact build, setup, and review date. Use the [screenshot queue](Screenshot-capture-queue) to find outstanding images.
 
 Use the version and review details to see whether a guide fits your clinic. Ask your clinic’s support contact if your screen or available options differ.
 

@@ -6,18 +6,17 @@ Move data into or out of CARLOS and check the results with your clinic team.
 
 **For:** Technical staff coordinating data transfer with clinic administrators.
 
-**Planned format:** Task guides and format reference.
+**Release:** 2026.08 · **Review:** Source reviewed; live checks and screenshots pending.
 
-> **Starter page:** This guide is an outline. Detailed instructions still need to be written.
+## Define the transfer before moving data
 
-## Planned coverage
+Agree whether this is a clinic migration, a report export, or a single patient's requested record copy. Name the source and destination, authorized people, data categories, date range, identifiers, and accepted format. A printout or PDF of one chart is a different job from transferring a working clinic database. Use [Requests for patient records](Patient-record-requests) for the office workflow.
 
-- Check the available tools, supported formats, and version requirements.
-- Choose the right process for a clinic migration, an export, or a backup restore.
-- Decide which records to move and how fields and patient records will be matched.
-- Practise the transfer and check records, documents, totals, and everyday tasks.
-- Agree when to switch systems, how to recover if the transfer fails, and who will resolve any remaining problems.
-- Check which transfer methods are experimental.
+For a migration, inventory patients, encounters, documents, forms, results, medication history, and provider links. Check what the target release can import and what needs manual review. Rehearse with a protected copy, record counts and sample records, and test real clinic tasks on the destination. Agree a cutover time, what happens to work entered after the copy, and how to return to the source if verification fails.
+
+> **SCREENSHOT NEEDED — OP-TRANSFER:** Capture a synthetic source-to-target reconciliation sheet and the release/2026.08 destination chart showing a matching patient, encounter, and document. Use only fictional records.
+
+The project's migration tooling has specific scope and assumptions. Use a maintained release procedure for the exact source system; do not run a legacy database script on a live CARLOS database because its filename seems relevant. Protect exported files and record when temporary copies are removed.
 
 ## Related pages
 

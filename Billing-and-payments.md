@@ -6,31 +6,17 @@ Prepare claims, follow up rejections, and record payments.
 
 **For:** Office and clinical staff.
 
-**Planned format:** Overview and how-to guides.
+**Release:** 2026.08 · **Screen review:** Pending capture on a running installation.
 
-> **Starter page:** This guide is an outline. Detailed instructions still need to be written.
+## Prepare and submit a claim
 
-## Planned coverage
+Check the clinic's province, billing method, and your account permissions. Open the correct patient's encounter and confirm the service date, provider, and information needed for the claim. Select the service and diagnostic codes directed by the billing rules and the clinician's documentation. Review the claim before saving or submitting it.
 
-### Prepare the claim
+Use the configured submission process, then check the claim or batch status. A submitted claim is not a paid claim. Review returned reports and remittances, correct rejected items, and reconcile payments against the right claim. Avoid sending the same claim twice while a result is still pending.
 
-- Identify the clinic’s province, billing setup, and the access your role needs.
-- Check the patient, provider, encounter, and required claim details.
+> **SCREENSHOT NEEDED — CL-BILLING:** Capture the release/2026.08 billing screen for a fictional encounter, including province-specific claim fields, service code, diagnostic code, submission status, and a separate rejection or remittance view. Do not use real identifiers.
 
-### Submit and reconcile
-
-- Prepare and submit claims through the configured service.
-- Follow batch or claim status and locate returned reports.
-
-### Resolve exceptions
-
-- Investigate rejected claims and record corrections before resubmission.
-- Avoid treating a submission as payment or a retry as a new claim.
-
-### Private billing
-
-- Prepare an invoice and record payment where configured.
-- Review outstanding balances and corrections using the clinic’s process.
+Private invoices and payment types depend on clinic setup. Check the invoice, receipt, and outstanding balance after recording a payment. If the code or fee schedule is unclear, ask the clinic's billing lead before submission.
 
 ## Related pages
 

@@ -10,13 +10,13 @@ Start here to get CARLOS running locally, learn your way around the code, and ma
 
 Begin with [Development environment](Development-environment), then follow [Make your first code change](Your-first-code-change). Read [Architecture and codebase](Architecture-and-codebase) when you need the wider picture. Use [Testing and quality](Testing-and-quality) and [Contributing code](Contributing-code) for ongoing work.
 
-**Starting knowledge:** Basic programming and Git. The guides will explain the tools and conventions used in CARLOS, with checks to help you tell whether each step worked.
+**Starting knowledge:** Basic programming and Git. The guides explain CARLOS tools and conventions, with checks to help you tell whether each step worked.
 
 To understand how clinic staff use the application, see [Using CARLOS](Using-CARLOS). To operate an installation, visit [Running CARLOS yourself](System-administration).
 
 ## In this guide
 
-These are **starter pages**, with an outline of what each guide will cover.
+These guides cover a change from local setup through review and release.
 
 | Topic | What it covers |
 | --- | --- |

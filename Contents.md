@@ -6,9 +6,7 @@ All the wiki’s guides are listed below. Choose [Using CARLOS](Using-CARLOS) fo
 
 **On this page:** [Using CARLOS](#using-carlos) · [Technical documentation](#technical-documentation) · [Shared resources](#shared-resources) · [Improve the documentation](#improve-the-documentation)
 
-Each starter page says what kind of guide is planned, from complete clinic workflows to individual tasks and reference material.
-
-**Most guides are still outlines.** Help, glossary, and contribution pages have some material you can use now. The [documentation roadmap](Documentation-roadmap) shows what we plan to write next.
+The guides cover the 2026.08 release line. Pages with a **SCREENSHOT NEEDED** marker await a live screen review; the [capture queue](Screenshot-capture-queue) lists those views. The [documentation roadmap](Documentation-roadmap) tracks the remaining review work.
 
 ## Using CARLOS
 
@@ -120,5 +118,6 @@ Each starter page says what kind of guide is planned, from complete clinic workf
 - [Documentation roadmap](Documentation-roadmap)
 - [Writing guide and page templates](Writing-guide)
 - [Wiki design review](Wiki-design-review)
+- [Screenshot capture queue](Screenshot-capture-queue)
 
 [Back to top](#documentation-contents)

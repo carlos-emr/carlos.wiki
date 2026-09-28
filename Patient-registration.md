@@ -6,17 +6,22 @@ Find a patient, register someone new, or update their details.
 
 **For:** Office and clinical staff.
 
-**Planned format:** Overview and how-to guides.
+**Release:** 2026.08 · **Screen review:** Pending capture on a running installation.
 
-> **Starter page:** This guide is an outline. Detailed instructions still need to be written.
+## Find the right record
 
-## Planned coverage
+Search before creating a patient. Compare name, date of birth, and another available identifier. Similar names and changed surnames are common; do not assume the first result is correct. If two records appear to belong to one person, stop and use your clinic's duplicate-record process.
 
-- Search for a patient and confirm the correct record before making changes.
-- Register a new patient and understand required demographic fields.
-- Update contact details, patient contacts, assigned providers, and other administrative information.
-- Recognize possible duplicate records and follow the clinic’s review process.
-- Handle missing information and access limitations.
+## Register or update a patient
+
+1. Open the demographic record or the new-patient form from the appropriate screen.
+2. Enter the identifying and contact information supplied by the patient, including preferred contact details and any required health coverage information. Leave uncertain information for review rather than guessing.
+3. Check the assigned provider, patient status, and contacts against the clinic's process.
+4. Save, reopen the record, and confirm the fields you changed. Tell the clinical team about information that affects today's care or follow-up.
+
+> **SCREENSHOT NEEDED — CL-REGISTRATION:** Capture the release/2026.08 demographic edit view with fictional values. Highlight patient identifiers, contact fields, provider assignment, and the save action. Include enough surrounding navigation to show how the screen was reached.
+
+If an existing record was edited in error, use [Correct a chart entry](Chart-corrections) or ask the clinic administrator for help. Do not create another record to hide the mistake.
 
 ## Related pages
 

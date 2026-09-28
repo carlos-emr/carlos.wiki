@@ -14,7 +14,7 @@ Use [Clinic workflows](Clinic-workflows) to find a complete process, or start wi
 
 ## In this guide
 
-These are **starter pages**, with an outline of what each guide will cover.
+Choose the part of care you are documenting or following up. The guides connect related work across the chart, Inbox, and colleagues.
 
 | Topic | What it covers |
 | --- | --- |

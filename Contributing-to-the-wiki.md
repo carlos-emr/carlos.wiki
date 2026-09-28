@@ -4,15 +4,15 @@
 
 You can help by correcting a term, explaining a task, or pointing out something confusing. Contributions from clinic staff and technical readers are welcome.
 
-**On this page:** [Choose a topic](#choose-something-to-improve) · [Write a guide](#turn-a-starter-into-a-guide) · [Examples](#use-clear-safe-examples) · [License](#license-your-contribution) · [Navigation](#keep-navigation-consistent) · [Review](#review-before-marking-a-guide-ready)
+**On this page:** [Choose a topic](#choose-something-to-improve) · [Write a guide](#improve-a-guide) · [Examples](#use-clear-safe-examples) · [License](#license-your-contribution) · [Navigation](#keep-navigation-consistent) · [Review](#review-before-marking-a-guide-ready)
 
 ## Choose something to improve
 
-Use the [documentation roadmap](Documentation-roadmap) to find priorities, or choose a starter page from the [contents](Contents). Keep each guide focused on a task and its intended audience.
+Use the [documentation roadmap](Documentation-roadmap) to find review priorities, or choose a page from the [contents](Contents). Keep each guide focused on a task and its intended audience.
 
-If you cannot edit the wiki, [open a documentation issue](https://github.com/carlos-emr/carlos/issues/new/choose) with the page title, the proposed correction, and the reason for it. Follow the project’s [contribution guide](https://github.com/carlos-emr/carlos/blob/develop/CONTRIBUTING.md) and [code of conduct](https://github.com/carlos-emr/carlos/blob/develop/CODE_OF_CONDUCT.md).
+If you cannot edit the wiki, [open a documentation issue](https://github.com/carlos-emr/carlos/issues/new/choose) with the page title, the proposed correction, and the reason for it. Follow the project’s [contribution guide](https://github.com/carlos-emr/carlos/blob/release/2026.08/CONTRIBUTING.md) and [code of conduct](https://github.com/carlos-emr/carlos/blob/release/2026.08/CODE_OF_CONDUCT.md).
 
-## Turn a starter into a guide
+## Improve a guide
 
 Use the [writing guide and audience-specific templates](Writing-guide). There are templates for clinic tasks, server procedures, and developer guides.
 
@@ -49,7 +49,7 @@ Write in your own words. When reusing text, diagrams, or images, check that thei
 
 ## Review before marking a guide ready
 
-Have someone familiar with the task check it against the stated CARLOS version and configuration. Verify links, steps, terminology, and examples. Replace the starter notice when the page contains reviewed instructions; include the verified version and review date.
+Have someone familiar with the task check it against the stated CARLOS version and configuration. Verify links, steps, terminology, and examples. For a marked screenshot, follow the [capture queue](Screenshot-capture-queue) and check the guide text against the screen before adding the image. Record the exact version and review date.
 
 ## Related pages
 

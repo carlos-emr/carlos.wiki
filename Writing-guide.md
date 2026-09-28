@@ -56,13 +56,13 @@ Once you know who you’re writing for, choose the format that fits what they ne
 
 A walkthrough can link several task guides; an explanation can link a reference. Make the purpose clear instead of combining every kind of detail into one long procedure.
 
-### Grow the stubs carefully
+### Keep guides current
 
-Keep a stub short: a purpose, audience, status, and the main topics to cover. Group those topics when it makes the scope easier to scan. Screen-by-screen steps, commands, and worked examples belong in the later draft, after checking the application.
+Keep a guide focused on the reader's task. Group a long procedure into meaningful stages; link a reference when details would interrupt the workflow. The 2026.08 guides were checked against source but need a live screen review where marked.
 
-Use **Planned format** and **Planned coverage** on each starter page to see what needs writing. Broad module pages, such as appointments or billing, will become short topic overviews linking focused task guides as those guides are written. Keep their existing URLs.
+Use the [screenshot capture queue](Screenshot-capture-queue) for marked views. Check the written steps against the running screen first, then replace the marker with an approved image and useful alternative text. Record the exact build and review date. Keep the existing page URLs when improving broad guides.
 
-Create a separate task page when it has a distinct outcome and enough verified content to be useful. Keep small variations together. Do not generate a separate empty page for every planned bullet.
+Create a separate task page when it has a distinct outcome and enough content to be useful. Keep small variations together.
 
 Before documenting behaviour, verify that the feature exists in the relevant CARLOS release and configuration. Add province, external service, and permission prerequisites where they affect the task.
 
