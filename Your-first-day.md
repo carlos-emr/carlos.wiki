@@ -18,4 +18,4 @@ Prepare for your first day with CARLOS.
 
 ## Related pages
 
-[Signing in and finding your way](Signing-in-and-navigation) · [Training and quick reference](Training-and-quick-reference)
+[Signing in and finding your way](Signing-in-and-navigation) · [Quick reference for clinic work](Training-and-quick-reference)

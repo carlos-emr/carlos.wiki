@@ -14,7 +14,7 @@ Get your clinic ready to start using CARLOS, from staff accounts to training and
 
 - Agree how the team will use CARLOS and who to contact for help.
 - Set up staff accounts, provider details, schedules, forms, and billing.
-- Arrange training for each role and practise a fictional patient visit.
+- Make sure each team member knows their part in the visit workflow and how to pass work to colleagues.
 - Agree with the technical team how to check any transferred records.
 - Check outstanding problems and outage plans before deciding to start live use.
 - Make sure staff know where to get help during the first days.

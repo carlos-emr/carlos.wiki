@@ -1,21 +1,21 @@
-# Training and quick reference
+# Quick reference for clinic work
 
 [Home](Home) / [Use CARLOS](Using-CARLOS) / [Getting started](Getting-started)
 
-Short guides, practice exercises, and printable reminders for everyday tasks.
+Keep the steps for common tasks close at hand while you work.
 
-**For:** Everyone learning to use CARLOS in a clinic.
+**For:** Office and clinical staff using CARLOS during the clinic day.
 
-**Planned format:** Learning and quick-reference index.
+**Planned format:** Quick-reference sheets and task checklists.
 
 > **Starter page:** This guide is an outline. Detailed instructions still need to be written.
 
 ## Planned coverage
 
-- Role-based onboarding checklists.
-- Illustrated walkthroughs.
-- Printable task cards.
-- Practice exercises using fictional patients.
+- Short steps for booking, registration, charting, and follow-up.
+- Checklists for completing a visit and handing over outstanding work.
+- Screenshots showing where to find commonly used controls.
+- Printable task cards with links to the full instructions.
 
 ## Related pages
 

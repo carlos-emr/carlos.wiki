@@ -38,4 +38,4 @@ Ask your clinic where to find its support number, after-hours contact, and instr
 
 ## Related pages
 
-[Signing in and navigation](Signing-in-and-navigation) · [Monitoring and troubleshooting](Monitoring-and-troubleshooting) · [Training and quick reference](Training-and-quick-reference)
+[Signing in and navigation](Signing-in-and-navigation) · [Monitoring and troubleshooting](Monitoring-and-troubleshooting) · [Quick reference for clinic work](Training-and-quick-reference)

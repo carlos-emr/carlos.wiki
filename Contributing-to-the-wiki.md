@@ -25,6 +25,8 @@ Use the [writing guide and audience-specific templates](Writing-guide). There ar
 
 Use plain language, explain unfamiliar terms, and keep clinical workflows distinct from server commands. Describe application behaviour without introducing treatment advice.
 
+For a clinical walkthrough, write the steps as staff would carry them out during a visit. Include the checks, decisions, and handoffs needed to finish the work.
+
 ## Use clear, safe examples
 
 Use fictional patients and synthetic data in examples and screenshots. Check the entire image, including browser tabs and background windows, for identifying details. Add useful alternative text to images, and write out essential instructions so readers do not have to rely on a screenshot.

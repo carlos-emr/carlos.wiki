@@ -40,7 +40,7 @@
 - [Common problems](Common-problems)
 - [Service interruptions](Downtime-and-return-to-service)
 - [Using this wiki](Using-this-wiki)
-- [Training resources](Training-and-quick-reference)
+- [Quick reference](Training-and-quick-reference)
 - [Glossary](Glossary)
 - [Release information](Release-notes)
 - [Improve the docs](Contributing-to-the-wiki)

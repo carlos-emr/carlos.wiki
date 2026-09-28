@@ -9,7 +9,7 @@ Start with the section that matches your work, or use [All topics](Contents) to 
 - **[Using CARLOS](Using-CARLOS):** everyday work for office staff, clinical teams, and clinic managers.
 - **[Technical documentation](Technical-documentation):** two distinct sections for [running CARLOS](System-administration) and [developing CARLOS](Developer-guide). Server guides are intended for junior technical staff as well as experienced administrators.
 
-Help, the glossary, training resources, and release information are shared. A task used by several roles has one guide, linked from each relevant section.
+Help, the glossary, quick-reference sheets, and release information are shared. A task used by several roles has one guide, linked from each relevant section.
 
 ## Find a topic or return home
 
@@ -27,7 +27,7 @@ A link to a particular section can be bookmarked or shared with a colleague.
 
 ## Choose the right kind of guide
 
-Choose **guided practice** to work through an example, or a **task guide** for a particular job. Use a **reference** to look up details and an **explanation** to understand how something works. **Troubleshooting** starts with the problem you’re having.
+Choose a **walkthrough** to follow a complete workflow, such as a patient visit, or a **task guide** for a particular job. Use a **reference** to look up details and an **explanation** to understand how something works. **Troubleshooting** starts with the problem you’re having.
 
 Starter pages show their planned format so you know what to expect as the documentation grows.
 

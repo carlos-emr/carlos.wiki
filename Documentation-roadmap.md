@@ -16,13 +16,13 @@ The guides are grouped under [Using CARLOS](Using-CARLOS) and [Technical documen
 | **2 · Running a clinic** | Document shared workflows and local administration. | [Clinic launch preparation](Preparing-your-clinic), [results review](Laboratory-results-and-reports), [messages and ticklers](Messages-and-ticklers), [documents and faxes](Documents-and-faxes), [billing](Billing-and-payments), and [staff access](Accounts-roles-and-access). |
 | **3 · Operating the service** | Make installation and maintenance references easier to use. | [Server basics](Server-basics), [requirements](Requirements-and-compatibility), [installation](Installation-and-deployment), [backup and restore runbooks](Backups-and-recovery), [upgrade checklist](Upgrades-and-migration), [routine maintenance](Routine-maintenance), and [troubleshooting](Monitoring-and-troubleshooting). |
 | **4 · Clinical and technical depth** | Complete the remaining topic guides and contributor references. | [Clinical guides](Clinical-staff), [clinic configuration](Clinic-configuration), [integrations](Integrations-and-services), [configuration reference](Server-configuration-reference), [data transfer](Data-import-and-export), and the [first code change](Your-first-code-change). |
-| **5 · Learning and ongoing maintenance** | Help teams train colleagues and keep guidance current. | [Quick-reference sheets](Training-and-quick-reference), illustrated examples, [release summaries](Release-notes), glossary additions, and recurring documentation review. |
+| **5 · Everyday reference and updates** | Give staff instructions they can use while working and keep them current. | [Quick-reference sheets](Training-and-quick-reference), illustrated steps, [release summaries](Release-notes), glossary additions, and recurring documentation review. |
 
 This order can change as clinics raise questions and contributors take on topics.
 
 Add [help with common problems](Common-problems) as each task guide is written. Work on [outage guidance](Downtime-and-return-to-service) alongside clinic setup and recovery guides.
 
-Use tutorials for initial learning, focused task guides for daily work, and separate reference or explanation pages for deeper information. The [design review](Wiki-design-review#outline-improvements) records the reasons for this structure.
+Write walkthroughs in the order work happens in clinic, with focused task guides for individual jobs. Keep reference material and longer explanations on separate pages. The [design review](Wiki-design-review#outline-improvements) records the reasons for this structure.
 
 ## Page status
 

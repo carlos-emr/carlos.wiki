@@ -6,7 +6,7 @@ All the wiki’s guides are listed below. Choose [Using CARLOS](Using-CARLOS) fo
 
 **On this page:** [Using CARLOS](#using-carlos) · [Technical documentation](#technical-documentation) · [Shared resources](#shared-resources) · [Improve the documentation](#improve-the-documentation)
 
-Each starter page says what kind of guide is planned, from practice exercises to how-to instructions and reference material.
+Each starter page says what kind of guide is planned, from complete clinic workflows to individual tasks and reference material.
 
 **Most guides are still outlines.** Help, glossary, and contribution pages have some material you can use now. The [documentation roadmap](Documentation-roadmap) shows what we plan to write next.
 
@@ -20,8 +20,8 @@ Each starter page says what kind of guide is planned, from practice exercises to
 
 - [Your first day](Your-first-day) — Prepare for your first day with CARLOS.
 - [Signing in and finding your way](Signing-in-and-navigation) — Get comfortable moving around CARLOS.
-- [Follow a patient visit](Patient-visit-walkthrough) — Practise booking, chart work, and follow-up with a fictional patient.
-- [Training and quick reference](Training-and-quick-reference) — Short guides, practice exercises, and printable reminders for everyday tasks.
+- [Follow a patient visit](Patient-visit-walkthrough) — Work through booking, the encounter, and follow-up as they happen in clinic.
+- [Quick reference for clinic work](Training-and-quick-reference) — Short instructions and checklists to use during the clinic day.
 
 ### Office staff
 

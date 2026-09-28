@@ -25,11 +25,11 @@ The links below explain GitHub’s wiki features. The guides themselves will als
 
 ## Outline improvements
 
-Both sections include practice guides, task instructions, reference material, and explanations. Each stub says which format is planned.
+Both sections include walkthroughs, task instructions, reference material, and explanations. Each stub says which format is planned. Clinical walkthroughs follow the work as staff do it during a patient visit, including decisions, documentation, and handoffs.
 
 ### Gaps addressed
 
-- **Learning:** the patient-visit and first-code-change guides will let readers work through a complete example.
+- **Complete workflows:** the patient-visit guide follows actual clinic work from booking through follow-up. The first-code-change guide covers a developer’s change from implementation to review.
 - **Clinic preparation:** a guide covers setup, staff training, checks before live use, and who provides support.
 - **Problems and outages:** staff can start with the problem they see. Clinic and technical teams share the guide to handling an outage.
 - **Server work:** requirements, regular maintenance, configuration, and data transfers each have a place in the outline.
