@@ -10,7 +10,8 @@ CARLOS connects a booked appointment to the patient chart, encounter note, and r
 
 Open the schedule for the relevant date and provider. The appointment row shows the patient and booking status; open it for booking details or use its chart link to move to the patient record. The [appointments guide](Appointments-and-schedules) shows how to create, move, or cancel a booking.
 
-> **SCREENSHOT NEEDED — CL-VISIT-SCHEDULE:** Show a fictional patient’s booked appointment on the correct provider and date, with the route into the chart visible.
+<img width="843" height="603" alt="CA_makeAppt" src="https://github.com/user-attachments/assets/d0644e07-3d37-40ff-8102-0f760dac4d81" />
+
 
 ### 2. See the arrival state
 
