@@ -2,7 +2,7 @@
 
 [Home](Home) / [Using CARLOS](Using-CARLOS)
 
-These guides explain the CARLOS screens used during a visit and when information arrives later. The chart gives patient context; the Inbox shows incoming items; ticklers show dated tasks. Each page focuses on the fields and states the application displays, while clinical decisions and work arrangements remain with your clinic.
+The chart is where you find the patient’s history and encounter notes. New results and documents can appear in the Inbox, while ticklers show dated tasks. These guides help you move between those CARLOS views and understand their statuses; clinical decisions and work arrangements remain with your clinic.
 
 ## Start here
 

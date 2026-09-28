@@ -2,7 +2,7 @@
 
 [Home](Home) / [Using CARLOS](Using-CARLOS) / [Clinical staff and doctors](Clinical-staff)
 
-Incoming laboratory results and reports appear in the Inbox and can also be viewed in the patient chart. The Inbox helps you locate a new item; the opened report shows its patient, dates, contents, and review controls. CARLOS records whether an item has been read or acknowledged, while clinical interpretation and response remain with the people and processes at your clinic.
+The Inbox is usually where a new lab report first catches your eye. Its row gives the patient, date, and review state; opening it shows the report itself. CARLOS can record that the item was read or acknowledged, but that status does not describe the clinical interpretation or any response outside the report view.
 
 ## Find a result in the Inbox
 

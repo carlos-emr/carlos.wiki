@@ -2,7 +2,7 @@
 
 [Home](Home) / [Using CARLOS](Using-CARLOS) / [Office staff](Office-staff)
 
-CARLOS billing screens draw on the patient, provider, service date, and the clinic’s provincial setup. A claim can be saved, submitted, rejected, or paid at different times. This guide explains where those details and states appear; the clinic’s billing rules determine which codes and claims to use.
+Open billing from an encounter and you will see the patient, provider, service date, and fields configured for the clinic’s province. The claim can then pass through several states: saved, submitted, returned, and eventually reconciled. CARLOS shows those states in different views; your clinic’s billing rules supply the codes and decisions behind them.
 
 ## Enter and inspect a claim
 

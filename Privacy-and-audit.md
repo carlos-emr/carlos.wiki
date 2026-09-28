@@ -2,7 +2,7 @@
 
 [Home](Home) / [Using CARLOS](Using-CARLOS) / [Clinic administration](Clinic-administration)
 
-CARLOS audit and security views can show when an account accessed or changed information. The report is a source of event details, including user, patient, time, and action; it does not by itself explain why an event happened. Your clinic’s privacy process determines who may review the report and how a concern is investigated.
+An audit report can show which account opened or changed a record and when. It cannot tell you why the person did so. Authorized reviewers can use its filters to find the event they are looking for; the clinic’s privacy process governs how that information is interpreted and handled.
 
 ## Find an event
 

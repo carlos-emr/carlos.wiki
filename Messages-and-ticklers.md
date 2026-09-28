@@ -2,7 +2,7 @@
 
 [Home](Home) / [Using CARLOS](Using-CARLOS) / [Office staff](Office-staff)
 
-CARLOS offers messages for communication between staff and ticklers for tasks that remain on a list. Both can carry patient context, but they show different states: a message can be read, while a tickler has an assignee, date, and completion state. That difference helps you choose the tool your clinic uses for the situation.
+A message and a tickler can both refer to the same patient, but they are easier to find in different places. Messenger shows the conversation and whether a message was read. The tickler list shows an assignee, date, and completion state for a task. Your clinic may use either or both for a particular situation.
 
 ## Compose and find a message
 

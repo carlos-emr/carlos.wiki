@@ -12,8 +12,6 @@ Explain the problem with a concrete staff or operator action, then describe the 
 
 A reviewer needs to reproduce the result. Include the exact commands you ran, their outcome, and anything you could not verify. Follow review comments on the same branch and check the final diff before merging. This wiki links to release/2026.08 source; a later code change may need a newer release-specific guide.
 
-Before sending a change for review, check formatting, focused tests, and the affected workflow with fictional data. Explain any release or migration concern plainly. If you discover a documentation gap while working, update the relevant guide so the next contributor does not have to rediscover it.
-
 ## Related pages
 
 [Contributing to the wiki](Contributing-to-the-wiki) · [Testing and quality](Testing-and-quality)

@@ -18,7 +18,7 @@ After apt finishes, run `sudo carlos-ctl check`. Verify sign-in, a chart, a save
 
 > **SCREENSHOT NEEDED — OP-UPGRADE-CHECK:** Show a redacted final `carlos-ctl check` result for the upgraded synthetic site.
 
-Once the service is back, ask a clinic representative to check a small set of everyday tasks as well as the server checks. Record the result and keep the rollback plan until the clinic accepts the upgrade. A migration needs an additional reconciliation of people, encounters, documents, and follow-up work.
+A data migration also needs a reconciliation of people, encounters, documents, and open work; a successful package upgrade check does not cover transferred records.
 
 ## Related pages
 

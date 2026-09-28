@@ -2,7 +2,7 @@
 
 [Home](Home) / [Technical documentation](Technical-documentation) / [Running CARLOS](System-administration)
 
-A few regular checks can reveal a problem before staff discover it during a busy clinic day. Set a routine that someone actually owns, and make sure the result is visible to a backup person. This page focuses on evidence: what was checked, what changed, and what needs attention.
+A few regular checks can reveal a problem before staff discover it during a busy clinic day. Keep a record of the result and who is handling anything that needs attention. The intervals below are a starting point; adjust them to the installation and the clinic's operating arrangements.
 
 ## A short routine that catches trouble early
 

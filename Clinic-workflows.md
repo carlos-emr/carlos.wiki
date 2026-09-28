@@ -2,7 +2,7 @@
 
 [Home](Home) / [Using CARLOS](Using-CARLOS)
 
-A patient’s information can appear in more than one CARLOS screen. The schedule connects to the chart; the chart has separate areas for notes, prescriptions, forms, and documents; the Inbox and task lists show incoming or outstanding items. Use this map to find the tool that holds the record you need. Your clinic decides when and by whom each tool is used.
+The same patient may appear on the schedule, in the eChart, and later in the Inbox or a tickler list. Each screen holds a different part of the record. The tables below help you find the right CARLOS view when a clinic task crosses those areas; your clinic determines how the work itself is organized.
 
 ## During a visit
 
@@ -21,7 +21,7 @@ A patient’s information can appear in more than one CARLOS screen. The schedul
 | An incoming result | [Laboratory results and reports](Laboratory-results-and-reports) | The patient chart or a linked [tickler](Follow-up-and-team-coverage). |
 | A consultation request or report | [Referrals and consultations](Referrals-and-consultations) | [Documents and faxes](Documents-and-faxes) for outgoing and incoming copies. |
 | A patient call or staff message | [Patient contact](Patient-contact-and-follow-up) or [messages](Messages-and-ticklers) | The chart or tickler list, if an item was saved there. |
-| A requested copy of a record | [Requests for patient records](Patient-record-requests) | The chart print or export preview. |
+| A requested copy of a record | [Requests for patient records](Patient-record-requests) | The eChart **Print Notes** PDF and other chart sections. |
 | Items visible during colleague coverage | [Follow-up and team coverage](Follow-up-and-team-coverage) | The Inbox and tickler list for the permitted account or provider. |
 | An entry’s edit history | [Correct a chart entry](Chart-corrections) | [Privacy and audit](Privacy-and-audit) for authorized event views. |
 

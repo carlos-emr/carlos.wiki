@@ -2,7 +2,7 @@
 
 [Home](Home) / [Using CARLOS](Using-CARLOS) / [Clinic administration](Clinic-administration)
 
-Staff accounts, provider records, and role permissions are related settings in CARLOS, but they serve different purposes. An account controls sign-in; a provider record identifies a clinician in schedules and other records; roles and privileges affect the screens and actions available after sign-in. This page shows where an administrator can inspect those settings.
+A clinician can have a provider record on the schedule and a separate account for signing in. Roles and privileges control what that account can open or change. These settings sit together in Administration, but changing one does not automatically change the others.
 
 ## Add or edit an account
 

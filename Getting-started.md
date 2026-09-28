@@ -2,7 +2,7 @@
 
 [Home](Home) / [Using CARLOS](Using-CARLOS)
 
-You may come to CARLOS from a busy front desk, an exam room, or the work of keeping a clinic organized. Start with the screen you need today. The first two guides show how to sign in and recognize the main areas; the visit guide then follows a patient’s work across the schedule, chart, and follow-up lists. You can come back here whenever you need the shorter route to a specific task.
+Start with the screen you need today. [Your first day](Your-first-day) introduces the schedule, patient search, and Inbox, while [Signing in and finding your way](Signing-in-and-navigation) covers navigation and account access. If you want to see how several screens connect during a visit, follow the fictional patient in [Follow a patient visit](Patient-visit-walkthrough).
 
 ## Start here
 

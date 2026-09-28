@@ -2,7 +2,7 @@
 
 [Home](Home) / [Help and support](Help-and-support)
 
-When CARLOS is unavailable, the application cannot show current chart and task states. Your clinic’s downtime plan governs care and temporary records. This page concentrates on what staff and technical support can check in CARLOS when service returns, and where work entered afterward can be found.
+After an outage, being able to sign in is only the first sign that CARLOS is back. The schedule, chart, Inbox, and PDF output may have been affected differently. Your clinic’s downtime plan governs care and temporary records; the checks here show where to see restored application functions and entries made after service returns.
 
 ## See what is working again
 

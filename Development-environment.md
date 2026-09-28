@@ -2,7 +2,7 @@
 
 [Home](Home) / [Technical documentation](Technical-documentation) / [Developing CARLOS](Developer-guide)
 
-A local environment is most useful when it behaves enough like the released application to reproduce a clinic task. This guide gets the services, application, and fictional data into a state where you can see a change in the browser. Use the repository instructions for exact commands and keep credentials out of commits and screenshots.
+A local CARLOS instance lets you follow a clinic task in the browser while you change the code behind it. Set up the services and fictional data first, then check that you can sign in and open a chart. The repository instructions give the exact commands for this release.
 
 ## Prepare a local workspace
 
@@ -12,9 +12,7 @@ Follow the container guide to start the environment and load its test data. Buil
 
 > **SCREENSHOT NEEDED — DEV-SETUP:** Capture the editor's container status, running services, and CARLOS sign-in page for a release/2026.08 local environment. Hide credentials and any host-specific paths.
 
-If setup fails, separate a container start problem from a build problem and a sign-in problem. Collect the command, error, and relevant log section. The local database can be reset, but check the guide first: reset removes test data and may clear cached build dependencies. This page describes how to prepare the environment; no build was run to write this wiki.
-
-Once you can sign in, try a small end-to-end task before making a code change. If setup fails, note which service failed and the command output; that is more useful than “the environment does not work.” Do not use real patient data in a development database.
+Once you can sign in, try a small task in the browser before making a code change. If setup fails, identify whether the container, build, or sign-in failed and save the command output and relevant log section. Check the container guide before resetting the local database: a reset removes test data and may clear cached build dependencies.
 
 ## Related pages
 

@@ -2,7 +2,7 @@
 
 [Home](Home) / [Technical documentation](Technical-documentation) / [Running CARLOS](System-administration)
 
-Set aside time to check the host before installing anything. A wrong operating system, missing package source, or too little storage is much easier to correct before the installer has changed the machine. This page collects the requirements you and the clinic should agree on, then points to the package guide for the exact release details.
+Check the host before installing CARLOS. An unsupported operating system, unavailable package source, or too little storage is easier to correct before the installer has changed the machine. Use the package guide linked below for the exact requirements of the release you are installing.
 
 ## Choose an environment
 

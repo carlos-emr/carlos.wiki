@@ -2,7 +2,7 @@
 
 [Home](Home) / [Using CARLOS](Using-CARLOS) / [Clinical staff and doctors](Clinical-staff)
 
-The eChart collects information from many visits in one patient record. Its header identifies the patient; the cumulative patient profile (CPP), notes, medications, results, and other sections provide different views of that record. This page explains where to find those areas and what a saved encounter note looks like in CARLOS.
+From a schedule row or patient search, the eChart opens with the patient’s name and identifiers in the header. The cumulative patient profile (CPP) and each chart section then show different kinds of information. An encounter note lives alongside medications, results, forms, and other records; saving the note does not change their separate states.
 
 ## Read the chart screen
 

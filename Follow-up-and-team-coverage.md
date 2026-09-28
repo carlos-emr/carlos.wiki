@@ -2,7 +2,7 @@
 
 [Home](Home) / [Using CARLOS](Using-CARLOS) / [Clinical staff and doctors](Clinical-staff)
 
-CARLOS has more than one place to see unfinished work. Results and documents can appear in the Inbox; ticklers keep tasks on a dated list. This page explains what those views show and how they can help someone working from another colleague’s list. Your clinic decides who covers which work and when.
+When you have access to a colleague’s work list, the Inbox and ticklers answer different questions. The Inbox shows incoming results and documents with their review state. A tickler shows a dated task and its assignee. During coverage, these views can help you see which items are there and what has been recorded so far.
 
 ## Find work in the Inbox
 

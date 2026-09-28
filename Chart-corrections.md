@@ -2,7 +2,7 @@
 
 [Home](Home) / [Using CARLOS](Using-CARLOS) / [Clinical staff and doctors](Clinical-staff)
 
-CARLOS displays different edit options for a draft, a signed note, a form, a prescription, or an imported result. This page helps you find the state of an entry and the correction or amendment control available to your role. The clinic’s documentation and privacy processes determine which change is appropriate.
+A correction starts with the record that contains the error. A draft note may still have an edit control, while a signed note or imported result can have a different history and permission requirement. Look at the entry’s status in CARLOS first; the clinic’s documentation and privacy rules determine the appropriate change.
 
 ## See the entry’s state
 

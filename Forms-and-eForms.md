@@ -2,7 +2,7 @@
 
 [Home](Home) / [Using CARLOS](Using-CARLOS) / [Clinical staff and doctors](Clinical-staff)
 
-Forms in CARLOS can pull patient details from the chart and save a completed copy back to it. The form editor, saved chart entry, and print or PDF view are related but distinct. This guide shows where each appears so you can tell what the application has recorded.
+Opening an eForm from a patient chart can fill some fields from that chart. Saving creates a chart entry; printing or opening its PDF shows the pages someone would receive. These are different views of the same work, and checking the PDF can reveal a page break or carried-forward detail that is easy to miss in the editor.
 
 ## Open and save a form
 

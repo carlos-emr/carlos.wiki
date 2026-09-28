@@ -2,7 +2,7 @@
 
 [Home](Home) / [Using CARLOS](Using-CARLOS) / [Clinic administration](Clinic-administration)
 
-CARLOS can hold reusable eForms, note templates, and letter templates. Their Administration views show the library and editing or import controls; a patient chart shows how a selected version opens for use. The two views let you compare a shared template with the form someone sees in a chart.
+A form in the Administration library is not the same thing as a completed form in a patient chart. The library holds the reusable template; opening it from a chart shows any patient details it carries in. Check both views when you need to understand what a template change would look like to staff.
 
 ## Find a template in the library
 

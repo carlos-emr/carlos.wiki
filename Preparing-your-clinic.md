@@ -2,7 +2,7 @@
 
 [Home](Home) / [Using CARLOS](Using-CARLOS) / [Clinic administration](Clinic-administration)
 
-The Administration screens hold many of the settings that shape a clinic’s CARLOS installation. This page points to the places where those settings appear and the everyday screens that reflect them. It is useful when you are checking how a configured feature looks to staff.
+An appointment type entered in Administration should appear when staff book a visit. A form added to the library should be available from the chart. Those are examples of why setup is worth checking in two places: the setting itself and the screen that uses it.
 
 ## See the shared settings
 

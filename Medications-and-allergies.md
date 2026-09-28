@@ -18,9 +18,9 @@ The drug search lists available reference entries. Once a drug is selected, the 
 
 ## Check the saved and delivery states
 
-Printing, faxing, or another delivery option can follow saving, depending on clinic configuration. The chart shows the prescription record, while the delivery view shows whether an outgoing attempt is pending, sent, or failed. These are separate states. If drug search is empty, technical staff can check the [drug-reference service](Integrations-and-services).
+Printing or faxing can follow saving, depending on clinic configuration. The prescribing view can show that a fax was queued; its eventual delivery is checked in **Manage Faxes** by someone with fax-status permission. The saved prescription remains in the chart regardless of the fax result. If drug search is empty, technical staff can check the [drug-reference service](Integrations-and-services).
 
-> **SCREENSHOT NEEDED — CL-RX-STATUS:** Show the saved fictional prescription in the chart and its delivery or fax status, including a pending state if available.
+> **SCREENSHOT NEEDED — CL-RX-STATUS:** Show the saved fictional prescription in the chart and the queued-fax indication in the prescribing view. Use a separate **Manage Faxes** crop from an authorized account if showing eventual delivery status.
 
 ## Related pages
 

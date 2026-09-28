@@ -2,7 +2,7 @@
 
 [Home](Home) / [Using CARLOS](Using-CARLOS) / [Getting started](Getting-started)
 
-Use this page to find the CARLOS screen for a common task and the state to look for afterward. It is a map of application controls, not a checklist for clinical decisions. Open a linked guide for the fields, filters, and possible states on that screen.
+Use this table when you need to find an appointment status, a result, or an open tickler. It points to the CARLOS view that holds the information and to a fuller guide for that screen.
 
 ## Find the screen you need
 

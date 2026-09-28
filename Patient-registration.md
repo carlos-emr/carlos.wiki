@@ -2,7 +2,7 @@
 
 [Home](Home) / [Using CARLOS](Using-CARLOS) / [Office staff](Office-staff)
 
-The demographic record is the patient identity CARLOS uses across the schedule, chart, documents, and messages. The search view can find an existing record before a new one is created; the demographic editor shows the identifying and contact fields that will be saved. This page explains those two screens and how to check their result.
+Patient search and the demographic editor work together. Search shows possible existing records; the editor holds identifiers, contact details, and provider information used elsewhere in CARLOS. After a change, the saved demographic view shows which values the schedule and chart can draw on.
 
 ## Search for a patient
 

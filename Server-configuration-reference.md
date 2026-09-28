@@ -16,7 +16,7 @@ All operator-owned files for the Debian installation live under `/etc/carlos-emr
 | `modsecurity/` | Web application firewall policy and exclusions | `sudo carlos-ctl waf reload`, then check a representative request. |
 | `tomcat/` | Private Tomcat configuration | Restart and check. |
 
-`carlos-emr.env` is read by systemd, so shell expansions and command substitution are not evaluated. Keep secrets out of shared tickets and screenshots. The backup password must be stored away from this machine as well; losing it makes retained backups unreadable. Consult the [operator reference](https://github.com/carlos-emr/carlos/blob/release/2026.08/docs/carlos-ctl.md) before changing a setting whose effect is unclear.
+`carlos-emr.env` is read by systemd, so shell expansions and command substitution are not evaluated. Keep secrets out of shared tickets and screenshots. Store a separate copy of the backup password off the host; losing both that copy and `backup.env` makes retained backups unreadable. Consult the [operator reference](https://github.com/carlos-emr/carlos/blob/release/2026.08/docs/carlos-ctl.md) before changing a setting whose effect is unclear.
 
 > **SCREENSHOT NEEDED — OP-CONFIG:** Capture a synthetic terminal with the names of these files and the relevant `carlos-ctl` apply command. Redact values; the image should teach which file controls which service.
 

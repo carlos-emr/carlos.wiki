@@ -2,7 +2,7 @@
 
 [Home](Home) / [Technical documentation](Technical-documentation) / [Developing CARLOS](Developer-guide)
 
-Before using an interface, identify the job it needs to do and which account is allowed to do it. The same patient data can appear through a browser workflow, an import, or an API, but their permissions and error handling may differ. This page helps you locate the maintained interface and verify its behavior against a fictional record.
+Before using an interface, identify the job it needs to do and which account is allowed to do it. The same patient data can appear through a browser workflow, an import, or an API, but permissions and error handling may differ. Check the maintained interface against a fictional record before relying on it for a larger transfer.
 
 ## Choose an interface for a real task
 

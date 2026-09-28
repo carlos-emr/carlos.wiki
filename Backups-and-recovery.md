@@ -2,11 +2,11 @@
 
 [Home](Home) / [Technical documentation](Technical-documentation) / [Running CARLOS](System-administration)
 
-A backup matters only if you can read it and use it to reopen the clinic. In CARLOS, the records in the database and the files attached to those records both matter. This guide separates the daily evidence that a backup is working from the harder decision of which point in time to restore after an incident.
+CARLOS keeps structured records in MariaDB and uploaded files in a document store. A recovery needs both. The Debian package backs them up with restic, but the useful questions are whether the latest backup completed, whether it can be read, and which point in time the clinic would recover after an incident.
 
 ## Know what the backup includes
 
-The Debian installation uses restic for scheduled encrypted backups. A usable recovery must cover both database records and stored documents, as well as the configuration and credentials needed to read them. Keep the repository and `RESTIC_PASSWORD` away from the application server. A second synchronized server does not preserve an earlier clean state if bad data is copied to it.
+The Debian installation uses restic for scheduled encrypted backups. A usable recovery must cover both database records and stored documents, as well as the configuration and credentials needed to read them. The server reads `RESTIC_PASSWORD` from the protected `/etc/carlos-emr/backup.env` file; keep a separate copy of that password off the host and use an off-host backup repository. A second synchronized server does not preserve an earlier clean state if bad data is copied to it.
 
 ## Check the routine
 

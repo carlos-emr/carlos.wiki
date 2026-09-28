@@ -2,7 +2,7 @@
 
 [Home](Home) / [Using CARLOS](Using-CARLOS)
 
-Many office tasks use more than one CARLOS screen. A booking appears on the schedule, patient details come from demographics, and a claim or fax has its own status. These guides show where to find each record, which fields CARLOS stores, and how to see what was saved.
+A patient’s booking, contact details, bill, and fax do not all live on one screen. The schedule shows the appointment, demographics holds the current details, and billing or faxing has its own status. The guides below show where to find each record and how to see what CARLOS saved.
 
 ## Start here
 
@@ -20,7 +20,7 @@ Choose the CARLOS tool you need. The guides explain its controls and the other v
 | [Documents and faxes](Documents-and-faxes) | Find incoming documents, preview outgoing faxes, and read delivery status. |
 | [Messages, tasks, and reminders](Messages-and-ticklers) | Send messages, assign tasks, and keep track of follow-up. |
 | [Patient contact and follow-up](Patient-contact-and-follow-up) | Record a call or request and find its message or task state. |
-| [Requests for patient records](Patient-record-requests) | Use the chart print and export views to inspect a requested copy. |
+| [Requests for patient records](Patient-record-requests) | Use eChart **Print Notes** and find other saved chart material. |
 
 ## Related pages
 

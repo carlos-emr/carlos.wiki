@@ -2,7 +2,7 @@
 
 [Home](Home) / [Using CARLOS](Using-CARLOS) / [Office staff](Office-staff)
 
-A patient call or message can be recorded in CARLOS so the information stays connected to the right chart. Depending on the purpose, staff may use a patient message, a chart entry, or a tickler. This guide explains what each tool records and where the saved item can be found.
+If a patient calls about an appointment, CARLOS can keep a note of the contact with their chart. A staff message can carry the question to another account; a tickler can keep a dated task on a list. The screen you use depends on your clinic’s practice, but each saved item should be findable from its own view.
 
 ## Record the contact
 

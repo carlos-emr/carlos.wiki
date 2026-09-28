@@ -2,11 +2,15 @@
 
 [Home](Home) / [Using CARLOS](Using-CARLOS) / [Office staff](Office-staff)
 
-The schedule brings together dates, providers, locations, and appointment types. Before opening a booking, look at the schedule heading so you know which day and provider the rows belong to. The editor then shows the patient and slot you are changing; CARLOS can display the resulting appointment or cancellation back on the schedule.
+Start with the heading above the schedule: it tells you which date, provider, and location you are looking at. A free slot opens a new booking; an occupied one opens an existing appointment. After you save, the row on that schedule shows the current booking and its status.
 
 ## Use the schedule and appointment editor
 
 Start with the date, provider, and location selectors. An available slot opens the booking editor, while an existing row opens that appointment’s details. Search for the patient from the editor and use the identifiers shown in the results to select the intended record. [Patient registration](Patient-registration) explains the search and demographic views when the patient is not easy to find.
+
+The example below shows the **Make an Appointment** editor with patient search open. The appointment has not been saved; the patient, type, and other booking details still need checking in the editor.
+
+<img width="843" height="603" alt="Make an Appointment editor showing date, time, provider, and an open patient search before the booking is saved" src="https://github.com/user-attachments/assets/d0644e07-3d37-40ff-8102-0f760dac4d81" />
 
 > **SCREENSHOT NEEDED — CL-APPOINTMENT-SCHEDULE:** Show a fictional schedule with its date, provider, location, and an available slot clearly visible. Highlight where an existing appointment is opened.
 

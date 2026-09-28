@@ -32,7 +32,7 @@ The guides cover the 2026.08 release line. Pages with a **SCREENSHOT NEEDED** ma
 - [Documents and faxes](Documents-and-faxes) — View document intake, fax previews, and delivery states.
 - [Messages, tasks, and reminders](Messages-and-ticklers) — Send messages, assign tasks, and keep track of follow-up.
 - [Patient contact and follow-up](Patient-contact-and-follow-up) — See where calls, messages, tasks, and responses are recorded.
-- [Requests for patient records](Patient-record-requests) — Use chart print and export choices, then inspect the preview.
+- [Requests for patient records](Patient-record-requests) — Use eChart **Print Notes** and locate other chart material separately.
 
 ### Clinical staff and doctors
 

@@ -4,7 +4,7 @@
 
 **Reviewed:** 2026-09-28 · **Documentation baseline:** `release/2026.08` at `4d4f29b`
 
-The site now gives clinic readers a route through their work and technical readers separate routes for running and developing CARLOS. The topic guides explain controls, saved states, common exceptions, and where related records appear. Every guide can be reached from [Contents](Contents); the sidebar groups direct links without hiding the main overviews, contents, or help.
+Clinic readers can begin with their work, while technical readers have separate routes for operating and developing CARLOS. [Contents](Contents) lists every guide. The sidebar keeps the main entry points visible and groups the longer topic lists.
 
 ## What the review found
 
@@ -25,6 +25,8 @@ Expandable groups keep the sidebar readable as topics grow. Essential links stay
 
 ## Accuracy and voice
 
-The guides were written from the 2026.08 source, its maintained operator documentation, and its browser workflow checks. They were not tested in a running application during this pass. Screen labels, role differences, and local service behavior still need the live review listed in the [roadmap](Documentation-roadmap). The editorial review replaced catalogue-like openings with connected prose. A later pass clarified the boundary between explaining CARLOS and prescribing clinic policy: coverage, patient contact, and other care processes are described through the screens and records they may use, without assigning duties or setting timelines. Technical pages explain commands and their effects without assuming an experienced operator.
+The guides were checked against the 2026.08 source, its operator documentation, and its browser workflow checks. That review caught a misleading description of a single chart export: the eChart **Print Notes** dialog offers note choices and several additional chart sections, while documents and eForms are opened separately. It also clarified where fax status is visible and where the packaged backup reads its password. These are source checks, not a substitute for using a running installation. Screen labels, role differences, and local service behavior still need the live review in the [roadmap](Documentation-roadmap).
+
+The language review removed repeated introductory formulas and duplicate instructions. Clinic guides describe what an Inbox, tickler, message, or chart entry can show during a workflow. They leave staffing, coverage arrangements, contact timing, and care decisions to the clinic. Technical guides explain where to run commands and what result to check.
 
 The remaining editorial check belongs with the live review: have office, clinical, and junior technical readers use the relevant screens, read unclear passages aloud, and correct the descriptions against what they saw. Do not mark a page screen-reviewed until its text and images match the exact CARLOS build.

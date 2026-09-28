@@ -18,7 +18,7 @@ Check the patient chart, Inbox or work list, date range, assignee, and read or a
 
 ## Printing or saving did not behave as expected
 
-Reopen the item to see whether it saved. Preview the PDF before sending; check patient, all pages, and recipient. If a fax shows pending or failed, check its status before retrying to avoid duplicates. For a repeated error, record the exact message and time and [contact support](Help-and-support) without sharing patient information in a public issue.
+Reopen the item to see whether it saved. The PDF preview shows the pages and patient details that will be printed or sent. A fax submission has its own queue state; an account with fax-status permission can check **Manage Faxes** before a retry creates a duplicate. For a repeated error, record the exact message and time and [contact support](Help-and-support) without sharing patient information in a public issue.
 
 > **SCREENSHOT NEEDED — SH-PROBLEMS-ACCESS:** Show a fictional staff account whose missing menu is explained by its role, with no credentials visible.
 

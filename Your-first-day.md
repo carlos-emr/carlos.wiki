@@ -2,7 +2,7 @@
 
 [Home](Home) / [Using CARLOS](Using-CARLOS) / [Getting started](Getting-started)
 
-On a day when you use CARLOS, the first useful landmarks are the signed-in account, schedule, patient search, and Inbox. Your clinic may configure these areas differently for each role. This page helps you recognize where to find them and what each view shows.
+Once you sign in, the schedule, patient search, and Inbox are useful landmarks. Their contents depend on your account and the clinic’s setup, so your screen may differ from a colleague’s. Here is where each area sits and what to look for when you open it.
 
 ## Find your starting screens
 

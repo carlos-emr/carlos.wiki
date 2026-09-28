@@ -2,7 +2,7 @@
 
 [Home](Home) / [Using CARLOS](Using-CARLOS) / [Clinical staff and doctors](Clinical-staff)
 
-A consultation request begins in the patient chart. CARLOS can hold the request, its recipient and supporting material, a send or print action, and later consultation reports. Those are separate records or states, so this guide shows where to see each one. The clinical reason, destination, and timing come from the clinician and your clinic’s usual process.
+The consultation request in a patient chart holds the recipient, reason, and attached material. Saving it, faxing it, and receiving a specialist’s report leave different traces in CARLOS. The screens below show where to find each one; the clinical choice of recipient and timing stays with the clinician and clinic.
 
 ## Prepare the request in the chart
 
@@ -12,7 +12,7 @@ Open the patient’s chart and the consultation request or approved form used by
 
 ## Check the send and tracking views
 
-If the request is sent through a configured fax service, use its delivery status to distinguish queued, sent, and failed attempts. Printing or saving has a different status from fax delivery. The consultation list or a related tickler can show requests that are still open and any task your clinic has recorded against them. Open the record to see what changed rather than inferring an outcome from a schedule or note.
+If the request is faxed, its consultation view can show a fax log. That record is more useful than assuming a saved request was delivered. Staff with fax-status permission can also inspect **Manage Faxes** under Administration for the queue’s current state. The consultation list and any related tickler show the request and task states separately; open each record to see what CARLOS has stored.
 
 > **SCREENSHOT NEEDED — CL-REFERRAL-TRACKING:** Show where staff review a fictional sent referral and its outstanding booking or response task, including owner and status.
 

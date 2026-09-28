@@ -2,19 +2,23 @@
 
 [Home](Home) / [Using CARLOS](Using-CARLOS) / [Office staff](Office-staff)
 
-CARLOS can help assemble a copy of the material held in a patient chart. Its print and export views let authorized staff choose sections and inspect the output. The clinic’s records process determines whether a request may be fulfilled, what belongs in the copy, and how it is released.
+The patient chart has several print routes, and they do not all produce the same material. In the eChart, **Print Notes** can produce a PDF of notes with selected chart sections. Documents and completed eForms live in their own areas. The clinic’s records process determines what may be included in a copy and how it is released.
 
-## Locate the material in the chart
+## Print notes from the eChart
 
-Open the patient chart and use the print or export choices available to your role. Notes, documents, laboratory results, and forms can live in different chart sections, so the selection view matters: it shows which material will be included and, where supported, the date range. A request for one part of the chart does not mean every section is selected automatically.
+Open the eChart and choose **Print Notes**. Its dialog offers selected notes, all notes, or notes in a date range. Separate print icons can add the cumulative patient profile (CPP), prescriptions, labs, preventions, and allergies. Check the selected option and each icon before producing the PDF; the dialog does not add documents or eForms to that output.
 
-> **SCREENSHOT NEEDED — CL-RECORD-REQUEST-OPTIONS:** Show chart print or export choices for a fictional patient, including how the requested sections and dates are selected.
+> **SCREENSHOT NEEDED — CL-RECORD-REQUEST-OPTIONS:** Show the eChart **Print Notes** dialog for a fictional patient. Include selected/all/date-range note choices, the from/to dates, and the CPP, Rx, labs, preventions, and allergies print icons.
 
-## Check the generated copy
+## Find other chart material
 
-Open the print or export preview to see the sections and pages CARLOS generated. A preview can reveal a missing attachment, unexpected page, or wrong date range before any copy leaves the application. The output is a separate artifact from the underlying chart, so returning to the chart does not change an already generated copy.
+The Documents and eForms sections let you open those saved items separately. A record copy may therefore involve more than the PDF produced by **Print Notes**. Use the available print or download control for each item your clinic has chosen to include. CARLOS does not make the note-print dialog a single export of every chart section.
 
-> **SCREENSHOT NEEDED — CL-RECORD-REQUEST-PREVIEW:** Show the preview of the fictional requested copy, with enough pages or section headings to verify its scope. Do not show a complete identifiable chart.
+## Check the output
+
+Open the generated PDF to see what the note-print selection produced. Its patient header, dates, and section headings help you compare the output with the choices in the dialog. A PDF already generated from the chart is a separate file; changing a chart entry afterward does not alter that copy.
+
+> **SCREENSHOT NEEDED — CL-RECORD-REQUEST-PREVIEW:** Show the opened fictional eChart PDF with the patient header and enough section headings to check the **Print Notes** selection. Do not show a complete identifiable chart.
 
 If the request leads to an outgoing fax or another document, [Documents and faxes](Documents-and-faxes) explains its preview and delivery status. Technical staff planning a move between systems can use [Data import and export](Data-import-and-export); that is a different kind of transfer.
 

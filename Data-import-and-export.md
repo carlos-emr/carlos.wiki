@@ -6,7 +6,7 @@ Moving data is a clinic project as well as a technical one. Before writing a fil
 
 ## Define the transfer before moving data
 
-Agree whether this is a clinic migration, a report export, or a single patient's requested record copy. Name the source and destination, authorized people, data categories, date range, identifiers, and accepted format. A printout or PDF of one chart is a different job from transferring a working clinic database. Use [Requests for patient records](Patient-record-requests) for the office workflow.
+Agree whether this is a clinic migration, a report export, or a single patient's requested record copy. Name the source and destination, authorized people, data categories, date range, identifiers, and accepted format. A copy assembled from one patient’s chart sections is a different job from transferring a working clinic database. Use [Requests for patient records](Patient-record-requests) for the office use of chart printing.
 
 For a migration, inventory patients, encounters, documents, forms, results, medication history, and provider links. Check what the target release can import and what needs manual review. Rehearse with a protected copy, record counts and sample records, and test real clinic tasks on the destination. Agree a cutover time, what happens to work entered after the copy, and how to return to the source if verification fails.
 
@@ -14,7 +14,7 @@ For a migration, inventory patients, encounters, documents, forms, results, medi
 
 The project's migration tooling has specific scope and assumptions. Use a maintained release procedure for the exact source system; do not run a legacy database script on a live CARLOS database because its filename seems relevant. Protect exported files and record when temporary copies are removed.
 
-Reconciliation should include attachments, relationships, and open work, not only the number of patient rows. Ask the clinic to sign off on the records they rely on in daily practice. Keep import files and temporary exports in controlled storage and agree on when they will be removed.
+Include attachments, relationships, and open work in the reconciliation, not only patient counts. Have the people who use those records check representative examples before the destination becomes the working system.
 
 ## Related pages
 

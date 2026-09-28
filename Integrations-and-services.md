@@ -2,7 +2,7 @@
 
 [Home](Home) / [Technical documentation](Technical-documentation) / [Running CARLOS](System-administration)
 
-A successful connection test does not always mean a message reached the right chart or destination. Treat each integration as a path with a sender, an application handoff, and a place where staff can see the outcome. This page helps you find that path for lab, fax, drug, and rendering services.
+A successful connection test does not always mean a message reached the right chart or destination. For each integration, identify the sender, the handoff into CARLOS, and the screen where staff can see the outcome. The lab, fax, drug, and PDF services each have different checks along that path.
 
 ## Set up one connection at a time
 
