@@ -86,6 +86,7 @@ The guides cover the 2026.08 release line. Pages with a **SCREENSHOT NEEDED** ma
 
 - [Administration commands](Administration-command-reference) — Look up command syntax, effects, and output.
 - [Server configuration reference](Server-configuration-reference) — Look up settings and how changes take effect.
+- [`carlos.properties` reference](Carlos-properties-reference) — Application keys, valid formats, and defaults.
 - [Integrations and services](Integrations-and-services) — Configure and check supporting services.
 
 ### Developing CARLOS

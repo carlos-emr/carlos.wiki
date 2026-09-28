@@ -73,6 +73,7 @@
 - [Install CARLOS on Ubuntu](Installation-and-deployment)
 - [Data import and export](Data-import-and-export)
 - [Configuration reference](Server-configuration-reference)
+- [`carlos.properties` keys](Carlos-properties-reference)
 - [Administration commands](Administration-command-reference)
 - [Integrations and services](Integrations-and-services)
 
