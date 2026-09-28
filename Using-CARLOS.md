@@ -6,6 +6,10 @@ Welcome to your everyday CARLOS guides. Start with the work you do. No server or
 
 **New to CARLOS?** Begin with [Getting started](Getting-started) and [Your first day](Your-first-day).
 
+## Learn a complete workflow
+
+The planned [patient visit walkthrough](Patient-visit-walkthrough) connects booking, chart work, and follow-up using a fictional patient. For a single task, choose your role below.
+
 ## Find your work
 
 ### Office staff
@@ -38,6 +42,8 @@ These topics are shared across clinic roles:
 > **Starter guides:** Detailed steps and screenshots are being prepared. Your clinic’s support contact can help with current local workflows.
 
 ## Need a hand?
+
+[Help with common problems](Common-problems) · [When CARLOS is unavailable](Downtime-and-return-to-service)
 
 [Get help](Help-and-support) · [Look up a term](Glossary) · [Browse all topics](Contents)
 

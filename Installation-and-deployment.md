@@ -6,6 +6,8 @@ Prepare a CARLOS environment and plan its initial deployment.
 
 **For:** People running CARLOS, including junior technical staff.
 
+**Planned format:** Guided setup.
+
 > **Starter page** · Detailed instructions and examples are being prepared.
 
 New to servers? Start with [Server basics](Server-basics). The walkthrough will explain each command, where to run it, and how to confirm the result.
@@ -27,3 +29,5 @@ These links open technical documentation on the project's `develop` branch. Chec
 ## Related pages
 
 [Server security](Server-security) · [Clinic configuration](Clinic-configuration)
+
+[Requirements and compatibility](Requirements-and-compatibility) · [Prepare your clinic for CARLOS](Preparing-your-clinic)

@@ -6,6 +6,8 @@ Start with the route that matches the help you need.
 
 **On this page:** [Choose a support route](#choose-a-support-route) · [Prepare a report](#prepare-a-useful-problem-report) · [Clinic contacts](#find-your-clinics-support-details)
 
+For application symptoms, start with [Help with common problems](Common-problems). For an interruption affecting clinic work, see [When CARLOS is unavailable](Downtime-and-return-to-service).
+
 For help navigating these pages, see [Finding your way around this wiki](Using-this-wiki).
 
 ## Choose a support route

@@ -6,6 +6,8 @@ Plan security documentation for a CARLOS deployment.
 
 **For:** People running CARLOS, including junior technical staff.
 
+**Planned format:** Topic overview with task guides.
+
 > **Starter page** · Detailed instructions and examples are being prepared.
 
 ## Planned coverage

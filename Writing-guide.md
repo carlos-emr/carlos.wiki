@@ -4,7 +4,7 @@
 
 Use this guide to turn a starter page into documentation that its intended reader can follow.
 
-**On this page:** [Audience](#write-for-the-reader) · [Page structure](#structure-a-helpful-page) · [Templates](#page-templates) · [Presentation](#presentation-and-accessibility) · [Review](#review-checklist)
+**On this page:** [Audience](#write-for-the-reader) · [Guide types](#choose-a-guide-type) · [Page structure](#structure-a-helpful-page) · [Templates](#page-templates) · [Presentation](#presentation-and-accessibility) · [Review](#review-checklist)
 
 ## Write for the reader
 
@@ -29,6 +29,28 @@ State language and tool prerequisites, then explain CARLOS-specific conventions.
 ### Shared material
 
 Keep a single guide for a task used by several roles, and link to it from each relevant overview. Help, definitions, release information, and contribution guidance are shared. Where the actions differ by audience, use clearly labelled sections or separate task guides with cross-links.
+
+## Choose a guide type
+
+Keep the audience as the main navigation choice. Within that audience, distinguish the reader’s immediate need:
+
+| Need | Guide type | What to write |
+| --- | --- | --- |
+| Learn through practice | Tutorial | A complete example, a practice setup, ordered milestones, and a clear finish. |
+| Complete a job | Task guide | One outcome, prerequisites, steps, and a success check. |
+| Look up a detail | Reference | Consistent fields, values, defaults, constraints, and version applicability. |
+| Understand the system | Explanation | Concepts, relationships, rationale, and links to practical tasks. |
+| Resolve a problem | Troubleshooting | Recognizable symptom, possible causes, checks, remedy, verification, and escalation. |
+
+This adapts [Diátaxis](https://diataxis.fr/) and [GitLab’s topic types](https://docs.gitlab.com/development/documentation/topic_types/) to the wiki. A tutorial can link several task guides; an explanation can link a reference. Make the purpose clear instead of combining every kind of detail into one long procedure.
+
+### Grow the stubs carefully
+
+The **Planned format** and **Planned coverage** on each starter page define its writing scope. Broad module pages, such as appointments or billing, will become short topic overviews linking focused task guides as those guides are written. Keep their existing URLs.
+
+Create a separate task page when it has a distinct outcome and enough verified content to be useful. Keep small variations together. Do not generate a separate empty page for every planned bullet.
+
+Before documenting behaviour, verify that the feature exists in the relevant CARLOS release and configuration. Another EMR’s documentation can inform structure but is not evidence of a CARLOS capability. Add province, external service, and permission prerequisites where they affect the task.
 
 ## Structure a helpful page
 

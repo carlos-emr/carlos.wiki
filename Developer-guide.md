@@ -8,7 +8,7 @@ Welcome to the CARLOS codebase. Find starting points for setting up a developmen
 
 ## Start here
 
-Begin with [Development environment](Development-environment), then read [Architecture and codebase](Architecture-and-codebase) and [Testing and quality](Testing-and-quality). Use [Contributing code](Contributing-code) to prepare your first change.
+Begin with [Development environment](Development-environment), then follow [Make your first code change](Your-first-code-change). Read [Architecture and codebase](Architecture-and-codebase) when you need the wider picture. Use [Testing and quality](Testing-and-quality) and [Contributing code](Contributing-code) for ongoing work.
 
 **Starting knowledge:** Basic programming and Git. The guides will introduce CARLOS-specific tools and conventions, explain the purpose of each setup step, and show how to verify your work.
 
@@ -21,6 +21,7 @@ All topics below are **starter pages**. Detailed walkthroughs are planned.
 | Topic | What you will find here |
 | --- | --- |
 | [Development environment](Development-environment) | Set up a workspace for exploring and changing CARLOS. |
+| [Make your first code change](Your-first-code-change) | Follow a guided example from code exploration through verification and review. |
 | [Architecture and codebase](Architecture-and-codebase) | Find your bearings in the application and its source tree. |
 | [Database and migrations](Database-and-migrations) | Find guidance for understanding and changing the data model. |
 | [APIs and interfaces](APIs-and-interfaces) | Find documentation for application interfaces and integration development. |

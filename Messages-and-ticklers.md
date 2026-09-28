@@ -6,6 +6,8 @@ Coordinate work and follow-up across the team.
 
 **For:** Office staff; also useful to clinical teams sharing these tasks.
 
+**Planned format:** Topic overview with task guides.
+
 > **Starter page** · Detailed instructions and examples are being prepared.
 
 ## Planned coverage

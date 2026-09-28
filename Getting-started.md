@@ -8,7 +8,7 @@ Welcome to CARLOS. Start here to get oriented, prepare for your first day, and f
 
 ## Start here
 
-Begin with [Your first day](Your-first-day). Then choose your everyday tasks from [Using CARLOS](Using-CARLOS).
+Begin with [Your first day](Your-first-day). Continue with the [patient visit walkthrough](Patient-visit-walkthrough), then choose your everyday tasks from [Using CARLOS](Using-CARLOS).
 
 ## In this guide
 
@@ -18,6 +18,7 @@ All topics below are **starter pages**. Detailed walkthroughs are planned.
 | --- | --- |
 | [Your first day](Your-first-day) | Prepare for your first day with CARLOS. |
 | [Signing in and finding your way](Signing-in-and-navigation) | Get comfortable moving around CARLOS. |
+| [Follow a patient visit](Patient-visit-walkthrough) | Practise a complete workflow with a fictional patient and your trainer. |
 | [Training and quick reference](Training-and-quick-reference) | Find short learning materials for everyday work. |
 
 ## Keep exploring

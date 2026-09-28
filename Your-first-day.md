@@ -6,6 +6,8 @@ Prepare for your first day with CARLOS.
 
 **For:** Everyone learning to use CARLOS in a clinic.
 
+**Planned format:** Orientation and checklist.
+
 > **Starter page** · Detailed instructions and examples are being prepared.
 
 ## Planned coverage

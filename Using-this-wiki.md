@@ -25,6 +25,12 @@ Longer reference pages have an **On this page** list that jumps to their section
 
 A link to a particular section can be bookmarked or shared with a colleague.
 
+## Choose the right kind of guide
+
+A **guided practice** page will take you through a complete example. A **task guide** will help you do one job. A **reference** will help you look up a setting or detail. An **explanation** will help you understand the system. **Troubleshooting** will start with a problem you can recognize.
+
+Starter pages show their planned format so you know what to expect as the documentation grows.
+
 ## Know what is ready
 
 A **starter page** describes the guide that will be written. A **draft guide** has instructions awaiting review. A **reviewed guide** identifies the CARLOS version and setup its instructions were checked against.

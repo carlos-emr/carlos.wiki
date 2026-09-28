@@ -6,6 +6,8 @@ Learn the terms and tools used when you install and look after CARLOS. This will
 
 **For:** Junior technical staff and anyone preparing to run CARLOS themselves.
 
+**Planned format:** Introductory explanation.
+
 > **Starter page** · An introductory walkthrough and worked examples are planned.
 
 ## Planned coverage

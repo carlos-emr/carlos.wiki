@@ -6,6 +6,8 @@ Find guidance for understanding and changing the data model.
 
 **For:** Developers, testers, and contributors.
 
+**Planned format:** Explanation and task guides.
+
 > **Starter page** · Detailed instructions and examples are being prepared.
 
 ## Planned coverage

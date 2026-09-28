@@ -4,6 +4,8 @@
 
 Find published CARLOS versions and plan for changes that affect your team.
 
+**Planned format:** Release reference.
+
 > **Starter page** · A staff-friendly summary of changes is planned.
 
 ## Available now

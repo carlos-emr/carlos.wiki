@@ -6,6 +6,8 @@ Find your bearings in the application and its source tree.
 
 **For:** Developers, testers, and contributors.
 
+**Planned format:** Explanation.
+
 > **Starter page** · Detailed instructions and examples are being prepared.
 
 ## Planned coverage

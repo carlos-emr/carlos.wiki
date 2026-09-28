@@ -11,9 +11,10 @@ A starting point for installing CARLOS and keeping it available for your clinic.
 ## Start here
 
 1. [Learn the server basics](Server-basics): understand the parts of an installation and where you will run commands.
-2. [Plan and install CARLOS](Installation-and-deployment): prepare an environment, follow the setup steps, and check that it works.
+2. [Check requirements and compatibility](Requirements-and-compatibility), then [install CARLOS](Installation-and-deployment): prepare an environment, follow the setup steps, and check that it works.
 3. [Set up backups and practise recovery](Backups-and-recovery): establish how you will recover data and service.
-4. [Learn routine checks and troubleshooting](Monitoring-and-troubleshooting): recognize a healthy system and know where to look when something fails.
+4. Coordinate [clinic readiness](Preparing-your-clinic) and [data transfer](Data-import-and-export), where needed, before live use.
+5. Establish [routine maintenance](Routine-maintenance) and learn [troubleshooting](Monitoring-and-troubleshooting): recognize a healthy system and know where to look when something fails.
 
 ## What to expect from these guides
 
@@ -21,17 +22,25 @@ Each completed walkthrough will explain prerequisites, where to perform each ste
 
 > **Starter guides:** The walkthroughs are still being written. Existing technical references are linked from the topic pages; those references may assume more experience.
 
-## Browse the topics
+## Learn and prepare
 
-| Topic | What it will help you do |
-| --- | --- |
-| [Server basics](Server-basics) | Understand the environment and the language used in the guides. |
-| [Installation and deployment](Installation-and-deployment) | Prepare and check a new installation. |
-| [Backups and recovery](Backups-and-recovery) | Protect data and practise restoring service. |
-| [Upgrades and migration](Upgrades-and-migration) | Plan and verify a change to an existing installation. |
-| [Monitoring and troubleshooting](Monitoring-and-troubleshooting) | Check the system and investigate problems. |
-| [Integrations and services](Integrations-and-services) | Connect CARLOS to supporting services. |
-| [Server security](Server-security) | Manage access, updates, and security settings. |
+- [Server basics](Server-basics) — an introduction to the environment.
+- [Requirements and compatibility](Requirements-and-compatibility) — reference for choosing and checking a setup.
+- [Installation and deployment](Installation-and-deployment) — the guided setup path.
+- [Data import and export](Data-import-and-export) — planning and validating a transfer.
+
+## Operate and maintain
+
+- [Routine server maintenance](Routine-maintenance) — recurring checks and responsibilities.
+- [Backups and recovery](Backups-and-recovery) — backup and restore procedures.
+- [Upgrades and migration](Upgrades-and-migration) — changing a release or moving an installation.
+- [Monitoring and troubleshooting](Monitoring-and-troubleshooting) — investigating symptoms and failures.
+- [Server security](Server-security) — deployment access, updates, and security practices.
+
+## Look up configuration
+
+- [Server configuration reference](Server-configuration-reference) — settings, defaults, and how changes take effect.
+- [Integrations and services](Integrations-and-services) — configuration and checks for supporting services.
 
 ## Work with your clinic team
 

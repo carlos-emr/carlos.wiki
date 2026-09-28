@@ -6,6 +6,8 @@ Find guidance for clinic reporting and maintaining useful records.
 
 **For:** Clinic managers and staff who look after CARLOS settings and accounts.
 
+**Planned format:** Topic overview with task guides.
+
 > **Starter page** · Detailed instructions and examples are being prepared.
 
 ## Planned coverage

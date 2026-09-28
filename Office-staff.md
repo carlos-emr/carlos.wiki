@@ -10,6 +10,8 @@ A starting point for reception, medical office assistants, booking teams, and bi
 
 Begin with [Appointments and schedules](Appointments-and-schedules). If you are new to CARLOS, visit [Getting started](Getting-started) for an introduction.
 
+To see how your work connects with colleagues’ tasks, follow the planned [patient visit walkthrough](Patient-visit-walkthrough).
+
 ## In this guide
 
 All topics below are **starter pages**. Detailed walkthroughs are planned.
@@ -24,4 +26,4 @@ All topics below are **starter pages**. Detailed walkthroughs are planned.
 
 ## Keep exploring
 
-[All documentation](Contents) · [Help and support](Help-and-support) · [Glossary](Glossary)
+[Common problems](Common-problems) · [All documentation](Contents) · [Help and support](Help-and-support) · [Glossary](Glossary)

@@ -12,7 +12,7 @@ For office staff, doctors, nurses, other clinical staff, and clinic managers.
 
 Find your way around, book appointments, work with patient charts, and coordinate your team.
 
-[Getting started](Getting-started) · [Office tasks](Office-staff) · [Clinical tasks](Clinical-staff) · [Clinic settings and staff access](Clinic-administration)
+[Getting started](Getting-started) · [Follow a patient visit](Patient-visit-walkthrough) · [Office tasks](Office-staff) · [Clinical tasks](Clinical-staff) · [Clinic settings and staff access](Clinic-administration)
 
 ## Technical documentation
 
@@ -26,7 +26,7 @@ Choose **[Developing CARLOS](Developer-guide)** for development setup, architect
 
 ## Help for everyone
 
-[Find a topic](Contents) · [Get help](Help-and-support) · [Understand a term](Glossary) · [See release information](Release-notes) · [Find your way around this wiki](Using-this-wiki)
+[Find a topic](Contents) · [Common problems](Common-problems) · [Get help](Help-and-support) · [Understand a term](Glossary) · [See release information](Release-notes) · [Find your way around this wiki](Using-this-wiki)
 
 > **Documentation in progress:** Most task guides are starter pages. They show what is planned and link to existing material where available. Detailed instructions and illustrated examples will follow.
 

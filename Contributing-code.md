@@ -6,6 +6,8 @@ Prepare a change for review by the CARLOS project.
 
 **For:** Developers, testers, and contributors.
 
+**Planned format:** Contribution task guide.
+
 > **Starter page** · Detailed instructions and examples are being prepared.
 
 ## Planned coverage

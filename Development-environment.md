@@ -6,6 +6,8 @@ Set up a workspace for exploring and changing CARLOS.
 
 **For:** Developers, testers, and contributors.
 
+**Planned format:** Guided setup.
+
 > **Starter page** · Detailed instructions and examples are being prepared.
 
 ## Planned coverage

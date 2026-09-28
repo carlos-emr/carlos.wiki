@@ -6,6 +6,8 @@ Get comfortable moving around CARLOS.
 
 **For:** Everyone learning to use CARLOS in a clinic.
 
+**Planned format:** Task guides.
+
 > **Starter page** · Detailed instructions and examples are being prepared.
 
 ## Planned coverage

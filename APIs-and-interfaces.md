@@ -6,15 +6,18 @@ Find documentation for application interfaces and integration development.
 
 **For:** Developers, testers, and contributors.
 
+**Planned format:** Interface reference with worked examples.
+
 > **Starter page** · Detailed instructions and examples are being prepared.
 
 ## Planned coverage
 
-- Available interfaces.
-- Authentication and authorization.
-- Request and response examples.
-- Error handling.
-- Compatibility and interface testing.
+- Identify interfaces available in the documented CARLOS release.
+- Explain authentication, authorization, and required configuration.
+- Provide a small request-and-response example using fictional data.
+- Document endpoints, fields, error responses, and version constraints.
+- Verify integration behaviour and explain common failures.
+- Link interface reference material separately from implementation tutorials.
 
 ## Existing project references
 

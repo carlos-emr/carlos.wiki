@@ -6,6 +6,8 @@ Plan documentation for protecting clinic data and restoring service.
 
 **For:** People running CARLOS, including junior technical staff.
 
+**Planned format:** Operational task guides.
+
 > **Starter page** · Detailed instructions and examples are being prepared.
 
 ## Planned coverage
@@ -25,3 +27,5 @@ These links open technical documentation on the project's `develop` branch. Chec
 ## Related pages
 
 [Monitoring and troubleshooting](Monitoring-and-troubleshooting) · [Upgrades and migration](Upgrades-and-migration)
+
+[Routine server maintenance](Routine-maintenance) · [When CARLOS is unavailable](Downtime-and-return-to-service)

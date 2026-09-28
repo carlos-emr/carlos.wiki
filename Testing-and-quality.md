@@ -6,6 +6,8 @@ Find the checks and practices that support a reliable change.
 
 **For:** Developers, testers, and contributors.
 
+**Planned format:** Task guides and reference.
+
 > **Starter page** · Detailed instructions and examples are being prepared.
 
 ## Planned coverage

@@ -6,14 +6,17 @@ Manage the flow of the clinic’s day.
 
 **For:** Office staff; also useful to clinical teams sharing these tasks.
 
+**Planned format:** Topic overview with task guides.
+
 > **Starter page** · Detailed instructions and examples are being prepared.
 
 ## Planned coverage
 
-- Booking, changing, and cancelling appointments.
-- Appointment types and statuses.
-- Provider schedules.
-- Arrival and check-in workflows.
+- Find availability and book an appointment.
+- Change, cancel, or rebook an appointment.
+- Record arrival and understand appointment statuses.
+- Work with provider schedules and appointment types.
+- Resolve common booking problems and identify settings managed by the clinic.
 
 ## Related pages
 

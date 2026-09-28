@@ -6,6 +6,8 @@ Browse every guide below. Start with [Using CARLOS](Using-CARLOS) for clinic wor
 
 **On this page:** [Using CARLOS](#using-carlos) · [Technical documentation](#technical-documentation) · [Shared resources](#shared-resources) · [Improve the documentation](#improve-the-documentation)
 
+Use guided practice to learn a workflow, task guides to complete a job, reference pages to look up details, and explanations to understand how things fit together. Each stub identifies its planned format.
+
 **Documentation status:** the topic guides are starter pages awaiting detailed instructions. Help, glossary, and contribution pages provide initial reference material. See the [documentation roadmap](Documentation-roadmap) for the proposed writing order.
 
 ## Using CARLOS
@@ -18,6 +20,7 @@ Browse every guide below. Start with [Using CARLOS](Using-CARLOS) for clinic wor
 
 - [Your first day](Your-first-day) — Prepare for your first day with CARLOS.
 - [Signing in and finding your way](Signing-in-and-navigation) — Get comfortable moving around CARLOS.
+- [Follow a patient visit](Patient-visit-walkthrough) — Practise the handoffs from booking through follow-up with a fictional patient.
 - [Training and quick reference](Training-and-quick-reference) — Find short learning materials for everyday work.
 
 ### Office staff
@@ -45,6 +48,7 @@ Browse every guide below. Start with [Using CARLOS](Using-CARLOS) for clinic wor
 
 [Open the clinic administration overview](Clinic-administration).
 
+- [Prepare your clinic for CARLOS](Preparing-your-clinic) — Coordinate setup, training, launch checks, and support.
 - [Accounts, roles, and access](Accounts-roles-and-access) — Plan how your clinic manages staff access to CARLOS.
 - [Clinic configuration](Clinic-configuration) — Find guidance for maintaining the settings used by your team.
 - [Reporting and data quality](Reporting-and-data-quality) — Find guidance for clinic reporting and maintaining useful records.
@@ -58,19 +62,32 @@ Browse every guide below. Start with [Using CARLOS](Using-CARLOS) for clinic wor
 
 [Open the guide to running CARLOS](System-administration).
 
+#### Learn and prepare
+
 - [Server basics](Server-basics) — Learn the tools and terms used to run an installation.
+- [Requirements and compatibility](Requirements-and-compatibility) — Check release and environment requirements.
 - [Installation and deployment](Installation-and-deployment) — Prepare a CARLOS environment and plan its initial deployment.
+- [Data import and export](Data-import-and-export) — Plan and verify a data transfer.
+
+#### Operate and maintain
+
+- [Routine server maintenance](Routine-maintenance) — Establish recurring checks and operational responsibilities.
 - [Backups and recovery](Backups-and-recovery) — Plan documentation for protecting clinic data and restoring service.
 - [Upgrades and migration](Upgrades-and-migration) — Plan changes to an existing CARLOS environment.
 - [Monitoring and troubleshooting](Monitoring-and-troubleshooting) — Find the starting point for investigating service problems.
-- [Integrations and services](Integrations-and-services) — Find technical documentation for connecting CARLOS to supporting services.
 - [Server security](Server-security) — Plan security documentation for a CARLOS deployment.
+
+#### Look up configuration
+
+- [Server configuration reference](Server-configuration-reference) — Look up settings and how changes take effect.
+- [Integrations and services](Integrations-and-services) — Configure and check supporting services.
 
 ### Developing CARLOS
 
 [Open the developer guide overview](Developer-guide).
 
 - [Development environment](Development-environment) — Set up a workspace for exploring and changing CARLOS.
+- [Make your first code change](Your-first-code-change) — Follow a small example through implementation, verification, and review.
 - [Architecture and codebase](Architecture-and-codebase) — Find your bearings in the application and its source tree.
 - [Database and migrations](Database-and-migrations) — Find guidance for understanding and changing the data model.
 - [APIs and interfaces](APIs-and-interfaces) — Find documentation for application interfaces and integration development.
@@ -79,6 +96,8 @@ Browse every guide below. Start with [Using CARLOS](Using-CARLOS) for clinic wor
 
 ## Shared resources
 
+- [Help with common problems](Common-problems) — Find a starting point by symptom.
+- [When CARLOS is unavailable](Downtime-and-return-to-service) — Coordinate interruptions and the return to normal work.
 - [Finding your way around this wiki](Using-this-wiki)
 - [Help and support](Help-and-support)
 - [Glossary](Glossary)

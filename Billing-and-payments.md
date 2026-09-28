@@ -6,14 +6,18 @@ Find guidance for your clinic’s billing workflow.
 
 **For:** Office staff; also useful to clinical teams sharing these tasks.
 
+**Planned format:** Topic overview with task guides.
+
 > **Starter page** · Detailed instructions and examples are being prepared.
 
 ## Planned coverage
 
-- Preparing claims.
-- Reviewing rejections and remittances.
-- Private billing and payments.
-- Differences by province and clinic configuration.
+- Identify the clinic’s province, payer workflow, configuration, and required access.
+- Prepare and check a claim using the applicable workflow.
+- Submit claims through the configured service and follow their status.
+- Review rejections, corrections, and remittances.
+- Record private billing and payments where configured.
+- Separate everyday tasks from code, field, and regional reference material.
 
 ## Related pages
 

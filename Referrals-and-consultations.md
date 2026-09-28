@@ -6,6 +6,8 @@ Find guidance for coordinating referrals and consultation records.
 
 **For:** Doctors, nurses, allied health professionals, and clinical support staff.
 
+**Planned format:** Topic overview with task guides.
+
 > **Starter page** · Detailed instructions and examples are being prepared.
 
 ## Planned coverage

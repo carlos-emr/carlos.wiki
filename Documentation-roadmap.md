@@ -12,13 +12,17 @@ The two main audiences are [Using CARLOS](Using-CARLOS) and [Technical documenta
 
 | Stage | Focus | Initial deliverables |
 | --- | --- | --- |
-| **1 · First steps and daily work** | Help staff get oriented and complete common tasks. | [First-day checklist](Your-first-day), [sign-in and navigation](Signing-in-and-navigation), [patient registration](Patient-registration), [appointments](Appointments-and-schedules), and [chart and encounter basics](Patient-chart-and-encounters). |
-| **2 · Running a clinic** | Document shared workflows and local administration. | [Results review](Laboratory-results-and-reports), [messages and ticklers](Messages-and-ticklers), [documents and faxes](Documents-and-faxes), [billing](Billing-and-payments), and [staff access](Accounts-roles-and-access). |
-| **3 · Operating the service** | Make installation and maintenance references easier to use. | [Server basics](Server-basics), [installation](Installation-and-deployment), [backup and restore runbooks](Backups-and-recovery), [upgrade checklist](Upgrades-and-migration), and [troubleshooting](Monitoring-and-troubleshooting). |
-| **4 · Clinical and technical depth** | Complete the remaining topic guides and contributor references. | [Clinical guides](Clinical-staff), [clinic configuration](Clinic-configuration), [integrations](Integrations-and-services), and the [developer guide](Developer-guide). |
+| **1 · First steps and daily work** | Help staff get oriented and complete common tasks. | [First-day checklist](Your-first-day), [patient visit walkthrough](Patient-visit-walkthrough), [sign-in and navigation](Signing-in-and-navigation), [patient registration](Patient-registration), [appointments](Appointments-and-schedules), and [chart and encounter basics](Patient-chart-and-encounters). |
+| **2 · Running a clinic** | Document shared workflows and local administration. | [Clinic launch preparation](Preparing-your-clinic), [results review](Laboratory-results-and-reports), [messages and ticklers](Messages-and-ticklers), [documents and faxes](Documents-and-faxes), [billing](Billing-and-payments), and [staff access](Accounts-roles-and-access). |
+| **3 · Operating the service** | Make installation and maintenance references easier to use. | [Server basics](Server-basics), [requirements](Requirements-and-compatibility), [installation](Installation-and-deployment), [backup and restore runbooks](Backups-and-recovery), [upgrade checklist](Upgrades-and-migration), [routine maintenance](Routine-maintenance), and [troubleshooting](Monitoring-and-troubleshooting). |
+| **4 · Clinical and technical depth** | Complete the remaining topic guides and contributor references. | [Clinical guides](Clinical-staff), [clinic configuration](Clinic-configuration), [integrations](Integrations-and-services), [configuration reference](Server-configuration-reference), [data transfer](Data-import-and-export), and the [first code change](Your-first-code-change). |
 | **5 · Learning and ongoing maintenance** | Help teams train colleagues and keep guidance current. | [Quick-reference sheets](Training-and-quick-reference), illustrated examples, [release summaries](Release-notes), glossary additions, and recurring documentation review. |
 
 This is a proposed order, not a release commitment. Clinic needs and contributor availability can guide what is written next.
+
+Write [common-problem guidance](Common-problems) alongside each daily-work guide. Prepare [downtime and return-to-service coordination](Downtime-and-return-to-service) alongside clinic launch and recovery material.
+
+Use tutorials for initial learning, focused task guides for daily work, and separate reference or explanation pages for deeper information. The [comparison review](Wiki-design-review#comparison-with-other-documentation) records the sources and reasons for this structure.
 
 ## Page status
 
