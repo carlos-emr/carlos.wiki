@@ -4,6 +4,12 @@
 
 Moving data is a clinic project as well as a technical one. Before writing a file or running an import, decide which records are in scope, who will review them, and how staff will work during the cutover. A small sample that includes difficult records often tells you more than a large count of easy ones.
 
+## Import an OSCAR19 clinic from existing backups
+
+Follow [Migrate from OSCAR19 to CARLOS](Migrating-from-OSCAR19) for the complete `carlos-ctl` walkthrough, starting with a database dump, documents backup, and `oscar.properties` already on the new server. It covers file formats, a missing source-digest file, assessment, dry run, import, translated settings, access review, document checks, and recovery.
+
+This built-in importer is experimental and requires an unused CARLOS installation with the matching billing province. It preserves some removed-module and clinic-specific data as archives without a CARLOS screen; review the assessment with the clinic. It does not synchronize later changes between the old and new systems.
+
 ## Define the transfer before moving data
 
 Agree whether this is a clinic migration, a report export, or a single patient's requested record copy. Name the source and destination, authorized people, data categories, date range, identifiers, and accepted format. A copy assembled from one patient’s chart sections is a different job from transferring a working clinic database. Use [Requests for patient records](Patient-record-requests) for the office use of chart printing.

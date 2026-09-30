@@ -12,6 +12,8 @@ For junior technical staff, administrators, and hosting teams. Start with [Serve
 
 The guides explain where to run each command, what it does, and how to check that it worked.
 
+Moving an existing OSCAR19 clinic? Follow [Migrate from OSCAR19](Migrating-from-OSCAR19) to use the backups already on the new server with the built-in `carlos-ctl` tools.
+
 ## Developing CARLOS
 
 **[Open the developer guide](Developer-guide)**

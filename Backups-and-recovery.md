@@ -8,7 +8,7 @@ CARLOS keeps structured records in MariaDB and uploaded files in a document stor
 
 The nightly backup produces separate snapshots for a database dump, closed binary logs, and files including patient documents and configuration. Together they can support point-in-time recovery. The server reads `RESTIC_REPOSITORY` and `RESTIC_PASSWORD` from the protected `/etc/carlos-emr/backup.env` file. Set the repository to storage outside this host and keep a separate copy of its password off the host; losing the password makes every retained encrypted backup unreadable. Also keep a separate protected copy of `encryption.util.secret.key` from `/etc/carlos-emr/carlos.properties`, which is needed to decrypt stored third-party credentials. A second synchronized server does not preserve an earlier clean state if damaged or deleted data is copied to it.
 
-Choose the off-host destination and access method for your site, then edit `backup.env` with an administrator account. Keep its file permissions restricted. The next scheduled run reads the changed file; run a backup yourself to check the new destination now. Configure `CARLOS_BACKUP_ALERT_WEBHOOK` or `CARLOS_BACKUP_ALERT_EMAIL` there so a failed job is reported; email delivery also needs a working `mail` command on the host. Do not put passwords or the encryption key in a shell command, ticket, or screenshot. The [package operator reference](https://github.com/carlos-emr/carlos/blob/release/2026.08/docs/carlos-ctl.md#the-configuration-loop) explains how this configuration file is used.
+Choose the off-host destination and access method for your site, then edit `backup.env` with an administrator account. Keep its file permissions restricted. The next scheduled run reads the changed file; run a backup yourself to check the new destination now. Configure `CARLOS_BACKUP_ALERT_WEBHOOK` or `CARLOS_BACKUP_ALERT_EMAIL` there so a failed job is reported; email delivery also needs a working `mail` command on the host. Do not put passwords or the encryption key in a shell command, ticket, or screenshot. The [package operator reference](https://github.com/carlos-emr/carlos-ctl/blob/1.1.1/docs/carlos-ctl.md#the-configuration-loop) explains how this configuration file is used.
 
 ## Check the routine
 
@@ -31,6 +31,8 @@ First agree with the clinic what point in time to restore and what newer work wo
 Practise the restore with a copy in an isolated environment and write down what you observed, including missing documents or integration settings. When a real incident happens, that record gives the clinic a realistic recovery time and makes it easier to explain which newer work may need to be re-entered.
 
 ## Related pages
+
+[Migrate from OSCAR19](Migrating-from-OSCAR19) explains the separate roles of the original O19 backups, the pre-import CARLOS recovery point, and the post-import backup. It also covers retaining the archive export: the nightly database dump does not include the separate `o19_archive` schema.
 
 [Monitoring and troubleshooting](Monitoring-and-troubleshooting) · [Upgrades and migration](Upgrades-and-migration)
 

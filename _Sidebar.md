@@ -71,6 +71,7 @@
 - [Server basics](Server-basics)
 - [Requirements and compatibility](Requirements-and-compatibility)
 - [Install CARLOS on Ubuntu](Installation-and-deployment)
+- [Migrate from OSCAR19](Migrating-from-OSCAR19)
 - [Data import and export](Data-import-and-export)
 - [Configuration reference](Server-configuration-reference)
 - [`carlos.properties` keys](Carlos-properties-reference)

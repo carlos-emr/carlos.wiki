@@ -2,9 +2,9 @@
 
 [Home](Home) / [Technical documentation](Technical-documentation) / [Running CARLOS](System-administration)
 
-The Debian packages are the server installation described in the [CARLOS README](https://github.com/carlos-emr/carlos/blob/release/2026.08/README.md). They install the application, MariaDB, an nginx front door with a web application firewall, HTTPS, scheduled backups, the eForm PDF renderer, and the `carlos-ctl` administration command on one Ubuntu machine. This guide follows a new, empty installation. If you are moving an existing clinic, plan the [data transfer](Data-import-and-export) separately before making this server the working system.
+The Debian packages are the server installation described in the [CARLOS README](https://github.com/carlos-emr/carlos/blob/release/2026.08/README.md). They install the application, MariaDB, an nginx front door with a web application firewall, HTTPS, scheduled backups, the eForm PDF renderer, and the `carlos-ctl` administration command on one Ubuntu machine. This guide follows a new, empty installation. If you are moving an OSCAR19 clinic, prepare the target with this guide, then follow [Migrate from OSCAR19](Migrating-from-OSCAR19) before first sign-in or adding clinic data. The importer requires an unused target with no demonstration data. For other transfers, see [Data import and export](Data-import-and-export).
 
-Keep the release's [package installation guide](https://github.com/carlos-emr/carlos/blob/release/2026.08/docs/install-deb.md) beside this page. It has the exact asset names, installer dialogs, and release-specific exceptions. The [developer container](Development-environment) and the Podman deployment mentioned in the README have different setup instructions. Commands below run in a terminal **on the new server** unless a step says otherwise. Replace `VERSION_FROM_ASSETS` in the examples with the exact Debian version in the files you downloaded.
+Keep the release's [package installation guide](https://github.com/carlos-emr/carlos/blob/release/2026.08/docs/install-deb.md) beside this page. It has the exact asset names, installer dialogs, and release-specific exceptions. The [developer container](Development-environment) and the Podman deployment mentioned in the README have different setup instructions. Commands below run in a terminal **on the new server** unless a step says otherwise. Replace `VERSION_FROM_ASSETS` with the application's exact Debian asset version and `CTL_VERSION_FROM_ASSETS` with the independently versioned CLI asset supplied on the same release page.
 
 On this page: [prepare the host](#before-you-download) · [check the downloads](#download-and-check-one-release) · [install](#install-the-packages-together) · [verify](#check-the-running-system) · [first sign-in](#secure-the-first-account) · [backups and TLS](#set-up-backups-and-the-certificate) · [resolve a failure](#if-a-check-fails)
 
@@ -29,22 +29,22 @@ Arrange DNS and firewall access before installation. Staff need HTTPS on port 44
 
 ## Download and check one release
 
-Open the [CARLOS release assets](https://github.com/carlos-emr/carlos/releases) and choose **one exact 2026.08 version**. Download its `.deb` files and the matching `.sha256` files into the same directory on the server. The package names below apply from 2026.08.0-alpha14 onward; the [package guide](https://github.com/carlos-emr/carlos/blob/release/2026.08/docs/install-deb.md#install) records the earlier names and checksum exceptions. The usual package set is:
+Open the [CARLOS release assets](https://github.com/carlos-emr/carlos/releases) and choose **one exact 2026.08 version**. Download its `.deb` files and the matching `.sha256` files into the same directory on the server. The package set below was checked against **2026.08.0-alpha18** on **2026-09-29**; the [package guide](https://github.com/carlos-emr/carlos/blob/2026.08.0-alpha18/docs/install-deb.md#install) records earlier layouts and checksum exceptions. The usual package set is:
 
 | Package | Why it is there |
 | --- | --- |
-| `carlos-emr_<version>_amd64.deb` | The application, database setup, nginx and WAF, TLS, backups, administration tool, and eForm PDF renderer. Required. |
+| `carlos-emr_<version>_amd64.deb` | The application, database setup, nginx and WAF, TLS, backups, migration manifests, and eForm PDF renderer. Required. |
+| `carlos-ctl_<ctl-version>_all.deb` | The administration and migration CLI. Required as a separate package from alpha16 onward. |
 | `carlos-emr-drugref_<version>_all.deb` | Drug and interaction lookups for prescribing. Install it if the clinic will prescribe in CARLOS. |
-| `carlos-emr-eform-renderer_<version>_all.deb` | An empty transitional package. Harmless on a new install; needed in the package set when upgrading from 2026.08.0-alpha13 or earlier. |
 
-The `<version>` is the **Debian version in the asset filename**, not simply `2026.08`. For example, an asset can use `2026.08.0.alpha14`. Main and companion packages must be from the same exact release. On a new installation the transitional renderer package may be omitted, but the README's three-package command includes it so the same set also works for upgrades.
+The `<version>` is the **Debian version in the asset filename**, not simply `2026.08`. For example, alpha18 uses `2026.08.0.alpha18`. The application and DrugRef use that version; the CLI has its own version, such as `1.1.1`, supplied on the same CARLOS release page. Through alpha15 the CLI was bundled inside `carlos-emr`. Alpha14 through alpha17 also supplied an empty transitional renderer package; alpha18 does not build it because the renderer is already inside the main package. Use [the upgrade procedure](Upgrades-and-migration) when replacing an older installation.
 
-From the download directory, verify each package you intend to install. Replace `VERSION_FROM_ASSETS` in all three lines with the same exact version:
+From the download directory, verify each package you intend to install. Replace both version placeholders with the corresponding asset versions:
 
 ```bash
 sha256sum -c carlos-emr_VERSION_FROM_ASSETS_amd64.deb.sha256
+sha256sum -c carlos-ctl_CTL_VERSION_FROM_ASSETS_all.deb.sha256
 sha256sum -c carlos-emr-drugref_VERSION_FROM_ASSETS_all.deb.sha256
-sha256sum -c carlos-emr-eform-renderer_VERSION_FROM_ASSETS_all.deb.sha256
 ```
 
 Each check should report `OK` for its matching file. Stop if a checksum differs; check that the package and checksum came from the same release before downloading them again. Assets up to 2026.08.0-alpha12 have a filename mismatch inside their checksum files; the [package guide](https://github.com/carlos-emr/carlos/blob/release/2026.08/docs/install-deb.md#install) explains how to compare them directly. The [release process](https://github.com/carlos-emr/carlos/blob/release/2026.08/docs/release-process.md#release-assets-and-verification) describes the published provenance attestations for operators who also verify where a build came from.
@@ -56,11 +56,11 @@ Update the host's package lists, then install the files from the download direct
 ```bash
 sudo apt update
 sudo apt install --no-remove ./carlos-emr_VERSION_FROM_ASSETS_amd64.deb \
-  ./carlos-emr-drugref_VERSION_FROM_ASSETS_all.deb \
-  ./carlos-emr-eform-renderer_VERSION_FROM_ASSETS_all.deb
+  ./carlos-ctl_CTL_VERSION_FROM_ASSETS_all.deb \
+  ./carlos-emr-drugref_VERSION_FROM_ASSETS_all.deb
 ```
 
-The `./` tells apt to use the local files. `--no-remove` makes apt stop instead of removing a companion package to satisfy a dependency. Read apt's proposed changes before accepting them. If you deliberately install without DrugRef because the site will not prescribe in CARLOS, omit its file and add `--no-install-recommends`; drug search will have no reference results. The transitional renderer file can also be omitted on a fresh installation. Do not install a stand-alone `tomcat11` service or substitute a WAR file for this package procedure.
+The `./` tells apt to use the local files. `--no-remove` makes apt stop instead of removing a companion package to satisfy a dependency. Read apt's proposed changes before accepting them. If you deliberately install without DrugRef because the site will not prescribe in CARLOS, omit its file and add `--no-install-recommends`; drug search will have no reference results. Do not install a stand-alone `tomcat11` service or substitute a WAR file for this package procedure.
 
 The installer asks for these settings. Pause at each prompt and check it against the site's recorded choices:
 
@@ -96,6 +96,8 @@ Open `https://<your-host>/` from a staff-accessible browser. Confirm the sign-in
 > **SCREENSHOT NEEDED — OP-INSTALL-CHECK:** Show a redacted successful `sudo carlos-ctl check`, active eForm render-browser service, and the matching fictional site's HTTPS sign-in page. Use separate crops if the text would be unreadable in one image.
 
 ## Secure the first account
+
+**Migrating from OSCAR19?** Complete backup setup below, then follow [Migrate from OSCAR19](Migrating-from-OSCAR19) before signing in. The importer creates a separate emergency administrator and removes the seeded `carlosdoc` account. The first-account steps in this section apply to a new clinic starting with an empty database.
 
 If the installer replaced the seeded administrator password, read the generated credentials on the server with `sudo cat /etc/carlos-emr/initial-admin.txt`. Keep the terminal private and do not copy those credentials into a ticket or screenshot. Sign in as the seeded administrator, complete its forced password reset, create named administrator and staff accounts, then disable the seeded account and remove the one-time credentials file. [Accounts, roles, and access](Accounts-roles-and-access) covers the application settings.
 

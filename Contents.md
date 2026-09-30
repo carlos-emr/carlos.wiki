@@ -71,6 +71,7 @@ The guides cover the 2026.08 release line. Pages with a **SCREENSHOT NEEDED** ma
 - [Server basics](Server-basics) — Learn the tools and terms used to run an installation.
 - [Requirements and compatibility](Requirements-and-compatibility) — Check release and environment requirements.
 - [Install CARLOS on Ubuntu](Installation-and-deployment) — Download the matching packages, answer installer questions, and verify the new site.
+- [Migrate from OSCAR19](Migrating-from-OSCAR19) — Use `carlos-ctl` to import the database, documents, and `oscar.properties` backups already on a new CARLOS server, then validate and complete cutover.
 - [Data import and export](Data-import-and-export) — Plan and verify a data transfer.
 
 #### Operate and maintain

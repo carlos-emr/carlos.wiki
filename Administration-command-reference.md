@@ -6,7 +6,7 @@ Use this page when you know what you need to check but cannot remember the comma
 
 ## Where commands run
 
-Run `carlos-ctl` on a Debian-package CARLOS server with an account allowed to use `sudo`. `man carlos-ctl` on the server and the [full command reference](https://github.com/carlos-emr/carlos/blob/release/2026.08/docs/carlos-ctl.md) explain arguments, files, and exit codes. The commands below are common entry points, not a substitute for their detailed reference.
+Run `carlos-ctl` on a Debian-package CARLOS server with an account allowed to use `sudo`. `man carlos-ctl` on the server and the [full command reference](https://github.com/carlos-emr/carlos-ctl/blob/1.1.1/docs/carlos-ctl.md) explain arguments, files, and exit codes. From CARLOS alpha16 onward the tool ships in a separate `carlos-ctl` package. The commands below are common entry points, not a substitute for their detailed reference.
 
 | Need | Command | Expected check |
 | --- | --- | --- |
@@ -24,6 +24,20 @@ Run `carlos-ctl` on a Debian-package CARLOS server with an account allowed to us
 > **SCREENSHOT NEEDED — OP-COMMANDS:** Capture a synthetic terminal showing `carlos-ctl --help` and a redacted successful `carlos-ctl check`. Keep the command and result in the same frame.
 
 Keep the command output with the time of the incident when you ask for help. Remove credentials and patient information first. If a command changes the system, read its help text and the procedure linked from this reference; the reference is a map, while the procedure explains the sequence and checks.
+
+## OSCAR19 migration commands
+
+Use the [OSCAR19 migration walkthrough](Migrating-from-OSCAR19) for input paths, prerequisites, approved acknowledgements, and the complete sequence. These experimental commands import into a fresh, unused CARLOS database. Assessment and dry run create staging data and reports on the server.
+
+| Need | Command form | Important result |
+| --- | --- | --- |
+| Assess existing backups | `sudo carlos-ctl o19-preflight --dump FILE --properties FILE` | Exit 0 = go, 1 = acknowledgements required, 2 = no-go, 3 = tool failure. Read the report and unmeasured conditions. |
+| Preview the target and settings | `sudo carlos-ctl import-o19 --dry-run --dump FILE --documents FILE --properties FILE` | No copy into the application database. Exit 0 can still accompany a no-go assessment. Documents are not restored or reconciled. |
+| Import the clinic | `sudo carlos-ctl import-o19 --dump FILE --documents FILE --properties FILE --admin-user NAME` | Requires stopped service and any approved `--accept` flags; normal execution exits 0 on completion, 1 on refusal/failure. Settings still need manual review and application. |
+| Continue an interrupted import | Repeat the real-import command with `--resume` | Uses the original inputs and recorded progress. An assessment/dry run alone is not a real import to resume. |
+| Retire temporary staging | `sudo carlos-ctl import-o19 --cleanup` | Drops staging after verified completion or an eligible unused staging run. Keeps archives and renames reports; does not roll back copied data. |
+
+Use `--o19-digests FILE` when the backup includes compatible source content hashes. With only the three backups, a real import needs an explicit `--accept no-content-digests` decision; this records the missing verification back to the source server. See the walkthrough before adding it. `o19-preflight --help`, `import-o19 --help`, and the [versioned manual](https://github.com/carlos-emr/carlos-ctl/blob/1.1.1/man/carlos-ctl.8) list bundle input and other options.
 
 ## Related pages
 
