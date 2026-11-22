@@ -8,7 +8,7 @@ Once you sign in, the schedule, patient search, and Inbox are useful landmarks. 
 
 Sign in at the CARLOS address supplied by your clinic. The landing view and navigation show the areas available to your account. Open the schedule to see its date, provider, location, and appointment rows. Patient search can open a demographic record or chart; the Inbox and tickler lists show incoming items or tasks associated with your role.
 
-> **SCREENSHOT NEEDED — CL-FIRST-DAY:** Capture the release/2026.08 landing view with the schedule date, provider selector, and routes to Inbox and patient search visible. All patient and staff details must be fictional.
+<img width="621" height="66" alt="CA_mainToolbar" src="https://github.com/user-attachments/assets/9219b175-8f5f-48b8-b237-ed0d5f446e86" />
 
 ## Notice which record and list are open
 
