@@ -12,7 +12,7 @@ Sign in at the CARLOS address supplied by your clinic. The landing view and navi
 
 ## Notice which record and list are open
 
-The schedule heading shows whose appointments you are viewing. The chart header shows which patient record is open. Inbox and tickler views can have provider, assignee, date, and status information that changes which items appear. Those labels are worth checking whenever you move between screens because CARLOS keeps several areas open during a busy day.
+The schedule heading shows whose appointments you are viewing (in the illustration above its carlosdoc). The chart header shows which patient record is open. Inbox and tickler views can have provider, assignee, date, and status information that changes which items appear. Those labels are worth checking whenever you move between screens because CARLOS keeps several areas open during a busy day.
 
 [Signing in and finding your way](Signing-in-and-navigation) explains the navigation and sign-out controls. The [quick reference](Training-and-quick-reference) links each work area to a fuller guide, and [Clinic workflows](Clinic-workflows) shows how the screens can relate during a visit or when work arrives later.
 
