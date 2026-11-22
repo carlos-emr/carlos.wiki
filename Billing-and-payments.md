@@ -8,7 +8,7 @@ Open billing from an encounter and you will see the patient, provider, service d
 
 Open billing from the relevant encounter. The form shows the patient and provider context, date of service, and the code fields available for the configured province. Enter the codes and other claim details supplied by your clinic’s billing process, then use the save or submit control appropriate to your account. Reopen the claim to see what CARLOS retained.
 
-> **SCREENSHOT NEEDED — CL-BILLING-CLAIM:** Show a fictional encounter’s billing form with patient context, service date, provider, service and diagnostic codes, and the save or submit control. Use the province configured for the capture site.
+<img width="1339" height="532" alt="CA_billingOn" src="https://github.com/user-attachments/assets/41924fb5-8bbf-4a12-951d-0430bd26f578" />
 
 ## Follow the displayed claim status
 
