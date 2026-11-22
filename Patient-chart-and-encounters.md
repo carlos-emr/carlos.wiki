@@ -12,7 +12,7 @@ Open the chart from a schedule row or demographic record. The header stays impor
 
 Open the relevant encounter and its note editor. Depending on your role and clinic setup, a template may add headings or carried-forward text. The editor shows what will be saved for this encounter. After saving, return to the note list to see whether the entry is a draft, signed, or otherwise completed; signing can be a separate control from saving.
 
-> **SCREENSHOT NEEDED — CL-CHART:** Capture the release/2026.08 eChart for a fictional patient, with chart header, CPP, note editor, and save/sign controls identified. Do not expose seeded credentials or real chart data.
+<img width="1325" height="638" alt="CA_eChart" src="https://github.com/user-attachments/assets/7a9bddcb-a2df-4b54-ae8f-008247efd921" />
 
 A prescription, form, and referral can be opened from the same chart but each has its own record and status. [Correct a chart entry](Chart-corrections) explains where an edit or amendment option may appear if a note needs correction. The availability of controls depends on the entry state and the signed-in account.
 
