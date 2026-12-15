@@ -18,6 +18,10 @@ Use the cumulative patient profile (CPP) for the longitudinal summary. Compare i
 2. Enter the encounter text. Review any template content and imported findings, removing information that does not apply. With the timer enabled, clicking it can insert start, end and elapsed time into the text. Check those lines before signing.
 3. Choose the action appropriate to your role and the note's readiness. Wait for the response. If the chart closes, reopen the same encounter to check it.
 
+![Fictional encounter text in the central eChart editor with the patient banner and signing controls](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/note-editor.png)
+
+*This note is being edited. Confirm the encounter date and patient before choosing a save or sign action.*
+
 | Action | What to verify |
 | --- | --- |
 | Automatic draft | Recovery text may be available after interruption. Check the stored encounter separately before relying on it. |

@@ -26,6 +26,19 @@ Treat library authors as trusted administrators. Preloading an existing template
 4. Save and reopen the entry. Inspect every PDF page, including headers and the final line. Reopen an older saved example and another form that uses a shared asset. Compare with their original output.
 5. Have staff approve the result. Schedule the library change, verify it again from an ordinary staff account and record which version is now in use. If output changes unexpectedly, suspend use and assess affected patient documents with the records lead.
 
+![Import tab in eForm Library with a ZIP file chooser and Import button](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/import-form.png)
+
+*Use Import for a reviewed ZIP package. The separate Upload tab accepts an individual form.*
+
+<details>
+<summary>Show the group membership editor</summary>
+
+![eForm Groups showing a selected group and the list of templates it contains](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/group-forms.png)
+
+*Choose the group on the left. Check its members on the right before using Add eForm.*
+
+</details>
+
 ## A ZIP import fails
 
 Check expanded sizes as well as the compressed download. The eForm importer allows up to **10,000 entries** including directories, **1 GiB expanded overall** and **256 MiB per entry**. Within those limits, a properties entry can be at most 16 MiB, a retained HTML entry 50 MiB and their combined expanded text 64 MiB. Ask the supplier to separate a large collection into complete smaller packages while preserving dependencies. Check the library before retrying.

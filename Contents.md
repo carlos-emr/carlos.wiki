@@ -18,6 +18,7 @@ Use the [validation record](Validation-record) to see which beta11 workflows wer
 
 - [Your first day](Your-first-day) — Prepare for your first day with CARLOS.
 - [Signing in and finding your way](Signing-in-and-navigation) — Get comfortable moving around CARLOS.
+- [Set up personal preferences](Personal-preferences)
 - [Clinic workflows](Clinic-workflows) — Find the guides for a visit, result, referral, or patient request.
 - [Follow a patient visit](Patient-visit-walkthrough) — See how the schedule, chart, and related lists connect during a visit.
 - [Practise a clinic day](Practice-clinic) — Rehearse five handoffs and check the results in training.
@@ -86,6 +87,8 @@ Use the [validation record](Validation-record) to see which beta11 workflows wer
 - [Server basics](Server-basics) — Learn the tools and terms used to run an installation.
 - [Requirements and compatibility](Requirements-and-compatibility) — Check release and environment requirements.
 - [Install CARLOS on Ubuntu](Installation-and-deployment) — Download the matching packages, answer installer questions, and verify the new site.
+- [Download and verify packages](Download-and-verify-packages)
+- [Installer questions in pictures](Installer-questions)
 - [Migrate from OSCAR19](Migrating-from-OSCAR19) — Use `carlos-ctl` to import the database, documents, and `oscar.properties` backups already on a new CARLOS server, then validate and complete cutover.
 - [Data import and export](Data-import-and-export) — Plan and verify a data transfer.
 - [CDS export and handoff](CDS-export-and-handoff) — Prepare a patient transfer and verify its contents.
@@ -96,6 +99,8 @@ Use the [validation record](Validation-record) to see which beta11 workflows wer
 - [Routine server maintenance](Routine-maintenance) — Plan regular checks and decide who handles them.
 - [Backups and recovery](Backups-and-recovery) — Back up clinic data and practise restoring it when something goes wrong.
 - [Upgrades and migration](Upgrades-and-migration) — Upgrade CARLOS or move an existing installation to another server.
+- [Check upgrade compatibility](Upgrade-compatibility)
+- [Recover from a failed upgrade](Upgrade-recovery)
 - [Monitoring and troubleshooting](Monitoring-and-troubleshooting) — Check whether CARLOS is running properly and investigate problems.
 - [Server security](Server-security) — Manage server access, protect credentials, and keep security settings up to date.
 - [Performance and capacity](Performance-and-capacity) — Investigate slow responses and plan server resources.

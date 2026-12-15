@@ -44,6 +44,8 @@ Choose your name (**Edit your personal setting**). In **Schedule & Appointments*
 
 *Personal schedule preferences affect your view. · Beta11 demo*
 
+[Personal preferences in pictures](Personal-preferences) covers how to open charts in tabs, choose the display, review consultation defaults and check printing options.
+
 ## Leave a shared computer
 
 Confirm any outstanding saves, close patient windows and use **Log Out** at the upper right. Check that the sign-in page returns. Lock the workstation when stepping away. Closing a tab alone may leave the account available to the next person.

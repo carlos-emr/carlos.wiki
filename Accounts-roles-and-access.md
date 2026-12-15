@@ -16,9 +16,26 @@ A **provider record** identifies a person in CARLOS. A **login record** lets the
 4. Open **User Management → Assign Role to Provider** and confirm the provider number. A new record may have no role. Use the clinic’s existing least-privileged role and review **Assign Role/Rights to Object** for its permissions. Changes to shared rights can affect everyone using that role. If a new role is needed, authorized administrators can use **System Management → Add A Role**.
 5. Have the person sign in with their own account. In a training environment, verify that they can complete an expected task and cannot open a restricted area. Check the site, schedule, Inbox and print identity separately.
 
+![Add a Provider form with provider number, name, type, contact and professional identifiers](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/provider-add.png)
+
+*Search existing providers first. Use the assigned provider number to link the right person to the login.*
+
+![Update Provider Role showing the last-name filter, provider number, role, primary role and action columns](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/roles.png)
+
+*Confirm the provider number and intended role before selecting Add or Update. The example roles reflect a training system.*
+
 Delegated administrators have limits on who they can manage. Check active shared sites where site restrictions apply. Refer changes involving unrestricted privileges such as `_admin` or `_all` to an unrestricted administrator. Preserve an authorized route for managing administrators.
 
 ## Resolve a lockout
+
+<details>
+<summary>Show the account management menu</summary>
+
+![User Management menu with separate entries for provider records, logins, role assignment and unlocking](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/users-menu.png)
+
+*Use the approved identity verification procedure before selecting Unlock Account.*
+
+</details>
 
 Verify the person’s identity first. Check **User Management → Search/Edit/Delete Security Records** for the login’s status and associated provider. For an account lock, use **Unlock Account**, select the correct account and choose **Unlock**. A second-factor retry delay is separate. After five wrong codes allow five minutes from the last failure, then use a fresh code. Each valid code is accepted once.
 

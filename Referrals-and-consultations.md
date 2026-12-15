@@ -4,6 +4,15 @@
 
 A referral can have a saved request, a fax receipt, a booked appointment and a returned report. Check each separately. For example, a specialist may have received the request but still be waiting for the patient to arrange a date.
 
+<details>
+<summary>Show a patient’s previous consultation requests</summary>
+
+![A patient’s consultation requests with consultant, service, dates and New Consultation](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/referrals.png)
+
+*Look for an existing request for the same service before starting a new one.*
+
+</details>
+
 ## Prepare the request
 
 1. Check the eChart header and choose **+** beside **Consultations**, or open the patient's consultation list and select **New Consultation**.
@@ -15,6 +24,10 @@ A referral can have a saved request, a fax receipt, a booked appointment and a r
 ![Consultation request form showing the referral fields, status options and Manage Attachments](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/consult.png)
 
 *Check the attachment list before choosing an output. · Beta11 demo*
+
+![Add Attachment window showing documents and labs beside the preview area and Save and Close](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/attachments.png)
+
+*Preview the item, confirm its date and patient, then select it. Check the attachment list after Save and Close.*
 
 ## Record a booking
 

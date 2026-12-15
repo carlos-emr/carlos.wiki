@@ -37,7 +37,7 @@ For settings, commands, interface details, and release rules, use the [Technical
 These topics may be useful in either section:
 
 - [Integrations and services](Integrations-and-services) for configuring connections; [APIs and interfaces](APIs-and-interfaces) for interface development.
-- [Upgrades and migration](Upgrades-and-migration) for upgrading an installation; [Database and migrations](Database-and-migrations) for schema development.
+- [Upgrading CARLOS](Upgrades-and-migration) covers the maintenance window, [compatibility](Upgrade-compatibility) and [recovery](Upgrade-recovery). For schema development see [Database and migrations](Database-and-migrations).
 - [Server security](Server-security) for deployment practices; [Accounts, roles, and access](Accounts-roles-and-access) for application access.
 
 Compare the build shown in **About** with the [release notes](Release-notes) and [beta11 validation record](Validation-record). Your province, permissions and clinic settings can change the available options.

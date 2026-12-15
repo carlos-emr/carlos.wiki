@@ -6,6 +6,8 @@ If you look after the server that runs CARLOS, begin here. You can start with ba
 
 [CDS exports](CDS-export-and-handoff) · [CDS imports](CDS-import-and-reconciliation) · [Contact number conversion](Phone-and-fax-review)
 
+**Already running CARLOS?** [Upgrade step by step](Upgrades-and-migration) · [Check compatibility](Upgrade-compatibility) · [Recover a failed upgrade](Upgrade-recovery)
+
 ## Start here
 
 1. [Learn the server basics](Server-basics): understand the parts of an installation and where you will run commands.
@@ -25,6 +27,8 @@ Compare the build shown in **About** with the [release notes](Release-notes) and
 - [Server basics](Server-basics) — an introduction to the environment.
 - [Requirements and compatibility](Requirements-and-compatibility) — reference for choosing and checking a setup.
 - [Install CARLOS on Ubuntu](Installation-and-deployment) — the guided setup path, from preflight checks through first sign-in.
+- [Download and verify packages](Download-and-verify-packages) — inventory, checksums, provenance and apt preview.
+- [Answer the installer questions](Installer-questions) — eight screens with the decisions to make at each one.
 - [Migrate from OSCAR19](Migrating-from-OSCAR19) — a complete walkthrough using existing backups and the built-in assessment, import, resume, and cleanup tools.
 - [Data import and export](Data-import-and-export) — planning and validating a transfer.
 

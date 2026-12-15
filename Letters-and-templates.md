@@ -17,6 +17,10 @@ Open **eForms → +** and choose the letter. Enter the recipient and purpose. In
 
 Save the form, reopen it and inspect the PDF rather than relying on text size in the editor. Confirm all intended enclosures are present and readable. A saved letter, generated PDF and delivery record are separate checks. Use [fax status](Fax-setup-and-delivery) for an outgoing fax.
 
+![Rich Text Letter editor with a formatting toolbar and patient information controls at the right](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/rich-letter.png)
+
+*Check the inserted information in the letter body before saving. An empty editor is shown here.*
+
 ## Replace a template as a reporting administrator
 
 - In **Manage Letters**, choose **Download the starter template**. Work in UTF-8 HTML using the approved placeholders. Test a patient with and without a future appointment so both conditional paragraphs can be checked.

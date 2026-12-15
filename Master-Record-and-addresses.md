@@ -17,6 +17,15 @@ Use the Master Record to confirm identity, update contact details or print a lab
 
 *Check the banner before changing the record. · Beta11 demo*
 
+<details>
+<summary>Show the expanded Master Record</summary>
+
+![Expanded Master Record with patient banner, special information and health care team](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/master-expanded.png)
+
+*Show all fields reveals additional information. Confirm the banner before opening Edit.*
+
+</details>
+
 ## Change a mailing address
 
 1. Choose **Edit**. Check whether the change concerns the mailing address, the residential address or both. Read the existing unit number back before replacing a street.

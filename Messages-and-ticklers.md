@@ -15,6 +15,10 @@ Use **Msg** for a conversation. A **tickler** keeps a specific action visible by
 3. Send once. Inspect the sent item for the recipient and patient context. If the window closed unexpectedly, check the sent list before repeating the send.
 4. A reply or read state cannot establish that a requested action is complete. Document clinical content using the clinic's chart workflow and assign any outstanding action.
 
+![Compose Message editor with recipients, subject, message body, patient link and send buttons](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/compose.png)
+
+*Check the recipient list on the left and the selected demographic below the message before sending.*
+
 ## Create a tickler that a colleague can find
 
 1. From the correct Master Record open **Tickler → Add Tickler**. Verify the linked patient.
@@ -26,9 +30,17 @@ Use **Msg** for a conversation. A **tickler** keeps a specific action visible by
 
 *The reminder still needs to be saved. Check the task list afterward. · Beta11 demo*
 
+![Saved active tickler showing the requested action, service date and assigned provider](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/tickler-saved.png)
+
+*The saved row should be visible under the intended assignee and date filter.*
+
 ## Update, hand over and complete
 
 Open the tickler from its row. Add an update as a comment so the initial request stays clear. Adjust the date or assignment if the work has moved. Choose **Update** where offered and reopen with the new filters. A forwarded task can disappear from the previous assignee's view.
+
+![Edit Tickler with the original request above a new message and the status panel](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/tickler-update.png)
+
+*Add a dated update and keep the task active while a response is outstanding.*
 
 Once the action is accounted for, record the outcome, choose the completed status and save the change. Check the completed view if the item disappears from the active list. For bulk actions review the selected rows and current filters again just before confirming.
 

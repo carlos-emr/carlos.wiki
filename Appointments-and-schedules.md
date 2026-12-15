@@ -15,15 +15,40 @@ Start with the **date, provider and site** on the day sheet. If the screen shows
 3. Select **Type** and check the duration, resulting end time, location and reason. Use a positive duration that fits the planned slot. Schedule notes may be visible to the wider team. Use the chart for clinical detail.
 4. Choose **Add Appointment** once. Return to the day sheet and find the new row. If the window closes without refreshing the sheet, refresh the intended date and search the patient's appointments before trying again.
 
+![Patient search during booking with a matching row, birth date and provider](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/pick-patient.png)
+
+*Choose the patient only after confirming two identifiers. A single match still needs checking.*
+
+![Appointment editor with a selected fictional patient and a 30-minute follow-up at 9 am](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/booking-ready.png)
+
+*Before saving, check the date, doctor, duration, patient and reason. Add Appointment is below the reason.*
+
+![New follow-up on the day sheet in the selected provider’s 9 am slot](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/day-booked.png)
+
+*After saving, find the patient in the intended column and check the occupied time.*
+
 ## Change the time or record arrival
 
 Open the appointment link to edit the existing booking. Compare the original start and end times with the intended change, save the update and review the affected day sheets. Use **Update & Receipt** when the patient needs a receipt for the appointment. Review the patient, time and date on the generated PDF before printing. When moving between providers or using cut and paste, verify the destination patient and chart link and make sure the source is accounted for. A copy creates another booking. Avoid using it for a simple move.
+
+![Edit an Appointment showing Update Appt, Update and Receipt, Delete Appt and Cancel Appt](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/edit-visit.png)
+
+*Use Update Appt for an ordinary change. Check the action label carefully before cancelling a visit.*
 
 The status link on the day sheet **changes** the booking state when activated. Check the current status before clicking it. Where available use the editor's **Status** menu to select the intended state directly. For arrival, confirm that the clinic's arrival indicator appears on the correct row. Avoid cycling through statuses to discover their meanings.
 
 ## Cancel one visit
 
-Open the existing booking and use **Cancel Appt** or the cancellation status defined by the clinic. Review any warning about a billed appointment with the billing team. Verify the saved state using a view that includes cancelled appointments. **Delete Appointment** removes a booking and is a different operation. For a series, check the affected dates and review the next occurrence separately.
+Open the existing booking and use **Cancel Appt** or the cancellation status defined by the clinic. Review any warning about a billed appointment with the billing team. Verify the saved state using a view that includes cancelled appointments. **Delete Appt** removes a booking and is a different operation. For a series, check the affected dates and review the next occurrence separately.
+
+<details>
+<summary>Show the saved visit in Master Record → Appointment History</summary>
+
+![Appointment History showing a follow-up from 09:00 through 09:29 with status To Do](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/appointment-history.png)
+
+*The same 30-minute booking appears here with an inclusive end minute. Check the date, provider and status together.*
+
+</details>
 
 | Problem | Check first |
 | --- | --- |

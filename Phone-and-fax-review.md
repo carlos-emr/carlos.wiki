@@ -12,11 +12,15 @@ Use this checklist when an upgrade or import changes the way numbers are stored.
 
 ## Work the review list
 
-1. In **Administration → Phone numbers to review**, start with emptied and unreadable fields. Check the pharmacy and referral fax directories before relying on them for outgoing communications.
+1. In **Administration → System Management → Phone numbers to review**, start with emptied and unreadable fields. Check the pharmacy and referral fax directories before relying on them for outgoing communications.
 2. Compare a flagged value against the original source. Check whether a prefix was supplied, whether an extension moved, which number is preferred and whether free text was placed in a note. A number that looks well formatted can still belong to the wrong person.
 3. Follow the record link to correct the value. Patient details require chart access. Reopen the record and verify the number. Marking notes seen moves the review marker and keeps the original. It does not correct a field.
 4. Review affected eForms, report templates and saved queries. Test a fictional extension, an international contact and a missing number. Inspect both the displayed value and a newly generated letter or fax preview.
 5. Check older jobs separately. A historical form or a queued fax can still contain the previous number. Follow [fax reconciliation](Fax-setup-and-delivery) before resending.
+
+![Phone numbers to review with category list, table filter, grouping option and Apply](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/phone-queue.png)
+
+*Select a category on the left and check the table filter before interpreting an empty list.*
 
 ## Interpret the counts
 

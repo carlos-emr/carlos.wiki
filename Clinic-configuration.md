@@ -6,13 +6,30 @@ Start with a provider record, the relevant site or group and an agreed calendar.
 
 ## Create or change availability
 
+![Schedule Template Setting with provider selector, holidays, template codes and template settings](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/provider-schedule.png)
+
+*Choose the intended provider. Review holidays and template codes before applying a schedule.*
+
 1. Choose **Administration → Schedule Management → Schedule Setting**. Check the selected provider and calendar period before making changes.
 2. Use **Template Code Setting** to review the meanings of the codes on the day template. Check **Holiday Setting** for closures that affect the period.
 3. Choose the provider, inspect the week settings and preview the day templates. Check start and end dates and each weekday against the planned hours. Include a non-working day in the check.
 4. Choose **Next** to apply the period and examine the calendar. Open a particular day to review the day's assignment. A period deletion can affect **every date in its range**. Review current bookings and obtain the clinic's approval before changing established availability.
 5. Return to the day sheet as a member of the booking team. Check the first and last day, a holiday, a regular day and a date outside the new period. Open an available slot and confirm provider and time.
 
+<details>
+<summary>Show the template time grid</summary>
+
+![Public schedule template editor with template name, summary and time grid](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/template-settings.png)
+
+*This example is in the shared Public context. Verify the scope before changing a template that may affect multiple schedules.*
+
+</details>
+
 ## Make appointment types and statuses understandable
+
+![Schedule Management menu showing Appointment Status Setting, Appointment Type List, groups and prevention notifications](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/schedule-menu.png)
+
+*Check whether you are changing availability, a booking type or a status. They are separate settings.*
 
 | Setting | Effect on office work |
 | --- | --- |

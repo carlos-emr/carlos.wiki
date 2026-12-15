@@ -13,6 +13,10 @@ Use **Measurements** for structured observations and **Preventions** for a preve
 
 If the wrong units or type appear, stop before entering a conversion. Ask the clinic administrator to check **Customize Measurements**, including the active group and map. For a correction, preserve the original context and use the authorised correction process.
 
+![Vitals rows showing measurement type, instructions, value, observation date and comments](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/vitals.png)
+
+*Each row has its own observation date. Review the units, position and date before Submit. All values here are fictional.*
+
 ## Record a preventive event
 
 1. Open **Preventions** from the chart and review existing entries for the same event, including externally completed events.
@@ -23,6 +27,19 @@ If the wrong units or type appear, stop before entering a conversion. Ask the cl
 ![Preventions view with a list of event types beside a patient timeline and reminder flags](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/prevention.png)
 
 *Review the recorded dates and status behind each reminder. · Beta11 demo*
+
+![Prevention entry with Completed, Completed externally, Refused and Ineligible choices](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/add-prevention.png)
+
+*Select the status that reflects what happened. Confirm the date, provider and event-specific fields.*
+
+<details>
+<summary>Show the fields under Set next date</summary>
+
+![Expanded Set next date area with Next date and Never remind options](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/next-prevention.png)
+
+*Check Next date against the care plan. Never remind changes future reminders and needs a deliberate decision.*
+
+</details>
 
 ## A registry submission is uncertain
 

@@ -15,7 +15,7 @@ cat /etc/os-release
 dpkg --print-architecture
 nproc
 free -h
-df -h /var
+df -h /var /usr
 ```
 
 Look for Ubuntu 26.04, `amd64`, at least four available CPU cores, and the planned memory and storage. If `/var` is on its own filesystem, the free space shown there matters more than free space elsewhere: CARLOS data and its default local backups live under `/var`. Record the result so another operator can distinguish a later growth problem from a host that was undersized at installation.
@@ -29,7 +29,20 @@ sudo apt update
 apt-cache policy tomcat11-common libtomcat11-java modsecurity-crs libnginx-mod-http-modsecurity
 ```
 
-Do **not** install Ubuntu's `tomcat11` service package. CARLOS depends on the Tomcat libraries but starts a separate, private instance behind nginx. The distribution service would listen on its own port and is declared as a package conflict. If the host already runs another application on that service, give CARLOS a dedicated host rather than asking apt to remove it without understanding the other application.
+![Ubuntu policy output with the required Tomcat version from resolute-updates and resolute-security in universe](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/tomcat.png)
+
+*Read the Candidate lines. The original release pocket in this example offers only 11.0.18. Both libraries need at least `11.0.27~us1-0ubuntu1~26.04.1`.*
+
+If the candidates are missing, check the Ubuntu software sources for `universe` and the `resolute-updates` and `resolute-security` suites. On a standard Ubuntu host with only `universe` missing, run the following. Managed mirrors may require the mirror administrator to enable these packages.
+
+```bash
+sudo apt install software-properties-common
+sudo add-apt-repository universe
+sudo apt update
+apt-cache policy tomcat11-common libtomcat11-java modsecurity-crs libnginx-mod-http-modsecurity
+```
+
+If the candidate remains too old, confirm the mirror carries current security and update packages before proceeding. Do **not** install Ubuntu's `tomcat11` service package. CARLOS depends on the Tomcat libraries but starts a separate, private instance behind nginx. The distribution service would listen on its own port and is declared as a package conflict. If the host already runs another application on that service, give CARLOS a dedicated host rather than asking apt to remove it without understanding the other application.
 
 ## Check access and choose the site settings
 

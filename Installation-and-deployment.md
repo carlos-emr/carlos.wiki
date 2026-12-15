@@ -1,140 +1,138 @@
-# Install CARLOS on an Ubuntu server
+# Install CARLOS on Ubuntu 26.04
 
-[Home](Home) / [Technical documentation](Technical-documentation) / [Running CARLOS](System-administration)
+[Home](Home) / [Running CARLOS](System-administration) / New installation
 
-The Debian packages are the server installation described in the [CARLOS README](https://github.com/carlos-emr/carlos/blob/6835fa59bad1d0febd437c206fd0ea4045b0a69a/README.md). They install the application, MariaDB, an nginx front door with a web application firewall, HTTPS, scheduled backups, the eForm PDF renderer, and the `carlos-ctl` administration command on one Ubuntu machine. This guide follows a new, empty installation. If you are moving an OSCAR19 clinic, prepare the target with this guide, then follow [Migrate from OSCAR19](Migrating-from-OSCAR19) before first sign-in or adding clinic data. The importer requires an unused target with no demonstration data. For other transfers, see [Data import and export](Data-import-and-export).
+Use this guide for a **new, dedicated Ubuntu 26.04 LTS amd64 server**. Run commands in a terminal on that server using an account with `sudo`. Allow time for package downloads, the initial database setup and a few minutes for deployment.
 
-Keep the release's [package installation guide](https://github.com/carlos-emr/carlos/blob/6835fa59bad1d0febd437c206fd0ea4045b0a69a/docs/install-deb.md) beside this page. It has the exact asset names, installer dialogs, and release-specific exceptions. The [developer container](Development-environment) and the Podman deployment mentioned in the README have different setup instructions. Commands below run in a terminal **on the new server** unless a step says otherwise.
+| Starting point | Path |
+| --- | --- |
+| I want to practise with fictional patients | Use an isolated, disposable machine. Choose **Yes** for demonstration data. |
+| I want an empty database | Choose **No** for demonstration data. Follow all six steps. |
+| I am moving an OSCAR19 clinic | Choose the matching province and **No** for demonstration data. Complete steps 1–5, then [import before first sign-in](Migrating-from-OSCAR19). |
+| CARLOS is already installed | Follow [Upgrade CARLOS](Upgrades-and-migration). Keep the existing database and configuration. |
 
-On this page: [prepare the host](#before-you-download) · [check the downloads](#download-and-check-one-release) · [install](#install-the-packages-together) · [verify](#check-the-running-system) · [first sign-in](#secure-the-first-account) · [backups and TLS](#set-up-backups-and-the-certificate) · [resolve a failure](#if-a-check-fails)
+> **2026.08.0-beta11 is a pre-release target.** Use the published files only when the complete set is available. [What we tested](Validation-record) describes the local build shown here. Use fictional data for evaluation. Patient use requires the clinic's own clinical, operational, privacy and regulatory reviews.
 
-> **Pre-production** — Use an isolated evaluation host with fictional data. Before using any patient information, complete local technical, privacy, security, regulatory and recovery reviews.
+[1. Host](#before-you-download) · [2. Files](#download-and-check-one-release) · [3. Install](#install-the-packages-together) · [4. Verify](#check-the-running-system) · [5. Backups](#set-up-backups-and-the-certificate) · [6. Access](#secure-the-first-account) · [Help](#if-a-check-fails)
 
 ## Before you download
 
-Use a dedicated Ubuntu 26.04 LTS server or VM with an amd64 (x86-64) processor, an account allowed to run `sudo`, and enough space for the database, documents, and backups. [Requirements and compatibility](Requirements-and-compatibility) explains the sizing and network checks. Record the name staff will use to reach CARLOS, how they will reach it over HTTPS, whether the server is for evaluation or clinic use, and the billing province. **The billing province selects the database structure at first install and cannot be changed in place later.**
-
-Check the basics on the intended host:
+**1. Check the host.** Start with four cores, 8 GB RAM and 50 GB free. Allow extra space for records, uploaded files, backups and test restores. Planning separate storage? [Check filesystem support](Server-configuration-reference#check-storage-before-moving-data) before installation. Decide the DNS name, network interface, certificate method and billing province with the clinic.
 
 ```bash
-cat /etc/os-release
+. /etc/os-release && echo "$PRETTY_NAME"
 dpkg --print-architecture
+nproc
 free -h
-df -h /var
+df -h /var /usr
 sudo ss -ltnp '( sport = :80 or sport = :443 )'
 ```
 
-Confirm that the output shows Ubuntu 26.04 and `amd64`, and that memory and free space meet the [starting requirements](Requirements-and-compatibility). Check that the Ubuntu `universe` component is enabled and package lists are current. The packaged Tomcat libraries and ModSecurity dependencies come from `universe`; the separate Ubuntu `tomcat11` **service** package is not part of this installation. CARLOS starts its own private Tomcat service, and the packages refuse to install alongside `tomcat11` rather than expose a second web server.
+![Example host reports Ubuntu 26.04.1 LTS, amd64, five CPUs and 17 GiB of memory](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/ubuntu.png)
 
-Arrange DNS and firewall access before installation. Staff need HTTPS on port 443, while the operator needs SSH access. A Let's Encrypt certificate needs a public DNS name and inbound port 80 during issuance and renewal. A self-signed certificate is available from the start if those are not ready. If users will connect from outside the practice network, use the server's DNS name rather than a public IP address; the packaged web application firewall expects that host name. Take a VM snapshot before installing on a prepared host.
+*Read the version, architecture and available resources on your host. The terminal examples use an isolated root console. Use the commands printed in this guide.*
+
+On a fresh host, expect no listener on 80 or 443. If either is occupied, identify its owner before continuing. Arrange HTTPS access on port 443 from the intended workstations. Let's Encrypt also needs public DNS and inbound port 80 for renewal.
+
+```bash
+sudo apt update
+apt-cache policy tomcat11-common libtomcat11-java modsecurity-crs libnginx-mod-http-modsecurity
+```
+
+Check for four candidates and Tomcat libraries **at least `11.0.27~us1-0ubuntu1~26.04.1`**. If any are missing or too old, [fix the Ubuntu sources](Requirements-and-compatibility#check-package-sources-and-services) first. Leave the separate `tomcat11` service uninstalled.
 
 ## Download and check one release
 
-Choose the exact build on the [CARLOS releases page](https://github.com/carlos-emr/carlos/releases). Wait for a complete published asset set. Download the packages and their matching `.sha256` files to a **new, empty directory**. A tag alone supplies no installable package.
-
-| Component | What to check for beta 11 |
-| --- | --- |
-| `carlos-emr` | amd64, includes the eForm browser and a read-only Canadian address index in `/usr/share/carlos-emr/addresses.zip`. No separate geocoder is required. |
-| `carlos-emr-drugref` | The Debian version matches the EMR. The underlying DrugRef release is 1.0.2. |
-| `carlos-ctl` | Independently versioned administration tools. The candidate pins 1.5.2. |
-| `libmodsecurity3t64` and `libmodsecurity-dev` | Matching amd64 pair. This build needs the runtime library at 3.0.17 or later. The nginx connector also needs the matching development package. |
-
-Check `apt-cache policy libmodsecurity3t64 libmodsecurity-dev tomcat11-common libtomcat11-java`. If a newer fixed Ubuntu pair is already installed, move **both** backports and their checksums out of the working directory. Otherwise include both supplied backports in the same transaction. The Tomcat libraries need at least `11.0.27~us1-0ubuntu1~26.04.1`. Resolve missing candidates or unexpected downgrades before proceeding.
+**2. [Download and verify the Debian packages](Download-and-verify-packages).** Follow that page through the apt simulation. The usual set includes CARLOS, DrugRef, `carlos-ctl` and two matching ModSecurity packages. Return here in the same directory. Stop if any checksum fails or apt proposes a removal or downgrade.
 
 ## Install the packages together
 
-From that directory run this Bash block. It reads each digest against the actual local filename and stops on a failed check. Inspect the inventory first. A checksum cannot prove who published an asset. For release provenance, use `gh attestation verify` against `carlos-emr/carlos-ctl` for the CLI and `carlos-emr/carlos` for the EMR and companion packages.
+**3. Start the installer.** Keep the [eight installer screens and answers](Installer-questions) open. Run the following from the verified directory and read the proposed changes before accepting.
 
 ```bash
-(
-  set -eu
-  for deb in ./*.deb; do
-    test -f "$deb"
-    read -r digest _ < "$deb.sha256"
-    printf '%s  %s\n' "$digest" "$deb" | sha256sum --check --strict
-    dpkg-deb -f "$deb" Package Version Architecture
-  done
-  sudo apt update
-  sudo apt install --no-remove ./*.deb
-)
+sudo apt install --no-remove ./*.deb
 ```
 
-Review the proposed transaction before accepting. Stop if the expected packages are missing or apt proposes a removal. The packaged Tomcat runs privately behind nginx. The separate Ubuntu `tomcat11` service conflicts with this setup.
+Apt brings in OpenJDK 25, MariaDB 11.8, the Tomcat 11 libraries, nginx and the web application firewall. CARLOS supplies its private application service, the eForm rendering browser and scheduled backups. There is no separate WAR deployment.
 
-The installer asks for these settings. Pause at each prompt and check it against the site's recorded choices:
+**Pause at Billing province.** Pick `on` for Ontario, `bc` for British Columbia or `other` for the Ontario-based fallback. Changing province requires a new empty database. Choose **Yes** to randomize the initial administrator credentials. Keep demonstration data **off** unless this is a disposable training system.
 
-| Installer question | What the answer changes |
-| --- | --- |
-| Host name | nginx's site name and the certificate subject. Use the name staff will enter in the browser. |
-| Listen address | `0.0.0.0` accepts connections on the server's interfaces; `127.0.0.1` is for local staging or a separate proxy. |
-| Billing province | `on` and `bc` install different schemas. `other` currently installs Ontario schema and billing settings. This choice cannot be changed in a populated database. |
-| Java heap | The installer suggests half of physical RAM, from `2g` to `8g`, on a fresh install. The database and operating system need memory too. |
-| TLS mode | Self-signed works immediately with a browser warning; ACME (Let's Encrypt) needs public DNS and port 80; manual mode uses a certificate and key supplied by the operator. |
-| Let's Encrypt email | Asked only for ACME. An empty answer skips requesting a certificate at install time. |
-| Replace seeded administrator password | Accept the default **yes** for a clinic installation. The replacement credentials go into a root-only file for the first sign-in. |
-| Load fictitious demonstration data | Leave the default **no** for a clinic system. The fake dataset is for an empty evaluation or development database and cannot be removed without destroying that database. |
-| Other services on ports 80 and 443 | A conditional prompt can stop a conflicting managed service. A non-interactive install can proceed without asking. Move unrelated workloads first. Containers and manually launched programs may continue to hold the ports. |
-| Completion | With administrator replacement enabled, protect the displayed one-time credentials. Keep installation transcripts private. |
+![Billing province dialog with on, bc and other options](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/prompt-province.png)
 
-![The installer asks which billing province to use, with Ontario, BC and other choices](https://raw.githubusercontent.com/carlos-emr/carlos/6835fa59bad1d0febd437c206fd0ea4045b0a69a/docs/images/install/03-province.png)
+*Confirm the province before pressing Enter. It determines which tables the installer creates.*
 
-The installer then sets up the service accounts, database, configuration, certificate, and running services. The web application can take about two minutes to deploy. Apt may print a notice that a local `.deb` was read “unsandboxed as root” because `_apt` could not enter your download directory; the [package guide](https://github.com/carlos-emr/carlos/blob/6835fa59bad1d0febd437c206fd0ea4045b0a69a/docs/install-deb.md#install) explains that notice. A successful apt exit is only the end of package installation, not the final application check.
+Wait for apt to finish. A deployment message may remain on screen for several minutes. Leave the terminal open.
 
 ## Check the running system
 
-Run the package's health check first:
+**4. Verify the services and certificate.**
 
 ```bash
+sudo dpkg --audit
 sudo carlos-ctl check
-sudo systemctl status carlos-emr-render-browser
-sudo carlos-ctl logs -n 200
+sudo systemctl is-active mariadb nginx carlos-emr carlos-emr-render-browser
+sudo nginx -t
+sudo carlos-ctl cert status
 ```
 
-Read every failed probe in `check`. It tests the application and supporting services, schema, network exposure, certificate, web application firewall, and DrugRef if installed. An initial backup-freshness warning needs another check after you set up and run the first backup below. The eForm render browser needs its **own** service check: it turns saved eForms into PDFs and has a separate journal. In the application log, look for `eForm browser renderer startup check passed.` Press `q` to leave the service-status display. If the server was just restarted, allow the web application time to deploy before treating an early 502 response as a permanent failure.
+Expect a silent package audit, passing checks, four `active` lines and a successful nginx test. Read warnings even when checks pass. A local backup warning needs attention in step 5.
 
-Open `https://<your-host>/` from a staff-accessible browser. Confirm the sign-in page loads through HTTPS and that the browser reaches the intended host name. A browser warning is expected for the initial self-signed certificate; replace it with a certificate trusted by the clinic's browsers before routine use. A command-line health check cannot prove that staff can sign in or use the application.
+![MariaDB, nginx, CARLOS and the rendering service all report active and nginx configuration passes](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/services.png)
 
-## Secure the first account
+*The service results follow the order in the command.*
 
-**Migrating from OSCAR19?** Complete backup setup below, then follow [Migrate from OSCAR19](Migrating-from-OSCAR19) before signing in. The importer creates a separate emergency administrator and removes the seeded `carlosdoc` account. The first-account steps in this section apply to a new clinic starting with an empty database.
+Confirm the latest PDF renderer startup at the application level as well. Look for `eForm browser renderer startup check passed.`
 
-If the installer replaced the seeded administrator password, read the generated credentials on the server with `sudo cat /etc/carlos-emr/initial-admin.txt`. Keep the terminal private and do not copy those credentials into a ticket or screenshot. Sign in as the seeded administrator, complete its forced password reset, create named administrator and staff accounts, then disable the seeded account and remove the one-time credentials file. [Accounts, roles, and access](Accounts-roles-and-access) covers the application settings.
+```bash
+sudo carlos-ctl logs | grep -i "renderer startup check" | tail -n 1
+```
+
+<details>
+<summary>Show a successful renderer check</summary>
+
+![The rendering service is active and the application reports that its eForm browser startup check passed](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/pdf-startup.png)
+
+*Match the timestamp to the current deployment. If the line is absent, check the application and renderer journals before relying on PDF output.*
+
+</details>
+
+Open `https://your-server-name/` from an intended workstation, substituting your DNS name. With a loopback-only listener, check from the host or via the configured proxy. Confirm the CARLOS sign-in screen at `/carlos/`. Check certificate trust, name and expiry before entering credentials. [Certificate choices and replacement](Installer-questions#certificate-and-email) explain how to replace a temporary certificate.
 
 ## Set up backups and the certificate
 
-The default restic repository—the place encrypted backups are written—is on the server. It is useful as a local first tier, but it cannot recover the clinic if that machine and its storage are lost. Point `RESTIC_REPOSITORY` in the protected `/etc/carlos-emr/backup.env` to a different machine or storage service, keep a separate copy of `RESTIC_PASSWORD` away from the server, and configure a backup-failure alert. The application encryption key also needs a separate protected copy; [Backups and recovery](Backups-and-recovery) names its file and explains why it matters. Then run:
+**5. Prove recovery and confirm certificate renewal.** Set the protected `RESTIC_REPOSITORY` in `/etc/carlos-emr/backup.env` to off-host storage. Secure separate copies of `RESTIC_PASSWORD` and the application encryption key. Arrange backup failure alerts. [Backups and recovery](Backups-and-recovery) covers the files, keys and recovery drill.
 
 ```bash
 sudo carlos-ctl backup full
 sudo carlos-ctl backup verify
 sudo carlos-ctl backup status
+sudo carlos-ctl check
 ```
 
-`backup verify` restores the newest database dump into a scratch database; it does not replace a rehearsal of the full recovery procedure. Run `sudo carlos-ctl check` again after this setup and investigate any remaining backup warning. [Backups and recovery](Backups-and-recovery) explains what to keep and what to test. If the site will use Let's Encrypt and its public DNS and port 80 are ready, `sudo carlos-ctl cert acme <email>` can request a trusted certificate. Otherwise arrange a trusted manual certificate or record how browser trust will be managed. Check the result with `sudo carlos-ctl cert status` and a real browser connection.
+Check for a recent success and restore drill. The drill restores a database into scratch space. Also rehearse file, configuration and key recovery. Confirm a named person will monitor backups and certificate renewal.
+
+> **OSCAR19 migration stops here.** Keep this target unused. Continue with [Migrate from OSCAR19](Migrating-from-OSCAR19) before anyone signs in.
+
+## Secure the first account
+
+**6. Hand over access.** On a new installation with randomized credentials, read `sudo cat /etc/carlos-emr/initial-admin.txt` in a private terminal. Never photograph or paste these values into a ticket.
+
+1. Sign in with the generated username, password and four-digit PIN. Keep leading zeros. Complete the required password change.
+2. Create [named accounts and roles](Accounts-roles-and-access). Test a named administrator in a separate browser session before disabling `carlosdoc` and securely removing the initial credentials file.
+3. Verify the server time zone, local appointment times and printed dates. Confirm [clinic settings](Clinic-configuration), named staff access and [a practice visit](Practice-clinic) in the training environment. Record package versions, province, site URL, TLS owner, backup destination, last drill and any open issue in the handover.
 
 ## If a check fails
 
-Do not retry the whole installation blindly. Keep the exact error and time, then use the failed check to choose the next place to look:
-
-| What you see | First check |
+| Symptom | First action |
 | --- | --- |
-| Apt returned, but `check` says provisioning never finished or the database has no tables | Run `sudo carlos-ctl finish-install` and read its result; check `journalctl -u mariadb` if the database step failed. |
-| Application stopped after a seeded-password replacement failure | The package keeps it disabled rather than expose the known password. Read the install log and use `sudo carlos-ctl finish-install` after correcting the cause. |
-| Browser cannot connect | Check `sudo journalctl -u nginx -n 50` and confirm the listen address and firewall route. |
-| 502 just after installation | Follow `sudo carlos-ctl logs -f` while the web application deploys. |
-| Generated administrator credentials are rejected | Read the root-only credentials file again rather than using a development password. The PIN must be exactly four digits. |
-| eForm PDF fails but application logs show little | Check `sudo journalctl -u carlos-emr-render-browser -n 50`. |
-| Drug search is empty | Check whether the matching DrugRef package was installed, then read the DrugRef probe in `sudo carlos-ctl check`. |
-| A page fails without an application error | Check `sudo carlos-ctl waf tail` for a blocked request. |
+| Apt cannot resolve dependencies | Check [package prerequisites and versions](Download-and-verify-packages). Preserve the apt output. |
+| Apt reports an interrupted configuration | Read `sudo dpkg --audit` and the first error. Correct the cause before using `sudo dpkg --configure -a` to finish pending package configuration. |
+| Setup incomplete, empty schema or failed initial password replacement | Check `sudo journalctl -u mariadb -n 50`. Correct the cause, run `sudo carlos-ctl finish-install` for incomplete provisioning, then repeat step 4. Keep access closed meanwhile. |
+| A different service uses ports 80 or 443 | Review the [port conflict prompt](Installer-questions#if-another-service-uses-port-80-or-443) with the service owner. |
+| Browser cannot connect or shows 502 | Check DNS, the listen address and `sudo journalctl -u nginx -n 50`. Follow deployment with `sudo carlos-ctl logs -f`. |
+| Sign-in rejected | Check the private file and four-digit PIN. Use [sign-in help](Signing-in-and-navigation) before trying again. |
+| Missing PDF or drug lookup | Inspect `sudo journalctl -u carlos-emr-render-browser -n 50` for PDFs. For drug lookup check DrugRef version and the corresponding line of `sudo carlos-ctl check`. |
 
-The [package troubleshooting table](https://github.com/carlos-emr/carlos/blob/6835fa59bad1d0febd437c206fd0ea4045b0a69a/docs/install-deb.md#troubleshooting) has the longer diagnostic paths. For an installation that is already serving a clinic, coordinate interruptions and recovery through [Monitoring and troubleshooting](Monitoring-and-troubleshooting).
+For the operator, see the [package guide](https://github.com/carlos-emr/carlos/blob/6835fa59bad1d0febd437c206fd0ea4045b0a69a/docs/install-deb.md), [operator manual](https://github.com/carlos-emr/carlos/blob/6835fa59bad1d0febd437c206fd0ea4045b0a69a/debian/carlos-emr.README.Debian) and [command reference](Administration-command-reference). The manual is usually under `/usr/share/doc/carlos-emr/`. Minimal systems can omit it.
 
-## Hand over the installation
-
-Record the exact installed package versions, site name, billing province, certificate method, backup destination and verification result, administrator handoff, and any checks still open. Show the clinic contact how to find help and have an authorized person confirm sign-in and an appropriate task in the intended environment. Use fictional records only in an evaluation or test installation. The installed operator manual at `/usr/share/doc/carlos-emr/README.Debian`, also [available in the source](https://github.com/carlos-emr/carlos/blob/6835fa59bad1d0febd437c206fd0ea4045b0a69a/debian/carlos-emr.README.Debian), `man carlos-ctl`, and the [administration command reference](Administration-command-reference) are the next references for whoever maintains the server.
-
-See [what was tested](Validation-record) for differences between the isolated documentation build and a published package. Developers can follow [package build and validation](Package-build-and-validation).
-
-## Related pages
-
-[Requirements and compatibility](Requirements-and-compatibility) · [Backups and recovery](Backups-and-recovery) · [Server security](Server-security) · [Server configuration reference](Server-configuration-reference)
+[Server configuration](Server-configuration-reference) · [Server security](Server-security) · [Troubleshooting](Monitoring-and-troubleshooting) · [Future upgrades](Upgrades-and-migration)

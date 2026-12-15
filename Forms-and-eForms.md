@@ -6,7 +6,17 @@ Opening an eForm from a patient chart can fill some fields from that chart. Savi
 
 ## Open and save a form
 
-From the patient chart, open the form library and choose the form used by your clinic. The editor may prefill patient or provider details; those are visible fields in the current form, not a guarantee that every source record is up to date. Enter the remaining information, save, and reopen the chart entry to see the stored copy.
+![Current eForms with no saved entries and links to Add eForm and Deleted eForms](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/patient-forms.png)
+
+*Check the patient and group filter. An empty list of saved patient forms can appear even when templates are available.*
+
+1. Open **Master Record → Current eForms**. Search the patient’s forms first, including any relevant group. Open a saved entry if you are continuing existing work.
+2. To begin a new form, choose **Add eForm**. Search the template list, check its description and select its name.
+3. Verify prefilled patient and provider details against the chart. Enter the remaining information and save once. Return to **Current eForms** and reopen the saved entry to check the contents.
+
+![Add eForm picker with Search, template names, additional information and modified dates](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/choose-template.png)
+
+*Use Add eForm for a new entry. Look for the clinic-approved template and check its description and version.*
 
 ## See the output and delivery state
 

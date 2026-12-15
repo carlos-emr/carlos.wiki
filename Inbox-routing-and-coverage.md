@@ -11,6 +11,15 @@ A locum orders a test for a patient whose usual doctor is away. The clinic must 
 3. Have an authorized staff member check unassigned labs or unclaimed hospital reports. Resolve uncertain matches against the source before attaching a report. If a report is missing or time-sensitive, use the clinic’s escalation process while investigating.
 4. Inspect the recipient list. **Send to MRP** is available for individual items with either clinic setting. Confirm the recipient and agree on one owner for contact and follow-up. Record the handoff in the appropriate task or chart.
 
+<details>
+<summary>Show the forwarding rules reached from Inbox</summary>
+
+![Lab Report Forwarding Rules with current status, recipients and the incoming report status setting](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/forwarding.png)
+
+*Read Current Forwarding Rules first. Check the receiving provider and incoming report status with the coverage team before making any change.*
+
+</details>
+
 ## Configure the clinic rule
 
 **Administration → Labs/Inbox → Provider Linking Rules** affects the whole clinic. Check the existing setting and discuss the extra workload with receiving clinicians. When approved, change the switch, choose **Save**, then reopen the page to confirm it. The setting does not reroute previously received results. Test these cases in training before changing it.
@@ -28,6 +37,10 @@ A locum orders a test for a patient whose usual doctor is away. The clinic must 
 | Scanned or uploaded eDocument | Follow the document workflow | Unchanged |
 
 If the MRP is already a recipient, automatic linking does not add a second copy for that provider. After correcting a patient match, recheck the report versions and recipients. Escalate any wrong-patient disclosure to the privacy lead.
+
+![Labs and Inbox menu with separate forwarding, provider linking and display settings](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/labs-menu.png)
+
+*Use the control that matches the issue. Forwarding rules and provider linking rules have different effects.*
 
 ## When one feed repeatedly misses a doctor
 

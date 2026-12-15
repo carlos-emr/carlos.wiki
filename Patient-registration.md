@@ -21,9 +21,21 @@ Choose **DOB**. The beta11 search accepts a full date (`1985-06-15`), a year and
 
 ## Register someone new
 
+![No results for a fictional family name with Create Demographic at the right](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/no-match.png)
+
+*No rows appeared in this search. Check other spellings, a birth date and inactive records before adding a patient.*
+
 After checking for an existing record, choose **Create Demographic** from the no-match search. Enter names, date of birth, contact information, coverage and provider details using the fields required at your clinic. Check the health number and version or expiry separately. Leave unconfirmed optional details blank where allowed.
 
+![Add Record screen with name, contact details, birth date and coverage sections](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/new-patient.png)
+
+*This fictional example is partly filled in. Check the required fields and distinguish residential and mailing addresses.*
+
 Review [address and unit](Master-Record-and-addresses), telephone extensions, preferred contact method, consent and responsible provider. Choose **Add Record** once. On confirmation choose **Go to record** and check the newly assigned number and patient details. If the response was lost, search again before creating a second record.
+
+![Successful Addition of a Demographic Record with the Go to record link](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/added.png)
+
+*Use Go to record to check the saved patient. The success message means the record was already created.*
 
 ## Change an existing record
 

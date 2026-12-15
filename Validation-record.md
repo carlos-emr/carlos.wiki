@@ -51,6 +51,26 @@ The second selection had **six passes, the same failure and no skips**. Across t
 
 The application reported `2026.08.0-beta11` with the local Debian build number. The service reported no automatic restarts. The separate DrugRef update screen check left the actual dataset rebuild disabled.
 
+## Upgrade rehearsal
+
+A separate, network-isolated Ubuntu 26.04 amd64 systemd container started with the published **2026.08.0-beta10** CARLOS and DrugRef packages, `carlos-ctl` 1.3.7 and Ubuntu's 3.0.14 ModSecurity pair. The three downloaded application packages were checked against their release checksums. The destination was the locally built beta11 set described above, including `carlos-ctl` 1.5.2 and both CARLOS 3.0.17 backports.
+
+| Stage | Observed result |
+| --- | --- |
+| Before the change | Ontario demonstration database. Full backup, scratch restoration and status checks passed. Saved patient, appointment and provider counts and the SHA-256 digests of six PDFs. |
+| Package transaction | Simulation proposed five upgrades and no additions or removals. Apt installed the five local packages together with `--no-remove` and preselected answers. |
+| Before browser activity | Package audit was clean. MariaDB, nginx, CARLOS and the PDF renderer were active. The service check passed. The last successful migration displayed changed from `1.0.59.62` to `1.0.59.83`. |
+| Data comparison | The counts remained **3,000 patients, 11 appointments and 24 providers**. All six PDF digests matched. These comparisons do not establish row-by-row equivalence. |
+| After upgrade | First-login reset succeeded. Packaged Chromium ran `application-health`, `appointment-lifecycle`, `drug-search`, `echart` and `tickler-crud`. **Five passed, zero failed, zero skipped.** These results are separate from the fresh-install selection. |
+
+The [download check](Download-and-verify-packages) accepted the three previous-release files and five local build files with matching checksums. Separate negative tests stopped on a missing checksum and a mismatched checksum. Local hashes test the checking procedure only. Published beta11 downloads and attestations still require verification when available.
+
+## How the illustrations were made
+
+Playwright captured the working application using synthetic data. Separate exercises included registering a fictional patient, booking a visit and finding it in appointment history, creating a tickler and uploading a fictional visit summary. An annotated PDF was saved and reopened. The source file's SHA-256 digest stayed unchanged and the saved copy contained the additional text.
+
+For the [installer walkthrough](Installer-questions), a separate Ubuntu 26.04 environment ran `dpkg-preconfigure` with the candidate package and the dialog frontend. The email question belongs to the ACME branch. The illustrated prompts and real command output were captured in a terminal and rendered with xterm.js and Chromium. The actual package installations used preselected answers. The screenshots do not establish certificate issuance or a successful public deployment.
+
 ## Documentation checks
 
 The manual’s page links and section anchors were checked locally, including reachability from Home, Contents and the sidebar. Source file links were compared with the pinned trees. A local Markdown preview in Chromium at 390 and 1,240 pixels checked the headings, collapsible navigation, link text, images and page widths. GitHub supplies its own styling.
@@ -61,7 +81,7 @@ Guidance also draws on the project’s [technical notes](https://github.com/carl
 
 - Screen captures establish appearance. Some views were opened directly. A picture of a form or empty queue provides no evidence that a send, submission or transfer succeeded.
 - The review did not qualify BC billing, real payer submissions, external fax delivery, production lab and hospital feeds, national address data, or provincial and third-party services.
-- The migration and CDS guides require a separate rehearsal and reconciliation. A full upgrade, restore of all files to a replacement host and multi-provider acceptance review were outside this run.
+- The migration and CDS guides require a separate rehearsal and reconciliation. The upgrade rehearsal covered one Ontario starting version. BC upgrades, early alpha transitions, a complete rollback to a replacement host and multi-provider acceptance remain untested.
 - This review cannot establish clinical suitability, regulatory compliance or release readiness. Complete the [local readiness work](Preparing-your-clinic) before clinical use.
 
 [Build a package set](Package-build-and-validation) · [Tests and quality](Testing-and-quality) · [Report a difference](Help-and-support)

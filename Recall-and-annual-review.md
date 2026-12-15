@@ -6,11 +6,15 @@ A reminder is a starting point for reviewing the record. A patient can have a co
 
 ## Build a reviewable list
 
-1. Choose **Report → Preventions report** from the schedule. Select the approved saved patient query, preventive item and **As Of** date. Record those criteria with the run date in the protected clinic workspace.
+1. Choose **Report → Ontario Prevention Report** on the Ontario demonstration installation from the schedule. Select the approved saved patient query, preventive item and **As Of** date. Record those criteria with the run date in the protected clinic workspace.
 2. Choose **Run Report**. Check that the selected provider or population and the period are correct. Compare a few known records, including one with a recent entry and one with a future follow-up.
 3. Before arranging contact, open the chart's **Preventions**. Compare the event date, status, result, prior contact attempts and any manually set next date. A result still pending can require a different follow-up from an overdue event.
 4. Route uncertain cases to the responsible clinician. Use the approved contact process and assign the next action in a patient [tickler](Messages-and-ticklers). Report membership alone gives the team no assignee or due date.
 5. Re-run with the same criteria after updating the underlying record. Investigate differences before distributing a new list. Keep only authorised working copies.
+
+![Prevention Reporting with Patient Demographic Query, Prevention, As of and Run Report](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/recall-report.png)
+
+*Record the query, preventive item and date so another reviewer can repeat the selection.*
 
 ## Why an item can look different
 

@@ -10,6 +10,10 @@ Open billing from the relevant encounter. The form shows the patient and provide
 
 Choose the provincial workflow before proceeding. [Ontario billing](Ontario-billing) covers OHIP files and returns. [BC billing](BC-billing) covers Teleplan and account reports. The provincial guides explain how to check a claim that appears to have stalled.
 
+![Billing History with patient banner, invoice number, doctor, appointment date, service code, diagnosis, balance and fee](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/billing-history.png)
+
+*This example has no invoices. Check the correct chart, search field and claim history before entering anything again.*
+
 ## Follow the displayed claim status
 
 The claim or batch list shows whether a submission is pending or has returned a response. Open the item to see its identifier and current state. A submitted state means CARLOS recorded the submission; it does not itself mean payment. Returned reports, rejections, and remittances have their own entries, which can be compared with the original claim.

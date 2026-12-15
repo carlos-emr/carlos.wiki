@@ -19,6 +19,8 @@ Open **About** while signed in. Record the full build string, including its job 
 
 ## Plan before upgrading
 
+[Upgrade checklist](Upgrades-and-migration) · [Starting versions and settings](Upgrade-compatibility) · [Rehearsal results](Validation-record#upgrade-rehearsal) · [Failure recovery](Upgrade-recovery)
+
 Preserve the external configuration and original encryption key, back up the clinic's annual review lists, check local area codes and rehearse restoring the database and files together. Earlier versions cannot interpret newly hashed PINs. A rollback can require an administrator to reset affected PINs in the previous version. Coordinate this before switching users over.
 
 The candidate pins **carlos-ctl 1.5.2** and **DrugRef 1.0.2**. DrugRef's component version differs from the Debian package version. Use the exact package set for the chosen build and compare the [technical release notes](https://github.com/carlos-emr/carlos/blob/6835fa59bad1d0febd437c206fd0ea4045b0a69a/docs/release-notes-2026.08.md) with your local configuration.

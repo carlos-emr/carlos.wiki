@@ -15,11 +15,37 @@ Open **Inbox** from the schedule. Check whose work you are viewing before changi
 3. To find older reviewed items choose **Acknowledged** in the search panel. The toolbar's **Acknowledged today** toggle is for acknowledgements made today. For broader coverage use **Any provider** only where authorised.
 4. Open the row and confirm patient, source, ordering or responsible provider, specimen or observation date and report status. Compare the current and previous versions, corrected values, comments, critical flags and attachments. An earlier acknowledgement cannot tell you whether anyone reviewed the correction.
 
+![Inbox Search expanded with linked provider, patient, range, type, review status and result filters](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/inbox-filters.png)
+
+*Read each filter from top to bottom. The Search button near the bottom applies the selection.*
+
+![Populated training Inbox showing document, lab and HRM counts and result rows](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/inbox-any.png)
+
+*In this example, the wider authorized search returned documents, labs and hospital reports. Confirm the assigned reviewer before acting.*
+
+<details>
+<summary>Show an opened lab report</summary>
+
+![A fictional laboratory report with version choices, patient assignment, result status and review controls](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/lab-display.png)
+
+*Compare the version, observation and download dates with the relevant request. The fictional results are for navigation practice only.*
+
+</details>
+
 ## If a report is unmatched
 
 Check the matching state in the report. The matching window can search for an existing demographic. Use independent identifiers and verify the actual report against the Master Record. Avoid relying on colour or selecting the first similar name. If the match is ambiguous, keep it unresolved and contact the person responsible for reconciliation.
 
 Where registration is required, [check for an existing record](Patient-registration) before starting a new chart. A suspected incorrect match should go through the clinic's correction and privacy process. Keep the source report available to the authorised reviewer.
+
+<details>
+<summary>Show an incoming hospital report</summary>
+
+![Fictional HRM report with demographics, linked chart, assigned providers and report class](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/hospital-report.png)
+
+*Review the reported identity alongside the linked patient and assigned providers. Escalate discrepancies before review or filing.*
+
+</details>
 
 ## Record review and follow-up
 

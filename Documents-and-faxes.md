@@ -12,6 +12,33 @@ From **Inbox**, choose **Incoming Docs** or **Pending Docs** to locate an existi
 
 *Confirm routing before uploading. · Beta11 demo*
 
+## Find a file in a patient's chart
+
+Open **Master Record → Documents**. Confirm the patient banner, check the list filters and look for an existing entry before uploading. The document list and the shared Inbox serve different purposes.
+
+![Document Manager listing a fictional patient’s documents with descriptions, creators and observation dates](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/documents.png)
+
+*Open the description to read the file. A document row alone cannot confirm the pages were filed under the correct patient.*
+
+### Add one PDF from the chart
+
+1. Select **Add Document** for the intended patient. Check the type, description, observation date and any required classification or program access.
+2. Select the file under **Select Document**. Confirm its name and contents. Choose **Add** once.
+3. Find the new entry by description and date. Reopen the PDF and check every page. If the result is unclear, look in the same chart before trying to add it again.
+
+![Add Document with a fictional visit summary selected, type, description and observation date](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/upload-summary.png)
+
+*Choose the correct type and a useful description. Check the observation date against the source document. The file is selected here and has yet to be added.*
+
+<details>
+<summary>Show the document list after adding the file</summary>
+
+![Freshly uploaded fictional visit summary at the top of the patient’s document list](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/summary-list.png)
+
+*The new entry appears with its creator and dates. Check its contents before routing it.*
+
+</details>
+
 ## Check the pages before routing
 
 Compare the patient identifiers on each page with the chart. Look for a second patient in the same scan, an upside-down page, clipped text or missing pages. If identities differ, stop and use the clinic’s intake and privacy process. After filing, reopen the item in the intended chart. Check the date, document type, page count, readability and reviewing provider. For a mark-up, follow [Annotate a document](Annotate-a-document) and inspect the saved copy before attaching it to a letter or referral.
@@ -22,7 +49,7 @@ The outgoing fax view lets you choose a document or copy and a destination. Its 
 
 For a patient’s requested chart copy, [Requests for patient records](Patient-record-requests) explains **Print Notes** and where to find other material. [Referrals and consultations](Referrals-and-consultations) shows where an outgoing request and a later report appear.
 
-[Trace a queued or failed fax](Fax-setup-and-delivery) · [Review an ambiguous destination](Phone-and-fax-review)
+[Mark up a PDF and keep the original](Annotate-a-document) · [Trace a queued or failed fax](Fax-setup-and-delivery) · [Review an ambiguous destination](Phone-and-fax-review)
 
 ## Related pages
 

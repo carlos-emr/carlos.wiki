@@ -11,6 +11,10 @@ Use this page for an Ontario installation. The clinic's billing lead supplies cu
 3. Enter the approved service, units, diagnosis and referral details as required. Compare each line and the calculated total with the authorised work. Resolve a missing calculation before proceeding.
 4. Save once. Use **Search → Master Record → Billing History** to find the entry and check its identifier, program, provider and amount. If the response was interrupted, check here before entering another claim.
 
+![Ontario Billing entry form with service codes, units, diagnosis, billing physician and visit settings](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/invoice.png)
+
+*This is a demonstration of the form. Use the clinic’s approved codes and current fee schedule. No claim was submitted.*
+
 ## Correct a saved bill
 
 Find the precise row in **Billing History** and choose **Edit**. Compare the stored code, units and diagnosis with the correction request. Check the claim's submission state before saving. Reopen the bill and check the changed fields and total. **Unbill** requires its own confirmation and affects the billing record. It cannot recall a transmitted file. Route submitted claims through the clinic's return and correction process.
@@ -19,9 +23,13 @@ Under **Administration → Billing → Invoice Reports**, select the period and 
 
 ## Simulate the batch before generating it
 
-1. Open **Administration → Billing → Simulation OHIP Diskette**. Choose the provider and date window, then **Create Report**. Compare the open claims, fee codes, count and total with the agreed batch.
+![Billing menu with Simulation OHIP File just above Generate OHIP File](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/billing-menu.png)
+
+*Start with Simulation OHIP File. The next menu item generates a file and changes the claims.*
+
+1. Open **Administration → Billing → Simulation OHIP File**. Choose the provider and date window, then **Create Report**. Compare the open claims, fee codes, count and total with the agreed batch.
 2. Check **Summary View** and investigate any discrepancy with the individual rows. A simulation leaves the claims available for review.
-3. Once approved, use **Generate OHIP Diskette** for the same provider and dates. Confirm the selection again before **Create Report**. Generation changes the included claims and records a batch. Retrieve the file through the authorized workflow. If a download stalls, check for the existing batch before generating another.
+3. Once approved, use **Generate OHIP File** for the same provider and dates. Confirm the selection again before **Create Report**. Generation changes the included claims and records a batch. Retrieve the file through the authorized workflow. If a download stalls, check for the existing batch before generating another.
 
 ![Simulation OHIP File with provider, dates and Summary View controls](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/simulation.png)
 

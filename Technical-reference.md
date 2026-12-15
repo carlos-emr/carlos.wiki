@@ -10,6 +10,8 @@ These pages provide a starting point and link to detailed project references for
 
 ## Running an installation
 
+[Package checklist](Download-and-verify-packages) · [Installer questions](Installer-questions) · [Upgrade compatibility](Upgrade-compatibility) · [Upgrade recovery](Upgrade-recovery)
+
 - [Requirements and compatibility](Requirements-and-compatibility) — supported environments and release requirements.
 - [Server configuration](Server-configuration-reference) — settings, values, defaults, and how a change takes effect.
 - [`carlos.properties`](Carlos-properties-reference) — application keys, formats, and bundled defaults.

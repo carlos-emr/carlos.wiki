@@ -1,6 +1,6 @@
 **[CARLOS documentation](Home)**
 
-[All topics](Contents) · [Get help](Help-and-support)
+[All topics](Contents) · [Screenshots](Screenshot-capture-queue) · [Get help](Help-and-support)
 
 ### Using CARLOS
 
@@ -12,6 +12,7 @@
 - [Getting started](Getting-started)
 - [Your first day](Your-first-day)
 - [Signing in and navigation](Signing-in-and-navigation)
+- [Set up personal preferences](Personal-preferences)
 - [Follow a patient visit](Patient-visit-walkthrough)
 - [Practise a clinic day](Practice-clinic)
 - [Quick reference](Training-and-quick-reference)
@@ -86,6 +87,8 @@
 - [Server basics](Server-basics)
 - [Requirements and compatibility](Requirements-and-compatibility)
 - [Install CARLOS on Ubuntu](Installation-and-deployment)
+- [Download and verify packages](Download-and-verify-packages)
+- [Installer questions in pictures](Installer-questions)
 - [Migrate from OSCAR19](Migrating-from-OSCAR19)
 - [Data import and export](Data-import-and-export)
 - [CDS export and handoff](CDS-export-and-handoff)
@@ -103,6 +106,8 @@
 - [Routine maintenance](Routine-maintenance)
 - [Backups and recovery](Backups-and-recovery)
 - [Upgrades and migration](Upgrades-and-migration)
+- [Check upgrade compatibility](Upgrade-compatibility)
+- [Recover from a failed upgrade](Upgrade-recovery)
 - [Monitoring and troubleshooting](Monitoring-and-troubleshooting)
 - [Performance and capacity](Performance-and-capacity)
 - [Server security](Server-security)

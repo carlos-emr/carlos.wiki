@@ -14,6 +14,15 @@ A search match, a merge and a consent choice are separate decisions. Do not crea
 
 For an incorrect merge, stop editing and notify the records lead. **Search Merged Records** provides a review path. An unmerge is a separate controlled change. It cannot automatically decide where information entered after the merge belongs.
 
+<details>
+<summary>Show the administrative menu for a confirmed duplicate</summary>
+
+![Data Management menu distinguishing Merge Patient Records from provider reassignment, import and export](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/data-menu.png)
+
+*Only the authorized records lead should proceed with a confirmed merge. Similar names alone are insufficient.*
+
+</details>
+
 ## Update one consent choice
 
 Open **Master Record → Edit**. Identify the specific consent type and confirm the decision under local policy. **Opt In** records agreement, **Opt Out** records refusal or withdrawal, and **Clear** removes the recorded choice after confirmation. Unset and opted out have distinct meanings. Leave unrelated choices unchanged.

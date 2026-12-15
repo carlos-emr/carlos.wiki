@@ -2,12 +2,13 @@
 
 Start with the job in front of you. If you are learning CARLOS, follow [one patient visit](Patient-visit-walkthrough) from booking to follow-up or try the [training exercises](Practice-clinic).
 
-**[All topics](Contents)** · [First day](Your-first-day) · [Troubleshooting](Common-problems) · [Downtime](Downtime-and-return-to-service) · [Get help](Help-and-support)
+**[All topics](Contents)** · [Screenshots by task](Screenshot-capture-queue) · [First day](Your-first-day) · [Troubleshooting](Common-problems) · [Downtime](Downtime-and-return-to-service) · [Get help](Help-and-support)
 
 ## During clinic
 
 | I need to… | Open |
 | --- | --- |
+| Set up my workspace | [Sign in and navigate](Signing-in-and-navigation) · [Personal preferences](Personal-preferences) |
 | Find or register a patient | [Search and registration](Patient-registration) · [Addresses and labels](Master-Record-and-addresses) · [Contact changes](Patient-contact-and-follow-up) |
 | Book, move or check in a visit | [Appointments](Appointments-and-schedules) · [Schedule setup](Clinic-configuration) |
 | Review a chart and document care | [Encounter notes](Patient-chart-and-encounters) · [Interrupted edits](Note-locks-and-recovery) · [Corrections](Chart-corrections) · [ChartSpace](Chart-display-and-ChartSpace) |
@@ -23,7 +24,8 @@ Start with the job in front of you. If you are learning CARLOS, follow [one pati
 ## Set up and maintain CARLOS
 
 - **Clinic administrators** — [Plan the rollout](Preparing-your-clinic), [assign access](Accounts-roles-and-access), [review privacy and audit events](Privacy-and-audit) and [check reports](Reporting-and-data-quality).
-- **System operators** — [Install on Ubuntu](Installation-and-deployment), [plan a transfer](Data-import-and-export), [protect backups](Backups-and-recovery), [upgrade](Upgrades-and-migration) or [troubleshoot the server](Monitoring-and-troubleshooting).
+- **New server** — [Install on Ubuntu](Installation-and-deployment) · [Verify the downloads](Download-and-verify-packages) · [See the installer screens](Installer-questions) · [Plan a transfer](Data-import-and-export)
+- **Existing server** — [Backups](Backups-and-recovery) · [Upgrade CARLOS](Upgrades-and-migration) · [Upgrade recovery](Upgrade-recovery) · [Troubleshooting](Monitoring-and-troubleshooting)
 - **Developers** — [Set up a development environment](Development-environment), [explore the architecture](Architecture-and-codebase), [check interfaces](APIs-and-interfaces) and [run tests](Testing-and-quality).
 
 [Technical documentation](Technical-documentation) · [Running CARLOS](System-administration) · [Developing CARLOS](Developer-guide) · [Technical reference](Technical-reference)
