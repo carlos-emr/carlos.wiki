@@ -6,11 +6,11 @@ Good contributions make a clinic behavior easier to understand, safer, or more r
 
 ## Prepare a contribution
 
-Read the project's [contribution guide](https://github.com/carlos-emr/carlos/blob/release/2026.08/CONTRIBUTING.md) and [release process](https://github.com/carlos-emr/carlos/blob/release/2026.08/docs/release-process.md) before choosing a branch. A feature normally belongs on the development line; a supported-release fix belongs on the affected maintenance line. Keep the change focused, preserve existing copyright notices, and sign off commits as the project requires.
+Read the project's [contribution guide](https://github.com/carlos-emr/carlos/blob/6835fa59bad1d0febd437c206fd0ea4045b0a69a/CONTRIBUTING.md) and [release process](https://github.com/carlos-emr/carlos/blob/6835fa59bad1d0febd437c206fd0ea4045b0a69a/docs/release-process.md) before choosing a branch. A feature normally belongs on the development line; a supported-release fix belongs on the affected maintenance line. Keep the change focused, preserve existing copyright notices, and sign off commits as the project requires.
 
 Explain the problem with a concrete staff or operator action, then describe the resulting behavior. Include tests, any database or configuration changes, and the expected effect on current installations. For interface changes, describe permission and error behavior. For visible changes, update the relevant wiki guide and mark any screenshot that must be recaptured.
 
-A reviewer needs to reproduce the result. Include the exact commands you ran, their outcome, and anything you could not verify. Follow review comments on the same branch and check the final diff before merging. This wiki links to release/2026.08 source; a later code change may need a newer release-specific guide.
+A reviewer needs to reproduce the result. Include the exact commands you ran, their outcome, and anything you could not verify. Follow review comments on the same branch and check the final diff before merging. This wiki links to the reviewed beta11 revision. If a later change alters a workflow, update the relevant guide and record the new build.
 
 ## Related pages
 

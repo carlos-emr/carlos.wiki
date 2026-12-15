@@ -1,21 +1,27 @@
-# Your first day
+# Your first day in CARLOS
 
-[Home](Home) / [Using CARLOS](Using-CARLOS) / [Getting started](Getting-started)
+[Home](Home) / [Getting started](Getting-started)
 
-Once you sign in, the schedule, patient search, and Inbox are useful landmarks. Their contents depend on your account and the clinic’s setup, so your screen may differ from a colleague’s. Here is where each area sits and what to look for when you open it.
+Ask the trainer for the clinic address, your own account, a training patient and the name of the person who handles an urgent result or outage. Find out which site and provider group to use. Practise only on a training system with invented records.
 
-## Find your starting screens
+## At the start of your shift
 
-Sign in at the CARLOS address supplied by your clinic. The landing view and navigation show the areas available to your account. Open the schedule to see its date, provider, location, and appointment rows. Patient search can open a demographic record or chart; the Inbox and tickler lists show incoming items or tasks associated with your role.
+1. [Sign in](Signing-in-and-navigation). Check the clinic, your identity, the schedule date and the provider or group. The provider whose day you are viewing may be someone else.
+2. Find **Search**, the **Inbox** and **Tickler**. Check the date range and assignee on each list before deciding that it is empty.
+3. Find the patient supplied by your trainer. Compare two identifiers in the [Master Record](Patient-registration). Locate contact details, appointments and the E-Chart link. Close the record and find it again from the appointment.
 
-<img width="621" height="66" alt="CA_mainToolbar" src="https://github.com/user-attachments/assets/9219b175-8f5f-48b8-b237-ed0d5f446e86" />
+## Choose a practice task
 
-## Notice which record and list are open
+| Your role | Try this with a trainer | Show the trainer |
+| --- | --- | --- |
+| Reception | [Move an appointment](Appointments-and-schedules) | Both time slots and the patient’s remaining booking |
+| Clinician | [Save an unsigned encounter](Patient-chart-and-encounters) | The reopened note and the difference between saving and signing |
+| Results or referral team | [Assign a tickler](Messages-and-ticklers) | The recipient’s filtered list and due date |
+| Billing | [Find a saved bill](Billing-and-payments) | Patient, service date and return status |
+| Clinic lead | [Review access](Accounts-roles-and-access) | An approved task and a restricted function for the same role |
 
-The schedule heading shows whose appointments you are viewing (in the illustration above its carlosdoc). The chart header shows which patient record is open. Inbox and tickler views can have provider, assignee, date, and status information that changes which items appear. Those labels are worth checking whenever you move between screens because CARLOS keeps several areas open during a busy day.
+## Before you leave
 
-[Signing in and finding your way](Signing-in-and-navigation) explains the navigation and sign-out controls. The [quick reference](Training-and-quick-reference) links each work area to a fuller guide, and [Clinic workflows](Clinic-workflows) shows how the screens can relate during a visit or when work arrives later.
+Reconcile unfinished work. Tell a named colleague which items need attention, when and how to find them. Confirm the handoff. Close patient windows, collect printouts and sign out. If the next shift cannot reach CARLOS, use the [downtime plan](Downtime-and-return-to-service).
 
-## Related pages
-
-[Signing in and finding your way](Signing-in-and-navigation) · [Quick reference for clinic work](Training-and-quick-reference)
+[One complete visit](Patient-visit-walkthrough) · [Training exercises](Practice-clinic) · [Find help](Help-and-support)

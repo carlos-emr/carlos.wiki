@@ -1,25 +1,29 @@
-# Clinic configuration
+# Set up provider schedules and booking options
 
-[Home](Home) / [Using CARLOS](Using-CARLOS) / [Clinic administration](Clinic-administration)
+[Home](Home) / [Clinic administration](Clinic-administration) / [Appointments](Appointments-and-schedules)
 
-Administration settings can change what people see elsewhere in CARLOS. An appointment type appears in the booking editor; a document category appears during filing. The most useful way to understand a setting is to look at both its Administration view and the staff screen where it is used.
+Start with a provider record, the relevant site or group and an agreed calendar. A provider can exist in the directory before a bookable schedule exists. Test changes in a future training period with a fictional patient.
 
-## Find and change a setting
+## Create or change availability
 
-Open Administration with an account that can edit the relevant area. Locate the existing value before changing an appointment type, provider detail, document category, measurement group, or shared preference. The edit screen shows the fields CARLOS stores and the save control. What appears will depend on your role and the clinic’s installed features.
+1. Choose **Administration → Schedule Management → Schedule Setting**. Check the selected provider and calendar period before making changes.
+2. Use **Template Code Setting** to review the meanings of the codes on the day template. Check **Holiday Setting** for closures that affect the period.
+3. Choose the provider, inspect the week settings and preview the day templates. Check start and end dates and each weekday against the planned hours. Include a non-working day in the check.
+4. Choose **Next** to apply the period and examine the calendar. Open a particular day to review the day's assignment. A period deletion can affect **every date in its range**. Review current bookings and obtain the clinic's approval before changing established availability.
+5. Return to the day sheet as a member of the booking team. Check the first and last day, a holiday, a regular day and a date outside the new period. Open an available slot and confirm provider and time.
 
-> **SCREENSHOT NEEDED — CL-CONFIG-ADMIN:** Show Administration navigation and one shared setting, such as appointment types or document categories, before the change is saved.
+## Make appointment types and statuses understandable
 
-## See the result in a staff screen
+| Setting | Effect on office work |
+| --- | --- |
+| **Appointment Type List** | Add or edit a type, save, then verify that **Type** offers it in a fresh appointment editor. Review duration before booking. |
+| **Appointment Status Setting** | Review the status label, availability and local meaning before editing, enabling or disabling a status. Verify both the editor and day sheet. |
+| **Add a Group** | Check membership with a booking user. Group visibility and an individual provider's actual available times are separate checks. |
 
-After saving, open the corresponding everyday screen in a suitable environment. The booking editor, document view, or chart control shows how the new value appears to staff. If the value is absent, compare the saved Administration entry, account role, and any filter or location before changing it again.
+The packaged **ENABLE_EDIT_APPT_STATUS** default is **yes**. With the feature disabled, the status administration page is hidden and the booking editor can show text instead of a menu. Ask the operator to check the installation if both change together.
 
-> **SCREENSHOT NEEDED — CL-CONFIG-STAFF:** Show the same setting reflected in the corresponding fictional staff workflow after saving.
+## Check clinic-wide changes
 
-Forms and eForms have their own [template guide](Form-template-management). Settings in files or services on the server are covered by [Server configuration](Server-configuration-reference).
+Make one change at a time and record who approved it, the prior value and where to check the effect. Review letterhead and contact details on a newly generated form, a changed document category in filing, and an Inbox change with a synthetic message. Keep personal display settings separate from clinic defaults.
 
-## Related pages
-
-[Appointments and schedules](Appointments-and-schedules) · [Forms and eForms](Forms-and-eForms)
-
-[Maintain forms and templates](Form-template-management)
+[Account setup](Accounts-roles-and-access) · [Chart display](Chart-display-and-ChartSpace) · [Inbox routing](Inbox-routing-and-coverage) · [Form library](Form-template-management)

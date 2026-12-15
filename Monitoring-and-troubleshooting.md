@@ -17,9 +17,7 @@ Ask which task failed, when it last worked, who is affected, and whether a messa
 | Slow charts or uploads | Server memory, CPU, disk, database, and [capacity guidance](Performance-and-capacity). |
 | Outdated backup | `carlos-ctl backup status`, scheduler and repository access. |
 
-> **SCREENSHOT NEEDED — OP-TROUBLESHOOT:** Capture synthetic failed `carlos-ctl check` output and the relevant journal or WAF result. Show the same timestamp across the two views; redact addresses and record content.
-
-Change one thing at a time, then repeat the task that failed and run `check` again. Tell the clinic what changed and keep the symptom, timing, and command output with the incident record; a green service check alone does not show that the original task works. If the clinic cannot work, see [When CARLOS is unavailable](Downtime-and-return-to-service). The [package troubleshooting guide](https://github.com/carlos-emr/carlos/blob/release/2026.08/docs/install-deb.md) has release-specific causes and recovery steps.
+Change one thing at a time, then repeat the task that failed and run `check` again. Tell the clinic what changed and keep the symptom, timing, and command output with the incident record; a green service check alone does not show that the original task works. If the clinic cannot work, see [When CARLOS is unavailable](Downtime-and-return-to-service). The [package troubleshooting guide](https://github.com/carlos-emr/carlos/blob/6835fa59bad1d0febd437c206fd0ea4045b0a69a/docs/install-deb.md) has release-specific causes and recovery steps.
 
 ## Related pages
 

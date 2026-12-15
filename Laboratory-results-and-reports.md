@@ -1,37 +1,31 @@
-# Laboratory results and reports
+# Find, match and review an incoming report
 
-[Home](Home) / [Using CARLOS](Using-CARLOS) / [Clinical staff and doctors](Clinical-staff)
+[Home](Home) / [Clinical staff](Clinical-staff) / [Team coverage](Follow-up-and-team-coverage)
 
-The Inbox is usually where a new lab report first catches your eye. Its row gives the patient, date, and review state; opening it shows the report itself. CARLOS can record that the item was read or acknowledged, but that status does not describe the clinical interpretation or any response outside the report view.
+Open **Inbox** from the schedule. Check whose work you are viewing before changing filters. A missing row can reflect a filter, an unmatched patient, a routing issue or a report that has not arrived.
 
-## Find a result in the Inbox
+## Find the right version
 
-Open the Inbox available to your account and use its provider, patient, date, or item filters where available. The row identifies the incoming item and its current list state. Open it to see the report rather than relying on the row alone, especially when more than one report or version exists for the patient.
+![Inbox toolbar showing Incoming Docs, Doc Upload, Acknowledged today and the left Search tab](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/inbox.png)
 
-<img width="1292" height="644" alt="Screenshot 2026-09-28 at 12 16 12 PM" src="https://github.com/user-attachments/assets/a7eddca4-f3b0-41cd-bcc8-bbb842eac0a3" />
+*The demo queue is empty. Check the filters before deciding a report is missing. · Beta11 demo*
 
-## Read the report and record its status
+1. In list mode, check provider, status, category and dates. Choose **Specific Patients** to narrow by surname and health number. Compare the full identifiers in the opened report because a search can match part of a number.
+2. Select **Search**. Check the date basis used by the clinic. An April observation received in May may fall in a different search period depending on whether the system uses service or observation dates, or received or created dates.
+3. To find older reviewed items choose **Acknowledged** in the search panel. The toolbar's **Acknowledged today** toggle is for acknowledgements made today. For broader coverage use **Any provider** only where authorised.
+4. Open the row and confirm patient, source, ordering or responsible provider, specimen or observation date and report status. Compare the current and previous versions, corrected values, comments, critical flags and attachments. An earlier acknowledgement cannot tell you whether anyone reviewed the correction.
 
-The opened view gives the patient and ordering-provider context, report date, and result text. If a corrected or later version is present, use the version information to tell which report you are reading. The review or acknowledgment control records a state in CARLOS; merely opening an item may also change its read state. Check the displayed state after using the control so you know what the application recorded.
+## If a report is unmatched
 
-## Unmatched reports
+Check the matching state in the report. The matching window can search for an existing demographic. Use independent identifiers and verify the actual report against the Master Record. Avoid relying on colour or selecting the first similar name. If the match is ambiguous, keep it unresolved and contact the person responsible for reconciliation.
 
-The report may be highlighed in yellow.  If so that indicates that the report has not been matched to a demographic.  A popup will appear that will let you search for the correct patient or use the lab data to start a new patients chart.
+Where registration is required, [check for an existing record](Patient-registration) before starting a new chart. A suspected incorrect match should go through the clinic's correction and privacy process. Keep the source report available to the authorised reviewer.
 
-<img width="1024" height="619" alt="CA_unmatchedLab-1024x619" src="https://github.com/user-attachments/assets/59a0c837-0737-4eae-a889-d100c14428eb" />
+## Record review and follow-up
 
-## See related tasks
+- Opening a report may change its read state. Use the review or acknowledgement control only for the action you actually completed. Refresh the relevant queue and check the resulting state for the intended provider.
+- When forwarding, check the destination and the receipt for the **selected report**. Do not infer receipt from a different item or assume all reviewers' states changed.
+- Record the clinical interpretation and response in the appropriate chart entry. For work that remains, create a patient-linked [tickler](Messages-and-ticklers) with an owner and due date. Attach the report where appropriate and verify that the recipient can open it.
+- For a missing expected result, compare the date range, category, alternate review states, patient chart and unmatched intake. Use the clinic's escalation procedure for urgent or overdue results. Ask technical support to investigate the feed if needed.
 
-When your clinic uses a tickler for work associated with a result, the task is a separate record with an assignee, date, note, and status. Open the patient chart or task list to find it. Changing a tickler does not replace the report, and acknowledging the report does not automatically complete a tickler.
-
-<img width="1292" height="644" alt="Screenshot 2026-09-28 at 12 19 09 PM" src="https://github.com/user-attachments/assets/094e1c52-a94d-490e-ac59-0f6d38580af8" />
-
-If an expected report is absent check the U link at the top of the main pages.  You can also use the Inbox filters and patient chart are useful first places to check. A suspected wrong-patient match or duplicate needs review through your clinic’s established process; the [integration guide](Integrations-and-services) shows where technical staff investigate a feed. A corrected report should be read as its own version rather than assumed to be identical to the earlier one.
-
-## Related pages
-
-[Messages, tasks, and reminders](Messages-and-ticklers) · [Documents and faxes](Documents-and-faxes)
-
-[Forms and eForms](Forms-and-eForms)
-
-[Patient contact](Patient-contact-and-follow-up) · [Follow-up and team coverage](Follow-up-and-team-coverage)
+[Check provider routing](Inbox-routing-and-coverage) · [Document intake](Documents-and-faxes) · [Patient contact](Patient-contact-and-follow-up) · [Clinical handover](Follow-up-and-team-coverage) · [Integrations](Integrations-and-services)

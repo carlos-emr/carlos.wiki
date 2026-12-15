@@ -1,21 +1,28 @@
-# Documentation review queue
+# Keep the manual current
 
-[Home](Home) / [Contents](Contents)
+[Home](Home) / [Contribute](Contributing-to-the-wiki) / [Validation record](Validation-record)
 
-The 2026.08 guides now cover daily clinic work, application administration, operating a server, and developing CARLOS. The remaining work is to verify them on a running installation and add the images identified by [SCREENSHOT NEEDED markers](Screenshot-capture-queue).
+## At release time
 
-## Live review, in order
+1. Compare the published tag with the [reviewed source](Release-notes). If they differ, check the changed procedures and screenshots against the tag. Retain the old review identity until replacement evidence exists.
+2. Check the published package inventory, digests, CLI pin and operator commands. Install a verified release on a fresh target and record any difference from [the demonstration build](Validation-record).
+3. Compare the active property names and defaults with [the settings reference](Carlos-properties-reference). For each new setting identify who owns it, when it takes effect and how the clinic can verify it. Keep credentials and real destinations private.
+4. Rehearse the [clinic exercises](Practice-clinic) using the roles that perform the work. Ask a second person to locate a saved record and describe the outstanding action without seeing the first person’s screen.
+5. Update the [release notes](Release-notes), affected task pages, [illustrations](Screenshot-capture-queue) and validation record together. Keep existing page names available for clinic bookmarks.
 
-1. **Clinic screens:** Follow [a patient visit](Patient-visit-walkthrough) from the schedule into the chart and related lists. Check every visible control and saved state against the guide. Then check the focused guides for results, prescriptions, forms, referrals, billing, and record requests.
-2. **Clinic settings:** Use a fictional clinic to check accounts, schedules, forms, reports, audit views, and Inbox or tickler access for a covering account. Confirm which options vary by role or province.
-3. **Server operations:** On a suitable 2026.08 installation, check the operator commands, installer prompts, backup status, restore rehearsal, and troubleshooting examples. Record the exact package version and configuration.
-4. **Development:** Check file paths, build and test guidance, API examples, and the release process against the exact branch and current project references.
-5. **Images:** Work through the [capture queue](Screenshot-capture-queue). Add each image next to its marker only after the text matches the captured screen. Review alt text, fictional data, dark and light rendering, and narrow screens.
+## Checks that need a different environment
 
-A live review can find a difference between the source and the interface, or between one clinic's settings and another's. Correct the guide, note the condition, and record the version and review date. Leave unresolved behavior identified for the reader rather than guessing.
+| Reviewer | Evidence to collect before expanding the claims |
+| --- | --- |
+| Package maintainer | Released artifacts and the complete Canadian address index. Check more than one province, ambiguous suggestions, units and manual entry. |
+| Billing leads | Separate BC and Ontario installations. Use approved test channels and supplied test returns to reconcile one accepted, rejected and corrected claim in each. |
+| Clinical lead | Confirm coverage, corrected results, confidential program visibility, alerts, amendments and handoffs with multiple ordinary accounts. |
+| Integration lead | Verify each locally used feed, fax gateway, clinical network and delivery receipt against an authorized test endpoint. |
+| Records lead | Transfer a representative sample with attachments and compare the receiving chart, signature rendering, corrections and open tasks. |
+| Operations lead | Rehearse an upgrade and a complete offline recovery including documents, configuration and encryption material. Confirm the point to which work can be recovered. |
 
-## Keep the guides current
+## When a change arrives between releases
 
-A software change that alters a screen or saved state should update its guide in the same change. When a release is published, check affected screenshots, configuration values, and external links. Clinic staff should verify the application descriptions, junior technical staff should try operator procedures, and contributors should check developer instructions. [Contributing to the wiki](Contributing-to-the-wiki) explains the editing and licensing rules.
+Record the exact build, role, province and setting that produced the difference. Update the instruction that controls the action first, especially for sending, signing or deleting. Check cross-links from [Contents](Contents), the sidebar and the role overview. Preserve historical qualifications where the old result still matters to an upgrade.
 
-This review queue is about validating and maintaining the written site. The 2026.08 source was read to prepare the guides; CARLOS was not built or run during this writing pass.
+[Writing guide](Writing-guide) · [Wiki design checks](Wiki-design-review) · [Report a problem](Help-and-support)

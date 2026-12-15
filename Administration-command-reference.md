@@ -6,7 +6,7 @@ Use this page when you know what you need to check but cannot remember the comma
 
 ## Where commands run
 
-Run `carlos-ctl` on a Debian-package CARLOS server with an account allowed to use `sudo`. `man carlos-ctl` on the server and the [full command reference](https://github.com/carlos-emr/carlos-ctl/blob/1.1.1/docs/carlos-ctl.md) explain arguments, files, and exit codes. From CARLOS alpha16 onward the tool ships in a separate `carlos-ctl` package. The commands below are common entry points, not a substitute for their detailed reference.
+Run `carlos-ctl` on a Debian-package CARLOS server with an account allowed to use `sudo`. `man carlos-ctl` on the server and the [full command reference](https://github.com/carlos-emr/carlos-ctl/blob/4d2d2e95b025fbd4eca8677a108957a0dd70ec67/docs/carlos-ctl.md) explain arguments, files, and exit codes. From CARLOS alpha16 onward the tool ships in a separate `carlos-ctl` package. The commands below are common entry points, not a substitute for their detailed reference.
 
 | Need | Command | Expected check |
 | --- | --- | --- |
@@ -20,8 +20,6 @@ Run `carlos-ctl` on a Debian-package CARLOS server with an account allowed to us
 | Firewall blocks | `sudo carlos-ctl waf tail` | Inspect a blocked request that never reached CARLOS. |
 
 `restart` interrupts the application while it redeploys; allow roughly two minutes and run `check` afterward. `db-migrate`, `db-repair`, `rotate`, and `destroy-data` change persistent state and need their own procedure, backup, and approval from the site's operator. `backup verify` restores the newest database dump into a scratch database; it does not replace a full recovery rehearsal.
-
-> **SCREENSHOT NEEDED — OP-COMMANDS:** Capture a synthetic terminal showing `carlos-ctl --help` and a redacted successful `carlos-ctl check`. Keep the command and result in the same frame.
 
 Keep the command output with the time of the incident when you ask for help. Remove credentials and patient information first. If a command changes the system, read its help text and the procedure linked from this reference; the reference is a map, while the procedure explains the sequence and checks.
 
@@ -37,7 +35,7 @@ Use the [OSCAR19 migration walkthrough](Migrating-from-OSCAR19) for input paths,
 | Continue an interrupted import | Repeat the real-import command with `--resume` | Uses the original inputs and recorded progress. An assessment/dry run alone is not a real import to resume. |
 | Retire temporary staging | `sudo carlos-ctl import-o19 --cleanup` | Drops staging after verified completion or an eligible unused staging run. Keeps archives and renames reports; does not roll back copied data. |
 
-Use `--o19-digests FILE` when the backup includes compatible source content hashes. With only the three backups, a real import needs an explicit `--accept no-content-digests` decision; this records the missing verification back to the source server. See the walkthrough before adding it. `o19-preflight --help`, `import-o19 --help`, and the [versioned manual](https://github.com/carlos-emr/carlos-ctl/blob/1.1.1/man/carlos-ctl.8) list bundle input and other options.
+Use `--o19-digests FILE` when the backup includes compatible source content hashes. With only the three backups, a real import needs an explicit `--accept no-content-digests` decision; this records the missing verification back to the source server. See the walkthrough before adding it. `o19-preflight --help`, `import-o19 --help`, and the [versioned manual](https://github.com/carlos-emr/carlos-ctl/blob/4d2d2e95b025fbd4eca8677a108957a0dd70ec67/man/carlos-ctl.8) list bundle input and other options.
 
 ## Related pages
 

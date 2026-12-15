@@ -1,25 +1,31 @@
-# Follow-up and team coverage
+# Cover a colleague and hand back unfinished work
 
-[Home](Home) / [Using CARLOS](Using-CARLOS) / [Clinical staff and doctors](Clinical-staff)
+[Home](Home) / [Clinical staff](Clinical-staff) / [Inbox routing](Inbox-routing-and-coverage)
 
-When you have access to a colleague’s work list, the Inbox and ticklers answer different questions. The Inbox shows incoming results and documents with their review state. A tickler shows a dated task and its assignee. During coverage, these views can help you see which items are there and what has been recorded so far.
+Suppose a doctor will be away from Friday through Tuesday. A named covering clinician needs to know which results to expect, how to find them and who will contact each patient. A result in two Inboxes can still have no agreed owner.
 
-## Find work in the Inbox
+## Before the absence
 
-Open the Inbox available to your account and check its provider or assignment context, date, and item type. The list gives you a route into the result or document and may show whether it has been read or acknowledged. Open the item to see its patient and report details. A read or acknowledged state is a status in CARLOS; it does not describe every action taken outside that screen.
+1. Agree on the start and end of coverage, the queues included, the covering person and a backup for urgent work. Confirm the covering clinician can view the necessary lists under their own account. Request [access changes](Accounts-roles-and-access) before the handoff if needed.
+2. Compare outstanding reports, referrals, patient calls, medication requests and future tasks. Include work expected to arrive later. List who will act and when each overdue item will be escalated.
+3. Use patient-linked [ticklers](Messages-and-ticklers) for actions that must remain visible. Choose the correct service date and assignee. Have the recipient locate the task and open any attachment. Resolve missing permissions before relying on it.
+4. Record the agreed handoff in the approved clinical system. Do not change a patient’s responsible provider solely to route work for a short absence.
 
-If you have access to a colleague’s Inbox, use the displayed provider or assignment information to tell which list you are viewing. The available lists and controls depend on your account permissions. [Accounts, roles, and access](Accounts-roles-and-access) explains where an administrator checks those permissions.
+## During coverage
 
-> **SCREENSHOT NEEDED — CL-COVER-INBOX:** Show a fictional Inbox available to a covering account, with the provider or assignment context, item date, and read or acknowledged state visible.
+| Worklist | What to check | When to leave work open |
+| --- | --- | --- |
+| [Inbox](Laboratory-results-and-reports) | Correct provider, received and observation dates, unacknowledged items, amendments and unmatched intake | The result is missing, identity is uncertain or a decision remains outstanding. |
+| [Tickler](Messages-and-ticklers) | Assignee, service date range, active and overdue work, comments and attachments | A contact attempt failed or the next action has no confirmed owner. |
+| [Consultations](Referrals-and-consultations) | Referral date, appointment date, last contact and incoming report | Only a booking or a transmission receipt has been received. |
+| [Messages](Messages-and-ticklers) | Patient link, intended recipient and full conversation | A reply answered a question but the requested action still needs tracking. |
 
-## Find and update a tickler
+Record the clinical decision where it belongs in the chart. Update the task with the outcome and the next step. Acknowledging a result, completing a task and documenting patient contact are separate actions. Use the clinic’s urgent protocol when waiting for the next worklist review would be unsafe.
 
-A tickler records a task with patient context, an assignee, a date, and a status. Use its list to find items assigned to you or another provider you are permitted to view. Open a tickler to read its details and history. If your role allows an edit, the assignee, date, note, or completion control can record a change in the task; save and return to the list to check how it now appears.
+## Hand back
 
-> **SCREENSHOT NEEDED — CL-COVER-TICKLER:** Show a fictional tickler list available to the same covering account, with assignee, due date, an open item, and its completion state or control visible.
+Review unresolved items together. For each, state what happened, what is due next, who accepts it and the escalation time. Reassign tasks only after agreeing on responsibility. Have the returning person find the items under their own filters. Check for late reports and unassigned work. End temporary access through the administrator once the handoff is complete.
 
-The Inbox and tickler list can show different parts of the same situation. A result may be acknowledged while a linked tickler remains open, and a task may be completed without changing the original report. Use the chart and the item histories to see which record was updated. [Messages and ticklers](Messages-and-ticklers) explains the controls for creating and editing a task.
+**Training example** — A corrected lab report arrives on Monday. The covering clinician reviews the correction and records the decision. The call reaches voicemail. Tuesday’s task still needs an owner, a safe contact method and a time to try again. The returning doctor should be able to locate the correction and both contact attempts.
 
-## Related pages
-
-[Messages, tasks, and reminders](Messages-and-ticklers) · [Laboratory results and reports](Laboratory-results-and-reports) · [Referrals and consultations](Referrals-and-consultations) · [Accounts, roles, and access](Accounts-roles-and-access)
+[Patient contact](Patient-contact-and-follow-up) · [Fictional practice cases](Practice-clinic) · [Downtime](Downtime-and-return-to-service)

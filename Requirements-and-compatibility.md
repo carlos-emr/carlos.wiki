@@ -2,7 +2,7 @@
 
 [Home](Home) / [Technical documentation](Technical-documentation) / [Running CARLOS](System-administration)
 
-Check the host before downloading packages. The 2026.08 Debian installation runs on **Ubuntu 26.04 LTS, amd64**. CARLOS brings its own private Tomcat service and eForm rendering browser; the operator supplies a suitable server, network route, site name, and backup destination. The [package guide](https://github.com/carlos-emr/carlos/blob/release/2026.08/docs/install-deb.md#requirements) remains the authority for a particular release asset.
+Check the host before downloading packages. The 2026.08 Debian installation runs on **Ubuntu 26.04 LTS, amd64**. CARLOS brings its own private Tomcat service and eForm rendering browser; the operator supplies a suitable server, network route, site name, and backup destination. The [package guide](https://github.com/carlos-emr/carlos/blob/6835fa59bad1d0febd437c206fd0ea4045b0a69a/docs/install-deb.md#requirements) remains the authority for a particular release asset.
 
 ## Check the machine
 

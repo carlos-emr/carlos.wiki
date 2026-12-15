@@ -1,45 +1,33 @@
-# Follow a patient visit
+# One visit from booking to follow-up
 
-[Home](Home) / [Using CARLOS](Using-CARLOS) / [Getting started](Getting-started)
+[Home](Home) / [Getting started](Getting-started) / [Practice exercises](Practice-clinic)
 
-A booked appointment gives you a route into the patient chart. From there, the encounter note and any related prescription, form, result, or task each have their own place in CARLOS. Follow the screens below to see those connections during a visit; use the parts that match your clinic’s way of working.
+Robin Example, a fictional returning patient, calls to arrange a follow-up. Robin has moved and asks to be called at a different number. A report is expected after the visit. Walk through this scenario on a training system with outbound services disconnected.
 
-## Move from the schedule to the chart
+## Before the visit · reception
 
-### 1. Find the appointment
+1. Open **Search**. Two records have similar names. Confirm a second identifier before choosing Robin’s [Master Record](Patient-registration). If the two records might belong to Robin, pause for [duplicate review](Duplicate-records-and-consent).
+2. Confirm the [unit and mailing address](Master-Record-and-addresses), [phone and safe contact instructions](Patient-contact-and-follow-up) separately. Save, reopen and check the new details. A changed number alone gives no permission to leave a detailed message.
+3. On the [schedule](Appointments-and-schedules), check provider, location and date. Select the slot, choose Robin, review the type and end time and choose **Add Appointment**. Find one booking on the correct day sheet.
+4. At arrival, recheck identity and use the clinic’s arrival status on the correct row. Leave clinical information for the chart.
 
-Open the schedule for the relevant date and provider. The appointment row shows the patient and booking status; open it for booking details or use its chart link to move to the patient record. The [appointments guide](Appointments-and-schedules) shows how to create, move, or cancel a booking.
+## During the visit · clinician
 
-<img width="843" height="603" alt="CA_makeAppt" src="https://github.com/user-attachments/assets/9e352679-7ac6-4d67-b62a-79d455c5056e" />
+Open **E** on Robin’s appointment. Compare the banner with the appointment. Review the recent note, [medications and allergies](Medications-and-allergies) and relevant reports. If a report is missing, record who will check for it and when.
 
+Enter the fictional findings in the [encounter note](Patient-chart-and-encounters). If you add a [measurement](Preventive-care-and-measurements), find its saved value and unit in the history. Check the date, issues, author and note content before signing. Reopen to verify the signature. If a second window has the note, follow the [recovery procedure](Note-locks-and-recovery).
 
-### 2. See the arrival state
+## After the visit · two independent checks
 
-Clicking the file icon on the left of the appointment cycles through appointment status.  When arrival is recorded in the schedule, the row’s status changes. Return to the schedule to see that status and distinguish the booked appointment from an arrived or completed one. The labels depend on the statuses configured by your clinic; the record is still tied to the same patient and time.
+| Owner | Check before moving on |
+| --- | --- |
+| Billing staff | Find the [bill](Billing-and-payments) for Robin, service date and provider. If the billing window closed, check for an existing entry before starting again. |
+| Person tracking the report | Create a dated [tickler](Messages-and-ticklers) linked to Robin. Agree who checks the [Inbox](Laboratory-results-and-reports) and what to do if the expected report is late. |
 
-<img width="1271" height="230" alt="Screenshot 2026-09-28 at 11 28 39 AM" src="https://github.com/user-attachments/assets/3f8a936d-4004-4f3d-8a91-f353e904342e" />
+## When the report arrives
 
+Compare patient, source, dates and version. The responsible clinician reviews the report and records the plan. The designated team member uses Robin’s confirmed contact method, records the outcome and arranges any further action. A failed call leaves work outstanding. If the shift ends, transfer it to a named [covering colleague](Follow-up-and-team-coverage) and confirm acceptance.
 
-### 3. Open the encounter
+Before closing the tickler, find the report, review decision, contact outcome and any next booking. Acknowledging a report in the Inbox tells the next person nothing about whether Robin was reached.
 
-Clicking on the E opens the eChart for the patient from the eChart. From there, you get access to the cumulative patient profile, notes, medications, results, and other chart sections. Open the current encounter to enter or read its note. Saving a draft and signing or completing a note can produce different states; check the one shown in the chart. The [chart guide](Patient-chart-and-encounters) explains those areas in more detail.
-<img width="1024" height="493" alt="CA_eChart-1024x493" src="https://github.com/user-attachments/assets/305b4504-d1a9-4cfe-b13a-905a9cfb84bf" />
-
-
-### 4. Find related items
-
-Prescriptions, forms, referrals, billing, and messages have their own screens and statuses. A note saved in the encounter does not automatically show whether one of those items was printed, sent, or reviewed. Open the relevant section to see its record and use the focused guide for its controls. For example, a tickler can hold a task connected to the patient and show its assignee, due date, and completion state.
-<img width="958" height="627" alt="Screenshot 2026-09-28 at 12 05 51 PM" src="https://github.com/user-attachments/assets/38422e35-32f4-435a-9294-3821c93e8db8" />
-
-### 5. Return to later work
-
-Incoming [result](Laboratory-results-and-reports) or messages show on the top bar of the main pages. The heading will turn red.  The Inbox shows the arriving item; the chart shows its connection to the patient. A related tickler or message has a separate status in its own list. These views let you find what has been recorded at each stage without treating the visit note as the status of every other item.
-
-<img width="584" height="214" alt="Screenshot 2026-09-28 at 12 07 53 PM" src="https://github.com/user-attachments/assets/0c019cb5-1a19-4669-a19b-8c4cb1108586" />
-
-
-## Related pages
-
-[Appointments and schedules](Appointments-and-schedules) · [Patient charts and encounter notes](Patient-chart-and-encounters) · [Quick reference for clinic work](Training-and-quick-reference)
-
-[Clinic workflows](Clinic-workflows) · [Follow-up and team coverage](Follow-up-and-team-coverage)
+[Quick reference](Training-and-quick-reference) · [Common problems](Common-problems) · [Practise with a partner](Practice-clinic)

@@ -6,6 +6,8 @@ Find help with the tasks you do in your clinic. You don’t need a technical bac
 
 **New to CARLOS?** Begin with [Getting started](Getting-started) and [Your first day](Your-first-day).
 
+[Practise a clinic day](Practice-clinic) · [What changed in beta11](Release-notes)
+
 ## See how the screens connect
 
 [Clinic workflows](Clinic-workflows) maps visits, results, referrals, patient calls, and tasks to the CARLOS screens that hold them. It helps you move between related records without deciding how your clinic should organize the work.
@@ -45,7 +47,7 @@ These topics are shared across clinic roles:
 - [Forms and eForms](Forms-and-eForms)
 - [Quick reference for clinic work](Training-and-quick-reference)
 
-For help with your clinic’s current setup, contact your usual support person. The guides use the 2026.08 release line; screens still awaiting a live check have a screenshot marker.
+Compare the build shown in **About** with the [release notes](Release-notes) and [beta11 validation record](Validation-record). Your province, permissions and clinic settings can change the available options.
 
 ## Need a hand?
 

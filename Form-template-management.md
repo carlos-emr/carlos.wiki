@@ -1,23 +1,35 @@
-# Maintain forms and templates
+# Maintain the eForm library
 
-[Home](Home) / [Using CARLOS](Using-CARLOS) / [Clinic administration](Clinic-administration)
+[Home](Home) / [Clinic administration](Clinic-administration) / [Complete a patient form](Forms-and-eForms)
 
-A form in the Administration library is not the same thing as a completed form in a patient chart. The library holds the reusable template; opening it from a chart shows any patient details it carries in. Check both views when you need to understand what a template change would look like to staff.
+Assign a clinic owner to each shared form. A change to the library can affect many future encounters. Retain an approved copy of the previous template, its assets and the instructions for returning to it. Manage [patient letters](Letters-and-templates) separately.
 
-## Find a template in the library
+## Check access first
 
-Open the relevant form or template Administration area. The list shows the available entries and, where supported, their names or version details. Open an entry to see its edit or import screen. A form, eForm, note template, and letter template may use different editors, so begin from the library for the type you need.
+| Task | Relevant permission |
+| --- | --- |
+| List, open, preview or export a template | `_eform` read |
+| Fill out and save a patient form | `_eform` write |
+| Change library forms, groups or shared assets | `_admin.eform` write or `_admin` write |
 
-> **SCREENSHOT NEEDED — CL-TEMPLATE-LIBRARY:** Show the eForm administration list and edit or import view with a fictional template and version name.
+Treat library authors as trusted administrators. Preloading an existing template in the visual editor also needs read access. A clinician who only fills in forms should not need library management privileges.
 
-## See the template as staff use it
+## Review an update in training
 
-Open the template from a fictional patient chart in a suitable environment. The chart route shows what information is prefilled and what fields remain to complete. Save a fictional example and inspect the resulting form and print or PDF view; editing the library entry and using a saved patient form are separate actions. Existing saved forms remain chart records even if a shared template later changes.
+![Manage eForms library showing Upload and Import controls, role filter and a table of sample templates](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/forms.png)
 
-> **SCREENSHOT NEEDED — CL-TEMPLATE-RESULT:** Show that same fictional template opened from a patient chart and its saved output, so the effect of the change is clear.
+*The library lists shared templates. · Beta11 demo*
 
-For completing one patient’s form, see [Forms and eForms](Forms-and-eForms). HTML or code changes inside a template belong with the people maintaining that template’s source.
+1. Open **Administration → Forms/eForms → Manage eForms** and review the **eForm Library**. Search for the current form. Record its name, group, current version, owner and any linked images or assets. Export and retain the known working version.
+2. Confirm where the replacement came from, what changed and which assets it shares with other forms. Have the authorized maintainer review the template. Choose **Import** for a packaged ZIP or **Upload** for an individual form in the training library. Check the name, role and shared assets after import.
+3. Open the candidate through a fictional patient’s chart. Test an empty optional field, a long name and a multi-line address. Check provider information, dates, checkboxes, calculations and the signature area.
+4. Save and reopen the entry. Inspect every PDF page, including headers and the final line. Reopen an older saved example and another form that uses a shared asset. Compare with their original output.
+5. Have staff approve the result. Schedule the library change, verify it again from an ordinary staff account and record which version is now in use. If output changes unexpectedly, suspend use and assess affected patient documents with the records lead.
 
-## Related pages
+## A ZIP import fails
 
-[Forms and eForms](Forms-and-eForms) · [Clinic configuration](Clinic-configuration) · [Documents and faxes](Documents-and-faxes)
+Check expanded sizes as well as the compressed download. The eForm importer allows up to **10,000 entries** including directories, **1 GiB expanded overall** and **256 MiB per entry**. Within those limits, a properties entry can be at most 16 MiB, a retained HTML entry 50 MiB and their combined expanded text 64 MiB. Ask the supplier to separate a large collection into complete smaller packages while preserving dependencies. Check the library before retrying.
+
+These limits apply to eForm library imports. Patient [CDS transfers](CDS-import-and-reconciliation) have their own process.
+
+[Library permissions](https://github.com/carlos-emr/carlos/blob/6835fa59bad1d0febd437c206fd0ea4045b0a69a/docs/eform-library-privilege.md) · [Import limits](https://github.com/carlos-emr/carlos/blob/6835fa59bad1d0febd437c206fd0ea4045b0a69a/docs/eform-zip-import-limits.md) · [Fax delivery](Fax-setup-and-delivery)

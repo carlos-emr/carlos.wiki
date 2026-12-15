@@ -1,25 +1,37 @@
-# Messages, tasks, and reminders
+# Send a message or assign a tickler
 
-[Home](Home) / [Using CARLOS](Using-CARLOS) / [Office staff](Office-staff)
+[Home](Home) / [Office staff](Office-staff) / [Follow-up and coverage](Follow-up-and-team-coverage)
 
-A message and a tickler can both refer to the same patient, but they are easier to find in different places. Messenger shows the conversation and whether a message was read. The tickler list shows an assignee, date, and completion state for a task. Your clinic may use either or both for a particular situation.
+Use **Msg** for a conversation. A **tickler** keeps a specific action visible by assignee, date, priority and status. For example, a colleague might answer a question about an appointment in a message while the task to confirm its new time remains open.
 
-## Compose and find a message
+## Send a patient-related message
 
-Open Messenger from the available navigation, choose a recipient, and add the patient context if the message concerns a chart. Write the information or request in the message body and send it. The sent and received views let you check where the message appears and whether it has been read. A read state describes the message, not the outcome of any work described in it.
+![Messenger Inbox with Compose Message, Sent Messages and Deleted Messages links](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/messages.png)
 
-<img width="832" height="585" alt="CA_reply_message" src="https://github.com/user-attachments/assets/62bee9cd-de13-405c-b89d-2642fbd003ac" />
+*Use Msg to find a conversation. · Beta11 demo*
 
-## Create and update a tickler
+1. Open **Msg → Compose Message** from the schedule or the **Messenger +** entry in a patient's chart. Check the patient link explicitly. A subject line containing a name cannot establish a chart link.
+2. Review the selected recipients, especially similar names, groups and covering providers. Include only the information needed for the work and a clear request.
+3. Send once. Inspect the sent item for the recipient and patient context. If the window closed unexpectedly, check the sent list before repeating the send.
+4. A reply or read state cannot establish that a requested action is complete. Document clinical content using the clinic's chart workflow and assign any outstanding action.
 
-The tickler entry includes the patient, assignee, date, and task text. After saving it, open the tickler list to see the item and its current status. If your role permits, open the item again to change its note, date, assignee, or completion state, then check the list for the saved result. The item history, where shown, helps distinguish a change to the task from a change to the chart itself.
+## Create a tickler that a colleague can find
 
-<img width="1292" height="644" alt="Screenshot 2026-09-28 at 12 29 24 PM" src="https://github.com/user-attachments/assets/afee1fcf-eef6-4535-8c9f-18ed7f0d20e7" />
+1. From the correct Master Record open **Tickler → Add Tickler**. Verify the linked patient.
+2. Write one requested action and how completion will be recognised. Choose the service date, priority and assignee. Recheck the assignee if you changed the patient or relied on the responsible provider default.
+3. Where needed use the attachment picker for this patient's documents, labs, eForms, encounter forms or hospital reports. Check the selected titles and dates. An attachment link respects the recipient's record access.
+4. Save once. Open the tickler list, set the date range to include the service date, select the intended assignee and active status, and find the item. Reopen it to verify the message, priority and links.
 
-For a patient call, [Record patient contact and follow-up](Patient-contact-and-follow-up) shows where the contact details can be kept. [Follow-up and team coverage](Follow-up-and-team-coverage) explains how the Inbox and tickler lists can be viewed together. If a message goes to the wrong recipient, the message record and your clinic’s privacy process are both relevant; a second message does not erase the first.
+![Add Tickler showing service date, priority, assignee, attachments and an example appointment reminder](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/tickler.png)
 
-## Related pages
+*The reminder still needs to be saved. Check the task list afterward. · Beta11 demo*
 
-[Laboratory results and reports](Laboratory-results-and-reports) · [Referrals and consultations](Referrals-and-consultations)
+## Update, hand over and complete
 
-[Patient contact](Patient-contact-and-follow-up) · [Follow-up and team coverage](Follow-up-and-team-coverage)
+Open the tickler from its row. Add an update as a comment so the initial request stays clear. Adjust the date or assignment if the work has moved. Choose **Update** where offered and reopen with the new filters. A forwarded task can disappear from the previous assignee's view.
+
+Once the action is accounted for, record the outcome, choose the completed status and save the change. Check the completed view if the item disappears from the active list. For bulk actions review the selected rows and current filters again just before confirming.
+
+**Restricted attachment** means the reader may lack permission for that type. A refiled item can disappear if it belongs to a different chart. Ask the owner to check the original and intended patient. Avoid copying restricted content into a message to work around access.
+
+[Lab reports](Laboratory-results-and-reports) · [Referrals](Referrals-and-consultations) · [Patient contact](Patient-contact-and-follow-up) · [Attachments reference](https://github.com/carlos-emr/carlos/blob/6835fa59bad1d0febd437c206fd0ea4045b0a69a/docs/tickler-attachments.md)

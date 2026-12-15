@@ -4,6 +4,8 @@
 
 The settings inside CARLOS shape the work everyone else sees. This section is for the people who manage staff access, shared forms, schedules, reports, and the clinic’s use of the application. Begin with the issue in front of you, and check a change from a staff account after saving it. Server maintenance has its own [Running CARLOS](System-administration) section.
 
+[Check contact numbers](Phone-and-fax-review) · [Configure faxes](Fax-setup-and-delivery) · [Route results](Inbox-routing-and-coverage) · [Train staff](Practice-clinic)
+
 ## Start here
 
 For a new installation, [Prepare your clinic for CARLOS](Preparing-your-clinic) maps the shared settings to the screens staff use. For an account or access question, [Accounts, roles, and access](Accounts-roles-and-access) shows the Administration views involved.
@@ -26,3 +28,5 @@ For outage planning, see [When CARLOS is unavailable](Downtime-and-return-to-ser
 ## Related pages
 
 [All documentation](Contents) · [Help and support](Help-and-support) · [Glossary](Glossary)
+
+[Clinical programs and waitlists](Clinical-programs-and-waitlists)

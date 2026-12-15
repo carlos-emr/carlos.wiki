@@ -58,9 +58,9 @@ A walkthrough can link several task guides; an explanation can link a reference.
 
 ### Keep guides current
 
-Keep a guide focused on the reader's task. Group a long procedure into meaningful stages; link a reference when details would interrupt the workflow. The 2026.08 guides were checked against source but need a live screen review where marked.
+Keep each guide focused on its task. Link to references where specialist details would interrupt the procedure. Distinguish a source review from a test on a running installation in the [validation record](Validation-record).
 
-Use the [screenshot capture queue](Screenshot-capture-queue) for marked views. Check the written steps against the running screen first, then replace the marker with an approved image and useful alternative text. Record the exact build and review date. Keep the existing page URLs when improving broad guides.
+Use the [image index](Screenshot-capture-queue) to plan missing illustrations. Verify the steps on a running build, inspect the whole image for sensitive details and add alternative text.
 
 Create a separate task page when it has a distinct outcome and enough content to be useful. Keep small variations together.
 
@@ -95,7 +95,7 @@ Explain the patient context, account access, and information needed in connected
 1. Name the screen and the first action, with the check that prevents a mistake.
 2. Continue through the relevant CARLOS screens. Explain what each one records and how its status is displayed.
 
-Add a separate **SCREENSHOT NEEDED** marker beside each view that would help the reader recognize a control or state. Describe the fictional data and the exact part of the screen to show.
+Keep requests for additional images in the [capture queue](Screenshot-capture-queue). Keep all essential instructions in the text.
 
 ## Check the result
 
@@ -196,7 +196,7 @@ Explain when someone opens this screen and what question it helps them answer.
 
 Describe the important areas in the order a reader is likely to scan them. Explain labels, statuses, and the patient context that should be checked before acting.
 
-Add a `SCREENSHOT NEEDED` marker here. Describe one fictional screen with the labels or states to identify. Use another marker if a second state needs its own image.
+Include an illustration only if it helps identify a specific control or state. Record the build and configuration in the image index.
 
 ## What to do from here
 

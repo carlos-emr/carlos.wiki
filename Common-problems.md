@@ -20,12 +20,6 @@ Check the patient chart, Inbox or work list, date range, assignee, and read or a
 
 Reopen the item to see whether it saved. The PDF preview shows the pages and patient details that will be printed or sent. A fax submission has its own queue state; an account with fax-status permission can check **Manage Faxes** before a retry creates a duplicate. For a repeated error, record the exact message and time and [contact support](Help-and-support) without sharing patient information in a public issue.
 
-> **SCREENSHOT NEEDED — SH-PROBLEMS-ACCESS:** Show a fictional staff account whose missing menu is explained by its role, with no credentials visible.
-
-> **SCREENSHOT NEEDED — SH-PROBLEMS-FAX:** Show a fictional pending or failed fax and the status staff can check before retrying.
-
-> **SCREENSHOT NEEDED — SH-PROBLEMS-PDF:** Show a fictional eForm PDF failure or missing preview and the place staff can check whether the form itself saved.
-
 If the application is unavailable, [When CARLOS is unavailable](Downtime-and-return-to-service) explains the screens to check when it returns.
 
 If the problem continues, tell your clinic support person the time, the screen, and the message you saw. Use your clinic’s approved channel for any patient details. A clear description of the task that failed is usually enough to begin troubleshooting.

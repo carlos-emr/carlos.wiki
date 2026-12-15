@@ -8,7 +8,7 @@ This procedure is for the **Debian package installation on Ubuntu**, with a fres
 
 > **Experimental feature:** `carlos-ctl import-o19` is labelled experimental. Rehearse the complete import and recovery on a separate, protected copy before the final cutover. A successful command needs both technical and clinic review before the migrated system is used for care.
 
-**Version checked:** CARLOS `2026.08.0-alpha18` and `carlos-ctl` `1.1.1`, reviewed against their source on **2026-09-29**. This is a source-verified procedure; it has not been run against your server or your backups. The [release operator procedure](https://github.com/carlos-emr/carlos/blob/2026.08.0-alpha18/docs/o19-import-deb.md) and the installed `man carlos-ctl` are the detailed references. Podman installations have different paths and host commands; use their deployment's migration instructions.
+**Version checked:** CARLOS `2026.08.0-beta11` and `carlos-ctl` `1.5.2`, reviewed against their source on **2026-12-15**. This is a source-verified procedure; it has not been run against your server or your backups. The [release operator procedure](https://github.com/carlos-emr/carlos/blob/6835fa59bad1d0febd437c206fd0ea4045b0a69a/docs/o19-import-deb.md) and the installed `man carlos-ctl` are the detailed references. Podman installations have different paths and host commands; use their deployment's migration instructions.
 
 **On this page:** [What the tools do](#what-the-tools-do) · [Prepare the server](#1-prepare-the-new-server) · [Check the backups](#2-check-the-three-backups) · [Source digests](#3-decide-how-to-verify-the-source-backup) · [Assessment](#4-assess-the-backup) · [Dry run](#5-preview-the-import-and-settings) · [Import](#6-run-the-import) · [Settings](#7-review-and-apply-the-translated-settings) · [Validation](#8-start-carlos-and-check-the-migrated-clinic) · [Cutover and cleanup](#9-back-up-complete-cutover-and-clean-up) · [Resume and rollback](#resume-or-roll-back-a-migration) · [Troubleshooting](#troubleshooting)
 
@@ -119,7 +119,7 @@ Successful integrity checks normally print nothing. A nonzero exit or an error n
 
 ### Database backup format
 
-`--dump` does not accept a MariaDB/MySQL data directory, `.ibd` files, a physical backup, or an arbitrary backup container. Recover those into an isolated compatible database first and produce the logical export described in the [release export recipe](https://github.com/carlos-emr/carlos/blob/2026.08.0-alpha18/docs/o19-import-deb.md#2-produce-the-three-inputs-on-the-oscar-19-server).
+`--dump` does not accept a MariaDB/MySQL data directory, `.ibd` files, a physical backup, or an arbitrary backup container. Recover those into an isolated compatible database first and produce the logical export described in the [release export recipe](https://github.com/carlos-emr/carlos/blob/6835fa59bad1d0febd437c206fd0ea4045b0a69a/docs/o19-import-deb.md#2-produce-the-three-inputs-on-the-oscar-19-server).
 
 The importer refuses dumps that choose their own database with `USE` or `CREATE DATABASE`, such as `mysqldump --databases` or `--all-databases` output. It also checks for the completion trailer, unsupported collations, and unsuitable GTID directives. A compatible export names the single database as the positional argument, omits triggers, excludes views as identified by source preflight, and uses `--set-gtid-purged=OFF` when exporting from MySQL 5.6 or later. If the existing dump fails these checks, obtain a corrected export from the source or from an isolated recovery of that backup. Preserve the original file for diagnosis.
 
@@ -190,7 +190,7 @@ sudo python3 /srv/o19-export/o19_preflight.py \
   --digests /srv/o19-export/o19-digests.json
 ```
 
-Replace the database, province, and paths with the source's values. `/root/.o19pw` means an existing root-only file containing that database account's password; do not put the password in command history. Use `bc` for British Columbia. Review errors in individual table hashing as well as the assessment verdict, then transfer the digest file securely to the new server. Regenerate the standalone script after changing the target CARLOS package. The [source assessment reference](https://github.com/carlos-emr/carlos/blob/2026.08.0-alpha18/docs/o19-import-deb.md#1-assess-the-clinic-first-before-any-backup-is-shipped) explains account privileges and other authentication options.
+Replace the database, province, and paths with the source's values. `/root/.o19pw` means an existing root-only file containing that database account's password; do not put the password in command history. Use `bc` for British Columbia. Review errors in individual table hashing as well as the assessment verdict, then transfer the digest file securely to the new server. Regenerate the standalone script after changing the target CARLOS package. The [source assessment reference](https://github.com/carlos-emr/carlos/blob/6835fa59bad1d0febd437c206fd0ea4045b0a69a/docs/o19-import-deb.md#1-assess-the-clinic-first-before-any-backup-is-shipped) explains account privileges and other authentication options.
 
 ## 4. Assess the backup
 
@@ -219,7 +219,7 @@ sudo less /var/lib/carlos-emr/o19-import/preflight.txt
 | `2` | No-go. | Resolve the named blockers before migration. |
 | `3` | Tool failure. | Correct file, database, capacity, argument, or other execution errors and repeat the assessment. |
 
-LDAP authentication, password-protected case-management notes, unsupported provinces, missing required clinic/facility data, and some encoding problems require remediation. An `--accept` option cannot override every failure. Neither preflight nor a dry run tests all target column widths, numeric conversions, or document references; a full rehearsal is needed to find problems in those later phases.
+LDAP authentication, unsupported provinces, missing required clinic/facility data, and some encoding problems require remediation. An `--accept` option cannot override every failure. Neither preflight nor a dry run tests all target column widths, numeric conversions, or document references; a full rehearsal is needed to find problems in those later phases.
 
 ### Review requested acknowledgements
 
@@ -233,6 +233,13 @@ An acknowledgement records a decision with consequences for the clinic's data or
 | `charset-repair` | The importer may repair detected double-encoded text during the copy. |
 | `olis-gone` | The old clinic used OLIS; CARLOS has no OLIS module. |
 | `carry-credentials` | Live OAuth secrets or signing keys in the database will be copied; their continued use needs review. |
+| `keep-unrepairable-text` | Preserve the original text where encoding cannot be repaired losslessly. Review affected records for readability. |
+| `appointment-status-codes` | The clinic has a conflicting code or meaning. The imported clinic definition wins. Check its appearance on a test day sheet. |
+| `locked-notes` | Authorised note readers can read previously password-protected entries. CARLOS retains the data but has no corresponding note password challenge. Obtain explicit review before accepting. |
+| `access-changes` | Review visibility changes involving Programs, facility filters and provider-specific consent. |
+| `review-consent` | Review the protected `consent-review.tsv` with the responsible decision maker. |
+| `latest-billing-generation` | Confirm the highest ID owns the surviving file for a repeated exact historical filename in a generation table. |
+| `missing-source-documents` | A notice PDF will identify a missing source file. It does not recover the original. Recheck the archive and seek the original first. |
 | `no-content-digests` | Original-source content could not be fully verified. |
 | `unverified-bundle` | A bundle lacks an independently supplied checksum. Relevant only to bundle input. |
 | `no-documents` | Used with `--skip-documents` to omit documents. This does not produce the complete clinic migration described here. |
@@ -240,7 +247,7 @@ An acknowledgement records a decision with consequences for the clinic's data or
 | `content-transfer` | Staging disagrees with supplied source digests. Investigate the dump, source state, and restore before considering acceptance. |
 | `content-migration` | Migrated or preserved values disagree with the expected values. Investigate the named records before considering acceptance. |
 
-`o19-preflight` only accepts assessment classes and the bundle acknowledgement: the first six rows and `unverified-bundle`. The remaining decisions belong to the import phases. Assessment and dry-run acknowledgements are **not saved as approval for the real import**; include the approved flags again on the real command.
+The standalone assessment evaluates the six classes through `carry-credentials` plus `keep-unrepairable-text`, `appointment-status-codes` and `locked-notes`. Bundle verification applies separately. The dry run also checks document references against the archive. Assessment and dry-run acknowledgements are **not saved as approval for the real import**; include the approved flags again on the real command.
 
 ## 5. Preview the import and settings
 
@@ -264,6 +271,10 @@ sudo less /var/lib/carlos-emr/o19-import/o19-derived-carlos.properties.dry-run
 > **A dry-run exit of `0` means the preview finished. It can still report a no-go verdict or content-transfer problems.** Read the reports. It does not perform the data copy, restore or reconcile documents, run final verification, or take the real import's recovery snapshot.
 
 The `.dry-run` fragment can contain credentials. Review it privately and resolve missing or unsuitable settings; use the regenerated fragment from the real import when applying configuration. The staging data left by assessment/dry run can be reused. Start the real import **without `--resume`** if these are the only operations you have run.
+
+### Review local telephone numbers
+
+Read the preview totals for seven-digit values. Add `--local-area-code NNN` only if one verified area code applies. A suggested clinic prefix does not establish this. Keep the same choice on resume. Unresolved numbers can leave dialable fields. Local fax numbers cannot be completed this way. See [Phone and fax review](Phone-and-fax-review).
 
 ## 6. Run the import
 
@@ -378,6 +389,12 @@ Some diagnostic files are created only when applicable. Read **what was not chec
 
 Review access with a clinic administrator. CARLOS's seeded permissions win on the same role/object; some clinic grants append, and custom roles may receive permissions from a matching stock role. Some users therefore gain access, while other custom roles need manual grants. Dormant NULL admin assignments remain dormant. Verify permissions for the real roles used by the clinic rather than assuming the O19 permission matrix is unchanged.
 
+### Review privacy and installation defaults
+
+Check held administrative assignments before granting staff access. Resolve every consent discrepancy with the responsible reviewer. Test a site-restricted account on the correct site and check the `multisites` setting against the original properties, including previously translated fragments. Verify both ordinary note visibility and the changed access to any formerly locked notes. Approvals must cover the actual dump under review.
+
+Reconcile the four clinic settings calculated from enabled facilities. A single enabled facility using digital signatures, group notes or encounter time enables that feature. The lowest interaction warning level wins, with an invalid level treated as zero. Review those results, phone conversion exceptions and billing file ownership with the clinic before accepting the import.
+
 ### Check representative clinic work
 
 Use authorized reviewers and known source records, keeping identifiers in a protected reconciliation record. Include older and newer data, accented text, complex charts, and records affected by assessment findings.
@@ -391,7 +408,7 @@ Use authorized reviewers and known source records, keeping identifiers in a prot
 7. **Team work and access:** review messages, ticklers, referrals, Inbox work, provider links, and access using representative clinic roles.
 8. **Integrations:** validate connections under the agreed test/cutover arrangement. Check that background jobs and inbound feeds have the intended single destination before releasing live traffic.
 
-Perform write/save tests on the rehearsal copy. On the final server, keep review activity coordinated so genuine new clinic work begins only at the agreed cutover. The project's automated migrated-chart UI smoke test changes login rows during testing and is intended for a rehearsal host; see the [release validation instructions](https://github.com/carlos-emr/carlos/blob/2026.08.0-alpha18/docs/o19-import-deb.md#4-after-the-import).
+Perform write/save tests on the rehearsal copy. On the final server, keep review activity coordinated so genuine new clinic work begins only at the agreed cutover. The project's automated migrated-chart UI smoke test changes login rows during testing and is intended for a rehearsal host; see the [release validation instructions](https://github.com/carlos-emr/carlos/blob/6835fa59bad1d0febd437c206fd0ea4045b0a69a/docs/o19-import-deb.md#4-after-the-import).
 
 ## 9. Back up, complete cutover, and clean up
 
@@ -455,7 +472,7 @@ Do not delete `state.json`, `etl-progress.json`, or the workspace to get past a 
 There is no one-command `import-o19 --rollback`. The documented recovery is to restore the pre-import CARLOS backup or a complete, consistent pre-import host snapshot tested during rehearsal.
 
 1. Stop CARLOS and preserve the failed run's reports and inputs. During a restic restore, stop the backup and verification timers **and any active backup/verification services**, as the installed recovery procedure directs.
-2. Select the recorded **pre-import** database and files snapshots. Do not blindly use `latest`, which may now refer to a partial or completed migration. Follow section **Backups and restore** in `/usr/share/doc/carlos-emr/README.Debian`, also available in the [checked release's recovery reference](https://github.com/carlos-emr/carlos/blob/2026.08.0-alpha18/debian/carlos-emr.README.Debian), using this host's configured database name.
+2. Select the recorded **pre-import** database and files snapshots. Do not blindly use `latest`, which may now refer to a partial or completed migration. Follow section **Backups and restore** in `/usr/share/doc/carlos-emr/README.Debian`, also available in the [checked release's recovery reference](https://github.com/carlos-emr/carlos/blob/6835fa59bad1d0febd437c206fd0ea4045b0a69a/debian/carlos-emr.README.Debian), using this host's configured database name.
 3. Restore the database, document tree, configuration, and import workspace to the same pre-import state. A files restore over an existing directory does not remove files created later; the recovery must account for those additions. Because the bulk import disables binary logging, binary-log replay cannot reconstruct the import. Do not replay later changes when the intention is to return to the unused target.
 4. If the tool reports that `state.json` and the ETL ledger describe different runs **after the restore**, move the stale workspace aside as its message directs. The documented example is `sudo mv /var/lib/carlos-emr/o19-import /var/lib/carlos-emr/o19-import.rolled-back`, provided that destination is unused. Moving it is not itself a database rollback. Check for leftover staging/archive schemas and restore the full pre-import estate before starting again.
 5. Validate the restored schema, restore normal backup scheduling, and keep the target stopped until the next import is ready. Regenerate the derived properties fragment on the new run; it is excluded from backup. The new import will check again that the target is stock.
@@ -507,8 +524,8 @@ The default decryption is AES-256-CBC with PBKDF2 and 200,000 iterations. For an
 
 [Installation](Installation-and-deployment) · [Backups and recovery](Backups-and-recovery) · [Administration commands](Administration-command-reference) · [Properties reference](Carlos-properties-reference) · [Data import and export](Data-import-and-export) · [Upgrades and migration](Upgrades-and-migration)
 
-- [CARLOS alpha18 migration operator guide](https://github.com/carlos-emr/carlos/blob/2026.08.0-alpha18/docs/o19-import-deb.md) — supported procedure, reports, archive behavior, and failure remedies.
-- [`carlos-ctl` 1.1.1 manual](https://github.com/carlos-emr/carlos-ctl/blob/1.1.1/man/carlos-ctl.8) — exact options and command effects.
-- [`carlos-ctl` 1.1.1 import implementation](https://github.com/carlos-emr/carlos-ctl/blob/1.1.1/carlos_ctl/o19import.py) — assessment/dry-run behavior, phase ordering, and resume gates checked for this guide.
+- [CARLOS beta 11 migration operator guide](https://github.com/carlos-emr/carlos/blob/6835fa59bad1d0febd437c206fd0ea4045b0a69a/docs/o19-import-deb.md) — supported procedure, reports, archive behavior, and failure remedies.
+- [`carlos-ctl` 1.5.2 manual](https://github.com/carlos-emr/carlos-ctl/blob/4d2d2e95b025fbd4eca8677a108957a0dd70ec67/man/carlos-ctl.8) — exact options and command effects.
+- [`carlos-ctl` 1.5.2 import implementation](https://github.com/carlos-emr/carlos-ctl/blob/4d2d2e95b025fbd4eca8677a108957a0dd70ec67/carlos_ctl/o19import.py) — assessment/dry-run behavior, phase ordering, and resume gates checked for this guide.
 
 [Back to top](#migrate-from-oscar19-to-carlos)

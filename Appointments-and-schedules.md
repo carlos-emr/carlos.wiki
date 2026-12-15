@@ -1,33 +1,36 @@
-# Appointments and schedules
+# Book, move and cancel appointments
 
-[Home](Home) / [Using CARLOS](Using-CARLOS) / [Office staff](Office-staff)
+[Home](Home) / [Office staff](Office-staff) / [Patient registration](Patient-registration)
 
-Start with the heading above the schedule: it tells you which date, provider, and location you are looking at. A free slot opens a new booking; an occupied one opens an existing appointment. After you save, the row on that schedule shows the current booking and its status.
+Start with the **date, provider and site** on the day sheet. If the screen shows a group, check the column as well as the time. An available time opens a booking editor. A booked row contains separate links for the appointment, status and chart.
 
-## Use the schedule and appointment editor
+## Make a booking
 
-Start with the date, provider, and location selectors. An available slot opens the booking editor, while an existing row opens that appointment’s details. Search for the patient from the editor and use the identifiers shown in the results to select the intended record. [Patient registration](Patient-registration) explains the search and demographic views when the patient is not easy to find.
+![Make an Appointment showing start time, duration, patient search, status and Add Appointment](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/appointment.png)
 
-The example below shows the **Make an Appointment** editor with patient search open. The appointment has not been saved; the patient, type, and other booking details still need checking in the editor.
+*The selected slot supplies the initial date and time. · Beta11 demo*
 
-<img width="843" height="603" alt="Make an Appointment editor showing date, time, provider, and an open patient search before the booking is saved" src="https://github.com/user-attachments/assets/d0644e07-3d37-40ff-8102-0f760dac4d81" />
+1. Choose an available time. In **Make an Appointment**, verify the prefilled date, start time and provider before searching for the patient.
+2. Type the name and use the matching suggestion or the search results. Compare identifiers, choose the correct patient and verify the patient now shown in the editor. If uncertain, [search the Master Record](Patient-registration) first.
+3. Select **Type** and check the duration, resulting end time, location and reason. Use a positive duration that fits the planned slot. Schedule notes may be visible to the wider team. Use the chart for clinical detail.
+4. Choose **Add Appointment** once. Return to the day sheet and find the new row. If the window closes without refreshing the sheet, refresh the intended date and search the patient's appointments before trying again.
 
-> **SCREENSHOT NEEDED — CL-APPOINTMENT-SCHEDULE:** Show a fictional schedule with its date, provider, location, and an available slot clearly visible. Highlight where an existing appointment is opened.
+## Change the time or record arrival
 
-1. In the appointment editor, inspect the patient, provider, date, start time, and appointment type. These fields describe the booking CARLOS will save.
-2. Enter any booking details used by your clinic. General schedule notes may be visible to more staff than the clinical chart, so the chart is the place for clinical documentation.
-3. Save and return to the schedule. The patient row and selected slot show what was recorded.
+Open the appointment link to edit the existing booking. Compare the original start and end times with the intended change, save the update and review the affected day sheets. Use **Update & Receipt** when the patient needs a receipt for the appointment. Review the patient, time and date on the generated PDF before printing. When moving between providers or using cut and paste, verify the destination patient and chart link and make sure the source is accounted for. A copy creates another booking. Avoid using it for a simple move.
 
-> **SCREENSHOT NEEDED — CL-APPOINTMENT-EDITOR:** Capture the release/2026.08 appointment editor opened from a fictional patient's schedule row. Show the selected provider, date, start time, appointment type, and save control; use no real names or contact details.
+The status link on the day sheet **changes** the booking state when activated. Check the current status before clicking it. Where available use the editor's **Status** menu to select the intended state directly. For arrival, confirm that the clinic's arrival indicator appears on the correct row. Avoid cycling through statuses to discover their meanings.
 
-## Change a booking or see its status
+## Cancel one visit
 
-Open an existing appointment to change its time, type, or status. A cancellation status is different from removing a record, and a repeated booking may include more than one occurrence. Inspect the editor’s scope before saving a change to a series. If your clinic uses a waiting list, its entries have their own view rather than appearing as booked schedule rows.
+Open the existing booking and use **Cancel Appt** or the cancellation status defined by the clinic. Review any warning about a billed appointment with the billing team. Verify the saved state using a view that includes cancelled appointments. **Delete Appointment** removes a booking and is a different operation. For a series, check the affected dates and review the next occurrence separately.
 
-> **SCREENSHOT NEEDED — CL-APPOINTMENT-RESULT:** Show the saved fictional appointment in the intended schedule, with its status visible; include a changed or cancelled booking if that status is shown separately.
+| Problem | Check first |
+| --- | --- |
+| Wrong provider's slot | Check the date, group column, site and provider in the editor before saving. |
+| No expected hours | Check holidays and the applied [schedule period](Clinic-configuration). |
+| Booking disappeared | Check date, provider, hide-cancelled setting and the patient's appointment history. |
+| Visit was billed before the change | Reconcile [billing history](Billing-and-payments) separately. |
+| Follow-up still needed | Use a dated [tickler](Messages-and-ticklers) so a cancelled visit does not hide unfinished work. |
 
-After saving, the schedule shows the current booking state. Billing entries, chart notes, and ticklers are separate records; changing the appointment does not by itself show that those items changed.
-
-## Related pages
-
-[Patient registration and demographics](Patient-registration) · [Messages, tasks, and reminders](Messages-and-ticklers)
+[Visit walkthrough](Patient-visit-walkthrough) · [Patient contact](Patient-contact-and-follow-up) · [Training](Practice-clinic)

@@ -1,23 +1,34 @@
-# Patient charts and encounter notes
+# Review the chart and document an encounter
 
-[Home](Home) / [Using CARLOS](Using-CARLOS) / [Clinical staff and doctors](Clinical-staff)
+[Home](Home) / [Clinical staff](Clinical-staff) / [Visit walkthrough](Patient-visit-walkthrough)
 
-From a schedule row or patient search, the eChart opens with the patient’s name and identifiers in the header. The cumulative patient profile (CPP) and each chart section then show different kinds of information. An encounter note lives alongside medications, results, forms, and other records; saving the note does not change their separate states.
+Open **E** on the intended appointment or **E-Chart** from the Master Record. Confirm the banner, patient identifiers, appointment date, responsible provider and encounter context. If a different layout opens, see [ChartSpace and personal settings](Chart-display-and-ChartSpace).
 
-## Read the chart screen
+## Read the chart
 
-Open the chart from a schedule row or demographic record. The header stays important as you move between sections because it shows which patient is open. The CPP holds a longitudinal summary, while the encounter area shows notes for particular visits. Medications, allergies, results, documents, and forms have their own sections; a note may refer to them without replacing those records.
+Use the cumulative patient profile (CPP) for the longitudinal summary. Compare it with recent notes and the underlying medication, allergy, result and document entries. A visible summary can omit historical items. Select the patient's name to review the Master Record. If a document list looks short, expand the type folders or check your display preferences.
 
-## Use the encounter note editor
+![eChart with the patient banner above clinical summaries, encounter editor and chart links](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/chart.png)
 
-Open the relevant encounter and its note editor. Depending on your role and clinic setup, a template may add headings or carried-forward text. The editor shows what will be saved for this encounter. After saving, return to the note list to see whether the entry is a draft, signed, or otherwise completed; signing can be a separate control from saving.
+*The editor sits between two sets of chart links. · Beta11 demo*
 
-<img width="1325" height="638" alt="CA_eChart" src="https://github.com/user-attachments/assets/7a9bddcb-a2df-4b54-ae8f-008247efd921" />
+## Write and save
 
-A prescription, form, and referral can be opened from the same chart but each has its own record and status. [Correct a chart entry](Chart-corrections) explains where an edit or amendment option may appear if a note needs correction. The availability of controls depends on the entry state and the signed-in account.
+1. Check the encounter or observation date and the selected issues. Decide whether you are starting a new note or editing an existing one. If text was restored after an interruption, [check which editor holds the note](Note-locks-and-recovery) first.
+2. Enter the encounter text. Review any template content and imported findings, removing information that does not apply. With the timer enabled, clicking it can insert start, end and elapsed time into the text. Check those lines before signing.
+3. Choose the action appropriate to your role and the note's readiness. Wait for the response. If the chart closes, reopen the same encounter to check it.
 
-## Related pages
+| Action | What to verify |
+| --- | --- |
+| Automatic draft | Recovery text may be available after interruption. Check the stored encounter separately before relying on it. |
+| **Save** | Reopen the saved unsigned note. Verify date, text and issues before further editing. |
+| **Sign & Save** | The chart can close. Verify the signature, author and revision on the intended note. |
+| **Sign Save & Bill** | Check the signed note and the billing screen separately. Review the actual bill before recording a completed billing action. |
 
-[Medications, prescriptions, and allergies](Medications-and-allergies) · [Forms and eForms](Forms-and-eForms)
+## Finish the visit
 
-[Correct a chart entry](Chart-corrections)
+Verify each separate action you initiated. A measurement can insert text into a note, a prescription can have a print history and a referral can have attachments. Check each module for its saved state. Record the outcome of any needed patient contact and route outstanding work to the agreed person.
+
+If the wrong chart was open or an error is discovered after signing, stop and use [chart corrections](Chart-corrections). Avoid creating a second entry just because a response is slow.
+
+[Medications and allergies](Medications-and-allergies) · [Measurements](Preventive-care-and-measurements) · [Forms](Forms-and-eForms) · [Follow-up](Follow-up-and-team-coverage)

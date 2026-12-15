@@ -21,8 +21,6 @@ flowchart LR
 
 In words: the browser reaches the web front door, which passes an allowed request to a Tomcat handler. That handler calls application logic, which may read or write the database or document store. Individual actions can use other components. The [development environment](Development-environment) gets the code running locally; the [database guide](Database-and-migrations) covers persistent changes.
 
-> **SCREENSHOT NEEDED — DEV-ARCH:** Capture an editor showing one release/2026.08 request's web entry point, Java handler, and matching test in a compact file tree. Use an appointment or demographic example and label the links between files.
-
 Before editing a shared component, look for its other callers and tests. A change that fixes one screen can alter another workflow that uses the same service. Keep the user action in view as you move through the code; it is the clearest way to explain the change in a review.
 
 ## Related pages

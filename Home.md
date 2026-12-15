@@ -1,39 +1,35 @@
-# Welcome to CARLOS
+# CARLOS clinic and technical manual
 
-**Help for the people who care for patients, keep clinics running, and build CARLOS.**
+Start with the job in front of you. If you are learning CARLOS, follow [one patient visit](Patient-visit-walkthrough) from booking to follow-up or try the [training exercises](Practice-clinic).
 
-Welcome to the CARLOS wiki. If you are using the application during a clinic day, start with the work in front of you. If you look after the server or change the code, the technical guides have a path for each job. You can always return here, browse all topics, or ask your clinic’s support contact when a screen differs from the guide.
+**[All topics](Contents)** · [First day](Your-first-day) · [Troubleshooting](Common-problems) · [Downtime](Downtime-and-return-to-service) · [Get help](Help-and-support)
 
-## Using CARLOS
+## During clinic
 
-The clinic guides are for office staff, doctors, nurses, other clinical staff, and the people who manage clinic settings. They follow everyday work in the schedule, chart, Inbox, and shared work lists. You do not need server or programming knowledge to use them.
+| I need to… | Open |
+| --- | --- |
+| Find or register a patient | [Search and registration](Patient-registration) · [Addresses and labels](Master-Record-and-addresses) · [Contact changes](Patient-contact-and-follow-up) |
+| Book, move or check in a visit | [Appointments](Appointments-and-schedules) · [Schedule setup](Clinic-configuration) |
+| Review a chart and document care | [Encounter notes](Patient-chart-and-encounters) · [Interrupted edits](Note-locks-and-recovery) · [Corrections](Chart-corrections) · [ChartSpace](Chart-display-and-ChartSpace) |
+| Review medication and allergy information | [Prescriptions and allergies](Medications-and-allergies) · [Renewals and reprints](Prescription-renewals) |
+| Follow a result or a referral | [Inbox](Laboratory-results-and-reports) · [Consultations](Referrals-and-consultations) · [Programs and waitlists](Clinical-programs-and-waitlists) · [Coverage](Follow-up-and-team-coverage) |
+| Record a measurement or immunization | [Measurements and preventions](Preventive-care-and-measurements) · [Recall lists](Recall-and-annual-review) |
+| Prepare a document for someone else | [Forms](Forms-and-eForms) · [Letters](Letters-and-templates) · [PDF annotations](Annotate-a-document) · [Fax status](Fax-setup-and-delivery) · [Records requests](Patient-record-requests) |
+| Hand off work | [Messages and ticklers](Messages-and-ticklers) · [Patient contact](Patient-contact-and-follow-up) |
+| Resolve a bill | [Billing overview](Billing-and-payments) · [Ontario reconciliation](Ontario-billing) · [BC and Teleplan](BC-billing) |
 
-**[Start using CARLOS](Using-CARLOS)**
+[Using CARLOS](Using-CARLOS) · [Office staff](Office-staff) · [Doctors and clinical staff](Clinical-staff) · [Clinic managers](Clinic-administration) · [Quick reference](Training-and-quick-reference)
 
-[Getting started](Getting-started) · [Clinic workflows](Clinic-workflows) · [Follow a patient visit](Patient-visit-walkthrough) · [Office tasks](Office-staff) · [Clinical tasks](Clinical-staff) · [Clinic settings and staff access](Clinic-administration)
+## Set up and maintain CARLOS
 
-## Technical documentation
+- **Clinic administrators** — [Plan the rollout](Preparing-your-clinic), [assign access](Accounts-roles-and-access), [review privacy and audit events](Privacy-and-audit) and [check reports](Reporting-and-data-quality).
+- **System operators** — [Install on Ubuntu](Installation-and-deployment), [plan a transfer](Data-import-and-export), [protect backups](Backups-and-recovery), [upgrade](Upgrades-and-migration) or [troubleshoot the server](Monitoring-and-troubleshooting).
+- **Developers** — [Set up a development environment](Development-environment), [explore the architecture](Architecture-and-codebase), [check interfaces](APIs-and-interfaces) and [run tests](Testing-and-quality).
 
-The technical guides explain both how to keep a clinic installation running and how to work on CARLOS itself. Start with the section that matches your responsibility; the operator path begins with server basics, and the developer path begins with a local environment.
+[Technical documentation](Technical-documentation) · [Running CARLOS](System-administration) · [Developing CARLOS](Developer-guide) · [Technical reference](Technical-reference)
 
-**[Open technical documentation](Technical-documentation)**
+## Check your version
 
-Choose **[Running CARLOS](System-administration)** for installation, backups, upgrades, and troubleshooting. New to server administration? The first guide explains the basics.
+These guides target **2026.08.0-beta11**. Compare **About** with the [release notes](Release-notes) and [validation record](Validation-record). Permissions, province and configuration affect the available screens. This is pre-production software. Use fictional records for training and complete local safety, privacy, recovery and regulatory review before clinical use.
 
-Choose **[Developing CARLOS](Developer-guide)** for development setup, architecture, interfaces, testing, and contributions.
-
-## Help for everyone
-
-If you need a term explained or a route to a particular page, use the links below. The common-problems guide starts with what you can see at the screen.
-
-[Find a topic](Contents) · [Common problems](Common-problems) · [Get help](Help-and-support) · [Understand a term](Glossary) · [See release information](Release-notes) · [Find your way around this wiki](Using-this-wiki)
-
-These guides describe the 2026.08 release line. Their text was checked against the release source; a later live review will check screens and add the [marked screenshots](Screenshot-capture-queue).
-
-Screens and available features may vary with your CARLOS version, clinic settings, and account permissions.
-
-Something missing or hard to understand? [Help improve the documentation](Contributing-to-the-wiki).
-
----
-
-[CARLOS project](https://github.com/carlos-emr/carlos) · [Documentation roadmap](Documentation-roadmap)
+[Glossary](Glossary) · [How to use the manual](Using-this-wiki) · [Contribute](Contributing-to-the-wiki) · [CARLOS project](https://github.com/carlos-emr/carlos)

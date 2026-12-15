@@ -4,6 +4,8 @@
 
 The chart is where you find the patient’s history and encounter notes. New results and documents can appear in the Inbox, while ticklers show dated tasks. These guides help you move between those CARLOS views and understand their statuses; clinical decisions and work arrangements remain with your clinic.
 
+[ChartSpace](Chart-display-and-ChartSpace) · [Interrupted notes](Note-locks-and-recovery) · [Renewals](Prescription-renewals) · [Result routing](Inbox-routing-and-coverage) · [Recall](Recall-and-annual-review) · [Letters](Letters-and-templates)
+
 ## Start here
 
 Begin with [Patient charts and encounter notes](Patient-chart-and-encounters) to learn the eChart. For a result, referral, or colleague’s list, open the relevant guide below. [Clinic workflows](Clinic-workflows) maps the connections between those screens.
@@ -26,3 +28,5 @@ Choose the record or screen you need. The guides show how it relates to the char
 ## Related pages
 
 [Common problems](Common-problems) · [All documentation](Contents) · [Help and support](Help-and-support) · [Glossary](Glossary)
+
+[Clinical programs and waitlists](Clinical-programs-and-waitlists)

@@ -6,7 +6,7 @@ All the wiki’s guides are listed below. Choose [Using CARLOS](Using-CARLOS) fo
 
 **On this page:** [Using CARLOS](#using-carlos) · [Technical documentation](#technical-documentation) · [Shared resources](#shared-resources) · [Improve the documentation](#improve-the-documentation)
 
-The guides cover the 2026.08 release line. Pages with a **SCREENSHOT NEEDED** marker await a live screen review; the [capture queue](Screenshot-capture-queue) lists those views. The [documentation roadmap](Documentation-roadmap) tracks the remaining review work.
+Use the [validation record](Validation-record) to see which beta11 workflows were exercised in the demo. The [image index](Screenshot-capture-queue) lists the illustrated guides.
 
 ## Using CARLOS
 
@@ -20,6 +20,7 @@ The guides cover the 2026.08 release line. Pages with a **SCREENSHOT NEEDED** ma
 - [Signing in and finding your way](Signing-in-and-navigation) — Get comfortable moving around CARLOS.
 - [Clinic workflows](Clinic-workflows) — Find the guides for a visit, result, referral, or patient request.
 - [Follow a patient visit](Patient-visit-walkthrough) — See how the schedule, chart, and related lists connect during a visit.
+- [Practise a clinic day](Practice-clinic) — Rehearse five handoffs and check the results in training.
 - [Quick reference for clinic work](Training-and-quick-reference) — Find the screen that shows a record or status.
 
 ### Office staff
@@ -28,8 +29,14 @@ The guides cover the 2026.08 release line. Pages with a **SCREENSHOT NEEDED** ma
 
 - [Appointments and schedules](Appointments-and-schedules) — Book appointments, update the schedule, and record patient arrivals.
 - [Patient registration and demographics](Patient-registration) — Find a patient, register someone new, or update their details.
+- [Master Record and addresses](Master-Record-and-addresses) — Check address suggestions, unit numbers and mailing labels.
+- [Duplicates and consent](Duplicate-records-and-consent) — Resolve an uncertain match and review sharing permissions.
 - [Billing and payments](Billing-and-payments) — Use claim, status, remittance, and payment views.
+- [Ontario billing](Ontario-billing) — Trace a bill through submission, rejection and remittance.
+- [BC billing](BC-billing) — Reconcile Teleplan returns, adjustments and exported amounts.
 - [Documents and faxes](Documents-and-faxes) — View document intake, fax previews, and delivery states.
+- [Annotate a document](Annotate-a-document) — Mark a working copy and inspect the saved PDF.
+- [Patient letters](Letters-and-templates) — Prepare and check a letter from a shared template.
 - [Messages, tasks, and reminders](Messages-and-ticklers) — Send messages, assign tasks, and keep track of follow-up.
 - [Patient contact and follow-up](Patient-contact-and-follow-up) — See where calls, messages, tasks, and responses are recorded.
 - [Requests for patient records](Patient-record-requests) — Use eChart **Print Notes** and locate other chart material separately.
@@ -39,11 +46,17 @@ The guides cover the 2026.08 release line. Pages with a **SCREENSHOT NEEDED** ma
 [Open the clinical staff and doctors overview](Clinical-staff).
 
 - [Patient charts and encounter notes](Patient-chart-and-encounters) — Review a patient’s chart and record a visit.
+- [eChart and ChartSpace layouts](Chart-display-and-ChartSpace) — Choose a view, find hidden items and customise your layout.
+- [Interrupted notes](Note-locks-and-recovery) — Handle a second window, a lost connection or a recovered draft.
 - [Medications, prescriptions, and allergies](Medications-and-allergies) — Review medications and allergies, and prepare or renew prescriptions.
+- [Renewals and reprints](Prescription-renewals) — Check staged medication and resolve an uncertain save.
 - [Laboratory results and reports](Laboratory-results-and-reports) — Find incoming results, report versions, and review states.
+- [Who receives a result](Inbox-routing-and-coverage) — Trace a missing report and check automatic routing.
 - [Referrals and consultations](Referrals-and-consultations) — Find requests, send states, and incoming reports.
+- [Clinical programs and waitlists](Clinical-programs-and-waitlists) — Refer a patient, manage a hold and verify enrolment.
 - [Forms and eForms](Forms-and-eForms) — Complete, save, print, and share forms.
 - [Preventive care and measurements](Preventive-care-and-measurements) — Record measurements, immunizations, and preventive care.
+- [Recall and annual review](Recall-and-annual-review) — Review eligibility, outreach and list ownership.
 - [Follow-up and team coverage](Follow-up-and-team-coverage) — View Inbox and tickler items available during colleague coverage.
 - [Correct a chart entry](Chart-corrections) — Correct documentation and check what changed.
 
@@ -54,6 +67,8 @@ The guides cover the 2026.08 release line. Pages with a **SCREENSHOT NEEDED** ma
 - [Prepare your clinic for CARLOS](Preparing-your-clinic) — Find shared settings and see where they appear to staff.
 - [Accounts, roles, and access](Accounts-roles-and-access) — Set up staff accounts and manage who can see and change information in CARLOS.
 - [Clinic configuration](Clinic-configuration) — Maintain clinic details, schedules, forms, and shared settings.
+- [Phone and fax review](Phone-and-fax-review) — Review local dialing rules and unresolved numbers.
+- [Fax setup and delivery](Fax-setup-and-delivery) — Configure a provider and follow a job to its final status.
 - [Reporting and data quality](Reporting-and-data-quality) — Run reports and check the records behind them.
 - [Privacy and audit](Privacy-and-audit) — Find audit events and understand what the report can show.
 - [Maintain forms and templates](Form-template-management) — Review and update the clinic’s form library.
@@ -73,6 +88,8 @@ The guides cover the 2026.08 release line. Pages with a **SCREENSHOT NEEDED** ma
 - [Install CARLOS on Ubuntu](Installation-and-deployment) — Download the matching packages, answer installer questions, and verify the new site.
 - [Migrate from OSCAR19](Migrating-from-OSCAR19) — Use `carlos-ctl` to import the database, documents, and `oscar.properties` backups already on a new CARLOS server, then validate and complete cutover.
 - [Data import and export](Data-import-and-export) — Plan and verify a data transfer.
+- [CDS export and handoff](CDS-export-and-handoff) — Prepare a patient transfer and verify its contents.
+- [CDS import and reconciliation](CDS-import-and-reconciliation) — Assess a transfer, import and review the destination records.
 
 #### Operate and maintain
 
@@ -100,6 +117,7 @@ The guides cover the 2026.08 release line. Pages with a **SCREENSHOT NEEDED** ma
 - [Database and migrations](Database-and-migrations) — Understand the database structure and how to change it.
 - [APIs and interfaces](APIs-and-interfaces) — Connect to CARLOS through its APIs and other interfaces.
 - [Testing and quality](Testing-and-quality) — Write tests and check your changes before submitting them.
+- [Package build and validation](Package-build-and-validation) — Pin inputs, build on Ubuntu 26.04 and verify a disposable installation.
 - [Contributing code](Contributing-code) — Prepare and submit a code change for review.
 - [Authentication and permissions](Authentication-and-permissions) — Understand and test access checks in the code.
 - [Releases and maintenance](Release-and-maintenance-process) — Follow the contribution and release process.
@@ -112,6 +130,7 @@ The guides cover the 2026.08 release line. Pages with a **SCREENSHOT NEEDED** ma
 - [Help and support](Help-and-support)
 - [Glossary](Glossary)
 - [Release notes](Release-notes)
+- [Beta11 validation record](Validation-record) — Check the build, tests and limits of this review.
 - [Documentation license and attribution](License)
 
 ## Improve the documentation
@@ -120,6 +139,6 @@ The guides cover the 2026.08 release line. Pages with a **SCREENSHOT NEEDED** ma
 - [Documentation roadmap](Documentation-roadmap)
 - [Writing guide and page templates](Writing-guide)
 - [Wiki design review](Wiki-design-review)
-- [Screenshot capture queue](Screenshot-capture-queue)
+- [Screenshot index and capture guide](Screenshot-capture-queue)
 
 [Back to top](#documentation-contents)

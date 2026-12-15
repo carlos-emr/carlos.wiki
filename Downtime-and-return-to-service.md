@@ -1,25 +1,33 @@
 # When CARLOS is unavailable
 
-[Home](Home) / [Help and support](Help-and-support)
+[Home](Home) / [Help and support](Help-and-support) / [Server checks](Monitoring-and-troubleshooting)
 
-After an outage, being able to sign in is only the first sign that CARLOS is back. The schedule, chart, Inbox, and PDF output may have been affected differently. Your clinic’s downtime plan governs care and temporary records; the checks here show where to see restored application functions and entries made after service returns.
+Use the clinic’s approved downtime and urgent-care procedures. If a time-sensitive result, prescription or referral may be delayed, contact the designated clinician through the agreed fallback channel. Assign a person to track the response while technical staff investigate.
 
-## See what is working again
+## First minutes
 
-Technical staff can use [Monitoring and troubleshooting](Monitoring-and-troubleshooting) to check service health. A successful server check does not show whether the screens staff use have recovered. Sign in with an authorized account and open a fictional or approved test chart, then check an area that was affected, such as the schedule, Inbox, form output, or document view. The exact screens to check depend on the interruption.
+1. Note when the problem started, which site and work areas are affected, and the last action known to have completed. A slow response after **Save**, **Send** or **Submit** leaves the outcome uncertain. Avoid repeating the action.
+2. Ask a colleague whether they see the same problem on their own workstation. Check a non-patient landing page if appropriate. Report the time, area, visible error and scope to the support contact without sending private details through public channels.
+3. The clinic lead activates the local downtime process, names the person responsible for the working list and tells staff which fallback channel to use. Secure paper records and approved offline material. Maintain one controlled list of items needing reconciliation.
+4. Record the patient identifiers required by local policy, event time, author, action, recipient, outcome and outstanding owner in the approved downtime record. Distinguish an intended action from an attempt and a confirmed outcome.
 
-> **SCREENSHOT NEEDED — SH-DOWNTIME-ACCESS:** Show a successful sign-in and fictional chart header during a return-to-service check.
+## Resume one work area at a time
 
-> **SCREENSHOT NEEDED — SH-DOWNTIME-OUTPUT:** Show a saved fictional form and its PDF or print preview after service returns.
+Wait for the clinic lead and operator to confirm which services are available and the time to which records have been recovered. If a restore was necessary, include the interval **before** the outage between the recovery point and the last successful work.
 
-## Find work recorded after service returns
+| Work area | Compare with the downtime record |
+| --- | --- |
+| [Schedule](Appointments-and-schedules) | Reconcile new bookings, moves, arrivals and cancellations. Check provider and date at both ends of a move. |
+| [Chart](Patient-chart-and-encounters) | Look for existing entries and recovered drafts. Preserve the actual event date, author and later entry time according to the clinic’s late-entry policy. |
+| [Prescriptions](Prescription-renewals) and [faxes](Fax-setup-and-delivery) | Check saved orders, pending jobs, recipient and independent confirmation of any fallback delivery. Resolve uncertainty with the prescriber before resending. |
+| [Results](Laboratory-results-and-reports) | Compare the expected list, unmatched queue, report versions and time-sensitive notifications. Identify gaps and confirm review ownership. |
+| [Documents](Documents-and-faxes) and [forms](Forms-and-eForms) | Verify that existing attachments open and a test PDF is readable. Compare page counts before re-uploading. |
+| [Billing](Billing-and-payments) | Check saved bills, generated files and confirmations. Coordinate unresolved submissions with one billing lead. |
 
-Temporary work entered into CARLOS appears in its usual place: appointments on the schedule, notes and forms in the chart, incoming items in the Inbox, and tasks in the tickler list. The saved record and its displayed date or status are the application checks; your clinic’s downtime process determines what must be reconciled and by whom. An item should be checked in the relevant screen rather than assumed present because sign-in works.
+## Close the incident
 
-> **SCREENSHOT NEEDED — SH-DOWNTIME-FOLLOWUP:** Show a fictional follow-up item after reconciliation, with its owner and resolved state. Do not use real downtime records.
+The person doing reconciliation records the destination and outcome against each temporary item. Have a second person review discrepancies, duplicates and outstanding critical work. Pass unfinished items to a named colleague with a review time. Retain or dispose of temporary records through the clinic’s records process after reconciliation.
 
-If a view still fails or an entry is missing, record the screen, time, and visible error for support without copying patient information into a public issue. The [backup guide](Backups-and-recovery) covers technical recovery when data itself must be restored.
+Record the interruption, restored services, unresolved dependencies and changes needed to the downtime plan. If staff still cannot complete a task, return to the fallback process for that task and alert support.
 
-## Related pages
-
-[Help and support](Help-and-support) · [Monitoring and troubleshooting](Monitoring-and-troubleshooting) · [Backups and recovery](Backups-and-recovery)
+[Team coverage](Follow-up-and-team-coverage) · [Technical recovery](Backups-and-recovery) · [Privacy and audit](Privacy-and-audit)

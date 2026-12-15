@@ -4,6 +4,8 @@
 
 If you look after the server that runs CARLOS, begin here. You can start with basic computer experience: [Server basics](Server-basics) explains the services, terminal, and first checks before you install or change anything. The guides then take you through preparation, installation, backups, upgrades, and troubleshooting. Work with the clinic when a change affects care or availability.
 
+[CDS exports](CDS-export-and-handoff) · [CDS imports](CDS-import-and-reconciliation) · [Contact number conversion](Phone-and-fax-review)
+
 ## Start here
 
 1. [Learn the server basics](Server-basics): understand the parts of an installation and where you will run commands.
@@ -16,7 +18,7 @@ If you look after the server that runs CARLOS, begin here. You can start with ba
 
 Procedures say where to run a command, what result to expect, and what to check in the browser afterward. Reference pages collect settings and commands when you need a quick answer. For work that changes data or takes CARLOS offline, agree on a recovery path before starting.
 
-The guides use the 2026.08 release source and link to the maintained operator reference for exact commands and restore procedures. Live checks and marked screenshots remain for a later pass.
+Compare the build shown in **About** with the [release notes](Release-notes) and [beta11 validation record](Validation-record). Your province, permissions and clinic settings can change the available options.
 
 ## Learn and prepare
 

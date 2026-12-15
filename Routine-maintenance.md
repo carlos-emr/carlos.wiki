@@ -12,8 +12,6 @@ Each week, confirm backup verification and available disk space. Review certific
 
 Each month, review account and administrative access with the clinic, storage growth, off-host backup custody, and the site's restore rehearsal schedule. Keep an operations log of changes, checks, and unresolved risks. Follow the installed operator guide for the package's exact service and file layout.
 
-> **SCREENSHOT NEEDED — OP-MAINTENANCE:** Capture a synthetic terminal with `carlos-ctl check`, `backup status`, and `cert status` summaries. Crop out keys, hostnames, and patient details.
-
 If a check starts failing, record the time, the affected service, and what staff can still do. Do not hide a failed backup or certificate warning in a maintenance log without assigning someone to resolve it. The clinic needs to know whether the next working day is affected.
 
 ## Related pages

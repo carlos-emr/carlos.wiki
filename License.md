@@ -23,7 +23,7 @@ Replace the wiki-home link with the source page you used and describe your actua
 
 ## Scope and other material
 
-This license covers the wiki documentation. CARLOS application code remains under its existing software licenses; see the project’s [license text](https://github.com/carlos-emr/carlos/blob/release/2026.08/COPYING.md) and individual file notices. Code copied into a guide retains its original license and notices.
+This license covers the wiki documentation. CARLOS application code remains under its existing software licenses; see the project’s [license text](https://github.com/carlos-emr/carlos/blob/6835fa59bad1d0febd437c206fd0ea4045b0a69a/COPYING.md) and individual file notices. Code copied into a guide retains its original license and notices.
 
 Linked resources and separately credited material retain their own terms. The documentation license does not grant trademark rights or imply endorsement by CARLOS Contributors.
 

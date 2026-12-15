@@ -1,25 +1,26 @@
-# Release notes
+# What to check in CARLOS 2026.08.0-beta11
 
 [Home](Home) / [Contents](Contents)
 
-Use the release notes to answer two practical questions: which build is running here, and what changed for the people using it? Start with the exact build shown in the application, then find the matching published release. A shared release-train name alone is not enough to identify a package.
+Open **About** while signed in. Record the full build string, including its job and build number when shown. Compare it with the [release listing](https://github.com/carlos-emr/carlos/releases) and the package versions recorded by your operator. These notes describe the beta 11 candidate at [6835fa59bad](https://github.com/carlos-emr/carlos/commit/6835fa59bad1d0febd437c206fd0ea4045b0a69a). Use the release assets only after the tag and matching packages are published.
 
-## Find your CARLOS version
+## Changes to demonstrate to staff
 
-The authenticated About page identifies the build running at your clinic. Record the exact version when reporting a problem; `2026.08` names the release train, while an installed build may have a longer version. The [CARLOS releases page](https://github.com/carlos-emr/carlos/releases) holds the published assets and release notes for each exact version.
+| Area | Practical check with fictional data |
+| --- | --- |
+| Registration | Look up a mailing address, check the unit, save it and reopen the Master Record. Recheck phone extensions after conversion. |
+| Schedule and chart | Verify patient details at both ends of an appointment move. In a second window, check the prompt before taking over an existing note. |
+| Prescribing | Review no-substitution instructions on renewal. Look for a service-unavailable message during interaction checking. An incomplete check provides no reassurance. |
+| Preventive care | Compare a refused dose, an ineligible entry and a completed dose. Check the recorded follow-up date and make sure missing measurements remain distinguishable from in-range results. |
+| Incoming reports | Compare the original and corrected report, comments and flags. Check the receipt for the selected report after forwarding. |
+| Consultations | Look for earlier requests even when their service has been retired. Review the attachment list on each new referral. |
+| Ontario billing | Recheck invoice balances. Look for the matching Ministry confirmation after a file submission. |
+| BC billing | Include a negative payment and claims with whole-dollar and fractional amounts in a rehearsal. Reconcile exported cents and investigate excluded claims. |
 
-## What to check before adopting an update
+## Plan before upgrading
 
-The release note can describe changes to scheduling, charting, prescriptions, results, forms, billing, and staff permissions. Its technical details cover package requirements, database changes, configuration, backups, and connections. The note and the application’s About page let you compare published and installed build identities; the clinic’s own update process determines how it evaluates a new version.
+Preserve the external configuration and original encryption key, back up the clinic's annual review lists, check local area codes and rehearse restoring the database and files together. Earlier versions cannot interpret newly hashed PINs. A rollback can require an administrator to reset affected PINs in the previous version. Coordinate this before switching users over.
 
-> **SCREENSHOT NEEDED — SH-RELEASE:** Capture the release/2026.08 About page showing exact build identity and a matching GitHub release page showing the same version and asset list. Hide signed-in staff details.
+The candidate pins **carlos-ctl 1.5.2** and **DrugRef 1.0.2**. DrugRef's component version differs from the Debian package version. Use the exact package set for the chosen build and compare the [technical release notes](https://github.com/carlos-emr/carlos/blob/6835fa59bad1d0febd437c206fd0ea4045b0a69a/docs/release-notes-2026.08.md) with your local configuration.
 
-This wiki describes the 2026.08 release line. Use [Upgrades and migration](Upgrades-and-migration) for the installation procedure and [Release process](Release-and-maintenance-process) for contributor rules. When a later release changes a guide, update its instructions and screenshot together.
-
-If you find a difference between the note and what the clinic sees, record the exact build and the affected workflow. That makes it possible to correct the note or investigate a configuration difference. Keep local upgrade decisions with the clinic’s change record.
-
-## Related pages
-
-[Upgrades and migration](Upgrades-and-migration) · [Quick reference for clinic work](Training-and-quick-reference) · [Help and support](Help-and-support)
-
-[Release process for contributors](Release-and-maintenance-process)
+[Validation record](Validation-record) · [Installation](Installation-and-deployment) · [Upgrades](Upgrades-and-migration) · [Report a problem](Help-and-support)

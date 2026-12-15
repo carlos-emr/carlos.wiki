@@ -10,7 +10,7 @@ You can help by correcting a term, explaining a task, or pointing out something 
 
 Use the [documentation roadmap](Documentation-roadmap) to find review priorities, or choose a page from the [contents](Contents). Keep each guide focused on a task and its intended audience.
 
-If you cannot edit the wiki, [open a documentation issue](https://github.com/carlos-emr/carlos/issues/new/choose) with the page title, the proposed correction, and the reason for it. Follow the project’s [contribution guide](https://github.com/carlos-emr/carlos/blob/release/2026.08/CONTRIBUTING.md) and [code of conduct](https://github.com/carlos-emr/carlos/blob/release/2026.08/CODE_OF_CONDUCT.md).
+If you cannot edit the wiki, [open a documentation issue](https://github.com/carlos-emr/carlos/issues/new/choose) with the page title, the proposed correction, and the reason for it. Follow the project’s [contribution guide](https://github.com/carlos-emr/carlos/blob/6835fa59bad1d0febd437c206fd0ea4045b0a69a/CONTRIBUTING.md) and [code of conduct](https://github.com/carlos-emr/carlos/blob/6835fa59bad1d0febd437c206fd0ea4045b0a69a/CODE_OF_CONDUCT.md).
 
 ## Improve a guide
 
@@ -39,6 +39,19 @@ Original wiki contributions are shared under **CC BY-SA 4.0**, with copyright re
 
 Write in your own words. When reusing text, diagrams, or images, check that their terms permit the reuse and preserve all required attribution and notices. A link to a reference does not give permission to copy it. Code excerpts retain their original software license.
 
+## Edit the GitHub wiki checkout
+
+Select **Edit** on a wiki page for a small change. For connected changes or new images use the wiki’s separate Git repository. Start from a clean directory and check the current remote branch.
+
+```bash
+git clone https://github.com/carlos-emr/carlos.wiki.git
+cd carlos.wiki
+git status -sb
+git log -1 --oneline
+```
+
+Review the Markdown and new image files together. Stage only intended files and run `git diff --cached --check` and `git diff --cached --stat`. Inspect the rendered pages and links. Coordinate with other editors if the remote advanced. A push to the wiki’s default branch publishes the change directly. An application pull request cannot update that checkout.
+
 ## Keep navigation consistent
 
 - Give each topic a descriptive title and a stable filename, such as `Patient-registration.md`.
@@ -49,7 +62,7 @@ Write in your own words. When reusing text, diagrams, or images, check that thei
 
 ## Review before marking a guide ready
 
-Have someone familiar with the task check it against the stated CARLOS version and configuration. Verify links, steps, terminology, and examples. For a marked screenshot, follow the [capture queue](Screenshot-capture-queue) and check the guide text against the screen before adding the image. Record the exact version and review date.
+Have someone familiar with the task check it against the stated CARLOS version and configuration. Verify links, steps, terminology, and examples. For an illustration, follow the [capture queue](Screenshot-capture-queue) and check the guide text against the screen before adding the image. Record the exact version and review date.
 
 ## Related pages
 

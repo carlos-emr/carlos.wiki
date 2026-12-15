@@ -8,15 +8,11 @@ Open billing from an encounter and you will see the patient, provider, service d
 
 Open billing from the relevant encounter. The form shows the patient and provider context, date of service, and the code fields available for the configured province. Enter the codes and other claim details supplied by your clinic’s billing process, then use the save or submit control appropriate to your account. Reopen the claim to see what CARLOS retained.
 
-<img width="1339" height="532" alt="CA_billingOn" src="https://github.com/user-attachments/assets/41924fb5-8bbf-4a12-951d-0430bd26f578" />
+Choose the provincial workflow before proceeding. [Ontario billing](Ontario-billing) covers OHIP files and returns. [BC billing](BC-billing) covers Teleplan and account reports. The provincial guides explain how to check a claim that appears to have stalled.
 
 ## Follow the displayed claim status
 
 The claim or batch list shows whether a submission is pending or has returned a response. Open the item to see its identifier and current state. A submitted state means CARLOS recorded the submission; it does not itself mean payment. Returned reports, rejections, and remittances have their own entries, which can be compared with the original claim.
-
-> **SCREENSHOT NEEDED — CL-BILLING-STATUS:** Show the fictional claim or batch after submission, with its status and identifier visible.
-
-> **SCREENSHOT NEEDED — CL-BILLING-REMITTANCE:** Show a separate fictional rejection or remittance entry and the control used to reconcile or correct it.
 
 For private invoices or payments, the available screens depend on clinic configuration. The invoice, receipt, and balance views show what CARLOS recorded; questions about codes, fees, or reconciliation belong with the clinic’s billing lead.
 

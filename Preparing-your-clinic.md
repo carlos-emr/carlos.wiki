@@ -8,8 +8,6 @@ An appointment type entered in Administration should appear when staff book a vi
 
 The Administration navigation provides routes to staff accounts, provider records, appointment types, locations, forms, and reports. A change to an appointment type is visible in the schedule editor; a form library change appears when a form is opened from a chart. Those paired views help distinguish a saved setting from the way staff actually see it.
 
-> **SCREENSHOT NEEDED — CL-LAUNCH:** Capture a fictional release/2026.08 Administration overview and a configured schedule. Show the route to user access, appointment settings, forms, and reports. Do not expose live clinic settings.
-
 ## Check where each setting appears
 
 Use fictional records in a suitable environment to see how the configured schedule, chart, forms, billing, and incoming work lists look from the relevant account roles. The [clinic configuration](Clinic-configuration) and [accounts](Accounts-roles-and-access) guides explain the controls behind those views. The [patient visit](Patient-visit-walkthrough) guide connects the schedule to the chart and related records, while [technical installation](Installation-and-deployment) covers the server that hosts them.

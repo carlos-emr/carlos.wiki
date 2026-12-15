@@ -4,6 +4,8 @@
 
 Start with the screen you need today. [Your first day](Your-first-day) introduces the schedule, patient search, and Inbox, while [Signing in and finding your way](Signing-in-and-navigation) covers navigation and account access. If you want to see how several screens connect during a visit, follow the fictional patient in [Follow a patient visit](Patient-visit-walkthrough).
 
+[Practise a clinic day](Practice-clinic) · [Check your build](Release-notes)
+
 ## Start here
 
 Open [Your first day](Your-first-day) to find the main screens. [Follow a patient visit](Patient-visit-walkthrough) to see how the schedule, chart, and related lists connect. For a particular tool or task, use the topics below.

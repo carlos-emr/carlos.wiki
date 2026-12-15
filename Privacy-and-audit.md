@@ -1,23 +1,32 @@
-# Privacy and audit
+# Review access and handle a privacy concern
 
-[Home](Home) / [Using CARLOS](Using-CARLOS) / [Clinic administration](Clinic-administration)
+[Home](Home) / [Clinic administration](Clinic-administration)
 
-An audit report can show which account opened or changed a record and when. It cannot tell you why the person did so. Authorized reviewers can use its filters to find the event they are looking for; the clinic’s privacy process governs how that information is interpreted and handled.
+If a chart opened for the wrong person or a document went to an unexpected recipient, stop the disclosure where possible and contact the clinic’s designated privacy lead promptly. Follow local incident and notification procedures. Use the approved incident channel, never a public issue or the wiki.
 
-## Find an event
+## Reconstruct an event
 
-Open the audit or security report with an account authorized for that view. Use its available filters to narrow the user, patient, date range, or event type, then read the matching entries. A row may give an account, timestamp, and action. Where the application offers a detail view, open it to see what the event describes before comparing it with another record.
+An authorized reviewer should define the question before searching. For example, “Which account opened the disputed record during the afternoon shift?” Keep the search window as small as practical.
 
-> **SCREENSHOT NEEDED — CL-AUDIT:** Capture the release/2026.08 security or audit report with synthetic user and patient identifiers. Show its filters and event columns, while hiding IP addresses and any real account information.
+1. Open **Administration → System Reports → Security Log Report**.
+2. Choose the provider and the start and end dates. The end date is included. **Content Type → Admin** covers all content types in beta11. **Log in** narrows the report to sign-in events. Select **Run Report**. Record the selected filters, clinic time zone and time the report was generated.
+3. Compare the event time, account, action, content, keyword, IP address and demographic number where populated. Confirm the patient using the internal record identifier. Several staff may share a workstation or network address.
+4. Compare the sequence with the appointment, coverage assignment, chart history or [fax status](Fax-setup-and-delivery). Separate what the log shows from any explanation supplied later.
+5. Preserve only the required evidence in restricted storage. Record who reviewed it, decisions, follow-up owner and review date. Keep the original events intact.
 
-## Understand what the report can show
+![Log Admin Report with provider, content type and date filters above empty results](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/audit.png)
 
-The audit report records application events; it cannot establish a person’s purpose from one row. Chart history, account role, and surrounding events can provide more context for an authorized review. [Accounts, roles, and access](Accounts-roles-and-access) explains the application permissions shown to an administrator. Technical staff use [Server security](Server-security) for server-side logs, which are separate from the application audit view.
+*Choose Log in for sign-in events only. · Beta11 demo*
 
-## Related pages
+## Read the limits of the report
 
-[Accounts, roles, and access](Accounts-roles-and-access)
+| Observation | Next check |
+| --- | --- |
+| A chart was opened | Review authorization and work context. An event cannot establish purpose. |
+| No matching row | Confirm dates, time zone, filters, account and event type. Ask the operator about log coverage and retention. |
+| A change appears under an unexpected account | Preserve the sequence and check account associations, shift handover and related chart history. |
+| A fax was queued | Look up the actual destination and final outcome before considering another send. |
 
-**For your technical support team:** [Server security](Server-security).
+**Purge Audit Log** affects retained evidence. Keep it out of troubleshooting. Technical staff can correlate [server logs](Server-security) under the same confidentiality controls. Restrict access to reports, exported files, downloaded PDFs and printouts as carefully as access to the chart.
 
-[Correct a chart entry](Chart-corrections)
+[Report filter behaviour in beta11](https://github.com/carlos-emr/carlos/blob/6835fa59bad1d0febd437c206fd0ea4045b0a69a/src/main/java/io/github/carlos_emr/carlos/admin/web/LogReport2Action.java) · [Account changes](Accounts-roles-and-access) · [Chart corrections](Chart-corrections) · [Patient record requests](Patient-record-requests)

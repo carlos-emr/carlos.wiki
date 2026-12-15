@@ -40,7 +40,7 @@ These topics may be useful in either section:
 - [Upgrades and migration](Upgrades-and-migration) for upgrading an installation; [Database and migrations](Database-and-migrations) for schema development.
 - [Server security](Server-security) for deployment practices; [Accounts, roles, and access](Accounts-roles-and-access) for application access.
 
-The guides use `release/2026.08` source. Check the exact build before applying an operator command; marked screenshots and live workflow checks remain for the capture pass.
+Compare the build shown in **About** with the [release notes](Release-notes) and [beta11 validation record](Validation-record). Your province, permissions and clinic settings can change the available options.
 
 ## Related pages
 

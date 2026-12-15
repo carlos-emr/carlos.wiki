@@ -4,6 +4,8 @@
 
 A patient’s booking, contact details, bill, and fax do not all live on one screen. The schedule shows the appointment, demographics holds the current details, and billing or faxing has its own status. The guides below show where to find each record and how to see what CARLOS saved.
 
+[Addresses](Master-Record-and-addresses) · [Possible duplicates](Duplicate-records-and-consent) · [Ontario billing](Ontario-billing) · [BC billing](BC-billing) · [PDF annotation](Annotate-a-document) · [Fax status](Fax-setup-and-delivery)
+
 ## Start here
 
 If a patient is arriving, begin with [Appointments and schedules](Appointments-and-schedules). If you are finding your way around CARLOS for the first time, [Getting started](Getting-started) will orient you. [Clinic workflows](Clinic-workflows) helps when one request crosses several tasks or people.

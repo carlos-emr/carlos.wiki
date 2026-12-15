@@ -10,11 +10,7 @@ Start with the clinic task: receiving a lab, sending a fax, looking up a medicat
 
 DrugRef is a companion package to the Debian installation; without it, prescription search may return nothing. The fax service has its own provider setup and delivery states. Lab and report feeds must preserve patient matching and route incoming material to the right Inbox. Billing services vary by province and local arrangement. A successful connection test is only the first check: follow a synthetic item from receipt or submission through the staff screen and its final status.
 
-> **SCREENSHOT NEEDED — OP-INTEGRATIONS-FAX:** Show fictional fax provider settings with credentials and endpoints hidden, plus a synthetic delivery status.
-
-> **SCREENSHOT NEEDED — OP-INTEGRATIONS-LAB:** Show a synthetic lab result in the destination Inbox with its patient match and route to clinical review visible.
-
-Use the [fax configuration guide](https://github.com/carlos-emr/carlos/blob/release/2026.08/docs/fax-provider-configuration-and-ux.md) and [drug-reference guide](https://github.com/carlos-emr/carlos/blob/release/2026.08/docs/drugref-service.md) for release details. Keep credentials out of screenshots and issue reports. If a service fails, identify whether CARLOS accepted the item, whether the provider accepted it, and who owns the retry.
+Use the [fax configuration guide](https://github.com/carlos-emr/carlos/blob/6835fa59bad1d0febd437c206fd0ea4045b0a69a/docs/fax-provider-configuration-and-ux.md) and [drug-reference guide](https://github.com/carlos-emr/carlos/blob/6835fa59bad1d0febd437c206fd0ea4045b0a69a/docs/drugref-service.md) for release details. Keep credentials out of screenshots and issue reports. If a service fails, identify whether CARLOS accepted the item, whether the provider accepted it, and who owns the retry.
 
 When you change a connection, use fictional records or an agreed safe test and ask the receiving team to confirm the result. Record the time, message identifier, and status without copying sensitive payloads. Give staff a clear contact when an external service is delayed.
 

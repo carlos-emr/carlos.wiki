@@ -1,21 +1,28 @@
-# Record patient contact and follow-up
+# Change a contact number and follow up
 
-[Home](Home) / [Using CARLOS](Using-CARLOS) / [Office staff](Office-staff)
+[Home](Home) / [Office staff](Office-staff) / [Master Record](Master-Record-and-addresses)
 
-If a patient calls about an appointment, CARLOS can keep a note of the contact with their chart. A staff message can carry the question to another account; a tickler can keep a dated task on a list. The screen you use depends on your clinic’s practice, but each saved item should be findable from its own view.
+A number in a chart tells you where someone could be reached. Check the patient's communication preferences and the clinic's permissions for this particular contact before using it. A shared number can reach another household member.
 
-## Record the contact
+## Update the number
 
-Start from the patient record and choose the contact or messaging tool your clinic uses. The entry can hold the date, what the caller reported or requested, and a contact method. The patient context shown on the screen matters because a free-standing message can be difficult to match later. Save the entry and reopen it from the chart or message list to see what CARLOS retained.
+1. From the Master Record, check the identity banner and open **Edit**. Find the phone field that actually changed. Check the extension and any preferred number separately.
+2. Enter a complete number including the area code. A North American number such as `(604) 555-0123 x22` can display as `604-555-0123 ext. 22`. Include the country code for international numbers.
+3. Save and reopen the record. Check the digits, extension and preferred number. Review the number displayed in the eChart header, which can favour a marked preferred number or cell phone.
+4. Check any outgoing document or job already prepared. Historical letters, forms, billing records and queued faxes keep their original snapshots. A corrected Master Record cannot change a job that has already left it.
 
-## Use a message or tickler for related work
+If a contact is uncertain after migration, check the original recorded value with the clinic's records lead. Local numbers from different area codes need individual confirmation. A successful formatting change tells you nothing about whether the recipient is still correct.
 
-A message has a recipient and read state. A tickler has an assignee, due date, task text, and completion state. Where either tool is used for the request, open the saved item to check those fields. Additional contact attempts or a response can be recorded in the relevant item or chart entry; a separate result, prescription, or referral remains in its own section of the chart.
+![Edit view with separate mailing and residential addresses, phone extensions and preferred contact boxes](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/recordedit.png)
 
-> **SCREENSHOT NEEDED — CL-CONTACT:** Show a fictional tickler linked to a patient contact, with its chart entry point, assignee, due date, and completion state visible. Use a neutral appointment-related request.
+*Check which field changed. · Beta11 demo*
 
-For a question about an incoming result or a prescription renewal, the [result](Laboratory-results-and-reports) or [prescribing](Medications-and-allergies) screen shows the clinical record. The contact entry shows the communication. Keeping those distinct makes it easier to see what was recorded in each part of CARLOS.
+## Record the contact and next action
 
-## Related pages
+For a request to move a visit, review the original appointment before offering another time. Record the contact outcome in the location your clinic uses for that purpose. Keep any clinical details in the appropriate clinical record. Use the appointment editor to record an agreed change and confirm the new slot on the schedule.
 
-[Messages, tasks, and reminders](Messages-and-ticklers) · [Follow-up and team coverage](Follow-up-and-team-coverage) · [Patient charts and encounter notes](Patient-chart-and-encounters)
+When another action remains, create a patient-linked [tickler](Messages-and-ticklers). Assign it to the intended person, set the due date and write a specific next action, such as “Confirm the new appointment time through the agreed contact method.” Reopen the list with that assignee and date included. Keep the item open until the outcome is recorded according to clinic policy.
+
+If a fax was queued to an incorrect number, notify the responsible team promptly through the clinic's privacy procedure. Check **Manage Faxes** with an authorised colleague. Avoid resending while the first attempt is unresolved.
+
+[Privacy and audit](Privacy-and-audit) · [Team coverage](Follow-up-and-team-coverage) · [Documents and faxes](Documents-and-faxes)

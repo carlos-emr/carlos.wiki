@@ -31,11 +31,11 @@ A link to a particular section can be bookmarked or shared with a colleague.
 
 Choose a **walkthrough** to move through related CARLOS screens, such as the schedule, chart, and task list during a visit. A **task guide** explains one tool or action. Use a **reference** to look up details and an **explanation** to understand how something works. **Troubleshooting** starts with the problem you’re having. The clinic guides describe what the application can do within a workflow; they do not set that workflow for your clinic.
 
-The task guides include a **SCREENSHOT NEEDED** marker wherever an image still has to be captured and checked on a running 2026.08 installation.
+Screenshots illustrate selected actions with fictional data. The [image index](Screenshot-capture-queue) links to the instructions for each view.
 
 ## Know what is ready
 
-The guides were checked against `release/2026.08` source. That gives a baseline for features and commands, while screen details still need a live check. When a page has been checked on a running installation, record the exact build, setup, and review date. Use the [screenshot queue](Screenshot-capture-queue) to find outstanding images.
+Compare the build shown in **About** with the [release notes](Release-notes) and [beta11 validation record](Validation-record). Your province, permissions and clinic settings can change the available options.
 
 Use the version and review details to see whether a guide fits your clinic. Ask your clinic’s support contact if your screen or available options differ.
 

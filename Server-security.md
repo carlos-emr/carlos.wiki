@@ -10,9 +10,7 @@ The package puts nginx and a web application firewall in front of a private appl
 
 Give each administrator an individual account. Keep `/etc/carlos-emr/` credentials, backup keys, and initial administrator material restricted. After first sign-in, create named application accounts, disable the seeded administrator account, and remove the one-time credentials file. Apply OS and package security updates in a planned window, with a backup and a service check afterward.
 
-> **SCREENSHOT NEEDED — OP-SECURITY:** Capture synthetic `carlos-ctl cert status` and `waf status` output, plus browser certificate details for the site name. Do not include private keys or real administrative users.
-
-For a blocked page, inspect `sudo carlos-ctl waf tail` before changing policy. For a suspected disclosure or compromise, preserve logs and follow the clinic's incident process; do not erase evidence by repeatedly reinstalling the system. The [installed operator guide](https://github.com/carlos-emr/carlos/blob/release/2026.08/docs/install-deb.md) describes the package's access model and site decisions.
+For a blocked page, inspect `sudo carlos-ctl waf tail` before changing policy. For a suspected disclosure or compromise, preserve logs and follow the clinic's incident process; do not erase evidence by repeatedly reinstalling the system. The [installed operator guide](https://github.com/carlos-emr/carlos/blob/6835fa59bad1d0febd437c206fd0ea4045b0a69a/docs/install-deb.md) describes the package's access model and site decisions.
 
 Review changes with the clinic when they affect access or availability. A stricter setting that blocks a needed workflow still needs a plan for the people using it. Record exceptions, their owner, and when they will be revisited; do not leave temporary access in place indefinitely.
 

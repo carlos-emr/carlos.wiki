@@ -13,6 +13,7 @@
 - [Your first day](Your-first-day)
 - [Signing in and navigation](Signing-in-and-navigation)
 - [Follow a patient visit](Patient-visit-walkthrough)
+- [Practise a clinic day](Practice-clinic)
 - [Quick reference](Training-and-quick-reference)
 
 </details>
@@ -23,8 +24,14 @@
 - [Office staff overview](Office-staff)
 - [Appointments and schedules](Appointments-and-schedules)
 - [Patient registration](Patient-registration)
+- [Master Record and addresses](Master-Record-and-addresses)
+- [Duplicates and consent](Duplicate-records-and-consent)
 - [Billing and payments](Billing-and-payments)
+- [Ontario billing](Ontario-billing)
+- [BC billing](BC-billing)
 - [Documents and faxes](Documents-and-faxes)
+- [Annotate a document](Annotate-a-document)
+- [Patient letters](Letters-and-templates)
 - [Messages and ticklers](Messages-and-ticklers)
 - [Patient contact and follow-up](Patient-contact-and-follow-up)
 - [Requests for patient records](Patient-record-requests)
@@ -36,11 +43,17 @@
 
 - [Clinical guide overview](Clinical-staff)
 - [Charts and encounter notes](Patient-chart-and-encounters)
+- [eChart and ChartSpace layouts](Chart-display-and-ChartSpace)
+- [Interrupted notes](Note-locks-and-recovery)
 - [Medications and allergies](Medications-and-allergies)
+- [Renewals and reprints](Prescription-renewals)
 - [Laboratory results and reports](Laboratory-results-and-reports)
+- [Who receives a result](Inbox-routing-and-coverage)
 - [Referrals and consultations](Referrals-and-consultations)
+- [Clinical programs and waitlists](Clinical-programs-and-waitlists)
 - [Forms and eForms](Forms-and-eForms)
 - [Preventive care and measurements](Preventive-care-and-measurements)
+- [Recall and annual review](Recall-and-annual-review)
 - [Follow-up and team coverage](Follow-up-and-team-coverage)
 - [Correct a chart entry](Chart-corrections)
 
@@ -53,6 +66,8 @@
 - [Prepare your clinic](Preparing-your-clinic)
 - [Accounts and access](Accounts-roles-and-access)
 - [Clinic configuration](Clinic-configuration)
+- [Phone and fax review](Phone-and-fax-review)
+- [Fax setup and delivery](Fax-setup-and-delivery)
 - [Forms and templates](Form-template-management)
 - [Reporting and data quality](Reporting-and-data-quality)
 - [Privacy and audit](Privacy-and-audit)
@@ -73,6 +88,8 @@
 - [Install CARLOS on Ubuntu](Installation-and-deployment)
 - [Migrate from OSCAR19](Migrating-from-OSCAR19)
 - [Data import and export](Data-import-and-export)
+- [CDS export and handoff](CDS-export-and-handoff)
+- [CDS import and reconciliation](CDS-import-and-reconciliation)
 - [Configuration reference](Server-configuration-reference)
 - [`carlos.properties` keys](Carlos-properties-reference)
 - [Administration commands](Administration-command-reference)
@@ -104,6 +121,7 @@
 - [APIs and interfaces](APIs-and-interfaces)
 - [Authentication and permissions](Authentication-and-permissions)
 - [Testing and quality](Testing-and-quality)
+- [Package build and validation](Package-build-and-validation)
 
 </details>
 
@@ -123,6 +141,7 @@
 - [Using this wiki](Using-this-wiki)
 - [Glossary](Glossary)
 - [Release notes](Release-notes)
+- [Beta11 validation record](Validation-record)
 
 <details>
 <summary>Write and maintain the documentation</summary>
@@ -131,7 +150,7 @@
 - [Documentation roadmap](Documentation-roadmap)
 - [Writing guide and templates](Writing-guide)
 - [Wiki design review](Wiki-design-review)
-- [Screenshot capture queue](Screenshot-capture-queue)
+- [Screenshot index and capture guide](Screenshot-capture-queue)
 - [Documentation license](License)
 
 </details>

@@ -1,4 +1,4 @@
-**CARLOS documentation** · [Using CARLOS](Using-CARLOS) · [Technical documentation](Technical-documentation)
+[CARLOS](Home) · [2026.08.0-beta11](Validation-record) · [Using CARLOS](Using-CARLOS) · [Technical documentation](Technical-documentation)
 
 [All topics](Contents) · [Get help](Help-and-support) · [Improve this page](Contributing-to-the-wiki)
 

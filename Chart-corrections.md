@@ -1,21 +1,22 @@
-# Correct a chart entry
+# Correct an entry and verify the history
 
-[Home](Home) / [Using CARLOS](Using-CARLOS) / [Clinical staff and doctors](Clinical-staff)
+[Home](Home) / [Clinical staff](Clinical-staff) / [Encounter notes](Patient-chart-and-encounters)
 
-A correction starts with the record that contains the error. A draft note may still have an edit control, while a signed note or imported result can have a different history and permission requirement. Look at the entry’s status in CARLOS first; the clinic’s documentation and privacy rules determine the appropriate change.
+Identify the **patient, record type, original author, date and current status** before changing anything. A mistake in a prescription or a result link requires attention in its own module even when the note also mentions it.
 
-## See the entry’s state
+## Correct a note on the intended patient
 
-Open the patient chart and the exact entry in question. Its displayed status can tell you whether it is still a draft or has been finalized. A draft may have an edit control; a finalized note may offer an amendment or a different route that preserves history. Forms, prescriptions, and imported results can have their own controls and restrictions.
+- **Still typing** — Review the editor, selected issues, date and any pasted material. Correct them before saving. If the page reports a lock or rejected save, [recover the active editor](Note-locks-and-recovery).
+- **Unsigned saved entry** — Open the exact note, choose **Edit** where authorised and check the entire text loaded. If retrieval fails, keep the current editor open. Save and reopen the intended entry.
+- **Already signed** — Follow the clinic's amendment policy and use the original entry's **Edit** option only where permitted. Identify the correction and reason clearly, preserve the original context and review the observation date. **Sign & Save** can create a new signed revision. Reopen the note and use the revision count to inspect history, newest first. Verify the previous text remains identifiable and the new version has the correct signer.
 
-## Use the available correction view
+If editing is unavailable, contact the authorised author or records lead about the approved addendum process. Do not share a login or change the original date to conceal a later correction.
 
-If your account has a supported edit or amendment action, open it and inspect the fields CARLOS allows you to change. After saving, reopen the entry to see the current text, status, and history where available. An edit to one record does not alter copies already printed or sent, or a separate entry in another chart section.
+## If information went to the wrong chart or recipient
 
-> **SCREENSHOT NEEDED — CL-CORRECTION:** Capture a fictional release/2026.08 draft note and the correction option available for a finalized note. Show status and history if available; if the role cannot amend the note, capture that limit and update the guide.
+1. Stop further edits, printing and transmission. Keep the relevant time, module and saved state in the clinic's protected incident record.
+2. Notify the responsible clinician and privacy or records lead using the clinic's established process. Verify both chart identities independently. Do not copy sensitive text from one patient's chart into another to explain the error.
+3. Check downstream objects separately, including the order, pharmacy, attachment, printed document, fax job and recipient. A new chart revision cannot withdraw a delivered copy.
+4. Have the authorised reviewer verify the correction, retained history, access restrictions and remaining tasks. Use [audit events](Privacy-and-audit) to corroborate timing and actions.
 
-If the entry is in the wrong patient chart or a control is unavailable, the screen can still provide the entry type, date, and status needed by the clinic’s records or privacy lead. [Privacy and audit](Privacy-and-audit) explains where authorized staff find access history.
-
-## Related pages
-
-[Patient charts and encounter notes](Patient-chart-and-encounters) · [Patient registration and demographics](Patient-registration) · [Privacy and audit](Privacy-and-audit)
+[Demographics](Patient-registration) · [Medication history](Medications-and-allergies) · [Fax status](Fax-setup-and-delivery) · [Get help](Help-and-support)

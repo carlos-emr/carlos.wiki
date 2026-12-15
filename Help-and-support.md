@@ -18,7 +18,7 @@ For help navigating these pages, see [Finding your way around this wiki](Using-t
 | Help with an outage or a problem affecting clinic work | Your clinic’s technical support contact and local downtime procedure. |
 | A guide or explanation | Browse the [documentation contents](Contents) or [glossary](Glossary). |
 | To report a software bug or request an improvement | Use the [CARLOS issue tracker](https://github.com/carlos-emr/carlos/issues/new/choose). |
-| To report a suspected software security vulnerability | Follow the [project security policy](https://github.com/carlos-emr/carlos/blob/release/2026.08/SECURITY.md) and [report privately](https://github.com/carlos-emr/carlos/security/advisories/new). |
+| To report a suspected software security vulnerability | Follow the [project security policy](https://github.com/carlos-emr/carlos/blob/6835fa59bad1d0febd437c206fd0ea4045b0a69a/SECURITY.md) and [report privately](https://github.com/carlos-emr/carlos/security/advisories/new). |
 | To suggest a documentation correction | See [Contributing to the wiki](Contributing-to-the-wiki). |
 
 ## Prepare a useful problem report

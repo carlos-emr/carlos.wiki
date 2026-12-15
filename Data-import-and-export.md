@@ -4,6 +4,10 @@
 
 Moving data is a clinic project as well as a technical one. Before writing a file or running an import, decide which records are in scope, who will review them, and how staff will work during the cutover. A small sample that includes difficult records often tells you more than a large count of easy ones.
 
+## Transfer patient records in CDS format
+
+Use [CDS export and handoff](CDS-export-and-handoff) for the sending clinic and [CDS import and reconciliation](CDS-import-and-reconciliation) for the receiving clinic. Agree on identifiers, attachments, exceptions and outstanding work before exporting. Arrange a secure receipt and compare representative records on both sides before closing the transfer. For disaster recovery use a [complete backup](Backups-and-recovery).
+
 ## Import an OSCAR19 clinic from existing backups
 
 Follow [Migrate from OSCAR19 to CARLOS](Migrating-from-OSCAR19) for the complete `carlos-ctl` walkthrough, starting with a database dump, documents backup, and `oscar.properties` already on the new server. It covers file formats, a missing source-digest file, assessment, dry run, import, translated settings, access review, document checks, and recovery.
@@ -15,8 +19,6 @@ This built-in importer is experimental and requires an unused CARLOS installatio
 Agree whether this is a clinic migration, a report export, or a single patient's requested record copy. Name the source and destination, authorized people, data categories, date range, identifiers, and accepted format. A copy assembled from one patient’s chart sections is a different job from transferring a working clinic database. Use [Requests for patient records](Patient-record-requests) for the office use of chart printing.
 
 For a migration, inventory patients, encounters, documents, forms, results, medication history, and provider links. Check what the target release can import and what needs manual review. Rehearse with a protected copy, record counts and sample records, and test real clinic tasks on the destination. Agree a cutover time, what happens to work entered after the copy, and how to return to the source if verification fails.
-
-> **SCREENSHOT NEEDED — OP-TRANSFER:** Capture a synthetic source-to-target reconciliation sheet and the release/2026.08 destination chart showing a matching patient, encounter, and document. Use only fictional records.
 
 The project's migration tooling has specific scope and assumptions. Use a maintained release procedure for the exact source system; do not run a legacy database script on a live CARLOS database because its filename seems relevant. Protect exported files and record when temporary copies are removed.
 

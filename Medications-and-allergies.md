@@ -1,30 +1,35 @@
-# Medications, prescriptions, and allergies
+# Review allergies and prepare a prescription
 
-[Home](Home) / [Using CARLOS](Using-CARLOS) / [Clinical staff and doctors](Clinical-staff)
+[Home](Home) / [Clinical staff](Clinical-staff) / [Renewals and reprints](Prescription-renewals)
 
-CARLOS shows the recorded medication and allergy information in the patient chart and provides a separate prescription editor. The editor can search a drug reference and display directions, pharmacy, and alerts. Those are tools for documenting a decision made by the clinician; the software does not decide what treatment to prescribe.
+Confirm the patient in **each** prescribing window. Compare the chart with the history obtained by the clinician. An empty allergy list leaves the history unresolved. This page explains the software controls. The prescriber is responsible for the clinical decision and any independent checks.
 
-## Read the recorded information
+## Record or correct an allergy
 
-Open the patient chart’s medication and allergy areas. The list shows what has been recorded, including entries that may have a reaction or other detail. An empty allergy area shows that no entry is displayed there; it does not establish a clinical history. Open an item to see its stored details and, where your role permits, the edit controls.
+1. In the eChart open **Allergies**. Review existing entries, including the allergen, reaction and timing, before adding another.
+2. Search for the allergen and verify the selected product or class. For an appropriate custom entry, type a description and choose **Custom Allergy**. Read the confirmation before continuing. A custom description may have limited automated checking.
+3. Check the drug or non-drug classification, reaction, severity, onset, life stage and start date against the history. Enter only information you can support. Save and reopen the list.
+4. To correct the entry, use its amendment action. Verify the replacement and check the archived original. Archiving alone removes an item from the active list. Review that consequence before confirming.
 
-<img width="1310" height="349" alt="CA_Rx" src="https://github.com/user-attachments/assets/1ceacf55-8285-4877-9a4c-de48789f2366" />
+### Interpret class shortcuts
 
+| Shortcut | Stored class | Why it matters |
+| --- | --- | --- |
+| Penicillin | PENICILLINS (`J01C`) | May trigger a class alert even when a particular brand was never entered. |
+| Sulfa | SULFONAMIDES (`J01E`) | This grouping includes trimethoprim. Review the documented substance and reaction. |
 
-## Use the prescription editor
+For some products CARLOS also checks ingredients using the exact drug identification number (DIN). A missing product, partial ingredient list or failed lookup can leave a check incomplete. A confirmed warning and **Not checked** can appear together. Review both and follow the clinic’s verification process before proceeding. [How shortcut checks work](https://github.com/carlos-emr/carlos/blob/6835fa59bad1d0febd437c206fd0ea4045b0a69a/docs/rx-allergy-shortcuts.md)
 
-The drug search lists available reference entries. Once a drug is selected, the editor exposes fields for strength, form, dose, route, frequency, quantity, directions, prescriber, and pharmacy as supported by the setup. CARLOS may display interaction or other alerts beside the entry. Save the completed record to see it in the chart; a renewal or a new prescription has its own saved entry.
+## Prepare and check the prescription
 
-<img width="1315" height="315" alt="CA_RxStaged" src="https://github.com/user-attachments/assets/8f05e711-0976-4f83-aa68-d0ae1c725287" />
+![Prescription profile with drug search, pharmacy selector, ReRx column and medication history for an invented patient](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/rx.png)
 
-## Check the saved and delivery states
-<img width="1123" height="726" alt="CA_RxPreviewPrint" src="https://github.com/user-attachments/assets/6c2da0e4-b63c-4f6b-8eca-3f9cf4e7b7fe" />
-Printing or faxing can follow saving, depending on clinic configuration. The prescribing view can show that a fax was queued; its eventual delivery is checked in **Manage Faxes** by someone with fax-status permission. The saved prescription remains in the chart regardless of the fax result. If drug search is empty, technical staff can check the [drug-reference service](Integrations-and-services).
+*Check the medication list and selected pharmacy before starting a prescription. · Beta11 demo*
 
-> **SCREENSHOT NEEDED — CL-RX-STATUS:** Show the saved fictional prescription in the chart and the queued-fax indication in the prescribing view. Use a separate **Manage Faxes** crop from an authorized account if showing eventual delivery status.
+1. Open **Master Record → Prescriptions** or **+** beside **Prescriptions** in the eChart. Compare active, historical and staged items. For an existing item decide between [renewal and reprint](Prescription-renewals).
+2. Search the drug reference. Check the product, strength, form and identity. If search fails, ask the operator about [DrugRef](Integrations-and-services). Check all warnings, including incomplete checks.
+3. Review the directions, route, frequency and duration. Put monitoring instructions in a separate sentence. Spell out ambiguous abbreviations such as “OD”. Leave the directions field so the card can recalculate, then compare every calculated field with the intended order.
+4. Check **dispensing quantity and unit** independently. A course expressed in drops does not determine a number of bottles. A manually entered amount may remain after the directions change. Recheck repeats, dates, prescriber and pharmacy on every card.
+5. Inspect the final output for the correct patient, medication set and destination. Choose **Save Only** if the intention is to store without printing. Reopen the profile to confirm what was saved. Before repeating a print or fax, check the original job and coordinate with the person responsible for transmission.
 
-## Related pages
-
-[Patient charts and encounter notes](Patient-chart-and-encounters)
-
-**For your technical support team:** [Integrations and services](Integrations-and-services).
+[Quantity examples](https://github.com/carlos-emr/carlos/blob/6835fa59bad1d0febd437c206fd0ea4045b0a69a/docs/rx/prescribing-quantities.md) · [Fax delivery](Fax-setup-and-delivery) · [Chart corrections](Chart-corrections)

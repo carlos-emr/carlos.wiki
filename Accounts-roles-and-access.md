@@ -1,23 +1,33 @@
-# Accounts, roles, and access
+# Set up, change or close a staff account
 
-[Home](Home) / [Using CARLOS](Using-CARLOS) / [Clinic administration](Clinic-administration)
+[Home](Home) / [Clinic administration](Clinic-administration)
 
-A clinician can have a provider record on the schedule and a separate account for signing in. Roles and privileges control what that account can open or change. These settings sit together in Administration, but changing one does not automatically change the others.
+A **provider record** identifies a person in CARLOS. A **login record** lets them sign in. **Roles and rights** determine which tasks they can perform. A name on a schedule alone tells you very little about access.
 
-## Add or edit an account
+## A new staff member starts on Monday
 
-Open the Administration user and security views with an account that has the required privilege. The user record shows identity and account status. Where the staff member is a provider, inspect the provider association separately. The role or privilege view shows the functions available to that account; save changes and check how the affected screens appear to an appropriately authorized test account.
+![Administration Panel with User Management expanded and separate links for provider, login and role](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/administration.png)
 
-> **SCREENSHOT NEEDED — CL-ACCESS:** Capture the release/2026.08 Administration user and security views with fictional staff accounts. Show account status, provider association, role or privilege controls, and where changes are saved. Blur any credential fields.
+*Provider identity, login and roles are managed separately. · Beta11 demo*
 
-## See access and outstanding items
+1. Ask the manager to confirm the person’s duties, sites, supervisor and start date. List the actions they need, such as booking an appointment, assigning a document or signing a note.
+2. Open **Administration → User Management → Search/Edit Provider Records**. Check for an existing person, including inactive staff. Select their provider number to edit and choose **Update Record**. For a genuinely new person, use **Add a Provider Record**. Verify identity, professional identifiers where relevant and site membership.
+3. Use **Add a Login Record**. Link the individual login to the intended provider number. Arrange initial sign-in privately through the clinic’s approved channel. Keep passwords and PINs out of training materials and tickets.
+4. Open **User Management → Assign Role to Provider** and confirm the provider number. A new record may have no role. Use the clinic’s existing least-privileged role and review **Assign Role/Rights to Object** for its permissions. Changes to shared rights can affect everyone using that role. If a new role is needed, authorized administrators can use **System Management → Add A Role**.
+5. Have the person sign in with their own account. In a training environment, verify that they can complete an expected task and cannot open a restricted area. Check the site, schedule, Inbox and print identity separately.
 
-When an account’s role or status changes, the Administration view shows the saved setting. Messages, results, and ticklers assigned to that user are separate records and may still appear under the old assignee. The relevant Inbox or task list shows those items; changing the account alone does not rewrite their history. [Follow-up and team coverage](Follow-up-and-team-coverage) explains how to read those lists.
+Delegated administrators have limits on who they can manage. Check active shared sites where site restrictions apply. Refer changes involving unrestricted privileges such as `_admin` or `_all` to an unrestricted administrator. Preserve an authorized route for managing administrators.
 
-For server or database credentials, use [Server security](Server-security). Those accounts are managed outside the clinic’s Administration screens.
+## Resolve a lockout
 
-## Related pages
+Verify the person’s identity first. Check **User Management → Search/Edit/Delete Security Records** for the login’s status and associated provider. For an account lock, use **Unlock Account**, select the correct account and choose **Unlock**. A second-factor retry delay is separate. After five wrong codes allow five minutes from the last failure, then use a fresh code. Each valid code is accepted once.
 
-[Privacy and audit](Privacy-and-audit) · [Clinic configuration](Clinic-configuration)
+If the person can sign in but cannot see a menu, inspect role, site and feature availability. A password reset can interrupt active sessions and connected applications. Avoid resetting credentials to troubleshoot a missing menu.
 
-[Follow-up and team coverage](Follow-up-and-team-coverage)
+## Leave, transfer or departure
+
+- Arrange [coverage](Follow-up-and-team-coverage) for pending results, messages, ticklers, prescriptions, referrals and future appointments. Record who accepted each queue.
+- At the approved time, disable access through the security record. Review provider status, group and site membership, schedules and connected applications separately. Preserve chart attribution and audit history.
+- Verify the saved status and access revocation. Check connected SOAP and OAuth clients with their owners. Revisit outstanding lists after the change since new reports may still identify the departing provider.
+
+[Audit access](Privacy-and-audit) · [Delegated administration](https://github.com/carlos-emr/carlos/blob/6835fa59bad1d0febd437c206fd0ea4045b0a69a/docs/delegated-administration-boundaries.md) · [Revocation behaviour](https://github.com/carlos-emr/carlos/blob/6835fa59bad1d0febd437c206fd0ea4045b0a69a/docs/account-access-revocation.md)

@@ -4,6 +4,8 @@
 
 Start with a clinic task, then follow it into the code. The guides here help you set up a local environment, find the code behind a screen, make a small change, and check its behavior before review. Basic programming and Git experience are enough to begin; the pages explain the CARLOS parts as you reach them. The [clinic guides](Using-CARLOS) show the work your change needs to support.
 
+[Build Debian packages](Package-build-and-validation) · [What was tested in beta11](Validation-record) · [Reproduce a clinic workflow](Practice-clinic)
+
 ## Start here
 
 Set up a local copy with [Development environment](Development-environment), then take one task through [Make your first code change](Your-first-code-change). The [architecture guide](Architecture-and-codebase) helps when you need to trace a request; [Testing and quality](Testing-and-quality) and [Contributing code](Contributing-code) cover the checks and review that follow.

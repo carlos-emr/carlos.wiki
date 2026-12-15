@@ -1,23 +1,37 @@
-# Reporting and data quality
+# Run a report and explain the total
 
-[Home](Home) / [Using CARLOS](Using-CARLOS) / [Clinic administration](Clinic-administration)
+[Home](Home) / [Clinic administration](Clinic-administration) / [Recall and annual review](Recall-and-annual-review)
 
-A report in CARLOS is a view of records selected by its template and filters. The report index helps you find the available reports; the parameter screen shows the date range, provider, or patient group used for one run. The output should be read with those selections in view, because a different filter can produce a different total.
+Turn the question into something the team can check. “How many patients were seen last month?” needs a definition of a completed visit, the sites and providers included, the date field being counted and whether two visits by one person count once or twice.
 
-## Choose parameters
+## Run and repeat a demographic search
 
-Open the report index available to your account and select the report that matches the question you are investigating. Set the parameters the report provides, which may include dates, provider, or other grouping. Reports by Template can have their own fields. Keep the report title and selected parameters visible when comparing one run with another.
+![Report List with Day Sheet, Demographic Report Tool and Program Activity and Waitlist Report](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/reportindex.png)
 
-> **SCREENSHOT NEEDED — CL-REPORT-PARAMETERS:** Show the report index and one fictional report’s parameters, including date range and provider selection.
+*The available reports depend on your account. · Beta11 demo*
 
-## Read and compare the output
+1. From the schedule choose **Report → Demographic Report Tool**. Select only the columns needed for the task. Limit the population using the available criteria. Start with a small training group.
+2. Choose **Run Query**. Compare a record you expect to find and a similar one that should be excluded. Look for duplicate rows before using the count.
+3. To repeat the selection later, enter a meaningful name and choose **Save Query**. Avoid patient details in the name. Choose the saved entry, use **Load Query**, review the restored columns and conditions, then **Run Query**. The results can change as the underlying records change.
+4. **Run Query And Save to Patient Set** creates a separate working set. Confirm the intended scope and who will maintain it before using that action. Review saved searches via **manage** before retiring any entry with **Delete Selected**.
 
-The result view shows rows or totals from the records that met those parameters. If a number is unexpected, return to the parameter screen and compare a few fictional source records in the chart or schedule. A missing row can reflect a filter, an incomplete record, or a different saved state. The export or print control creates another copy of the report; availability depends on the account’s permissions.
+![Demographic Report Tool with output columns at left and selection criteria at right](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/demoreport.png)
 
-> **SCREENSHOT NEEDED — CL-REPORT-OUTPUT:** Show that report’s output from a small synthetic dataset, with the title, filters, and totals readable. No real patient rows.
+*Review the columns and filters before running a saved query. · Beta11 demo*
 
-For a repeated discrepancy, record the report name, parameters, exact build, and the example that differs. The report owner or technical team can use those details to inspect the template without relying on an unexplained total.
+## Investigate a difference
 
-## Related pages
+| Observation | Compare |
+| --- | --- |
+| More visits than expected | Count patients and encounters separately. Look for duplicate bookings, separate sites, cancelled or rescheduled visits. |
+| A patient is absent | Check active status, assigned provider, date boundaries and the source field used by the report. |
+| A count changes between runs | Record the run time, build, template name, version and filters. Look for corrections or incoming data since the first run. |
+| Totals disagree with a payment file | Check reporting period, reversals, adjustment signs and warnings about excluded amounts. See [BC](BC-billing) and [Ontario](Ontario-billing). |
 
-[Patient registration and demographics](Patient-registration) · [Privacy and audit](Privacy-and-audit)
+For a reusable clinic template, open **Reports by Template** and review its own parameters. Ask the report owner to check the selection logic against the same fictional examples. **Query by Example** needs an approved, separate read-only reporting account. Ask the operator to verify the [reporting configuration](https://github.com/carlos-emr/carlos/blob/6835fa59bad1d0febd437c206fd0ea4045b0a69a/docs/query-by-example-least-privilege.md) before enabling it.
+
+## Keep an export usable and private
+
+BC billing CSV files use UTF-8. Import with a CSV reader that understands quoted fields and embedded newlines. Preserve leading zeros in identifiers and any intentional guard tabs on text. Dx Research Excel exports store values as text. Keep the original intact and do analysis on an approved copy. Check warnings and totals before distributing results through the clinic’s authorized channel. Apply the clinic’s retention rules to downloads and printouts.
+
+[Spreadsheet format details](https://github.com/carlos-emr/carlos/blob/6835fa59bad1d0febd437c206fd0ea4045b0a69a/docs/spreadsheet-exports.md) · [Privacy and audit](Privacy-and-audit) · [Data transfers](Data-import-and-export)

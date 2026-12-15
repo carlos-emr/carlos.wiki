@@ -2,7 +2,7 @@
 
 [Home](Home) / [Technical documentation](Technical-documentation) / [Running CARLOS](System-administration) / [Server configuration](Server-configuration-reference)
 
-This reference covers the **338 active entries** in the CARLOS `release/2026.08` bundled `carlos.properties` and the opt-in entries shown as commented assignments in that file. It applies to the Debian package and to deployments using the same WAR. Read the [bundled source](https://github.com/carlos-emr/carlos/blob/release/2026.08/src/main/resources/carlos.properties) for long literal values and the [package guide](https://github.com/carlos-emr/carlos/blob/release/2026.08/docs/install-deb.md) for installation details.
+This reference covers the **334 active keys** in the CARLOS `2026.08.0-beta11` bundled `carlos.properties` and selected opt-in entries shown as commented assignments in that file. It applies to the Debian package and to deployments using the same WAR. Read the [bundled source](https://github.com/carlos-emr/carlos/blob/6835fa59bad1d0febd437c206fd0ea4045b0a69a/src/main/resources/carlos.properties) for long literal values and the [package guide](https://github.com/carlos-emr/carlos/blob/6835fa59bad1d0febd437c206fd0ea4045b0a69a/docs/install-deb.md) for installation details.
 
 **On this page:** [How values are chosen](#how-values-are-chosen) · [Bundled settings](#bundled-settings) · [Opt-in settings](#opt-in-settings) · [Other supported overrides](#other-supported-overrides) · [Change and verify](#change-and-verify)
 
@@ -10,7 +10,7 @@ This reference covers the **338 active entries** in the CARLOS `release/2026.08`
 
 The application loads the bundled file first, then overlays the operator file at `/etc/carlos-emr/carlos.properties`. **Bundled default** below means the value used when that key is absent from the operator override, not when the key is removed from both files. An empty string is a real bundled value. The package starts with a copy of the bundled file and `carlos-ctl init-config` writes installation values into it; inspect the installed file before editing. Boolean switches commonly use `true`/`false`, `yes`/`no`, or `on`/`off` as shown. The `CarlosProperties.isPropertyActive` helper recognizes `true`, `yes`, and `on` case insensitively, but other consumers can compare exact text, so keep the documented spelling.
 
-**Site values:** Database identity and password, province, document root, and DrugRef endpoint must match the installation. The bundled `db_password` and several HCV/keystore values are examples, not credentials for a deployment. The package installer supplies its own values; never copy examples into production. `encryption.util.secret.key` must be generated and preserved when stored third-party credentials are used. MCEDT and eConsult require additional values only when those integrations are enabled.
+**Site values:** Database identity and password, province, document root, and DrugRef endpoint must match the installation. The bundled `db_password` and several HCV/keystore values are examples, not credentials for a deployment. The package installer supplies its own values; never copy examples into production. Preserve the original `encryption.util.secret.key` for every deployment. See [startup requirements](Server-configuration-reference#before-a-restart). MCEDT and eConsult require additional values only when those integrations are enabled.
 
 **Formats:** “Text or code” and “comma-separated values” mean the application accepts a configured string; the permitted codes may come from clinic data or an external service. A path or URL must resolve to a resource the application can access. For very long bundled text and regular expressions, follow the source link rather than copying a truncated value. Some bundled entries are retained for legacy compatibility; presence in the file alone does not mean a current feature reads them.
 
@@ -22,19 +22,19 @@ The application loads the bundled file first, then overlays the operator file at
 | --- | --- | --- | --- |
 | `confidentiality_statement.v1` | Notice printed on clinical output. | Text; later `.vN` keys supersede earlier versions | Bundled printed notice (full text in source) |
 | `DEFAULT_FAX_COVERPAGE_COMMENT` | Default comment on fax cover pages. | Text or code; see purpose | `This fax contains confidential patient information and should only be viewed by the intended recipient(s)` |
-| `db_name` | Database schema and required Connector/J compatibility flags. | Database name followed by required JDBC query parameters | `carlos?zeroDateTimeBehavior=round&useOldAliasMetadataBehavior=true&jdbcCompliantTruncation=false`; **set to the site value** |
+| `db_name` | Database schema and JDBC compatibility flags. | Database name followed by required JDBC query parameters | `carlos?zeroDateTimeBehavior=round&useOldAliasMetadataBehavior=true&jdbcCompliantTruncation=false`; **set to the site value** |
 | `QUERY_BY_EXAMPLE_ENABLED` | Allow authorized read-only query-by-example access. | `true` or `false` | `true` |
 | `db_username` | Application database user. | Text or code; see purpose | `root`; **set to the site value** |
 | `db_password` | Application database password. | Site database password | **Set a site value**; bundled example is not usable guidance |
 | `db_type` | Database engine. | `mysql` for the packaged installation | `mysql` |
-| `db_driver` | JDBC driver class. | JDBC driver class name | `com.mysql.cj.jdbc.Driver` |
-| `db_uri` | JDBC connection prefix. | JDBC URL prefix | `jdbc:mysql:///`; **set to the site value** |
+| `db_driver` | JDBC driver class. | JDBC driver class name | `org.mariadb.jdbc.Driver` |
+| `db_uri` | JDBC connection prefix. | JDBC URL prefix | `jdbc:mariadb://localhost/` |
 | `db_max_active` | Maximum active database pool connections. | Integer | `32` |
 | `db_max_idle` | Maximum idle pool connections. | Integer | `8` |
 | `db_max_wait` | Pool wait timeout in milliseconds. | Integer | `20000` |
 | `db_log_abandoned` | Log abandoned pool connections. | `true` or `false` | `true` |
 | `db_remove_abandoned` | Reclaim abandoned pool connections. | `true` or `false` | `true` |
-| `db_remove_abandoned_timeout` | Seconds before reclaiming abandoned connections. | Integer | `15` |
+| `db_remove_abandoned_timeout` | Seconds before reclaiming abandoned connections. | Integer | `360` |
 | `db_validationQuery` | SQL used to validate a pool connection. | Text or code; see purpose | `select 1` |
 | `carlos.flyway.onBoot` | Schema action at application startup. | `off`, `validate`, or `migrate` | `off` |
 | `carlos.flyway.locations` | Migration locations; province location follows common. | Comma-separated classpath locations | `classpath:db/migration/common,classpath:db/migration/on` |
@@ -66,16 +66,12 @@ The application loads the bundled file first, then overlays the operator file at
 | `WAF_TRUSTED_PROXY_CIDRS` | Trusted proxy CIDR allow list. | Comma-separated CIDR ranges | Empty list |
 | `INACTIVITY_LIMIT_MINS` | Session idle limit. | Positive integer minutes | `60` |
 | `sec.token.manager` | Optional security token manager identifier. | Optional text or path; see purpose | Empty (no manager configured) |
-| `caisi` | Enable legacy CAISI integration. | `on` or `off` | `off` |
-| `useProgramLocation` | Require/select program location for CAISI users. | `true` or `false` | `false` |
 | `APPT_SHOW_FULL_NAME` | Show full name on appointment view. | `true` or `false` | `false` |
 | `display_timeline` | Show timeline. | `true` or `false` | `true` |
-| `NOT_FOR_CAISI` | Disable CAISI-specific behavior. | `yes` or `no` | `no` |
 | `WORKFLOW` | Enable workflow module. | `yes` or `no` | `no` |
 | `view.appointmentdaysheetbutton` | Show appointment day sheet button. | `on` or `off` | `off` |
 | `DOCUMENT_DIR` | Primary document store. | Absolute path or route | `/var/lib/CarlosDocument/carlos/document/` |
 | `DOCUMENT_DOWNLOAD_METHOD` | Legacy document delivery flag; migration mapping drops it. | Bundled `stream`; no current package override needed | `stream` |
-| `DOC_FORWARD` | Document upload completion route. | Absolute path or route | `/documentManager/complete.jsp` |
 | `RA_FORWORD` | Ontario remittance advice upload route. | Absolute path or route | `/billing/CA/ON/ViewGenRA` |
 | `TA_FORWARD` | BC teleplan advice upload route. | Absolute path or route | `/billing/CA/BC/ViewGenTA` |
 | `PGP_BIN` | PGP executable for demographic export. | Absolute path or route | `/usr/bin/pgpgpg` |
@@ -110,7 +106,6 @@ The application loads the bundled file first, then overlays the operator file at
 | `BILLING_SUPERUSER` | Billing superuser provider number. | Integer | `999998` |
 | `BILLING_REVIEW_AUTO_PAYMENT` | Populate payment field on billing review. | `yes` or `no` | `no` |
 | `invoice_head_logo_doctype` | Document type for invoice letterhead logo. | Text or code; see purpose | `invoice letterhead` |
-| `NEW_BC_TELEPLAN` | Enable new BC Teleplan billing. | `yes` or `no` | `yes` |
 | `DISABLE_MSP_DX_SYSTEM` | Disable the MSP diagnosis system. | `true` or `false` | `false` |
 | `BILLING_DX_REFERENCE` | Show BC billing diagnosis reference. | `yes` or `no` | `yes` |
 
@@ -125,7 +120,7 @@ The application loads the bundled file first, then overlays the operator file at
 | `backup_path` | Legacy database backup path. | Absolute path or route | `/home/mysql/` |
 | `oscarMeasurement_css` | Measurements stylesheet location. | Absolute path or route | `/CarlosDocument/carlos/encounter/oscarMeasurements/styles/` |
 | `oscarMeasurement_css_download_method` | Measurements stylesheet delivery method. | Text or code; see purpose | `stream` |
-| `login_local_ip` | Local IP prefix for login. | Text or code; see purpose | `192.168` |
+| `login_local_ip` | Local IP prefix for login. | Text or code; see purpose | Empty string |
 | `login_max_failed_times` | Failed login threshold. | Integer | `3` |
 | `login_max_duration` | Failed login window. | Integer | `10` |
 | `password_min_length` | Minimum password length. | Integer | `8` |
@@ -168,7 +163,7 @@ The application loads the bundled file first, then overlays the operator file at
 | `DX_QUICK_LIST_DEFAULT` | Default diagnosis quick list. | Text or code; see purpose | `Chronic Diseases` |
 | `HL7TEXT_LABS` | Enable HL7 text lab imports. | `yes` or `no` | `yes` |
 | `LAB_NOMATCH_NAMES` | Match incoming HL7 using sex, birth date, and HIN without patient name. | `yes` or `no` | `yes` |
-| `HL7_LAB_MEASUREMENT_FILTER` | Regex excluding lab values from automatic measurement mapping. | Java regular expression; empty maps all OBX values | Bundled date/text exclusion regex (full pattern in source) |
+| `HL7_LAB_MEASUREMENT_FILTER` | Regex excluding lab values from automatic measurement mapping. | Java regular expression; empty maps all OBX values | See the full expression in the bundled source. |
 | `MAP_BY_IDENTIFIER_AND_NAME` | Map lab values using both OBX identifier and name. | `true` or `false` | `false` |
 
 ### Programs and shared care
@@ -178,12 +173,9 @@ The application loads the bundled file first, then overlays the operator file at
 | `CASEMANAGEMENT` | Case management interface mode. | Text or code; see purpose | `all` |
 | `CMESort` | Encounter note sort direction. | `UP` or `DOWN` | `UP` |
 | `host` | Host address used by legacy CAISI integration. | Text or code; see purpose | `127.0.0.1` |
-| `program` | Enable CAISI program module. | `on` or `off` | `on` |
+| `program` | Legacy program flag. Clinical program management has separate routes. | Keep disabled | `off` |
 | `pmm.refer.temporaryAdmission.enabled` | Allow temporary admission in program referrals. | `true` or `false` | `true` |
-| `pmm.client.search.outside.of.domain.enabled` | Search clients outside the provider program domain. | `true` or `false` | `true` |
 | `GET_OHIP_INFO` | Collect OHIP number. | `yes` or `no` | `yes` |
-| `TORONTO_RFQ` | Enable Toronto RFQ behavior. | `yes` or `no` | `no` |
-| `FILTER_ON_FACILITY` | Filter notes and programs by facility. | `true` or `false` | `false` |
 | `AUTO_GENERATE_PROVIDER_NO` | Generate provider numbers automatically. | `yes` or `no` | `no` |
 | `IS_PIN_ENCRYPTED` | Encrypt PIN values. | `yes` or `no` | `no` |
 | `USE_CAISI_LOGO` | Show CAISI logo in program management. | `true` or `false` | `true` |
@@ -192,12 +184,12 @@ The application loads the bundled file first, then overlays the operator file at
 | `WCB_FORM_REQUIRED_CODES` | WCB billing codes that require a form. | Comma-separated values or text | `19937,19938,19939,19940,19941,19943,19944,19167,19173,19174,19175,19134,19135` |
 | `AdtA09Handler.CHECK_IN_LATE_ALLOWANCE` | Kiosk late check-in allowance in hours. | Integer | `2` |
 | `AdtA09Handler.CHECK_IN_EARLY_ALLOWANCE` | Kiosk early check-in allowance in hours. | Integer | `4` |
-| `ECHART_SIGN_LINE` | Signed encounter note template. | Text or code; see purpose | Bundled value; [see source](https://github.com/carlos-emr/carlos/blob/release/2026.08/src/main/resources/carlos.properties) |
-| `ECHART_VERSIGN_LINE` | Verified and signed note template. | Text or code; see purpose | Bundled value; [see source](https://github.com/carlos-emr/carlos/blob/release/2026.08/src/main/resources/carlos.properties) |
+| `ECHART_SIGN_LINE` | Signed encounter note template. | Text or code; see purpose | Bundled value; [see source](https://github.com/carlos-emr/carlos/blob/6835fa59bad1d0febd437c206fd0ea4045b0a69a/src/main/resources/carlos.properties) |
+| `ECHART_VERSIGN_LINE` | Verified and signed note template. | Text or code; see purpose | Bundled value; [see source](https://github.com/carlos-emr/carlos/blob/6835fa59bad1d0febd437c206fd0ea4045b0a69a/src/main/resources/carlos.properties) |
 | `QR_CODE_ERROR_CORRECTION_LEVEL` | QR error correction strength. | `L`, `M`, `Q`, or `H` | `H` |
 | `QR_CODE_ENABLED_PROVIDER_DEFAULT` | Default QR setting for providers. | `true` or `false` | `false` |
 | `QR_CODE_IMAGE_SCALE_FACTOR` | QR image scale. | Integer | `2` |
-| `HELP_SEARCH_URL` | Help search URL with &#96;%s&#96; placeholder. | URL | `http://www.oscarmanual.org/search?SearchableText=%s` |
+| `HELP_SEARCH_URL` | Help search URL with &#96;%s&#96; placeholder. | URL | Legacy external search address omitted. Review the target before enabling help links. |
 | `multioffice.formalize.provider.id` | Validate provider IDs in multi-office mode. | `true` or `false` | `false` |
 | `multioffice.formalize.doctor.minimum.provider.id` | Minimum permitted doctor provider ID. | Integer | `1` |
 | `multioffice.formalize.doctor.maximum.provider.id` | Maximum permitted doctor provider ID. | Integer | `100` |
@@ -221,16 +213,14 @@ The application loads the bundled file first, then overlays the operator file at
 | `email.starttls.enable` | Use STARTTLS when available. | `true` or `false` | `true` |
 | `ws_endpoint_url_base` | Base URL for web service endpoint. | URL | `https://127.0.0.1:8081/oscar` |
 | `allowMultipleSameDayGroupAppt` | Allow multiple group appointments on one day. | `yes` or `no` | `yes` |
-| `new_flowsheet_enabled` | Enable newer flowsheet view. | `true` or `false` | `false` |
+| `new_flowsheet_enabled` | Enable newer flowsheet view. | `true` or `false` | `true` |
 | `rma_enabled` | Enable RMA module. | `true` or `false` | `false` |
-| `workflow_enhance` | Enable enhanced workflow. | `true` or `false` | `false` |
+| `workflow_enhance` | Enable enhanced workflow. | `true` or `false` | `true` |
 | `indivica_hc_read_enabled` | Enable Indivica health-card reading. | `true` or `false` | `false` |
-| `caisi.new_client.strict_search` | Use strict search when registering CAISI clients. | `true` or `false` | `false` |
-| `caisi.search.workflow` | Enable CAISI search workflow. | `true` or `false` | `true` |
 | `appt_formTbl` | Appointment form table override. | Table name or blank | Empty string |
 | `AUTOCOMPLETE_RX_INSTRUCTIONS` | Suggest prescription instructions. | `true` or `false` | `true` |
 | `rx_signature_enabled` | Allow electronic prescription signatures. | `true` or `false` | `true` |
-| `rx_fax_enabled` | Enable prescription fax workflow. | `true` or `false` | `false` |
+| `rx_fax_enabled` | Enable prescription fax workflow. | `true` or `false` | `true` |
 | `consultation_fax_enabled` | Enable consultation fax workflow. | `true` or `false` | `true` |
 | `faxEnable` | Legacy fax enable flag. | `yes` or `no` | `no` |
 | `printPDF_referring_prac` | Include referring practitioner on PDF. | `yes` or `no` | `no` |
@@ -254,26 +244,26 @@ The application loads the bundled file first, then overlays the operator file at
 | `CPSO_SEARCH` | Enable CPSO practitioner search. | `true` or `false` | `true` |
 | `tickler_warn_period` | Warning lead time for ticklers. | Integer | `1` |
 | `eform_fax_enabled` | Allow faxing eForms. | `true` or `false` | `false` |
-| `eform_signature_enabled` | Allow signatures on eForms. | `true` or `false` | `false` |
-| `eform_generator_indivica_signature_enabled` | Indivica eForm generator signature option. | `true` or `false` | `false` |
-| `eform_generator_indivica_print_enabled` | Indivica eForm generator print option. | `true` or `false` | `false` |
-| `eform_generator_indivica_fax_enabled` | Indivica eForm generator fax option. | `true` or `false` | `false` |
+| `eform_signature_enabled` | Allow signatures on eForms. | `true` or `false` | `true` |
+| `eform_generator_indivica_signature_enabled` | Indivica eForm generator signature option. | `true` or `false` | `true` |
+| `eform_generator_indivica_print_enabled` | Indivica eForm generator print option. | `true` or `false` | `true` |
+| `eform_generator_indivica_fax_enabled` | Indivica eForm generator fax option. | `true` or `false` | `true` |
 | `seconds_till_considered_stale` | Seconds before cached data is considered stale; `-1` disables. | Integer | `-1` |
-| `tickler_edit_enabled` | Allow editing ticklers. | `true` or `false` | `false` |
+| `tickler_edit_enabled` | Allow editing ticklers. | `true` or `false` | `true` |
 | `tickler_email_enabled` | Enable tickler email notifications. | `true` or `false` | `false` |
 | `tickler_default_assigned_provider` | Default tickler assignee to current provider. | `true` or `false` | `false` |
 | `tickler_email_provider_enabled` | Email provider about assigned ticklers. | `true` or `false` | `false` |
 | `tickler_email_provider_from_address` | Sender address for provider tickler email. | Text or code; see purpose | `test@example.com` |
 | `tickler_email_provider_subject` | Subject for provider tickler email. | Text or code; see purpose | `OSCAR Tickler received` |
 | `tickler.default_sort_order` | Default tickler sort direction. | `asc` or `desc` | `asc` |
-| `consultation_dynamic_labelling_enabled` | Enable dynamic consultation labels. | `true` or `false` | `false` |
-| `resource_base_url` | Base URL for online resources. | URL | `http://oscarmanual.org/14/` |
+| `consultation_dynamic_labelling_enabled` | Enable dynamic consultation labels. | `true` or `false` | `true` |
+| `resource_base_url` | Base URL for online resources. | URL | `https://github.com/carlos-emr/carlos/wiki` |
 | `moh_file_management_enabled` | Enable Ministry of Health file management. | `true` or `false` | `false` |
 | `ONEDT_INBOX` | Ontario EDT inbox directory. | Absolute path or route | `/var/lib/CarlosDocument/carlos/onEDTDocs/inbox/` |
 | `ONEDT_OUTBOX` | Ontario EDT outbox directory. | Absolute path or route | `/var/lib/CarlosDocument/carlos/onEDTDocs/outbox/` |
 | `ONEDT_SENT` | Ontario EDT sent directory. | Absolute path or route | `/var/lib/CarlosDocument/carlos/onEDTDocs/sent/` |
 | `ONEDT_ARCHIVE` | Ontario EDT archive directory. | Absolute path or route | `/var/lib/CarlosDocument/carlos/onEDTDocs/archive/` |
-| `onare_labreqver` | Ontario lab requisition version. | Code or identifier text | `07` |
+| `onare_labreqver` | Ontario lab requisition version. | Code or identifier text | `10` |
 | `prenatal_screening_eform_group` | eForm group for prenatal screening. | Text or code; see purpose | `IPS` |
 | `prenatal_screening_name` | Prenatal screening display name. | Text or code; see purpose | `Integrated Prenatal Screening` |
 | `prenatal_screening_abbrv` | Prenatal screening abbreviation. | Text or code; see purpose | `IPS` |
@@ -295,20 +285,19 @@ The application loads the bundled file first, then overlays the operator file at
 | Key | Purpose | Valid values or format | Bundled default if no override |
 | --- | --- | --- | --- |
 | `warnOnDeleteBill` | Warn before deleting a bill. | `true` or `false` | `false` |
-| `lab_req_include_chartno` | Print chart number on lab requisitions. | `true` or `false` | `false` |
-| `use_lab_clientreference` | Put form ID in lab requisition client reference. | `true` or `false` | `false` |
+| `lab_req_include_chartno` | Print chart number on lab requisitions. | `true` or `false` | `true` |
+| `use_lab_clientreference` | Put form ID in lab requisition client reference. | `true` or `false` | `true` |
 | `useDemoClinicInfoOnInvoice` | Use current patient and clinic details on invoice. | `true` or `false` | `true` |
 | `INVOICE_DIR` | Directory for saved invoice PDFs. | Absolute path or route | `/var/lib/CarlosDocument/carlos/billing/invoices` |
 | `DEMOGRAPHIC_PATIENT_CLINIC_STATUS` | Show patient clinic status. | `true` or `false` | `true` |
 | `DEMOGRAPHIC_PATIENT_ROSTERING` | Show patient rostering. | `true` or `false` | `true` |
 | `DEMOGRAPHIC_WAITING_LIST` | Enable patient waiting list. | `true` or `false` | `true` |
-| `health_tracker` | Show Health Tracker link in encounter measurements. | `true` or `false` | `false` |
-| `wl_default_issue` | Add default issue to wait-list entries without notes. | `true` or `false` | `false` |
+| `health_tracker` | Show Health Tracker link in encounter measurements. | `true` or `false` | `true` |
 | `INCOMINGDOCUMENT_DIR` | Incoming document queue root. | Absolute path or route | `/var/lib/CarlosDocument/carlos/incomingdocs` |
 | `INCOMINGDOCUMENT_RECYCLEBIN` | Move deleted pages to recycle folders. | `true` or `false` | `true` |
-| `ALLOW_UPDATE_DOCUMENT_CONTENT` | Allow editing assigned document content. | `true` or `false` | `false` |
-| `displayNotesOnScheduleScreen` | Show notes on schedule. | `true` or `false` | `false` |
-| `displayAlertsOnScheduleScreen` | Show alerts on schedule. | `true` or `false` | `false` |
+| `ALLOW_UPDATE_DOCUMENT_CONTENT` | Allow editing assigned document content. | `true` or `false` | `true` |
+| `displayNotesOnScheduleScreen` | Show notes on schedule. | `true` or `false` | `true` |
+| `displayAlertsOnScheduleScreen` | Show alerts on schedule. | `true` or `false` | `true` |
 | `mandatory_password_reset` | Require password reset on first login. | `true` or `false` | `true` |
 | `TOMCAT_KEYSTORE_FILE` | IHE client keystore path. | Absolute path or route | `/home/oscar/ihe/ihe.keystore.jks`; verify for IHE integration |
 | `TOMCAT_KEYSTORE_PASSWORD` | IHE client keystore password. | Text or code; see purpose | Bundled example; **set for IHE integration** |
@@ -341,18 +330,14 @@ The application loads the bundled file first, then overlays the operator file at
 | `hcv.service.clientKeystore.properties` | External HCV client-keystore property file. | Absolute path or route | Bundled example; **set service value for online HCV** |
 | `cobalt` | Enable experimental Cobalt UI. | `yes` or `no` | `no` |
 | `invoice_reports.print.hide_name` | Hide patient name on printed invoice reports. | `true` or `false` | `false` |
-| `caisi.cds.restrict_by_program_domain` | Restrict CAISI CDS display to program domain. | `true` or `false` | `false` |
 
 ### Clinical preferences and user interface
 
 | Key | Purpose | Valid values or format | Bundled default if no override |
 | --- | --- | --- | --- |
 | `referral_menu` | Show specialist referral menu in schedule. | `yes` or `no` | `no` |
-| `caisi.registration_intake.updateMRPOnSave` | Set MRP when CAISI registration intake is saved. | `true` or `false` | `true` |
 | `oscarMeasurements.orderGroupById` | Order measurement groups by ID rather than display name. | `true` or `false` | `false` |
-| `hsfo_job_run_as_provider` | Provider number used to run HSFO jobs. | Integer | `999998` |
 | `ENCOUNTER_TIME_MANDATORY` | Require encounter time. | `true` or `false` | `false` |
-| `TRANSPORTATION_TIME_MANDATORY` | Require transportation time. | `true` or `false` | `false` |
 | `search.searchName.addLeadingWildcard` | Prefix patient name search with wildcard. | `true` or `false` | `false` |
 | `USE_NEW_PATIENT_CONSENT_MODULE` | Enable newer patient consent module. | `true` or `false` | `true` |
 | `skip_postal_code_validation` | Skip patient postal-code validation. | `true` or `false` | `false` |
@@ -383,7 +368,7 @@ The application loads the bundled file first, then overlays the operator file at
 | `phu.hide` | Hide public health unit on master record. | `true` or `false` | `true` |
 | `NEW_CONTACTS_UI` | Enable newer contacts view. | `true` or `false` | `true` |
 | `NEW_CONTACTS_UI_EXTERNAL_CONTACT` | Show external contacts in newer contacts view. | `true` or `false` | `true` |
-| `DEMOGRAPHIC_PATIENT_HEALTH_CARE_TEAM` | Show patient health-care team on demographics. | `true` or `false` | `false` |
+| `DEMOGRAPHIC_PATIENT_HEALTH_CARE_TEAM` | Show patient health-care team on demographics. | `true` or `false` | `true` |
 | `iso3166.2.enabled` | Use province and country dropdowns. | `true` or `false` | `true` |
 | `appointment.paste.status` | Copy appointment status when pasting. | `true` or `false` | `false` |
 | `appointment.paste.location` | Copy appointment location when pasting. | `true` or `false` | `false` |
@@ -399,15 +384,31 @@ The application loads the bundled file first, then overlays the operator file at
 | `mfa.registration.qrcode.provider.name` | Issuer name shown in MFA authenticator app. | Text shown by authenticator apps | `CARLOS EMR` |
 | `mfa.legacy.pin.enable` | Allow legacy MFA PIN flow. | `true` or `false` | `true` |
 | `TARGET_SLOT_ORDINAL` | Open-slot number targeted by next-available search. | Positive integer (≥1); invalid values use 3 | `3` |
-| `WAF_RATE_LIMIT_ENABLED` | Enable request rate limits. | `true` or `false` | `false` |
-| `WAF_RATE_LIMIT_MODE` | Log only or return HTTP 429. | `detect` or `enforce` | `detect` |
-| `WAF_RATE_LIMIT_DEFAULT_REQUESTS` | Default requests per window. | Integer | `100` |
+| `WAF_RATE_LIMIT_ENABLED` | Enable request rate limits. | `true` or `false` | `true` |
+| `WAF_RATE_LIMIT_MODE` | Log only or return HTTP 429. | `detect` or `enforce` | `enforce` |
+| `WAF_RATE_LIMIT_DEFAULT_REQUESTS` | Default requests per window. | Integer | `3000` |
 | `WAF_RATE_LIMIT_DEFAULT_WINDOW_SECONDS` | Default window length. | Integer | `60` |
-| `WAF_RATE_LIMIT_PATHS` | Path-specific request limits. | Comma-separated `path=requests/windowSeconds` rules | `/login=10/60,/mfa/=10/60,/forcepasswordreset=5/60,/forcepasswordresetSubmit=5/60,/lab/CMLlabUpload=30/60,/lab/newLabUpload=30/60,/ws/=200/60` |
+| `WAF_RATE_LIMIT_PATHS` | Path-specific request limits. | Comma-separated `path=requests/windowSeconds` rules | `/login=30/60,/mfa/=30/60,/forcepasswordreset=10/60,/forcepasswordresetSubmit=10/60,/ws/LoginService=30/60,/ws/oauth/=60/60,/lab/CMLlabUpload=30/60,/lab/newLabUpload=30/60,/ws/rs/soapTokens=30/60,/ws/=1200/60` |
 | `WAF_RATE_LIMIT_EXEMPT_IPS` | IP addresses exempt from rate limits. | Comma-separated IP addresses | `127.0.0.1,::1,0:0:0:0:0:0:0:1` |
 | `WAF_RATE_LIMIT_CLEANUP_INTERVAL_SECONDS` | Stale counter cleanup cadence. | Integer | `300` |
 | `WAF_RATE_LIMIT_MAX_COUNTERS` | Maximum retained rate-limit counters. | Integer | `50000` |
 | `response.sanitization.enabled` | Replace stack traces in HTTP error responses. | `true` or `false` | `true` |
+
+### Additional beta 11 defaults
+
+| Key | Purpose | Format | Bundled default |
+| --- | --- | --- | --- |
+| `AbandonOldChart` | Persist modern chart writes in the current store. Required across rollback. | `true` | `true` |
+| `ENABLE_EDIT_APPT_STATUS` | Use configured statuses and show Appointment Status Setting. A blank key also enables the list. | `yes` or `no` | `yes` |
+| `db_reporting_username` | Separate read-only Query by Example database user. | Site account | Empty string |
+| `db_reporting_password` | Password for the reporting user. | Protected site credential | Empty string |
+| `invoice_due_date` | Due date interval on Ontario third-party invoices. | Days | `30` |
+| `privateConsentEnabled` | Private consent option. | `true` or `false` | `true` |
+| `WAF_RATE_LIMIT_INDEPENDENT_PATHS` | Paths with a separate counter. | Comma-separated paths | `/ws/rs/soapTokens` |
+| `WAF_RATE_LIMIT_IPV6_PREFIX_LENGTH` | IPv6 network size for request counters. | Prefix length | `64` |
+| `soap.auth.allow.second.factor.accounts` | Compatibility setting for accounts with a second factor. Review the SOAP authentication policy before changing. | `true` or `false` | `false` |
+| `oauth.scope.enforcement.enabled` | Apply OAuth scope checks. | `true` or `false` | `false` |
+| `oauth.scope.legacy.access` | Access policy for legacy clients. | See OAuth configuration contract | `restricted` |
 
 ## Opt-in settings
 
@@ -415,6 +416,21 @@ These keys are present only as commented examples in the bundled file, or are do
 
 | Key | Purpose | Valid values or format | If not set |
 | --- | --- | --- | --- |
+| `casemgmt.note_lock_timeout_minutes` | Idle note edit lock, in minutes (2–1440). | Minutes | 5 |
+| `eform.pdf_import.enabled` | Local PDF import in the Visual eForm Editor. | `true` or `false` | true |
+| `encounter.render_markdown` | Optional encounter formatting. | `true` or `false` | false |
+| `soap.endpoints.disabled` | SOAP endpoint names to disable. | Comma-separated names | No list |
+| `configured_report.max_csv_mb` | Configured reports limit for max csv mb. | Positive integer | 5 |
+| `configured_report.max_identifier_rows` | Configured reports limit for max identifier rows. | Positive integer | 100000 |
+| `configured_report.max_output_chars` | Configured reports limit for max output chars. | Positive integer | 5242880 |
+| `configured_report.max_rows` | Configured reports limit for max rows. | Positive integer | 10000 |
+| `configured_report.timeout_seconds` | Configured reports limit for timeout seconds. | Positive integer | 30 |
+| `report_by_template.max_cell_chars` | Report by Template limit for max cell chars. | Positive integer | 65536 |
+| `report_by_template.max_columns` | Report by Template limit for max columns. | Positive integer | 256 |
+| `report_by_template.max_csv_mb` | Report by Template limit for max csv mb. | Positive integer | 5 |
+| `report_by_template.max_html_mb` | Report by Template limit for max html mb. | Positive integer | 10 |
+| `report_by_template.max_rows` | Report by Template limit for max rows. | Positive integer | 10000 |
+| `report_by_template.timeout_seconds` | Report by Template limit for timeout seconds. | Positive integer | 30 |
 | `showRxHin` | Show patient HIN on prescription. | `true` or `false` | Unset (no bundled value) |
 | `RX_FOOTER` | Custom footer text on prescriptions. | Optional text or path; see purpose | Unset (no bundled value) |
 | `HOME_DIR` | Filesystem directory for home. | Absolute path or route | Derived from `BASE_DOCUMENT_DIR` |
@@ -446,8 +462,7 @@ These keys are present only as commented examples in the bundled file, or are do
 | `demographicExt` | Additional demographic fields. | Optional text or path; see purpose | Unset (no bundled value) |
 | `default_schedule_viewall` | Show all provider schedules by default. | `true` or `false` | Unset (no bundled value) |
 | `SHOW_APPT_REASON` | Show appointment reason in appointment view. | `yes` or `no` | Unset (no bundled value) |
-| `ENABLE_EDIT_APPT_STATUS` | Allow editing appointment statuses. | `yes` or `no` | Unset (no bundled value) |
-| `encryption.util.secret.key` | Key for encrypted stored third-party credentials. | Base64-encoded 256-bit AES key | Required to decrypt saved third-party credentials; otherwise unset |
+| `encryption.util.secret.key` | Durable startup and data encryption key. Restore the original with the database. | Base64 AES, 16, 24 or 32 bytes after decoding | Generated only with a writable external file on a new deployment. |
 | `fax.max_response_mb` | Maximum single fax-provider response in MiB. | Positive integer MiB | `512` MiB |
 | `carlos_temp_purge_interval_ms` | Orphaned temporary file sweep interval. | Nonnegative integer milliseconds; `0` disables | `3600000` ms |
 | `carlos_temp_purge_max_age_hours` | Minimum age of temporary files eligible for purge. | Positive integer hours | `24` hours |
@@ -458,11 +473,6 @@ These keys are present only as commented examples in the bundled file, or are do
 | `CDM_ALERTS` | Chronic disease alert codes. | Comma-separated values or text | Unset (no bundled value) |
 | `COUNSELING_CODES` | Codes used for counseling alerts. | Comma-separated values or text | Unset (no bundled value) |
 | `ALERT_POLL_FREQUENCY` | Alert polling interval in milliseconds. | Integer | Unset (no bundled value) |
-| `hsfo.loginSiteCode` | HSFO site code. | Code or identifier text | Unset (no bundled value) |
-| `hsfo.userID` | HSFO service username. | Text or code; see purpose | Unset (no bundled value) |
-| `hsfo.loginPassword` | HSFO service password. | Site secret or credential | Unset (no bundled value) |
-| `hsfo.xmlVersionDate` | HSFO XML version date. | Text or code; see purpose | Unset (no bundled value) |
-| `hsfo.webServiceURL` | HSFO web service URL. | Optional text or path; see purpose | Unset (no bundled value) |
 | `PATHNET_LABS` | Accept Pathnet labs. | `yes` or `no` | Unset (no bundled value) |
 | `MDS_LABS` | Accept MDS labs. | `yes` or `no` | Unset (no bundled value) |
 | `CML_LABS` | Accept CML labs. | `yes` or `no` | Unset (no bundled value) |
@@ -470,15 +480,7 @@ These keys are present only as commented examples in the bundled file, or are do
 | `LAB_TYPES` | Enabled lab type list. | Optional text or path; see purpose | Unset (no bundled value) |
 | `confirmAck` | Require confirmation before filing acknowledged inbox documents. | `yes` or `no` | Unset (no bundled value) |
 | `maxTmpSave` | Limit temporary encounter notes to recent two weeks. | `on` or `off` | Unset (no bundled value) |
-| `plugins` | Enable CAISI plugin loading. | `on` or `off` | Unset (no bundled value) |
-| `ModuleNames` | Names of legacy modules to load. | Comma-separated values or text | Unset (no bundled value) |
-| `NEW_CME_SWITCH` | Enable new clinical management encounter switch. | `on` or `off` | Unset (no bundled value) |
-| `ticklerplus` | Enable CAISI tickler module. | `on` or `off` | Unset (no bundled value) |
 | `REDIRECT_TRACKING_DATA_RETENTION_MILLIS` | How long to retain redirect tracking records. | Integer | `-1` (no culling) |
-| `ocan.iar.user` | IAR service username for OCAN submissions. | Text or code; see purpose | Unset (no bundled value) |
-| `ocan.iar.password` | IAR service password for OCAN submissions. | Site secret or credential | Unset (no bundled value) |
-| `ocan.iar.url` | IAR OCAN submission endpoint. | URL | Unset (no bundled value) |
-| `ocan.iar.idPrefix` | Optional ID prefix for OCAN submissions. | Text or code; see purpose | Unset (no bundled value) |
 | `multisites` | Enable multi-site support. | `on` or `off` | Unset (no bundled value) |
 | `email.recipient_override` | Send all mail to a test recipient. | Text or code; see purpose | Unset (no bundled value) |
 | `email.print_instead_of_send` | Log/print email instead of sending it. | `true` or `false` | Unset (no bundled value) |
@@ -491,14 +493,12 @@ These keys are present only as commented examples in the bundled file, or are do
 | `lab_req_billing_no` | Billing number on lab requisition. | Code or identifier text | Unset (no bundled value) |
 | `pdfLabelApptProvider` | PDF label template for appointment provider. | Absolute path or route | Unset (no bundled value) |
 | `pdfLabelMRP` | PDF label template for MRP. | Absolute path or route | Unset (no bundled value) |
-| `invoice_due_date` | Invoice due date offset. | Integer | Unset (no bundled value) |
 | `fax_clinic_id` | Clinic ID in temporary fax filenames. | Text or code; see purpose | Unset (no bundled value) |
 | `fax_file_location` | Directory for outgoing fax files. | Optional text or path; see purpose | Unset (no bundled value) |
 | `clinic_billing_phone` | Billing office phone number. | Optional text or path; see purpose | Unset (no bundled value) |
 | `decision_support_dir` | Directory for additional billing rules. | Optional text or path; see purpose | Unset (no bundled value) |
 | `decision_support_files` | Billing rule XML file names. | Optional text or path; see purpose | Unset (no bundled value) |
 | `encounter.hide_invoices` | Hide one-line invoice notes in encounter. | `true` or `false` | Unset (no bundled value) |
-| `privateConsentEnabled` | Enable private consent check. | `true` or `false` | Unset (no bundled value) |
 | `privateConsentPrograms` | Program IDs subject to private consent. | Comma-separated values or text | Unset (no bundled value) |
 | `program_domain.show_echart` | Show eChart across program domain. | `true` or `false` | Unset (no bundled value) |
 | `odb_formulary_file` | Override Ontario Drug Benefit formulary file. | Optional text or path; see purpose | Unset (no bundled value) |
@@ -513,12 +513,11 @@ These keys are present only as commented examples in the bundled file, or are do
 | `dhir.url` | DHIR service URL. | Optional text or path; see purpose | Unset (no bundled value) |
 | `lab_req_eform_group` | eForm group linked from lab results. | Optional text or path; see purpose | Unset (no bundled value) |
 | `show_aua` | Show acceptable use agreement on login. | `always` to show the agreement; unset hides it | Unset; agreement hidden |
-| `mfa.registration.qrcode.logo.path` | Optional logo path for MFA QR registration. | Optional text or path; see purpose | Unset; no custom logo |
 | `DISPLAY_ERROR` | Show developer error details; use only with synthetic data in isolated development. | `true` or `false`; only enable in an isolated test environment | `false` (developer details hidden) |
 
 ## Other supported overrides
 
-Some current features read keys that the bundled template does not declare. Add these only for the named feature; their defaults come from application code or the package setup. The [browser renderer guide](https://github.com/carlos-emr/carlos/blob/release/2026.08/docs/eform-browser-pdf-renderer.md) and [fax provider guide](https://github.com/carlos-emr/carlos/blob/release/2026.08/docs/fax-provider-configuration-and-ux.md) have the full service requirements.
+Some current features read keys that the bundled template does not declare. Add these only for the named feature; their defaults come from application code or the package setup. The [browser renderer guide](https://github.com/carlos-emr/carlos/blob/6835fa59bad1d0febd437c206fd0ea4045b0a69a/docs/eform-browser-pdf-renderer.md) and [fax provider guide](https://github.com/carlos-emr/carlos/blob/6835fa59bad1d0febd437c206fd0ea4045b0a69a/docs/fax-provider-configuration-and-ux.md) have the full service requirements.
 
 | Key | Purpose | Valid values or format | If not set |
 | --- | --- | --- | --- |
@@ -529,7 +528,6 @@ Some current features read keys that the bundled template does not declare. Add 
 | `eform_pdf_browser_strict_network_gate` | Treat off-origin/failed resources and severe script errors as render failures. | `true` or `false` | `false`. |
 | `eform_pdf_browser_saved_view_profile_enabled` | Saved-view dependency profile and renderer APCache bridge. | `true` or `false` | `true`. |
 | `srfax.api.url` | Direct SRFax API endpoint. | HTTPS URL on `srfax.com` or a subdomain | `https://www.srfax.com/SRF_SecWebSvc.php`. |
-| `carlos.fax.middleware.allowedHosts` | Allowed hosts for middleware fax relay. | Host allow list; see fax provider guide | Unset; only relevant to middleware fax. |
 | `ENABLE_ACCOUNT_LOCKING` | Enable account lockout checks. | `true`, `yes`, or `on` to enable; other values disable | Disabled. |
 
 ## Change and verify

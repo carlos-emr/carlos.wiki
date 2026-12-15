@@ -6,6 +6,8 @@ Use this index when you need to look up a detail. For a procedure to follow from
 
 These pages provide a starting point and link to detailed project references for the 2026.08 release line.
 
+[Beta11 checks](Validation-record) · [Phone review](Phone-and-fax-review) · [Fax configuration](Fax-setup-and-delivery) · [Inbox routing](Inbox-routing-and-coverage)
+
 ## Running an installation
 
 - [Requirements and compatibility](Requirements-and-compatibility) — supported environments and release requirements.
@@ -20,10 +22,11 @@ These pages provide a starting point and link to detailed project references for
 - [Database and migrations](Database-and-migrations) — data structure and schema changes.
 - [APIs and interfaces](APIs-and-interfaces) — available interfaces, requests, responses, and errors.
 - [Authentication and permissions](Authentication-and-permissions) — how access is checked in the code.
+- [Build Debian packages](Package-build-and-validation) — verify the package set and rehearse a clean installation.
 - [Releases and maintenance](Release-and-maintenance-process) — branch, release, and maintenance rules.
 
 ## Check the version
 
-Check the exact build and installation method before using a reference. The project links here point to `release/2026.08`; your installation may need a more specific tagged version. Start with [Release notes](Release-notes) to identify it.
+Compare the build shown in **About** with the [release notes](Release-notes) and [beta11 validation record](Validation-record). Your province, permissions and clinic settings can change the available options.
 
 [Glossary](Glossary) · [Help and support](Help-and-support)
