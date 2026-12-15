@@ -29,4 +29,4 @@ Use **Save** when ready to keep the recovered note. Reopen and verify it. A succ
 
 If a lock persists after the original editor has closed, give support the time, build, window sequence and exact prompt through the clinic's approved channel. The [operator reference](Server-configuration-reference) describes the timeout. Never resolve a competing edit by sharing an account.
 
-[Sign-in and navigation](Signing-in-and-navigation) · [Team coverage](Follow-up-and-team-coverage) · [Downtime](Downtime-and-return-to-service)
+[Sign-in and navigation](Signing-in-and-navigation) · [Tickler Manager](Follow-up-and-team-coverage) · [Downtime](Downtime-and-return-to-service)

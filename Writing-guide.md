@@ -10,13 +10,13 @@ Use these notes and templates when writing a CARLOS guide.
 
 ### Using CARLOS
 
-Assume the reader knows their clinic work but is new to the application. Use familiar task titles such as “Book an appointment”. Explain unfamiliar application terms on first use. Write one action per step, name the on-screen control, and describe what happens next.
+Assume the reader knows their clinic work and is new to CARLOS. Describe the application. Leave clinical procedures, decisions and staffing arrangements to the clinic. Use familiar task titles such as “Book an appointment”. Explain unfamiliar application terms on first use. Write one action per step, name the on-screen control, and describe what happens next.
 
 Write walkthroughs around the CARLOS screens someone uses for a real task. Start with the situation, then show the navigation, fields, save action, and displayed result. Explain how related records fit together, such as an Inbox result and a tickler, without setting the clinic’s rules for who reviews them or when.
 
 Keep trainer instructions and practice-session setup out of clinic guides. Use fictional details in screenshots and examples to protect patient privacy, while describing the controls as people use them during ordinary work.
 
-Address the reader as the person using the tool: “Open the patient’s chart” or “Check the tickler’s assignee and date.” A fictional patient can give the example context, but leave care decisions, staffing, coverage, escalation, and local office processes to the clinic.
+Name the control and the visible result. For example, “Click the number beside Rev to open Note Revision History.” A fictional patient can give the example context, but leave care decisions, staffing, coverage, escalation, and local office processes to the clinic.
 
 Keep server commands and code out of these guides. If a task requires technical help, explain when to contact support and link a separately labelled technical guide.
 

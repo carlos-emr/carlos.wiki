@@ -47,7 +47,7 @@ Compare the patient identifiers on each page with the chart. Look for a second p
 
 The outgoing fax view lets you choose a document or copy and a destination. Its preview shows the pages that will leave CARLOS. Submitting the fax records an attempt, but it does not prove delivery. Staff with fax-status permission can open **Administration → Faxes → Manage Faxes** to see the queue and its sent, waiting, or failed states. If that link is absent from your account, your clinic’s fax administrator can check the attempt before anyone resends it.
 
-For a patient’s requested chart copy, [Requests for patient records](Patient-record-requests) explains **Print Notes** and where to find other material. [Referrals and consultations](Referrals-and-consultations) shows where an outgoing request and a later report appear.
+For a patient’s requested chart copy, [Print Notes and chart sections](Patient-record-requests) explains **Print Notes** and where to find other material. [Referrals and consultations](Referrals-and-consultations) shows where an outgoing request and a later report appear.
 
 [Mark up a PDF and keep the original](Annotate-a-document) · [Trace a queued or failed fax](Fax-setup-and-delivery) · [Review an ambiguous destination](Phone-and-fax-review)
 
@@ -55,4 +55,4 @@ For a patient’s requested chart copy, [Requests for patient records](Patient-r
 
 [Forms and eForms](Forms-and-eForms) · [Messages, tasks, and reminders](Messages-and-ticklers)
 
-[Requests for patient records](Patient-record-requests)
+[Print Notes and chart sections](Patient-record-requests)

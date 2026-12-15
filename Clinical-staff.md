@@ -1,32 +1,30 @@
-# Clinical staff and doctors
+# A closer look at the eChart
 
-[Home](Home) / [Using CARLOS](Using-CARLOS)
+[Home](Home) / [Using CARLOS](Using-CARLOS) / [Screenshots by task](Screenshot-capture-queue)
 
-The chart is where you find the patient’s history and encounter notes. New results and documents can appear in the Inbox, while ticklers show dated tasks. These guides help you move between those CARLOS views and understand their statuses; clinical decisions and work arrangements remain with your clinic.
+Click **E** beside the name on the schedule. The middle of the eChart is for notes. Down either side you’ll see coloured headings. Try clicking the heading itself to see what’s on file. On many sections, the small **+** beside it opens a new entry instead.
 
-[ChartSpace](Chart-display-and-ChartSpace) · [Interrupted notes](Note-locks-and-recovery) · [Renewals](Prescription-renewals) · [Result routing](Inbox-routing-and-coverage) · [Recall](Recall-and-annual-review) · [Letters](Letters-and-templates)
+## In the middle of the chart
 
-## Start here
-
-Begin with [Patient charts and encounter notes](Patient-chart-and-encounters) to learn the eChart. For a result, referral, or colleague’s list, open the relevant guide below. [Clinic workflows](Clinic-workflows) maps the connections between those screens.
-
-## In this guide
-
-Choose the record or screen you need. The guides show how it relates to the chart, Inbox, and task lists.
-
-| Topic | What it covers |
+| What you’re looking for | Where to look |
 | --- | --- |
-| [Patient charts and encounter notes](Patient-chart-and-encounters) | Review a patient’s chart and record a visit. |
-| [Medications, prescriptions, and allergies](Medications-and-allergies) | Review medications and allergies, and prepare or renew prescriptions. |
-| [Laboratory results and reports](Laboratory-results-and-reports) | Find results, review reports, and keep track of follow-up. |
-| [Referrals and consultations](Referrals-and-consultations) | Prepare referrals, track outstanding requests, and record consultation reports. |
-| [Forms and eForms](Forms-and-eForms) | Complete, save, print, and share forms. |
-| [Preventive care and measurements](Preventive-care-and-measurements) | Record measurements, immunizations, and preventive care. |
-| [Follow-up and team coverage](Follow-up-and-team-coverage) | See the Inbox and tickler views available during colleague coverage. |
-| [Correct a chart entry](Chart-corrections) | Correct documentation and check the record of the change. |
+| Notes by a particular author | [Filter, Providers and Sort](Patient-chart-and-encounters) |
+| The previous wording of a signed entry | [Rev and Note Revision History](Chart-corrections) |
+| A draft after an interruption | [Open windows and recovered text](Note-locks-and-recovery) |
+| More space for the editor | [ChartSpace and display preferences](Chart-display-and-ChartSpace) |
+| A particular range of dates to print | [Print Notes and the little green printers](Patient-record-requests) |
 
-## Related pages
+## Down the sides
 
-[Common problems](Common-problems) · [All documentation](Contents) · [Help and support](Help-and-support) · [Glossary](Glossary)
+- [Measurements](Measurement-history) shows how to find the previous value using the clock.
+- [Preventions](Preventive-care-and-measurements) shows dates, statuses and individual reminders. [Day sheet notifications](Recall-and-annual-review) have their own display settings.
+- [Rx and Allergies](Medications-and-allergies) covers the search list and warning labels. [ReRx and Reprint](Prescription-renewals) shows how the two screens differ.
+- [Consultations](Referrals-and-consultations) has letterhead, import and attachment controls. [Clinical Programs](Clinical-programs-and-waitlists) has its own queue.
+- [Forms and eForms](Forms-and-eForms) opens saved forms and templates. For correspondence, see [Letters](Letters-and-templates).
+- [Messenger](Messenger-and-patient-links) can open with the patient already linked. The [Health Care Team](Contacts-and-care-team) shows people linked to the record.
 
-[Clinical programs and waitlists](Clinical-programs-and-waitlists)
+## Back on the schedule
+
+The [Inbox](Laboratory-results-and-reports) and [Tickler Manager](Follow-up-and-team-coverage) each have their own provider and date filters. If two Inboxes have different lists, see [provider routing](Inbox-routing-and-coverage).
+
+[One patient, three windows](Patient-visit-walkthrough) · [Common problems](Common-problems) · [All topics](Contents)

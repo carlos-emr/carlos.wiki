@@ -43,7 +43,7 @@ If the person can sign in but cannot see a menu, inspect role, site and feature 
 
 ## Leave, transfer or departure
 
-- Arrange [coverage](Follow-up-and-team-coverage) for pending results, messages, ticklers, prescriptions, referrals and future appointments. Record who accepted each queue.
+- [Tickler Manager](Follow-up-and-team-coverage) filters by assignee. The [Inbox](Inbox-routing-and-coverage) has its own forwarding and routing controls.
 - At the approved time, disable access through the security record. Review provider status, group and site membership, schedules and connected applications separately. Preserve chart attribution and audit history.
 - Verify the saved status and access revocation. Check connected SOAP and OAuth clients with their owners. Revisit outstanding lists after the change since new reports may still identify the departing provider.
 

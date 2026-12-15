@@ -4,7 +4,7 @@
 
 All the wiki’s guides are listed below. Choose [Using CARLOS](Using-CARLOS) for clinic tasks or [Technical documentation](Technical-documentation) for installation, maintenance, and development.
 
-**On this page:** [Using CARLOS](#using-carlos) · [Technical documentation](#technical-documentation) · [Shared resources](#shared-resources) · [Improve the documentation](#improve-the-documentation)
+[Using CARLOS](#using-carlos) · [Technical documentation](#technical-documentation) · [Shared resources](#shared-resources) · [Improve the documentation](#improve-the-documentation)
 
 Use the [validation record](Validation-record) to see which beta11 workflows were exercised in the demo. The [image index](Screenshot-capture-queue) lists the illustrated guides.
 
@@ -16,12 +16,12 @@ Use the [validation record](Validation-record) to see which beta11 workflows wer
 
 [Open the getting started overview](Getting-started).
 
-- [Your first day](Your-first-day) — Prepare for your first day with CARLOS.
+- [Your first day](Your-first-day) — Find the search box and the shortcuts beside a name.
 - [Signing in and finding your way](Signing-in-and-navigation) — Get comfortable moving around CARLOS.
 - [Set up personal preferences](Personal-preferences)
 - [Clinic workflows](Clinic-workflows) — Find the guides for a visit, result, referral, or patient request.
-- [Follow a patient visit](Patient-visit-walkthrough) — See how the schedule, chart, and related lists connect during a visit.
-- [Practise a clinic day](Practice-clinic) — Rehearse five handoffs and check the results in training.
+- [One patient, three windows](Patient-visit-walkthrough) — Open the Master Record, eChart and Rx from one search result.
+- [Five things to try](Practice-clinic) — Try a search, history, note revision, reminder and print dialog.
 - [Quick reference for clinic work](Training-and-quick-reference) — Find the screen that shows a record or status.
 
 ### Office staff
@@ -29,18 +29,26 @@ Use the [validation record](Validation-record) to see which beta11 workflows wer
 [Open the office staff overview](Office-staff).
 
 - [Appointments and schedules](Appointments-and-schedules) — Book appointments, update the schedule, and record patient arrivals.
+- [Find the next opening](Find-an-open-appointment) — Use S, Week view and the date picker to find available times.
+- [Repeat a booking](Repeat-appointments) — See how the repeat dates appear in Appointment History.
+- [Day sheet report](Day-sheet-report) — Select a date and provider for a printable list.
 - [Patient registration and demographics](Patient-registration) — Find a patient, register someone new, or update their details.
 - [Master Record and addresses](Master-Record-and-addresses) — Check address suggestions, unit numbers and mailing labels.
+- [Contacts and care team](Contacts-and-care-team) — See internal links, external contacts and the team list.
 - [Duplicates and consent](Duplicate-records-and-consent) — Resolve an uncertain match and review sharing permissions.
 - [Billing and payments](Billing-and-payments) — Use claim, status, remittance, and payment views.
 - [Ontario billing](Ontario-billing) — Trace a bill through submission, rejection and remittance.
+- [Ontario invoice and payment reports](Ontario-billing-reports) — Look up a bill by number, date range or payment period.
 - [BC billing](BC-billing) — Reconcile Teleplan returns, adjustments and exported amounts.
+- [BC invoice payments](BC-payments) — See a part payment on an invoice and in the list.
+- [BC billing reports](BC-billing-reports) — Find the report filters, reconciliation and Teleplan file screens.
 - [Documents and faxes](Documents-and-faxes) — View document intake, fax previews, and delivery states.
 - [Annotate a document](Annotate-a-document) — Mark a working copy and inspect the saved PDF.
 - [Patient letters](Letters-and-templates) — Prepare and check a letter from a shared template.
 - [Messages, tasks, and reminders](Messages-and-ticklers) — Send messages, assign tasks, and keep track of follow-up.
-- [Patient contact and follow-up](Patient-contact-and-follow-up) — See where calls, messages, tasks, and responses are recorded.
-- [Requests for patient records](Patient-record-requests) — Use eChart **Print Notes** and locate other chart material separately.
+- [Messenger and patient links](Messenger-and-patient-links) — See how a message opens from the chart and the Inbox.
+- [Phone and address history](Patient-contact-and-follow-up) — Find an earlier number, extension or address.
+- [Print Notes and chart sections](Patient-record-requests) — Use eChart **Print Notes** and locate other chart material separately.
 
 ### Clinical staff and doctors
 
@@ -49,17 +57,18 @@ Use the [validation record](Validation-record) to see which beta11 workflows wer
 - [Patient charts and encounter notes](Patient-chart-and-encounters) — Review a patient’s chart and record a visit.
 - [eChart and ChartSpace layouts](Chart-display-and-ChartSpace) — Choose a view, find hidden items and customise your layout.
 - [Interrupted notes](Note-locks-and-recovery) — Handle a second window, a lost connection or a recovered draft.
-- [Medications, prescriptions, and allergies](Medications-and-allergies) — Review medications and allergies, and prepare or renew prescriptions.
+- [Medications, prescriptions, and allergies](Medications-and-allergies) — Explore Rx search, class shortcuts and warning labels.
 - [Renewals and reprints](Prescription-renewals) — Check staged medication and resolve an uncertain save.
 - [Laboratory results and reports](Laboratory-results-and-reports) — Find incoming results, report versions, and review states.
 - [Who receives a result](Inbox-routing-and-coverage) — Trace a missing report and check automatic routing.
 - [Referrals and consultations](Referrals-and-consultations) — Find requests, send states, and incoming reports.
 - [Clinical programs and waitlists](Clinical-programs-and-waitlists) — Refer a patient, manage a hold and verify enrolment.
 - [Forms and eForms](Forms-and-eForms) — Complete, save, print, and share forms.
-- [Preventive care and measurements](Preventive-care-and-measurements) — Record measurements, immunizations, and preventive care.
-- [Recall and annual review](Recall-and-annual-review) — Review eligibility, outreach and list ownership.
-- [Follow-up and team coverage](Follow-up-and-team-coverage) — View Inbox and tickler items available during colleague coverage.
-- [Correct a chart entry](Chart-corrections) — Correct documentation and check what changed.
+- [Measurements and Preventions](Preventive-care-and-measurements) — See Vitals, event status fields and reminder dates.
+- [Measurement history](Measurement-history) — Follow a value from the entry screen to the little clock and history table.
+- [Prevention reminders and reports](Recall-and-annual-review) — Find the day sheet indicators, report date and saved plan settings.
+- [Tickler filters and attachments](Follow-up-and-team-coverage) — Search by assignee, filter the rows and open the attachment picker.
+- [Note revision history](Chart-corrections) — Compare the original entry with the signed revision.
 
 ### Clinic administration
 
@@ -68,9 +77,12 @@ Use the [validation record](Validation-record) to see which beta11 workflows wer
 - [Prepare your clinic for CARLOS](Preparing-your-clinic) — Find shared settings and see where they appear to staff.
 - [Accounts, roles, and access](Accounts-roles-and-access) — Set up staff accounts and manage who can see and change information in CARLOS.
 - [Clinic configuration](Clinic-configuration) — Maintain clinic details, schedules, forms, and shared settings.
+- [Measurement groups](Measurement-groups) — Find the fields, validation rules and mappings behind Vitals.
+- [Consultation directory](Consultation-directory) — Find the specialists linked to a service.
 - [Phone and fax review](Phone-and-fax-review) — Review local dialing rules and unresolved numbers.
 - [Fax setup and delivery](Fax-setup-and-delivery) — Configure a provider and follow a job to its final status.
 - [Reporting and data quality](Reporting-and-data-quality) — Run reports and check the records behind them.
+- [Report by Template](Report-by-template) — Run a saved report, search the rows and find the template groups.
 - [Privacy and audit](Privacy-and-audit) — Find audit events and understand what the report can show.
 - [Maintain forms and templates](Form-template-management) — Review and update the clinic’s form library.
 

@@ -1,8 +1,10 @@
 # Run a report and explain the total
 
-[Home](Home) / [Clinic administration](Clinic-administration) / [Recall and annual review](Recall-and-annual-review)
+[Home](Home) / [Clinic administration](Clinic-administration) / [Prevention reminders and reports](Recall-and-annual-review)
 
 Turn the question into something the team can check. “How many patients were seen last month?” needs a definition of a completed visit, the sites and providers included, the date field being counted and whether two visits by one person count once or twice.
+
+If you already have the name of a report, try the [Template Library](Report-by-template). For a list of appointments, open the [day sheet report](Day-sheet-report). Ontario [invoice and payment reports](Ontario-billing-reports) and [BC billing reports](BC-billing-reports) have separate menus.
 
 ## Run and repeat a demographic search
 
@@ -19,6 +21,15 @@ Turn the question into something the team can check. “How many patients were s
 
 *Review the columns and filters before running a saved query. · Beta11 demo*
 
+<details>
+<summary>Show a saved demographic query</summary>
+
+![Demographic Report Tool with a saved local query name and checkboxes for the output columns](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/query-start.png)
+
+*The box beside Load Query is for a saved selection. The field list on the left controls which columns you get.*
+
+</details>
+
 ## Investigate a difference
 
 | Observation | Compare |
@@ -28,7 +39,7 @@ Turn the question into something the team can check. “How many patients were s
 | A count changes between runs | Record the run time, build, template name, version and filters. Look for corrections or incoming data since the first run. |
 | Totals disagree with a payment file | Check reporting period, reversals, adjustment signs and warnings about excluded amounts. See [BC](BC-billing) and [Ontario](Ontario-billing). |
 
-For a reusable clinic template, open **Reports by Template** and review its own parameters. Ask the report owner to check the selection logic against the same fictional examples. **Query by Example** needs an approved, separate read-only reporting account. Ask the operator to verify the [reporting configuration](https://github.com/carlos-emr/carlos/blob/6835fa59bad1d0febd437c206fd0ea4045b0a69a/docs/query-by-example-least-privilege.md) before enabling it.
+For a reusable clinic template, open [Report by Template](Report-by-template) and review its own parameters. Ask the report owner to check the selection logic against the same fictional examples. **Query by Example** needs an approved, separate read-only reporting account. Ask the operator to verify the [reporting configuration](https://github.com/carlos-emr/carlos/blob/6835fa59bad1d0febd437c206fd0ea4045b0a69a/docs/query-by-example-least-privilege.md) before enabling it.
 
 ## Keep an export usable and private
 

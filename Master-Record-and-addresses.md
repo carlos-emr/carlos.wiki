@@ -41,8 +41,12 @@ The packaged lookup searches an offline snapshot. A suggestion cannot confirm de
 
 *This test used a one-address fixture. Check the unit before saving. · Beta11 demo*
 
-## Print only the intended label
+## Where are the envelopes and labels?
 
 Expand **PDF / Labels** from the record with Enter or Space. Tab to the appropriate envelope, address, patient, chart or laboratory label. The editor has its own **Print / Labels** menu. Verify the fields, destination printer and stock before printing a batch. If an old address appears, close the old preview and regenerate it from the saved record. Retrieve printed material promptly.
 
-[Appointment booking](Appointments-and-schedules) · [Patient contact](Patient-contact-and-follow-up) · [Record requests](Patient-record-requests)
+![Print / Labels menu open at the lower right of Jo’s Master Record editor](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/labels.png)
+
+*The menu opens upwards. Envelope, address label, chart label and lab label are separate choices.*
+
+[Contacts and care team](Contacts-and-care-team) · [Appointment booking](Appointments-and-schedules) · [Patient contact](Patient-contact-and-follow-up) · [Record requests](Patient-record-requests)

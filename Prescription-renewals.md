@@ -1,45 +1,43 @@
-# Review a renewal, a reprint or an uncertain prescription save
+# ReRx, Stage Medications and Reprint
 
-[Home](Home) / [Clinical staff](Clinical-staff) / [Medications and allergies](Medications-and-allergies)
+[Home](Home) / [Rx and Allergies](Medications-and-allergies)
 
-This guide explains the prescribing screen for authorised clinicians. Identify whether the request is for a new prescription, a renewal, an existing copy or confirmation of delivery before selecting a control.
+Looking for a copy of something that was printed earlier? Open **Reprint** above the profile. The **ReRx** boxes down the side of the table do something different. They bring existing entries into the editor.
 
-## Work from the current patient profile
+## See what’s selected
 
-1. Choose **Search → Master Record → Prescriptions** or **+** beside **Prescriptions** in the eChart. Confirm the patient in this window, including when returning from another chart or pharmacy lookup.
-2. Review the active and historical entries, allergy details, existing pending work and recent outputs. Check the original instructions and any no-substitution direction. A hidden summary item can still have a medication history.
-3. For selected renewals, tick the intended **ReRx** boxes. Compare the selected count and names with the request. **Cancel** clears the pending selection. **Stage Medications** brings it into the editor.
-4. **Represcribe Long Term Meds** builds a set from current long-term entries. Review every staged card and any omissions individually. Never infer from inclusion that the prescription is still appropriate.
-5. Verify product and formulation, instructions, quantity, repeats, dates, prescriber, restrictions and destination against the authorised decision. Check any warnings and acknowledge incomplete reference checks through the clinic's clinical process.
-6. Use **Save Only** for a record without print output, or the appropriate output action. Reopen the profile and compare the saved entry with the decision. Check for an existing entry before retrying an interrupted save.
+Open **Rx** from the schedule. Tick a **ReRx** box and look for the panel listing the selection. You’ll see the count and the name. **Cancel** clears the selection. **Stage Medications** opens the editor.
 
-![Prescription profile with one ReRx box selected and the Stage Medications confirmation panel](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/rx-select.png)
+![One ReRx box checked with the Stage Medications confirmation panel open](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/rx-select.png)
 
-*Confirm the selected count and medicine names. Cancel clears this selection. Stage Medications brings the selection into the editor.*
+*One selection is waiting in this example. The existing row is still in the table.*
 
-![Medication staged in the editor above the existing profile with allergy review messages](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/rx-stage.png)
+**Represcribe Long Term Meds** builds a selection from entries marked as long term. The **ReRx** boxes let you select individual rows.
 
-*The example contains unresolved allergy warnings. Stop and review them before proceeding. Staging alone does not issue a prescription.*
+## Where did the selection go?
 
-## Resolve common ambiguities
+Look above the table. The card there is the editable copy. Staging alone leaves the entry pending. The original row is still visible below.
 
-| What you see | What to check |
+![Staged card above the existing profile with allergy messages visible](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/rx-stage.png)
+
+*The messages above the card belong to this example. The editor is still open.*
+
+| Control or message | What it means in CARLOS |
 | --- | --- |
-| Interaction service unavailable | A renewal can proceed to a screen without a complete reference result. Treat the check as incomplete and follow the clinic's independent verification procedure. |
-| **Not checked** alongside an allergy | Product identification or ingredient coverage may be incomplete. Review the original allergy and reaction. An absent alert cannot establish safety. |
-| Request for another copy | Locate the original in **Reprint** and inspect the prior print count or preview. Check patient, script, date and pharmacy before authorising a copy. **ReRx** starts a prescribing workflow. |
-| Print preview with an old pharmacy | Recheck the pharmacy in this particular output and the current profile. Stop before sending to an unconfirmed destination. |
-| Patient reports no fax | Match the original job in [Manage Faxes](Fax-setup-and-delivery). Coordinate a single response with the prescriber and authorised queue reviewer. |
+| **Save Only** | Saves without requesting print output. |
+| **Save And Print** | Combines saving and the print step. |
+| **Not checked** | A product or ingredient check could not be completed. [More on the messages](Medications-and-allergies). |
+| Interaction service unavailable | The service didn’t return a complete result. |
+| A window closed during a save | Reopening the same patient’s profile shows the entries that were stored. |
 
-<details>
-<summary>Show the Reprint history</summary>
+## Find a previous print
 
-![Reprint view with a list of previously generated prescription entries](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/rx-reprint.png)
+Click **Reprint** above the profile. Find the original entry by date and open it to see the earlier output. The history is particularly useful if the print window closed before you saw it.
 
-*Check the original issue date and contents before choosing an item. A request for a new authorization needs a separate clinical review.*
+![Reprint view listing previously generated prescription entries](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/rx-reprint.png)
 
-</details>
+*The date and contents identify an earlier print. Reprint has a separate list from the editor.*
 
-The medication profile, encounter text, print history and fax receipt answer different questions. A pasted note cannot substitute for a saved prescription. For uncertain results record the outstanding action and who will reconcile it.
+For fax status, open [Manage Faxes](Fax-setup-and-delivery). The prescription profile shows the saved entry, the print list shows previous outputs and the fax queue shows the transmission state.
 
-[Medication and allergy records](Medications-and-allergies) · [DrugRef](Integrations-and-services) · [Team coverage](Follow-up-and-team-coverage)
+[DrugRef](Integrations-and-services) · [eChart](Patient-chart-and-encounters) · [Personal preferences](Personal-preferences)

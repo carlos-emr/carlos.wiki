@@ -1,27 +1,50 @@
-# Your first day in CARLOS
+# Your first five minutes in CARLOS
 
 [Home](Home) / [Getting started](Getting-started)
 
-Ask the trainer for the clinic address, your own account, a training patient and the name of the person who handles an urgent result or outage. Find out which site and provider group to use. Practise only on a training system with invented records.
+You’ve signed in and you’re looking at a blue grid. Where do you start? Try the small search box at the top left. You can get to a chart from here even if the patient has no appointment today.
 
-## At the start of your shift
+## Try the little search box
 
-1. [Sign in](Signing-in-and-navigation). Check the clinic, your identity, the schedule date and the provider or group. The provider whose day you are viewing may be someone else.
-2. Find **Search**, the **Inbox** and **Tickler**. Check the date range and assignee on each list before deciding that it is empty.
-3. Find the patient supplied by your trainer. Compare two identifiers in the [Master Record](Patient-registration). Locate contact details, appointments and the E-Chart link. Close the record and find it again from the appointment.
+In our training copy we typed **Example-Robin**. Jo appeared under the box. The schedule stayed on the screen underneath.
 
-## Choose a practice task
+![The schedule with the quick search results open below the upper left search box](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/quick-patient.png)
 
-| Your role | Try this with a trainer | Show the trainer |
-| --- | --- | --- |
-| Reception | [Move an appointment](Appointments-and-schedules) | Both time slots and the patient’s remaining booking |
-| Clinician | [Save an unsigned encounter](Patient-chart-and-encounters) | The reopened note and the difference between saving and signing |
-| Results or referral team | [Assign a tickler](Messages-and-ticklers) | The recipient’s filtered list and due date |
-| Billing | [Find a saved bill](Billing-and-payments) | Patient, service date and return status |
-| Clinic lead | [Review access](Accounts-roles-and-access) | An approved task and a restricted function for the same role |
+*You can see the patient’s name, date of birth and contact details without leaving the schedule.*
 
-## Before you leave
+See those little letters beside the name? Each opens a different part of the same record.
 
-Reconcile unfinished work. Tell a named colleague which items need attention, when and how to find them. Confirm the handoff. Close patient windows, collect printouts and sign out. If the next shift cannot reach CARLOS, use the [downtime plan](Downtime-and-return-to-service).
+![A fictional patient search result with M, E and Rx shortcuts beside the name](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/quick-badges.png)
 
-[One complete visit](Patient-visit-walkthrough) · [Training exercises](Practice-clinic) · [Find help](Help-and-support)
+| Click | Where you land |
+| --- | --- |
+| **M** | [Master Record](Master-Record-and-addresses), where you’ll find addresses, phone numbers, appointments and contacts |
+| **E** | [eChart](Patient-chart-and-encounters), with the notes down the middle and the chart sections on either side |
+| **Rx** | [Prescription profile](Medications-and-allergies), with the drug search and medication list |
+
+The links you see depend on your account and settings. If you want a full search by date of birth, chart number or another field, choose **Search** in the top menu.
+
+## Open Jo’s record
+
+Select **M**. The blue bar across the top tells you which chart you’re in. The blue headings on the left group the links. **Show all fields** reveals empty fields and additional details. **Edit** changes the page to a form.
+
+![Jo’s Master Record with a blue patient banner, a column of links on the left and Show all fields and Edit on the right](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/jo.png)
+
+*This is a newly added fictional record. It has no upcoming appointment. The chart links still work.*
+
+## Look up someone else from here
+
+Click **Search Patient** at the top right. CARLOS opens a search area above the current record. **Close** beside the search box folds it away again.
+
+![Search Patient expanded above the Master Record, with the current patient still visible below](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/master-search.png)
+
+*The name in the blue bar tells you which record is open while you type.*
+
+## Back on the schedule
+
+- **Today** brings the calendar back to today. **W** (Week view) shows a whole week for one provider.
+- **Inbox** opens reports and incoming documents. **Msg** opens internal messages. They have separate lists.
+- **Tickler** opens dated tasks. Its filters decide which rows you see.
+- Your name opens [personal preferences](Personal-preferences). **Log Out** ends the session.
+
+[Find the next opening](Find-an-open-appointment) · [See one chart in several windows](Patient-visit-walkthrough) · [All illustrated guides](Screenshot-capture-queue)

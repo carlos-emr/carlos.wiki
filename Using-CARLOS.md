@@ -1,58 +1,32 @@
-# Using CARLOS in your clinic
+# Using CARLOS
 
-[Home](Home) / Using CARLOS
+[Home](Home) / [Getting started](Getting-started) / [Screenshots by task](Screenshot-capture-queue)
 
-Find help with the tasks you do in your clinic. You don’t need a technical background to use these guides.
+## What’s on your screen?
 
-**New to CARLOS?** Begin with [Getting started](Getting-started) and [Your first day](Your-first-day).
+**A blue grid with times down the left** means you’re on the [schedule](Appointments-and-schedules). The letters beside each name open the patient’s records. The letters above the column work on the provider’s schedule.
 
-[Practise a clinic day](Practice-clinic) · [What changed in beta11](Release-notes)
+- [Find an opening](Find-an-open-appointment) · [Repeat a booking](Repeat-appointments) · [Print the day sheet](Day-sheet-report)
+- [Find a patient](Patient-registration) · [M, E and Rx at a glance](Patient-visit-walkthrough) · [Change your preferences](Personal-preferences)
 
-## See how the screens connect
+**A blue patient banner and a list of links** means you’re in the [Master Record](Master-Record-and-addresses). **Edit** opens the fields. **Show all fields** lets you see the empty ones too.
 
-[Clinic workflows](Clinic-workflows) maps visits, results, referrals, patient calls, and tasks to the CARLOS screens that hold them. It helps you move between related records without deciding how your clinic should organize the work.
+- [Phone history](Patient-contact-and-follow-up) · [Contacts and care team](Contacts-and-care-team) · [Consent fields](Duplicate-records-and-consent)
+- [Billing history](Billing-and-payments) · [Ontario invoice search](Ontario-billing-reports) · [BC payment history](BC-payments)
 
-## Follow a patient visit
+**Coloured headings either side of a note editor** means you’re in the [eChart](Patient-chart-and-encounters). If yours looks different, check [ChartSpace](Chart-display-and-ChartSpace).
 
-The [patient visit guide](Patient-visit-walkthrough) follows the application from a schedule row into the chart, encounter note, and related lists. It explains what each screen shows and how its status differs from the others. For a particular tool, choose your role below.
+- [Read a previous version](Chart-corrections) · [Print selected notes](Patient-record-requests) · [Find the last measurement](Measurement-history)
+- [Consultations](Referrals-and-consultations) · [Rx and Allergies](Medications-and-allergies) · [Forms](Forms-and-eForms) · [Documents](Documents-and-faxes)
 
-## Find your work
+**A list with provider and date filters** could be one of several windows. Read the heading above the rows.
 
-### Office staff
+- [Inbox](Laboratory-results-and-reports) holds incoming results and documents.
+- [Msg](Messenger-and-patient-links) opens conversations. [Tickler Manager](Follow-up-and-team-coverage) shows tasks by service date and assignee.
+- [Programs](Clinical-programs-and-waitlists) shows enrolments and waitlists.
 
-[Open the office staff guide](Office-staff) for reception, booking, and billing tasks.
+## Browse by role
 
-[Book an appointment](Appointments-and-schedules) · [Find or register a patient](Patient-registration) · [Work with billing](Billing-and-payments)
+[Office staff](Office-staff) · [Clinical staff and doctors](Clinical-staff) · [Clinic administrators](Clinic-administration)
 
-### Clinical staff and doctors
-
-[Open the clinical guide](Clinical-staff) for charting, results, prescriptions, and follow-up.
-
-[Work with a chart](Patient-chart-and-encounters) · [Find results](Laboratory-results-and-reports) · [Work with prescriptions](Medications-and-allergies)
-
-### Clinic managers and superusers
-
-[Open clinic administration](Clinic-administration) for the application settings and staff access used by your team. A superuser is a colleague who helps others use CARLOS.
-
-[Manage staff access](Accounts-roles-and-access) · [Maintain clinic settings](Clinic-configuration) · [Find reports](Reporting-and-data-quality)
-
-## Shared tools
-
-These topics are shared across clinic roles:
-
-- [Patient contact and follow-up](Patient-contact-and-follow-up)
-- [Follow-up and team coverage](Follow-up-and-team-coverage)
-- [Messages, tasks, and reminders](Messages-and-ticklers)
-- [Documents and faxes](Documents-and-faxes)
-- [Forms and eForms](Forms-and-eForms)
-- [Quick reference for clinic work](Training-and-quick-reference)
-
-Compare the build shown in **About** with the [release notes](Release-notes) and [beta11 validation record](Validation-record). Your province, permissions and clinic settings can change the available options.
-
-## Need a hand?
-
-[Help with common problems](Common-problems) · [When CARLOS is unavailable](Downtime-and-return-to-service)
-
-[Get help](Help-and-support) · [Look up a term](Glossary) · [Browse all topics](Contents)
-
-If you also look after the server that runs CARLOS, visit [Running CARLOS yourself](System-administration).
+[Quick reference](Training-and-quick-reference) · [How the screens connect](Clinic-workflows) · [Five things to try](Practice-clinic) · [What changed in beta11](Release-notes)

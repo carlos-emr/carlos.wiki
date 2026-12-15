@@ -1,51 +1,62 @@
-# Create a consultation and track the reply
+# Find a consultation and open its attachments
 
-[Home](Home) / [Clinical staff](Clinical-staff) / [Team coverage](Follow-up-and-team-coverage)
+[Home](Home) / [eChart](Patient-chart-and-encounters) / [Consultation directory](Consultation-directory)
 
-A referral can have a saved request, a fax receipt, a booked appointment and a returned report. Check each separately. For example, a specialist may have received the request but still be waiting for the patient to arrange a date.
+There are two handy ways in. **Consultations** in the eChart shows requests for one patient. **Consultations** across the top of the schedule opens the clinic list with provider, team and date filters.
 
-<details>
-<summary>Show a patient’s previous consultation requests</summary>
+![One patient’s consultation requests with consultant, service, dates and New Consultation](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/referrals.png)
 
-![A patient’s consultation requests with consultant, service, dates and New Consultation](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/referrals.png)
+*Click a request to open it. New Consultation starts a blank one.*
 
-*Look for an existing request for the same service before starting a new one.*
+## What’s in a request?
 
-</details>
+Click **+** beside **Consultations** in the eChart, or **New Consultation** in the patient’s list. **Service** narrows the choices under **Consultant**. If a name is missing, [see how the directory is set up](Consultation-directory).
 
-## Prepare the request
+![Consultation request form with service, consultant, status options and Manage Attachments](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/consult.png)
 
-1. Check the eChart header and choose **+** beside **Consultations**, or open the patient's consultation list and select **New Consultation**.
-2. Choose the service, then the consultant. Confirm the directory entry and actual destination. Review letterhead, referring provider and contact information. Enter the clinician's reason and urgency.
-3. Review imported chart text and medications before including them. Under **Manage Attachments**, select the intended records, then **Save and Close**. Verify patient, date and page count for each selection.
-4. **Submit Consultation Request** saves the request. **Submit Consultation Request & Print Preview** or **Submit And Fax** starts an additional output step. If using **Add Recipient**, check every copy recipient again on the cover page. Cancel the output if an attachment or address is incorrect.
-5. Reopen the consultation list and find the saved request before retrying a failed print or transmission. For fax, check [delivery status](Fax-setup-and-delivery). For an Ocean workflow, check the attachment list afresh. The integration can collect queued attachments once and archive them.
+*The left column stays beside the main form. Look there for Status and the attachment categories.*
 
-![Consultation request form showing the referral fields, status options and Manage Attachments](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/consult.png)
+### The letterhead and fax number
 
-*Check the attachment list before choosing an output. · Beta11 demo*
+Expand **Letterhead** to see the name, address, phone, fax and account used on the request. **Additional Fax Recipients** has its own name and fax fields and an **Add Recipient** button. As the form points out, the fax goes to the number. The extension isn’t dialled.
 
-![Add Attachment window showing documents and labs beside the preview area and Save and Close](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/attachments.png)
+![Expanded Letterhead area with the fax account and an extra recipient row](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/consult-letter.png)
 
-*Preview the item, confirm its date and patient, then select it. Check the attachment list after Save and Close.*
+*These fields are tucked between the appointment details and the text of the request.*
 
-## Record a booking
+### Import text or attach a file
 
-Open **Consultations** from the schedule and locate the request. Match the consultant, patient and original referral date. Enter the appointment date, time and instructions when confirmed. Review **Last Follow Up Date** and **Status**, then **Update**. Reopen it to check the stored values. Document patient notification through the clinic's [contact process](Patient-contact-and-follow-up).
+The **Import** button beside a text area opens a list of chart sections. In the picture, **Import** sits at the right of **Pertinent clinical information**. The menu includes Social History, Family History, Reminders and other headings.
 
-When the appointment is undecided, record the actual booking state. Keep the required follow-up visible to the right person. An entry on the consultation list does not by itself create a patient contact record.
+![Open Import menu beside a consultation text area listing chart sections](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/consult-import.png)
 
-![Consultation list with team, provider, date range, Include Completed and date basis filters](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/consultlist.png)
+*Import brings chart text into the box. To add a document, use the links on the left.*
 
-*Check whether the search uses referral or appointment dates. · Beta11 demo*
+Under **Manage Attachments**, choose a category such as **Documents** or **Labs**. The list opens beside a preview. Tick the items and choose **Save and Close** to return to the request.
 
-## Match a reply and close the loop
+![Attachment picker with document and lab rows on the left and a preview on the right](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/attachments.png)
 
-1. Confirm the incoming report's patient, specialist, service date and request. File it in the correct patient's documents. Resolve ambiguous matches before attaching it.
-2. Open the original request, choose **Manage Attachments**, select the reply, **Save and Close**, then **Update**. Reopen the document from the request to check the connection.
-3. Record clinical review and any remaining actions in their intended locations. Once the referral meets the clinic's completion criteria, select **Completed** and **Update**.
-4. Use **Include completed** to find the closed request again. If a referral is missing, widen the date range and check service filters, including referrals to retired services, before creating another request.
+*The attachment picker and the request have separate save controls.*
 
-[Review results](Laboratory-results-and-reports) · [Follow-up tasks](Messages-and-ticklers) · [Correct an entry](Chart-corrections)
+## Which button saves the request?
 
-[Clinical programs and waitlists](Clinical-programs-and-waitlists)
+| Button | What it does |
+| --- | --- |
+| **Submit Consultation Request** | Saves the request. |
+| **Submit Consultation Request & Print Preview** | Saves and opens the print preview. |
+| **Submit And Fax** | Starts the fax step as well. The [fax queue](Fax-setup-and-delivery) shows delivery status. |
+| **Update** | Saves changes to a request you’ve reopened, including attachment and status changes. |
+
+On installations using Ocean, an integration can collect and archive queued attachments. Reopen the list to see what’s still queued.
+
+## Find a request again
+
+Open **Consultations** on the schedule. Check the date basis before widening the range. A request made in December for an appointment in January can appear in different months depending on the date you picked.
+
+![Clinic consultation list showing team, provider, date range, Include Completed and date basis](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/consultlist.png)
+
+*If a request vanished after a status change, try Include Completed.*
+
+Open the row to find **Appointment Date**, **Appointment Time**, **Appointment Notes** and **Last Follow Up Date**. **Status** is on the left. A date, a file attachment and the **Completed** status are separate fields. To see a linked document, go back into **Manage Attachments**.
+
+[Consultation preferences](Personal-preferences) · [Programs and waitlists](Clinical-programs-and-waitlists) · [Documents](Documents-and-faxes)

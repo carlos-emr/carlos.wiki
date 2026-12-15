@@ -42,7 +42,7 @@ Use **From** and **To** to limit the search dates. Verify destination, provider,
 | Queued or waiting | Confirm line, destination, submission time and provider reference in Manage Faxes. Check the original job before initiating another send. |
 | Error or no provider ID | Check the remote provider record. A missing receipt leaves delivery uncertain. Reconcile with an authorised operator before any manual retry. |
 | Old blocked WAITING job without a provider ID | After reconciling the old service, an administrator can use **Cancel locally**. That retires only the local row. |
-| Delivery confirmed | Match the destination and job. Record any separate request for a reply or booking as a [tickler](Messages-and-ticklers). A transmission receipt cannot establish clinical review. |
+| Delivery confirmed | The destination and job refer to this fax attempt. A reply, booking or [tickler](Messages-and-ticklers) has a separate record. |
 
 ## Confirm permissions
 

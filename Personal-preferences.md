@@ -22,6 +22,23 @@ In **Display & UI**, try **Schedule Navigation** on the workstation where you no
 
 *If a window opens off-screen, review its size and the maximize option. Check the browser’s site popup settings too.*
 
+## Contact details and defaults
+
+**Contact Information** holds the address, phone and fax used on prescriptions and consultation letters. If the number on a reminder card differs, open **Appointment Card** further down.
+
+![Contact Information section of Provider Preferences showing the address, province, phone and fax fields](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/provider-contact.png)
+
+*The schedule and contact sections sit next to each other in Provider Preferences.*
+
+Under **Clinical Settings** you’ll find **Default HC Type**, the billing diagnosis code search and **Enable CPP Single Line**. The two stale date settings control when older case notes are flagged and whether the date appears.
+
+<details>
+<summary>Show Clinical Settings</summary>
+
+![Clinical Settings with coverage defaults, CPP display and stale date fields](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/clinical-settings.png)
+
+</details>
+
 ## Consultations
 
 Confirm the **Consultation Cutoff Time (months)** and **Consultation Team Warning** settings with the referral coordinator. Review the paste format on a test request. When looking for an older referral, also check the list's team, date basis and completed filter.
@@ -45,6 +62,29 @@ In **Prescriptions**, confirm **Rx Page Size**, the date-of-birth display and th
 ![Prescription preferences with print options and the auto-save label beside Rx Interaction Warning Level](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/prefs-rx.png)
 
 *Review the auto-save label before changing a clinical warning setting.*
+
+## Billing form and signature stamp
+
+**Billing → Default Billing Form** is the starting form for this provider. **Regional Billing Settings** is a separate link in this section.
+
+![Expanded Billing section with a Default Billing Form selector above Regional Billing Settings](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/my-billing.png)
+
+*The default belongs to the account shown in Provider Preferences.*
+
+**Signature Stamp** displays the current image. Scroll down inside the panel for **Upload Signature Image** and **Draw Signature**. The upload accepts PNG, JPEG or GIF. The drawing area has its own **Save Drawing** and **Clear** controls. **Delete Signature Stamp** applies to the stored stamp.
+
+![Signature Stamp section expanded beneath Billing in Provider Preferences](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/signature-settings.png)
+
+*The note above Current Signature lists where the stamp can appear.*
+
+<details>
+<summary>Show the drawing controls</summary>
+
+![Blank drawing area with Save Drawing, Clear and Delete Signature Stamp beneath it](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/stamp-tool.png)
+
+*The blank rectangle is the drawing area. Clear and Delete Signature Stamp are separate controls.*
+
+</details>
 
 ## Appointment cards
 

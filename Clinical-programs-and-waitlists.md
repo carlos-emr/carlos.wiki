@@ -1,51 +1,54 @@
-# Refer to a clinical program and follow the waitlist
+# Find a program, a referral or a waitlist
 
-[Home](Home) / [Clinical staff](Clinical-staff) / [Clinic administration](Clinic-administration)
+[Home](Home) / [Master Record](Master-Record-and-addresses) / [Clinic administration](Clinic-administration)
 
-Use this workflow for a patient entering a program managed within CARLOS. To send a request to a consultant and track a reply, use [consultations](Referrals-and-consultations).
+The **Programs** link at the top of the schedule opens the queue. **Clinical Programs** on a Master Record shows one patient’s entries. The similarly named screen under **Administration** is where the programs themselves are set up.
 
-## Start from the patient
+## Open the form from a patient’s record
 
-1. Open the [Master Record](Master-Record-and-addresses). Locate **Clinical Programs**. Check for an existing referral or enrolment for the same service.
-2. Choose **+ Refer to Program**. Confirm the patient on the new form. Select the program and the priority authorized by the reviewing clinician. Confirm whether the program lead or another eligible team member should receive it.
-3. Enter the reason and necessary referral notes. Review confidentiality and the intended team before choosing **Submit Referral**.
-4. Reopen the patient summary and check the program queue. Confirm the recorded state and owner. If the program or patient is unavailable, ask the program administrator to check site eligibility, staffing, access and existing membership before trying again.
+Find **Clinical Programs** in the Master Record. **+ Refer to Program** opens a form with the program, priority, assignee, reason and notes. **Submit Referral** saves the entry.
 
 ![Refer Patient to Clinical Program with program, priority, assignee, referral reason and notes](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/refer.png)
 
-*Check program and priority first. Review who will own follow-up and whether to create the optional tickler before Submit Referral.*
+*A program lead can appear as the default assignee. The optional tickler control depends on the program settings.*
 
-## Work the queue
+## Find a row in the queue
 
-Choose **Programs** on the schedule. Select **Program**, **Status** and **Assigned Provider**, then **Filter**. **Assigned to Me** limits the results. **All Active** groups people who are waitlisted, on hold or enrolled. A completed referral disappears from that view.
+Open **Programs** on the schedule. Set **Program**, **Status** and **Assigned Provider**, then choose **Filter**. **Assigned to Me** narrows the list to your account.
 
-![Programs and Waitlist showing Program, Status and Assigned Provider selectors above an empty queue](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/programs.png)
+![Programs and Waitlist with three selectors above an empty queue](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/programs.png)
 
-*All Active excludes completed referrals. · Beta11 demo*
+*All Active includes waitlisted, on-hold and enrolled entries. Completed entries have their own filter.*
 
-| Current question | Action and check |
+| Look here | What you’ll find |
 | --- | --- |
-| Who is waiting? | Filter to **Waitlisted**. Review priority, waiting days, assignee and reason against the clinic’s intake plan. |
-| Intake needs to pause | Use **Hold** when appropriate and arrange a dated review. Find the row under **On Hold**. Use **Resume** after the hold is resolved and verify the new state. |
-| The team has accepted the person | Review capacity, staff assignment and start arrangements before **Enroll**. If a capacity warning appears, resolve the exception with the program lead before proceeding. |
-| The referral will not proceed | Distinguish a declined referral from a withdrawal. Use the appropriate available action and find the row under its resulting status. |
-| Care in the program has ended | Confirm handoff and follow-up, then use **Complete** on the enrolled row. Recheck using the **Completed** filter. |
+| **Waitlisted** | Priority, waiting days, assignee and reason. |
+| **On Hold** | Rows moved with **Hold**. **Resume** takes a row off hold. |
+| **Enrolled** | Enrolments created with **Enroll**. A program with a capacity limit can show a warning. |
+| **Completed** | Entries moved out of the active list by **Complete**. |
 
-Changing the queue does not communicate the plan to the patient. Record [contact](Patient-contact-and-follow-up) and assign any remaining [tickler](Messages-and-ticklers).
+## Why is the program list empty?
 
-## Set up and review a program
+Open **Administration → System Management → Clinical Programs** with a program administrator’s account. In our training clinic no programs had been set up. That’s why the screen has headings and an **Add Program** button without any rows.
 
-An authorized administrator can open **Administration → System Management → Clinical Programs**. Review program name, description, site, capacity, lead provider, waitlist, confidentiality and active status. Choose **Save Program**. Use **Add Provider to Program** to check eligible staff and the lead. Verify visibility with an ordinary program account. Plan a staffing handoff before removing a member or deactivating the program.
+![Clinical Programs showing No clinical programs configured yet and Add Program](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/program-empty.png)
 
-Use **Report → Program Activity & Waitlist Report** to review a selected program and date range. Compare with the queue using the same access scope. Distinguish activity within the period from the number of patients currently waiting. Resolve discrepancies with the program lead.
+*The list has separate columns for enrolment, capacity, waitlist, privacy and status.*
 
-<details>
-<summary>Show the program activity report</summary>
+Click **Add Program**. The form includes **Program Name**, optional **Capacity**, **Description** and **Default Lead Provider**. **Save Program** saves the settings. On an existing program, **Add Provider to Program** is where to look for staff membership.
+
+![New Clinical Program with capacity, lead provider, waitlist, confidentiality and active settings](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/new-program.png)
+
+*Enable Waitlist Queue and Confidential Program are separate boxes.*
+
+**Confidential Program** restricts detail to assigned staff and disables ticklers. When a confidential program is full, referrals from outside its staff wait for staff review even with **Enable Waitlist Queue** switched off.
+
+## Count activity for a date range
+
+Use **Report → Program Activity & Waitlist Report** or the **Activity & Waitlist Report** button on the program list. A count for a period can differ from the number currently in the queue.
 
 ![Program Activity and Waitlist Report with date range, program filter and aggregate columns](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/program-report.png)
 
-*An empty report applies to the selected period and accessible programs. Confirm both before exporting aggregate figures.*
+*The report uses the period and the programs visible to this account.*
 
-</details>
-
-[Access and roles](Accounts-roles-and-access) · [Program workflow checks](https://github.com/carlos-emr/carlos/blob/6835fa59bad1d0febd437c206fd0ea4045b0a69a/docs/clinical-program-retirement-checks.md)
+[Access and roles](Accounts-roles-and-access) · [Consultations](Referrals-and-consultations) · [Program checks](https://github.com/carlos-emr/carlos/blob/6835fa59bad1d0febd437c206fd0ea4045b0a69a/docs/clinical-program-retirement-checks.md)

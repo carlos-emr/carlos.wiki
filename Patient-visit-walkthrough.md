@@ -1,33 +1,39 @@
-# One visit from booking to follow-up
+# One patient, three windows
 
-[Home](Home) / [Getting started](Getting-started) / [Practice exercises](Practice-clinic)
+[Home](Home) / [Your first five minutes](Your-first-day) / [Quick reference](Training-and-quick-reference)
 
-Robin Example, a fictional returning patient, calls to arrange a follow-up. Robin has moved and asks to be called at a different number. A report is expected after the visit. Walk through this scenario on a training system with outbound services disconnected.
+Jo has a record in our training clinic. You can get to three different places from the same search result without booking an appointment. Type the surname in the little search box on the schedule, then look beside Jo’s name.
 
-## Before the visit · reception
+![M, E and Rx beside Jo’s name in the schedule search result](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/quick-badges.png)
 
-1. Open **Search**. Two records have similar names. Confirm a second identifier before choosing Robin’s [Master Record](Patient-registration). If the two records might belong to Robin, pause for [duplicate review](Duplicate-records-and-consent).
-2. Confirm the [unit and mailing address](Master-Record-and-addresses), [phone and safe contact instructions](Patient-contact-and-follow-up) separately. Save, reopen and check the new details. A changed number alone gives no permission to leave a detailed message.
-3. On the [schedule](Appointments-and-schedules), check provider, location and date. Select the slot, choose Robin, review the type and end time and choose **Add Appointment**. Find one booking on the correct day sheet.
-4. At arrival, recheck identity and use the clinic’s arrival status on the correct row. Leave clinical information for the chart.
+*Each letter opens a window for the same person.*
 
-## During the visit · clinician
+## M opens the Master Record
 
-Open **E** on Robin’s appointment. Compare the banner with the appointment. Review the recent note, [medications and allergies](Medications-and-allergies) and relevant reports. If a report is missing, record who will check for it and when.
+Click **M**, then **Show all fields**. In Jo’s record the contact information is on the right, the demographics are on the left and the links to other windows run down the far left. Click **Edit** to open the fields for changes.
 
-Enter the fictional findings in the [encounter note](Patient-chart-and-encounters). If you add a [measurement](Preventive-care-and-measurements), find its saved value and unit in the history. Check the date, issues, author and note content before signing. Reopen to verify the signature. If a second window has the note, follow the [recovery procedure](Note-locks-and-recovery).
+![Jo’s expanded Master Record with demographics, contact information, Health Care Team and the Edit button](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/jo-open.png)
 
-## After the visit · two independent checks
+*The top strip stays in view. The button now reads Hide empty fields.*
 
-| Owner | Check before moving on |
-| --- | --- |
-| Billing staff | Find the [bill](Billing-and-payments) for Robin, service date and provider. If the billing window closed, check for an existing entry before starting again. |
-| Person tracking the report | Create a dated [tickler](Messages-and-ticklers) linked to Robin. Agree who checks the [Inbox](Laboratory-results-and-reports) and what to do if the expected report is late. |
+[Find an old phone number](Patient-contact-and-follow-up) · [See the label menu](Master-Record-and-addresses)
 
-## When the report arrives
+## E opens the eChart
 
-Compare patient, source, dates and version. The responsible clinician reviews the report and records the plan. The designated team member uses Robin’s confirmed contact method, records the outcome and arranges any further action. A failed call leaves work outstanding. If the shift ends, transfer it to a named [covering colleague](Follow-up-and-team-coverage) and confirm acceptance.
+Look down the side for **Health Care Team**. Click the words to see the people listed. The little **+** beside the heading opens the management window. You can reach that information from the Master Record too.
 
-Before closing the tickler, find the report, review decision, contact outcome and any next booking. Acknowledging a report in the Inbox tells the next person nothing about whether Robin was reached.
+![Jo’s eChart Health Care Team window listing a fictional contact and the relationship Neighbour](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/team-banner.png)
 
-[Quick reference](Training-and-quick-reference) · [Common problems](Common-problems) · [Practise with a partner](Practice-clinic)
+*This is the contact linked in the [contacts guide](Contacts-and-care-team).*
+
+In the middle of the chart you’ll find the [encounter editor](Patient-chart-and-encounters). In Jo’s chart you can also see [each version of a signed note](Chart-corrections) and [a message opened from the chart](Messenger-and-patient-links).
+
+## Rx opens the prescription profile
+
+The patient header is at the top of this window. Jo’s list is empty. The **Drug Name** field and the **Reprint** link are still visible.
+
+![Jo’s Rx window with patient details at the top and an empty profile below the search box](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/rx-leave.png)
+
+*The [Rx search guide](Medications-and-allergies) shows the same window with its suggestion list open.*
+
+If your search result is missing a shortcut, the [access guide](Accounts-roles-and-access) explains how roles affect what’s available.

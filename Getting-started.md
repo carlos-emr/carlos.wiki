@@ -1,26 +1,20 @@
-# Getting started
+# Getting started with CARLOS
 
 [Home](Home) / [Using CARLOS](Using-CARLOS)
 
-Start with the screen you need today. [Your first day](Your-first-day) introduces the schedule, patient search, and Inbox, while [Signing in and finding your way](Signing-in-and-navigation) covers navigation and account access. If you want to see how several screens connect during a visit, follow the fictional patient in [Follow a patient visit](Patient-visit-walkthrough).
+If you’ve just signed in, you’re probably looking at the schedule. That blue grid doubles as your way into the rest of CARLOS.
 
-[Practise a clinic day](Practice-clinic) · [Check your build](Release-notes)
+1. [Find the search box and the M, E and Rx shortcuts](Your-first-day). The example uses Jo, a fictional patient in our training clinic.
+2. [Open the same person in three windows](Patient-visit-walkthrough). Each one shows a different part of Jo’s record.
+3. [Find an opening on the schedule](Find-an-open-appointment). The little **S** beside a provider’s name is a second search.
+4. [Set up your own view](Personal-preferences). You can change the window size, appointment card details and other defaults for your account.
 
-## Start here
+## Where do I start if I can’t see the schedule?
 
-Open [Your first day](Your-first-day) to find the main screens. [Follow a patient visit](Patient-visit-walkthrough) to see how the schedule, chart, and related lists connect. For a particular tool or task, use the topics below.
+[Signing in and navigation](Signing-in-and-navigation) shows the sign-in page and menu. [Access and roles](Accounts-roles-and-access) explains why two people at the same clinic can see different options.
 
-## In this guide
+## I know the screen when I see it
 
-Choose the screen or action in front of you. Each page explains what CARLOS records and how to see its saved state.
+Browse the [screenshots by task](Screenshot-capture-queue). Click a description for the full-size picture, or the guide name to see the steps.
 
-| Topic | What it covers |
-| --- | --- |
-| [Your first day](Your-first-day) | Find your schedule, Inbox, and patient search before the first appointment. |
-| [Signing in and finding your way](Signing-in-and-navigation) | Sign in, recognize the main areas, and leave your session safely. |
-| [Follow a patient visit](Patient-visit-walkthrough) | Move from the schedule to the chart and related records during a visit. |
-| [Quick reference for clinic work](Training-and-quick-reference) | A short route to the guide you need during the clinic day. |
-
-## Related pages
-
-[All documentation](Contents) · [Help and support](Help-and-support) · [Glossary](Glossary)
+[Five things to try in a training copy](Practice-clinic) · [Quick reference](Training-and-quick-reference) · [Common problems](Common-problems) · [Check your version](Release-notes)

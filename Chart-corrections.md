@@ -1,22 +1,47 @@
-# Correct an entry and verify the history
+# What changed in this note?
 
-[Home](Home) / [Clinical staff](Clinical-staff) / [Encounter notes](Patient-chart-and-encounters)
+[Home](Home) / [eChart](Patient-chart-and-encounters) / [Note locks and recovery](Note-locks-and-recovery)
 
-Identify the **patient, record type, original author, date and current status** before changing anything. A mistake in a prescription or a result link requires attention in its own module even when the note also mentions it.
+Look for **Rev** at the right of the note, just below the encounter date. The little number beside it is a link. Click it to open **Note Revision History**.
 
-## Correct a note on the intended patient
+![Right edge of an encounter note with Edit in the top corner and a blue 2 beside Rev at the bottom](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/edit-version.png)
 
-- **Still typing** — Review the editor, selected issues, date and any pasted material. Correct them before saving. If the page reports a lock or rejected save, [recover the active editor](Note-locks-and-recovery).
-- **Unsigned saved entry** — Open the exact note, choose **Edit** where authorised and check the entire text loaded. If retrieval fails, keep the current editor open. Save and reopen the intended entry.
-- **Already signed** — Follow the clinic's amendment policy and use the original entry's **Edit** option only where permitted. Identify the correction and reason clearly, preserve the original context and review the observation date. **Sign & Save** can create a new signed revision. Reopen the note and use the revision count to inspect history, newest first. Verify the previous text remains identifiable and the new version has the correct signer.
+*Edit opens the text. The number opens the history.*
 
-If editing is unavailable, contact the authorised author or records lead about the approved addendum process. Do not share a login or change the original date to conceal a later correction.
+Here’s what happened to one short note in Jo’s fictional chart. We added a line so you can see exactly what changed.
 
-## If information went to the wrong chart or recipient
+## From the editor to Rev 1
 
-1. Stop further edits, printing and transmission. Keep the relevant time, module and saved state in the clinic's protected incident record.
-2. Notify the responsible clinician and privacy or records lead using the clinic's established process. Verify both chart identities independently. Do not copy sensitive text from one patient's chart into another to explain the error.
-3. Check downstream objects separately, including the order, pharmacy, attachment, printed document, fax job and recipient. A new chart revision cannot withdraw a delivered copy.
-4. Have the authorised reviewer verify the correction, retained history, access restrictions and remaining tasks. Use [audit events](Privacy-and-audit) to corroborate timing and actions.
+![Two lines of practice text in Jo’s encounter editor before signing](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/jo-note.png)
 
-[Demographics](Patient-registration) · [Medication history](Medications-and-allergies) · [Fax status](Fax-setup-and-delivery) · [Get help](Help-and-support)
+*The text is in the white editor. No revision number has appeared for this note yet.*
+
+After **Sign & Save**, we opened the chart again. The text now sits above a fresh editor. There’s a signature line below the original text and **Rev 1** on the right.
+
+![Signed entry showing the first signature, Edit and Rev 1 above the blank editor](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/jo-signed.png)
+
+*Use Edit on the existing entry to bring its text back into an editor.*
+
+## Open the same entry with Edit
+
+If your account has **Edit**, clicking it loads that note in place. Find the existing signature line in the text. We added “Practice amendment. The second version adds this line.” below it. The editor for an already signed entry offers **Sign & Save**. The ordinary unsigned **Save** option is absent.
+
+![The original text, first signature and extra line in the editor for revision 1](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/jo-revision.png)
+
+*You can still see the previous revision number while the changes are in the editor.*
+
+## Where did the first version go?
+
+We clicked **Sign & Save** again and reopened Jo’s eChart. The entry now has two signature lines and says **Rev 2**.
+
+![Reopened eChart with two signatures and a Rev 2 link on the revised entry](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/amended.png)
+
+*Click the 2 to see both versions.*
+
+![Note Revision History for Jo showing the two versions, dates, signer and text history](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/note-versions.png)
+
+*In this example the documentation date stayed at 19:08. The second native revision time is 19:09. Look under Text history (newest first) for the most recent text at the top.*
+
+This history belongs to one encounter entry. [Address changes](Master-Record-and-addresses), [prescriptions](Prescription-renewals) and [fax jobs](Fax-setup-and-delivery) have their own screens. An edit here won’t change a PDF that’s already been printed.
+
+[Chart layout](Chart-display-and-ChartSpace) · [Print Notes](Patient-record-requests) · [Audit events](Privacy-and-audit)

@@ -1,33 +1,25 @@
-# When CARLOS is unavailable
+# Did CARLOS save that before the connection dropped?
 
 [Home](Home) / [Help and support](Help-and-support) / [Server checks](Monitoring-and-troubleshooting)
 
-Use the clinic’s approved downtime and urgent-care procedures. If a time-sensitive result, prescription or referral may be delayed, contact the designated clinician through the agreed fallback channel. Assign a person to track the response while technical staff investigate.
+A spinning window after **Save**, **Send** or **Submit** leaves a question open. The server may have completed the action before the browser lost its connection. Check the saved list or history before repeating it.
 
-## First minutes
+## While a window is stuck
 
-1. Note when the problem started, which site and work areas are affected, and the last action known to have completed. A slow response after **Save**, **Send** or **Submit** leaves the outcome uncertain. Avoid repeating the action.
-2. Ask a colleague whether they see the same problem on their own workstation. Check a non-patient landing page if appropriate. Report the time, area, visible error and scope to the support contact without sending private details through public channels.
-3. The clinic lead activates the local downtime process, names the person responsible for the working list and tells staff which fallback channel to use. Secure paper records and approved offline material. Maintain one controlled list of items needing reconciliation.
-4. Record the patient identifiers required by local policy, event time, author, action, recipient, outcome and outstanding owner in the approved downtime record. Distinguish an intended action from an attempt and a confirmed outcome.
+Keep an editor with unsaved text open. A second tab can trigger a [note lock](Note-locks-and-recovery). Note the time, the screen name, the button you used and the error wording for support. Leave patient details out of public issue reports.
 
-## Resume one work area at a time
+The operator can check whether the application, storage or an individual [connected service](Integrations-and-services) is unavailable. The time of the last [restored backup](Backups-and-recovery) matters if the database was restored. It can be earlier than the interruption.
 
-Wait for the clinic lead and operator to confirm which services are available and the time to which records have been recovered. If a restore was necessary, include the interval **before** the outage between the recovery point and the last successful work.
+## Where to look when CARLOS is back
 
-| Work area | Compare with the downtime record |
+| If you were on… | Look here |
 | --- | --- |
-| [Schedule](Appointments-and-schedules) | Reconcile new bookings, moves, arrivals and cancellations. Check provider and date at both ends of a move. |
-| [Chart](Patient-chart-and-encounters) | Look for existing entries and recovered drafts. Preserve the actual event date, author and later entry time according to the clinic’s late-entry policy. |
-| [Prescriptions](Prescription-renewals) and [faxes](Fax-setup-and-delivery) | Check saved orders, pending jobs, recipient and independent confirmation of any fallback delivery. Resolve uncertainty with the prescriber before resending. |
-| [Results](Laboratory-results-and-reports) | Compare the expected list, unmatched queue, report versions and time-sensitive notifications. Identify gaps and confirm review ownership. |
-| [Documents](Documents-and-faxes) and [forms](Forms-and-eForms) | Verify that existing attachments open and a test PDF is readable. Compare page counts before re-uploading. |
-| [Billing](Billing-and-payments) | Check saved bills, generated files and confirmations. Coordinate unresolved submissions with one billing lead. |
+| [Schedule](Appointments-and-schedules) | Appointment History, then the provider’s column on the original and new dates. |
+| [eChart](Patient-chart-and-encounters) | Stored encounter text, the [revision number](Chart-corrections) and any recovered draft. |
+| [Rx](Prescription-renewals) | Saved profile and Reprint history. [Manage Faxes](Fax-setup-and-delivery) has its own job list. |
+| [Inbox](Laboratory-results-and-reports) | Date basis, status and received versions. [Routing](Inbox-routing-and-coverage) affects which provider sees a row. |
+| [Messages](Messenger-and-patient-links) | Sent Messages. A [tickler](Follow-up-and-team-coverage) has a separate service date and status. |
+| [Documents](Documents-and-faxes) and [forms](Forms-and-eForms) | Saved item, attachments, page count and preview. |
+| [Billing](Billing-and-payments) | Saved bills, generated files and payer responses are separate records. |
 
-## Close the incident
-
-The person doing reconciliation records the destination and outcome against each temporary item. Have a second person review discrepancies, duplicates and outstanding critical work. Pass unfinished items to a named colleague with a review time. Retain or dispose of temporary records through the clinic’s records process after reconciliation.
-
-Record the interruption, restored services, unresolved dependencies and changes needed to the downtime plan. If staff still cannot complete a task, return to the fallback process for that task and alert support.
-
-[Team coverage](Follow-up-and-team-coverage) · [Technical recovery](Backups-and-recovery) · [Privacy and audit](Privacy-and-audit)
+If an item is still missing, [Help and support](Help-and-support) lists useful details for a report. For server recovery see [backups and recovery](Backups-and-recovery) and [upgrade recovery](Upgrade-recovery).

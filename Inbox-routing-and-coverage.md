@@ -2,27 +2,27 @@
 
 [Home](Home) / [Clinic administration](Clinic-administration) / [Results](Laboratory-results-and-reports)
 
-A locum orders a test for a patient whose usual doctor is away. The clinic must decide who reviews the result, who follows up and who checks for missed reports. CARLOS can put a copy in the usual doctor’s Inbox. The team still needs to agree on ownership.
+Why can the same report appear in two Inboxes? CARLOS can link an incoming report to the provider named on it and to the patient’s **Most Responsible Provider** (MRP). The clinic setting, the incoming identifiers and the patient match all affect the recipient list.
 
 ## Trace a missing result
 
-1. Confirm the patient, report date, sending system and whether a correction or newer version exists. Check the [Inbox filters and versions](Laboratory-results-and-reports).
-2. Check the ordering or delivered-to provider and the patient’s **Most Responsible Provider** (MRP) in the Master Record. A blank, unknown or inactive MRP cannot receive automatic routing.
-3. Have an authorized staff member check unassigned labs or unclaimed hospital reports. Resolve uncertain matches against the source before attaching a report. If a report is missing or time-sensitive, use the clinic’s escalation process while investigating.
-4. Inspect the recipient list. **Send to MRP** is available for individual items with either clinic setting. Confirm the recipient and agree on one owner for contact and follow-up. Record the handoff in the appropriate task or chart.
+1. Open the [Inbox filters](Laboratory-results-and-reports) and look at the date range and the report version.
+2. Compare the ordering or delivered-to provider with the **MRP** on the Master Record. A blank, unknown or inactive MRP cannot receive automatic routing.
+3. Unassigned labs and unclaimed hospital reports have separate lists.
+4. Open the recipient list. **Send to MRP** is available for individual items with either clinic setting.
 
 <details>
 <summary>Show the forwarding rules reached from Inbox</summary>
 
 ![Lab Report Forwarding Rules with current status, recipients and the incoming report status setting](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/forwarding.png)
 
-*Read Current Forwarding Rules first. Check the receiving provider and incoming report status with the coverage team before making any change.*
+*Current Forwarding Rules shows the receiving provider and status setting.*
 
 </details>
 
 ## Configure the clinic rule
 
-**Administration → Labs/Inbox → Provider Linking Rules** affects the whole clinic. Check the existing setting and discuss the extra workload with receiving clinicians. When approved, change the switch, choose **Save**, then reopen the page to confirm it. The setting does not reroute previously received results. Test these cases in training before changing it.
+**Administration → Labs/Inbox → Provider Linking Rules** affects the whole clinic. **Save** stores the switch setting. Reopening the page shows the current value. The rule leaves previously received results where they are.
 
 ![Provider Linking Rules showing the clinic switch for also routing results to the MRP](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/linking.png)
 
@@ -36,14 +36,22 @@ A locum orders a test for a patient whose usual doctor is away. The clinic must 
 | Staff assign a hospital report (HRM) to a patient | Changes the patient link | Also applies MRP routing and HRM forwarding rules when eligible |
 | Scanned or uploaded eDocument | Follow the document workflow | Unchanged |
 
-If the MRP is already a recipient, automatic linking does not add a second copy for that provider. After correcting a patient match, recheck the report versions and recipients. Escalate any wrong-patient disclosure to the privacy lead.
+If the MRP is already a recipient, automatic linking skips the duplicate. Each version of a report has its own recipient information.
 
 ![Labs and Inbox menu with separate forwarding, provider linking and display settings](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/labs-menu.png)
 
 *Use the control that matches the issue. Forwarding rules and provider linking rules have different effects.*
 
+## Where are the Inbox queues?
+
+Open **Administration → Labs/Inbox → Add New Queue**. Despite the name, it also lists the queues already set up. In our installation there’s just one, called **default**. The text box and **Add** button create a new queue name.
+
+![Add New Inbox Queue showing the name field, Add button and the existing default queue](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/queue-list.png)
+
+*You can read the existing names without adding anything. Provider forwarding has its own settings above.*
+
 ## When one feed repeatedly misses a doctor
 
 Check which identifier that source supplies. MEDITECH and ExcellerisON use the college number, IHAPOI uses the HSO number and ordinary HL7 matching uses the OHIP number. Ask the interface administrator to verify the mapping with a fictional test message. Do not substitute one number for another just to force a match.
 
-[Cover a colleague](Follow-up-and-team-coverage) · [Document intake](Documents-and-faxes) · [Routing specification](https://github.com/carlos-emr/carlos/blob/6835fa59bad1d0febd437c206fd0ea4045b0a69a/docs/provider-linking-rules.md)
+[Find a tickler](Follow-up-and-team-coverage) · [Document intake](Documents-and-faxes) · [Routing specification](https://github.com/carlos-emr/carlos/blob/6835fa59bad1d0febd437c206fd0ea4045b0a69a/docs/provider-linking-rules.md)

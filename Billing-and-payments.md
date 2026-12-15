@@ -1,27 +1,28 @@
-# Billing and payments
+# Find a bill or a payment
 
-[Home](Home) / [Using CARLOS](Using-CARLOS) / [Office staff](Office-staff)
+[Home](Home) / [Office staff](Office-staff) / [Screenshots](Screenshot-capture-queue#billing)
 
-Open billing from an encounter and you will see the patient, provider, service date, and fields configured for the clinic’s province. The claim can then pass through several states: saved, submitted, returned, and eventually reconciled. CARLOS shows those states in different views; your clinic’s billing rules supply the codes and decisions behind them.
+Looking at the patient’s record and can’t find **Billing History**? On a BC installation the link in the left column is **Invoice List**. The billing menus depend on the province selected when the database was created.
 
-## Enter and inspect a claim
+| I want to… | Ontario | British Columbia |
+| --- | --- | --- |
+| Open a patient’s bill | [Billing History](Ontario-billing) | [Invoice List](BC-billing) |
+| Find a bill by date or number | [Billing Correction and Invoice Reports](Ontario-billing-reports) | [Invoice List filters](BC-billing) |
+| See payments | [Payment Received Report](Ontario-billing-reports) | [View Invoice and the balance](BC-payments) |
+| Find file activity and returns | [OHIP files and returns](Ontario-billing) | [Teleplan and reconciliation](BC-billing-reports) |
 
-Open billing from the relevant encounter. The form shows the patient and provider context, date of service, and the code fields available for the configured province. Enter the codes and other claim details supplied by your clinic’s billing process, then use the save or submit control appropriate to your account. Reopen the claim to see what CARLOS retained.
+## What the patient’s list tells you
 
-Choose the provincial workflow before proceeding. [Ontario billing](Ontario-billing) covers OHIP files and returns. [BC billing](BC-billing) covers Teleplan and account reports. The provincial guides explain how to check a claim that appears to have stalled.
+Open the Master Record, then the billing list. Look at the patient name at the top and the date range or search field above the rows. In this example the list has column headings but no matching invoices.
 
-![Billing History with patient banner, invoice number, doctor, appointment date, service code, diagnosis, balance and fee](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/billing-history.png)
+![Billing History with patient banner and columns for invoice number, doctor, appointment date, service code, diagnosis, balance and fee](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/billing-history.png)
 
-*This example has no invoices. Check the correct chart, search field and claim history before entering anything again.*
+*The date and invoice number help distinguish two bills for the same patient.*
 
-## Follow the displayed claim status
+## Does submitted mean paid?
 
-The claim or batch list shows whether a submission is pending or has returned a response. Open the item to see its identifier and current state. A submitted state means CARLOS recorded the submission; it does not itself mean payment. Returned reports, rejections, and remittances have their own entries, which can be compared with the original claim.
+**Submitted** describes the submission. A return or remittance has its own entry. Use the claim or invoice number to find the matching response. For private billing you can see an example where the amount billed stays at 23.00 while [a payment changes the balance to 18.00](BC-payments).
 
-For private invoices or payments, the available screens depend on clinic configuration. The invoice, receipt, and balance views show what CARLOS recorded; questions about codes, fees, or reconciliation belong with the clinic’s billing lead.
+If the window closed unexpectedly, open the original invoice or batch again. Its current status and history show how far the operation got in CARLOS. External delivery can have a separate confirmation.
 
-## Related pages
-
-[Patient registration and demographics](Patient-registration)
-
-**For your technical support team:** [Integrations and services](Integrations-and-services).
+[Patient search](Patient-registration) · [Billing defaults](Personal-preferences) · [Connected services](Integrations-and-services)

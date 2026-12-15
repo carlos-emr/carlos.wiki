@@ -4,6 +4,25 @@
 
 Start with the **date, provider and site** on the day sheet. If the screen shows a group, check the column as well as the time. An available time opens a booking editor. A booked row contains separate links for the appointment, status and chart.
 
+Need a free half hour? [Search for a slot](Find-an-open-appointment). Have the same booking every Tuesday? [See the repeat window and the dates it creates](Repeat-appointments).
+
+## See more on the day sheet
+
+Click the asterisk beside the provider to show the reason alongside the booking. In this example the appointment now reads “Follow-up”. The time and the row links stay put.
+
+![Day sheet with the appointment reason visible beside the row of shortcuts](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/office-reasons.png)
+
+*For a separate list you can print, see the [day sheet report](Day-sheet-report).*
+
+<details>
+<summary>Show Month view</summary>
+
+![Month view with a strip of dates above two monthly calendars](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/month-view.png)
+
+*Month is beside Today in the schedule toolbar.*
+
+</details>
+
 ## Make a booking
 
 ![Make an Appointment showing start time, duration, patient search, status and Add Appointment](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/appointment.png)
@@ -56,6 +75,6 @@ Open the existing booking and use **Cancel Appt** or the cancellation status def
 | No expected hours | Check holidays and the applied [schedule period](Clinic-configuration). |
 | Booking disappeared | Check date, provider, hide-cancelled setting and the patient's appointment history. |
 | Visit was billed before the change | Reconcile [billing history](Billing-and-payments) separately. |
-| Follow-up still needed | Use a dated [tickler](Messages-and-ticklers) so a cancelled visit does not hide unfinished work. |
+| A reminder linked to the patient | [Tickler Manager](Follow-up-and-team-coverage) uses its own service date and status. |
 
-[Visit walkthrough](Patient-visit-walkthrough) · [Patient contact](Patient-contact-and-follow-up) · [Training](Practice-clinic)
+[M, E and Rx](Patient-visit-walkthrough) · [Patient contact](Patient-contact-and-follow-up) · [Training](Practice-clinic)

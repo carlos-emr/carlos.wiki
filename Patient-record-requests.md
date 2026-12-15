@@ -1,33 +1,43 @@
-# Requests for patient records
+# Print Notes and choose chart sections
 
-[Home](Home) / [Using CARLOS](Using-CARLOS) / [Office staff](Office-staff)
+[Home](Home) / [eChart](Patient-chart-and-encounters)
 
-The patient chart has several print routes, and they do not all produce the same material. In the eChart, **Print Notes** can produce a PDF of notes with selected chart sections. Documents and completed eForms live in their own areas. The clinic’s records process determines what may be included in a copy and how it is released.
+What does **All** include? In the eChart print window it means all the notes. The little printers beside **CPP**, **Rx**, **Labs**, **Preventions** and **Allergies** work independently.
 
-## Confirm the scope before assembling a copy
+## Where’s the print window?
 
-1. Verify the requester’s identity, authority, patient identifiers, date range and approved destination through the clinic’s records process. Clarify whether the request covers notes, test reports, forms, correspondence, imaging reports or a transfer to another clinician.
-2. Record the authorized scope, responsible reviewer and due date in the approved request log. Escalate disputed authority, restrictions or third-party material to the records lead before releasing anything.
-3. Create a checklist of requested sections. Review each section against the same patient and date range. Record any missing items and who will look for them.
+Click **Print Notes** below the editor. A small panel pops up just above the button, near the lower right of the middle column. It’s easy to miss on a busy chart.
 
-## Print notes from the eChart
+![eChart with the Print Dialog open above the bottom row of note controls](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/print-panel.png)
 
-Open the eChart and choose **Print Notes**. Its dialog offers selected notes, all notes, or notes in a date range. Separate print icons can add the cumulative patient profile (CPP), prescriptions, labs, preventions, and allergies. Check the selected option and each icon before producing the PDF; the dialog does not add documents or eForms to that output.
+*Look for the small purple panel near the bottom of the chart.*
 
-## Find other chart material
+## Pick the notes
 
-The Documents and eForms sections let you open those saved items separately. A record copy may therefore involve more than the PDF produced by **Print Notes**. Use the available print or download control for each item your clinic has chosen to include. CARLOS does not make the note-print dialog a single export of every chart section.
+- **Selected** uses the individual notes you’ve selected in the chart.
+- **All** includes the notes without a date restriction.
+- **Dates** uses the **From** and **To** fields. Use the calendar icons or click **Today** to fill in both ends of the range with today’s date.
 
-## Check the output
+![Print Dialog with All selected and grey printer icons beside the five extra chart sections](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/print-all.png)
 
-Open the generated PDF to see what the note-print selection produced. Its patient header, dates, and section headings help you compare the output with the choices in the dialog. A PDF already generated from the chart is a separate file; changing a chart entry afterward does not alter that copy.
+*The filled circle marks the current choice.*
 
-Compare the assembled copy with the checklist. Inspect names on every page, page order, attachment counts, signatures and any approved redactions. Use the approved delivery channel, record the recipient, release date, contents and receipt, and handle working copies according to policy. If a destination or patient is wrong, stop and follow the [privacy incident procedure](Privacy-and-audit).
+![Dates selected with 15-Dec-2026 in both date fields after clicking Today](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/date-print.png)
 
-If the request leads to an outgoing fax or another document, [Documents and faxes](Documents-and-faxes) explains its preview and delivery status. Technical staff planning a move between systems can use [Data import and export](Data-import-and-export); that is a different kind of transfer.
+*For one day, the two dates are the same.*
 
-## Related pages
+## Add the profile or other sections
 
-[Documents and faxes](Documents-and-faxes) · [Patient contact and follow-up](Patient-contact-and-follow-up) · [Privacy and audit](Privacy-and-audit)
+Click the printer next to a section. It turns green when included. **CPP** stands for cumulative patient profile. In this example we’ve switched back to **All** and added the CPP. The dates are still visible in the boxes, so read the radio button as well as the dates.
 
-**For technical staff:** [Data import and export](Data-import-and-export) covers transfers between systems.
+![All selected with only the printer beside CPP highlighted in green and both date fields still populated](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/print-sections.png)
+
+*This combination requests all notes plus the profile.*
+
+**Print** requests the PDF. **Cancel** closes the panel. The pictures here show the selection controls. The layout of the resulting PDF can vary with the chart.
+
+## Where are the attachments?
+
+[Documents](Documents-and-faxes) and saved [eForms](Forms-and-eForms) open from their own chart sections. You won’t find a Documents or eForms switch among those five printers. For labels and envelopes, start in the [Master Record](Master-Record-and-addresses).
+
+[Note history](Chart-corrections) · [Data import and export](Data-import-and-export) · [Privacy and audit](Privacy-and-audit)

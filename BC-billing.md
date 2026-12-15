@@ -1,29 +1,68 @@
-# BC invoices, payments and Teleplan
+# BC billing in CARLOS
 
-[Home](Home) / [Office staff](Office-staff) / [Billing](Billing-and-payments)
+[Home](Home) / [Billing](Billing-and-payments) / British Columbia
 
-Start on a BC installation with billing access and the provider's approved billing details. The clinic decides which service, diagnosis, payer and adjustment apply. Keep each invoice and payment tied to its own patient and line, especially if you have two billing windows open.
+Looking for **Billing History**? On a BC installation, look under **Billing** on the left side of the Master Record. You’ll see **Invoice List**, **Check Eligibility** and **Create Invoice**. Once you open **Invoice List**, the heading changes to **Edit Invoices**. You’re in the right place.
+
+![BC Master Record with Invoice List, Check Eligibility and Create Invoice in the Billing section](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/bc-record.png)
+
+*These screens come from a BC installation with fictional demonstration records. The province shown in a patient address can differ from the server’s billing province.*
+
+[Open a bill](#find-an-invoice) · [See a partial payment](BC-payments) · [Teleplan and reports](BC-billing-reports)
+
+## Start a new invoice
+
+Use **Create Invoice** to open **BC Billing**. The patient’s name stays at the top. **E-Chart** and **Invoice List** are links back to this patient’s other records.
+
+![BC Billing with billing form and type selectors, service dates, referral and code fields and Continue](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/bc-invoice.png)
+
+*Billing Form changes the set of choices on the page. Billing Type has a separate selector for MSP, WCB, ICBC, Private and Do Not Bill.*
+
+The magnifying glasses do different jobs. One beside a referral field opens the doctor lookup. One beside a service field opens **Service Code Search**. The **.5** button beside a unit field enters a half unit in that particular row.
+
+<details>
+<summary>Show the service code lookup</summary>
+
+![Service Code Search with Code and Description columns](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/bc-service.png)
+
+*The lookup can return a code to the invoice. This example shows the empty search state.*
+
+</details>
+
+<details>
+<summary>Show the referral doctor lookup</summary>
+
+![Referral Doctor search showing Code, Name, Specialty, City and Phone](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/bc-doctors.png)
+
+*The referral lookup shows contact information alongside the code.*
+
+</details>
+
+**Continue** moves to the next part of bill entry. The buttons and fields you see there depend on the billing type. The [BC payments example](BC-payments) starts with a saved private invoice.
+
+## Find an invoice
+
+Open **Invoice List**. Read **Results for Demographic** at the top. In the training example there’s one private invoice.
+
+![Edit Invoices filtered to one patient with a private invoice and columns for amount, paid and owed](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/bc-invoices.png)
+
+*The amount is 23.00. Nothing has been posted to it yet. The Paid column is zero and Owed is 23.00.*
+
+- The **MSP**, **WCB**, **Private** and **ICBC** boxes limit the types displayed.
+- The provider and service date fields narrow the list further. **All** in the status row applies to status. The other filters still count.
+- **Create Report** refreshes the list. **Edit** at the end of a row opens that bill.
+- The boxes at the left select rows for the actions below the table. **Settle** and **Reprocess And Resubmit** act on selected entries.
 
 ## Review or adjust an invoice
 
-1. Open the patient's **Master Record → Billing → Invoice List**. The Bill Status view is scoped to this patient. Verify the service date, physician, bill number and status.
-2. Select **Edit** for the intended bill. Check existing **Billing Notes** before changing fields. Review the amount and the reason for the adjustment with the billing lead.
-3. Confirm the intended action. **Settle Bill** records a settlement and writes billing history. Use it only when the account is ready for settlement.
-4. Reopen the same bill. Check status, retained notes, amount and history. An unexpected state after a lost response warrants checking history before another adjustment.
+The **Correction** screen includes the office claim number, patient information, billing information, codes, **Billing Notes** and **Bill Transaction History**. **View Invoice** is at the top in the patient information area.
 
-## Record a payment
+![BC Correction screen with View Invoice at the top, billing fields and diagnostic codes below](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/bc-adjust.png)
 
-From the adjustment screen choose **View Invoice → Receive Payment**. Confirm that the displayed bill and line match the payment. If the method list is empty or the invoice details are missing, close the popup and reopen from the correct bill.
+*Use View Invoice to see the itemised amount. Scroll down to see billing notes and the transaction history.*
 
-Choose the approved payment method, check the date and enter the amount once. Compare the receipt and outstanding balance with the original amount. Review adjustments with their signs intact. In a rehearsal, include a partial payment and a negative entry approved by the billing lead. A negative amount needs a documented reason.
+**Reprocess Bill**, **Resubmit Bill**, **Reprocess and Resubmit Bill** and **Settle Bill** are separate actions. **Settle Bill** records a settlement in the billing history. To see payments on a private invoice, open **View Invoice**. **Receive Payment** starts a new payment entry.
 
-## Prepare a Teleplan batch
+If the window closes during an adjustment, reopen the same bill. Compare the office claim number, status and **Bill Transaction History** before repeating a change.
 
-1. From **Administration → Billing**, choose the Teleplan simulation, select the billing physician and choose **Create Report**. Compare the proposed claims with the expected period, dates and amounts.
-2. Reconcile omissions and warnings. Check claims with whole-dollar and single-decimal amounts down to the cent. Review ambiguous WCB entries separately. Resolve unexpected empty output before generation.
-3. Use the generation screen only after approval. The same **Create Report** wording on that screen creates a file and activity record and updates claim status. Check the generated report and activity list.
-4. Treat **Send** as a separate external action. If transmission is uncertain, match the original file and sequence with the remote response before taking further action. Keep a record of returns, rejects and unsettled balances.
-
-For training, stop at simulation. Do not use a live payer connection to practise. An office changing province needs an operator-led migration assessment because province is selected when the database is created.
-
-[Payments overview](Billing-and-payments) · [Requirements](Requirements-and-compatibility) · [Request support](Help-and-support)
+[Record a payment and see the balance](BC-payments) · [Find a billing report](BC-billing-reports) · [Ontario billing](Ontario-billing)

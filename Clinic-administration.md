@@ -10,6 +10,14 @@ The settings inside CARLOS shape the work everyone else sees. This section is fo
 
 For a new installation, [Prepare your clinic for CARLOS](Preparing-your-clinic) maps the shared settings to the screens staff use. For an account or access question, [Accounts, roles, and access](Accounts-roles-and-access) shows the Administration views involved.
 
+## Which setting changes what I see?
+
+- A name missing from a consultant list? [Open the service and its members](Consultation-directory).
+- A field missing from Vitals? [See the measurement group](Measurement-groups).
+- A stop sign beside a booking? [Find the two notification settings](Recall-and-annual-review).
+- A report a colleague can see? [Check the group in the Template Library](Report-by-template).
+- A colour, duration or list of providers on the schedule? [See status codes, appointment types and groups](Clinic-configuration).
+
 ## In this guide
 
 Use these guides for the settings and shared work your clinic manages inside CARLOS.

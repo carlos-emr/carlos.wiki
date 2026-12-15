@@ -71,6 +71,22 @@ Playwright captured the working application using synthetic data. Separate exerc
 
 For the [installer walkthrough](Installer-questions), a separate Ubuntu 26.04 environment ran `dpkg-preconfigure` with the candidate package and the dialog frontend. The email question belongs to the ACME branch. The illustrated prompts and real command output were captured in a terminal and rendered with xterm.js and Chromium. The actual package installations used preselected answers. The screenshots do not establish certificate issuance or a successful public deployment.
 
+### More illustrated examples on Ontario and BC installations
+
+We used Playwright with two isolated Ubuntu 26.04 installations of the same local beta11 build. The clinic names, patients, entries and amounts in these examples are fictional.
+
+| Area | What we saw in the application |
+| --- | --- |
+| [Schedule](Repeat-appointments) | A search for three openings supplied start times to the booking editor. A weekly repeat of a 15 December appointment added 22 and 29 December and 5 January to Appointment History. |
+| [Contacts](Contacts-and-care-team) | Reopened a Master Record after an extension change, viewed phone and address history and checked a linked contact in the eChart team window. |
+| [Notes](Chart-corrections) | Signed a practice note, edited it, signed again and opened the revision number. Both versions appeared in Note Revision History. The [Print Notes](Patient-record-requests) images document the selector, date fields and section icons. They don’t validate a complete chart export. |
+| [Measurements](Measurement-history) | A sample value appeared in the open editor, the previous-value row and the history table. The Vitals group in Administration listed the same five types as the input window. |
+| [Messenger](Messenger-and-patient-links) | Sent a linked message to the same demo account. Opened the Inbox item, the chart list and the reply editor. |
+| [Templates](Report-by-template) | Ran a local roster template. The 24 demo rows narrowed to one when filtered by provider type. |
+| [BC billing](BC-payments) | The BC schema was installed separately. First login and `carlos-ctl check` passed. We loaded a fictional private invoice of 23.00 as test data and recorded a cash payment of 5.00 in the browser. Both the invoice and list showed 18.00 owing. This checks the local payment display and arithmetic, without testing invoice creation, MSP codes, remittance handling or Teleplan delivery. |
+
+We also opened configuration and lookup screens for the illustrated guides. Screens showing controls alone do not establish that an external lookup, merge, upload, transmission, print or administrative change completed.
+
 ## Documentation checks
 
 The manual’s page links and section anchors were checked locally, including reachability from Home, Contents and the sidebar. Source file links were compared with the pinned trees. A local Markdown preview in Chromium at 390 and 1,240 pixels checked the headings, collapsible navigation, link text, images and page widths. GitHub supplies its own styling.

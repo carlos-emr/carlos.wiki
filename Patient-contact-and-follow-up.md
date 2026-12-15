@@ -1,28 +1,53 @@
-# Change a contact number and follow up
+# Change a phone number and find the previous one
 
 [Home](Home) / [Office staff](Office-staff) / [Master Record](Master-Record-and-addresses)
 
-A number in a chart tells you where someone could be reached. Check the patient's communication preferences and the clinic's permissions for this particular contact before using it. A shared number can reach another household member.
+You’ve just changed an extension. Where did the old one go? Open the patient’s **Master Record** and look for **History** beside the number. Each phone field has its own history.
 
-## Update the number
+## Change the number
 
-1. From the Master Record, check the identity banner and open **Edit**. Find the phone field that actually changed. Check the extension and any preferred number separately.
-2. Enter a complete number including the area code. A North American number such as `(604) 555-0123 x22` can display as `604-555-0123 ext. 22`. Include the country code for international numbers.
-3. Save and reopen the record. Check the digits, extension and preferred number. Review the number displayed in the eChart header, which can favour a marked preferred number or cell phone.
-4. Check any outgoing document or job already prepared. Historical letters, forms, billing records and queued faxes keep their original snapshots. A corrected Master Record cannot change a job that has already left it.
+1. Click **Edit**. In **Contact Information**, find **Phone (H)**, **Phone (W)** or **Cell Phone**.
+2. Put the extension in **Ext** beside its number. The **Preferred** boxes and **Phone Comment** are separate controls.
+3. Choose **Update Record**. In the display view the extension follows the phone number.
 
-If a contact is uncertain after migration, check the original recorded value with the clinic's records lead. Local numbers from different area codes need individual confirmation. A successful formatting change tells you nothing about whether the recipient is still correct.
+<details>
+<summary>Show where Contact Information sits on the full edit screen</summary>
 
-![Edit view with separate mailing and residential addresses, phone extensions and preferred contact boxes](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/recordedit.png)
+![Master Record editor showing mailing and residential address rows above the phone fields](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/recordedit.png)
 
-*Check which field changed. · Beta11 demo*
+*Look for the Contact Information heading just below the name fields. This wider example uses another fictional record.*
 
-## Record the contact and next action
+</details>
 
-For a request to move a visit, review the original appointment before offering another time. Record the contact outcome in the location your clinic uses for that purpose. Keep any clinical details in the appropriate clinical record. Use the appointment editor to record an agreed change and confirm the new slot on the schedule.
+![Contact Information during an edit with a fictional home number and 22 in the adjacent extension field](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/jo-contact.png)
 
-When another action remains, create a patient-linked [tickler](Messages-and-ticklers). Assign it to the intended person, set the due date and write a specific next action, such as “Confirm the new appointment time through the agreed contact method.” Reopen the list with that assignee and date included. Keep the item open until the outcome is recorded according to clinic policy.
+*Here the home extension is 22. The work phone and its extension are blank.*
 
-If a fax was queued to an incorrect number, notify the responsible team promptly through the clinic's privacy procedure. Check **Manage Faxes** with an authorised colleague. Avoid resending while the first attempt is unresolved.
+![Saved Master Record showing the formatted home number and extension 22 under Contact Information](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/jo-saved.png)
 
-[Privacy and audit](Privacy-and-audit) · [Team coverage](Follow-up-and-team-coverage) · [Documents and faxes](Documents-and-faxes)
+*The letter H means home. W means work. Each History link opens the values for its own field.*
+
+## Show me the previous value
+
+We changed the home number a second time, this time with extension **45**. **Phone (H) → History** now shows the two dated entries. **Close** or **Esc** returns to the record.
+
+![Home phone History with two numbers and their different extensions](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/phone-history.png)
+
+*Both edits were made on the same day. Compare the number and extension as well as the date.*
+
+**Address → History** works in the same way. In this example the unit changed from 2 to 3. You can read a previous address here without opening the edit form.
+
+![Address History showing two fictional unit numbers on Example Street](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/past-address.png)
+
+*The dialog title changes with the History link you clicked.*
+
+## I’m looking for something else
+
+| If you’re looking for… | Open |
+| --- | --- |
+| A relative’s or another person’s number | [Manage Contacts](Contacts-and-care-team) |
+| The number shown at the top of the chart | [eChart display settings](Chart-display-and-ChartSpace). A preferred number can take precedence. |
+| The old address on a letter | [The saved letter](Letters-and-templates). A change to demographics doesn’t rewrite a previously generated PDF. |
+| An internal message linked to this chart | [Messenger](Messenger-and-patient-links) |
+| A dated task | [Tickler Manager](Follow-up-and-team-coverage) |
+| A value flagged during an upgrade | [Phone numbers to review](Phone-and-fax-review) |

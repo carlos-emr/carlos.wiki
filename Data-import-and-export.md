@@ -16,7 +16,7 @@ This built-in importer is experimental and requires an unused CARLOS installatio
 
 ## Define the transfer before moving data
 
-Agree whether this is a clinic migration, a report export, or a single patient's requested record copy. Name the source and destination, authorized people, data categories, date range, identifiers, and accepted format. A copy assembled from one patient’s chart sections is a different job from transferring a working clinic database. Use [Requests for patient records](Patient-record-requests) for the office use of chart printing.
+Agree whether this is a clinic migration, a report export, or a single patient's requested record copy. Name the source and destination, authorized people, data categories, date range, identifiers, and accepted format. A copy assembled from one patient’s chart sections is a different job from transferring a working clinic database. Use [Print Notes and chart sections](Patient-record-requests) for the office use of chart printing.
 
 For a migration, inventory patients, encounters, documents, forms, results, medication history, and provider links. Check what the target release can import and what needs manual review. Rehearse with a protected copy, record counts and sample records, and test real clinic tasks on the destination. Agree a cutover time, what happens to work entered after the copy, and how to return to the source if verification fails.
 
@@ -28,4 +28,4 @@ Include attachments, relationships, and open work in the reconciliation, not onl
 
 [Prepare your clinic for CARLOS](Preparing-your-clinic) · [Reporting and data quality](Reporting-and-data-quality) · [Upgrades and migration](Upgrades-and-migration)
 
-For the office workflow when someone requests a copy of a chart, see [Requests for patient records](Patient-record-requests).
+For the office workflow when someone requests a copy of a chart, see [Print Notes and chart sections](Patient-record-requests).

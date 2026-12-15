@@ -4,6 +4,8 @@
 
 Use this page for an Ontario installation. The clinic's billing lead supplies current fee rules, service codes, program and authorization. Keep a claim identifier and its batch or return reference in the approved billing system. A name and service date alone can match several bill lines.
 
+For an existing number or a date range, [find an invoice, payment or year-end statement](Ontario-billing-reports).
+
 ## Enter and verify one visit
 
 1. Open billing from the intended scheduled visit. Check the patient's coverage, service date, billing provider, group and location. A visit entered later may have a different service date from today's date.

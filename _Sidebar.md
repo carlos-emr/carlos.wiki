@@ -13,8 +13,8 @@
 - [Your first day](Your-first-day)
 - [Signing in and navigation](Signing-in-and-navigation)
 - [Set up personal preferences](Personal-preferences)
-- [Follow a patient visit](Patient-visit-walkthrough)
-- [Practise a clinic day](Practice-clinic)
+- [One patient, three windows](Patient-visit-walkthrough)
+- [Five things to try](Practice-clinic)
 - [Quick reference](Training-and-quick-reference)
 
 </details>
@@ -24,18 +24,26 @@
 
 - [Office staff overview](Office-staff)
 - [Appointments and schedules](Appointments-and-schedules)
+- [Find the next opening](Find-an-open-appointment)
+- [Repeat a booking](Repeat-appointments)
+- [Day sheet report](Day-sheet-report)
 - [Patient registration](Patient-registration)
 - [Master Record and addresses](Master-Record-and-addresses)
+- [Contacts and care team](Contacts-and-care-team)
 - [Duplicates and consent](Duplicate-records-and-consent)
 - [Billing and payments](Billing-and-payments)
 - [Ontario billing](Ontario-billing)
+- [Ontario invoice and payment reports](Ontario-billing-reports)
 - [BC billing](BC-billing)
+- [BC invoice payments](BC-payments)
+- [BC billing reports](BC-billing-reports)
 - [Documents and faxes](Documents-and-faxes)
 - [Annotate a document](Annotate-a-document)
 - [Patient letters](Letters-and-templates)
 - [Messages and ticklers](Messages-and-ticklers)
-- [Patient contact and follow-up](Patient-contact-and-follow-up)
-- [Requests for patient records](Patient-record-requests)
+- [Messenger and patient links](Messenger-and-patient-links)
+- [Phone and address history](Patient-contact-and-follow-up)
+- [Print Notes and chart sections](Patient-record-requests)
 
 </details>
 
@@ -53,10 +61,11 @@
 - [Referrals and consultations](Referrals-and-consultations)
 - [Clinical programs and waitlists](Clinical-programs-and-waitlists)
 - [Forms and eForms](Forms-and-eForms)
-- [Preventive care and measurements](Preventive-care-and-measurements)
-- [Recall and annual review](Recall-and-annual-review)
-- [Follow-up and team coverage](Follow-up-and-team-coverage)
-- [Correct a chart entry](Chart-corrections)
+- [Measurements and Preventions](Preventive-care-and-measurements)
+- [Measurement history](Measurement-history)
+- [Prevention reminders and reports](Recall-and-annual-review)
+- [Tickler filters and attachments](Follow-up-and-team-coverage)
+- [Note revision history](Chart-corrections)
 
 </details>
 
@@ -67,10 +76,13 @@
 - [Prepare your clinic](Preparing-your-clinic)
 - [Accounts and access](Accounts-roles-and-access)
 - [Clinic configuration](Clinic-configuration)
+- [Measurement groups](Measurement-groups)
+- [Consultation directory](Consultation-directory)
 - [Phone and fax review](Phone-and-fax-review)
 - [Fax setup and delivery](Fax-setup-and-delivery)
 - [Forms and templates](Form-template-management)
 - [Reporting and data quality](Reporting-and-data-quality)
+- [Report by Template](Report-by-template)
 - [Privacy and audit](Privacy-and-audit)
 
 </details>

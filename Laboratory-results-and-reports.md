@@ -1,6 +1,6 @@
-# Find, match and review an incoming report
+# Find an incoming report in the Inbox
 
-[Home](Home) / [Clinical staff](Clinical-staff) / [Team coverage](Follow-up-and-team-coverage)
+[Home](Home) / [Clinical staff](Clinical-staff) / [Tickler Manager](Follow-up-and-team-coverage)
 
 Open **Inbox** from the schedule. Check whose work you are viewing before changing filters. A missing row can reflect a filter, an unmatched patient, a routing issue or a report that has not arrived.
 
@@ -10,10 +10,10 @@ Open **Inbox** from the schedule. Check whose work you are viewing before changi
 
 *The demo queue is empty. Check the filters before deciding a report is missing. · Beta11 demo*
 
-1. In list mode, check provider, status, category and dates. Choose **Specific Patients** to narrow by surname and health number. Compare the full identifiers in the opened report because a search can match part of a number.
-2. Select **Search**. Check the date basis used by the clinic. An April observation received in May may fall in a different search period depending on whether the system uses service or observation dates, or received or created dates.
-3. To find older reviewed items choose **Acknowledged** in the search panel. The toolbar's **Acknowledged today** toggle is for acknowledgements made today. For broader coverage use **Any provider** only where authorised.
-4. Open the row and confirm patient, source, ordering or responsible provider, specimen or observation date and report status. Compare the current and previous versions, corrected values, comments, critical flags and attachments. An earlier acknowledgement cannot tell you whether anyone reviewed the correction.
+1. In list mode, check provider, status, category and dates. **Specific Patients** narrows the list by surname and health number. A search can match part of a number.
+2. Click **Search**. An April observation received in May can fall in either month depending on whether the search uses service or observation dates, or received or created dates.
+3. **Acknowledged** in the search panel includes older items. The **Acknowledged today** toolbar toggle is limited to today’s acknowledgements. **Any provider** broadens the provider filter within your permissions.
+4. Open the row to see the report header, dates, comments, flags and attachments. A corrected version can have a different status from an earlier one.
 
 ![Inbox Search expanded with linked provider, patient, range, type, review status and result filters](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/inbox-filters.png)
 
@@ -21,7 +21,7 @@ Open **Inbox** from the schedule. Check whose work you are viewing before changi
 
 ![Populated training Inbox showing document, lab and HRM counts and result rows](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/inbox-any.png)
 
-*In this example, the wider authorized search returned documents, labs and hospital reports. Confirm the assigned reviewer before acting.*
+*This search returned documents, lab reports and hospital reports in the same list.*
 
 <details>
 <summary>Show an opened lab report</summary>
@@ -34,24 +34,25 @@ Open **Inbox** from the schedule. Check whose work you are viewing before changi
 
 ## If a report is unmatched
 
-Check the matching state in the report. The matching window can search for an existing demographic. Use independent identifiers and verify the actual report against the Master Record. Avoid relying on colour or selecting the first similar name. If the match is ambiguous, keep it unresolved and contact the person responsible for reconciliation.
+The matching window searches the [Master Record](Master-Record-and-addresses) list. The name and identifiers on the incoming report come from the sender. The patient linked in CARLOS appears separately.
 
-Where registration is required, [check for an existing record](Patient-registration) before starting a new chart. A suspected incorrect match should go through the clinic's correction and privacy process. Keep the source report available to the authorised reviewer.
+For search by another identifier or by part of a birth date, see [Patient Search](Patient-registration).
 
 <details>
 <summary>Show an incoming hospital report</summary>
 
 ![Fictional HRM report with demographics, linked chart, assigned providers and report class](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/hospital-report.png)
 
-*Review the reported identity alongside the linked patient and assigned providers. Escalate discrepancies before review or filing.*
+*The hospital report shows the reported identity, linked patient and assigned providers.*
 
 </details>
 
-## Record review and follow-up
+## Read, acknowledged and forwarded
 
-- Opening a report may change its read state. Use the review or acknowledgement control only for the action you actually completed. Refresh the relevant queue and check the resulting state for the intended provider.
-- When forwarding, check the destination and the receipt for the **selected report**. Do not infer receipt from a different item or assume all reviewers' states changed.
-- Record the clinical interpretation and response in the appropriate chart entry. For work that remains, create a patient-linked [tickler](Messages-and-ticklers) with an owner and due date. Attach the report where appropriate and verify that the recipient can open it.
-- For a missing expected result, compare the date range, category, alternate review states, patient chart and unmatched intake. Use the clinic's escalation procedure for urgent or overdue results. Ask technical support to investigate the feed if needed.
+Opening an item can change its read state. **Acknowledged** is a separate status. Refresh the list under the same provider and check the status filter to see where the row appears.
 
-[Check provider routing](Inbox-routing-and-coverage) · [Document intake](Documents-and-faxes) · [Patient contact](Patient-contact-and-follow-up) · [Clinical handover](Follow-up-and-team-coverage) · [Integrations](Integrations-and-services)
+Forwarding applies to the selected report. The recipient and receipt apply to that item. For automatic forwarding and the responsible provider setting, see [Inbox routing](Inbox-routing-and-coverage).
+
+You can also [link a report to a tickler](Follow-up-and-team-coverage) from the attachment picker. The tickler’s service date and assignee are stored on that task.
+
+[Check provider routing](Inbox-routing-and-coverage) · [Document intake](Documents-and-faxes) · [Patient contact](Patient-contact-and-follow-up) · [Tickler attachments](Follow-up-and-team-coverage) · [Integrations](Integrations-and-services)

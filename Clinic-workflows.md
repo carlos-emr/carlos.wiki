@@ -1,15 +1,15 @@
-# Clinic workflows
+# How the CARLOS screens fit together
 
 [Home](Home) / [Using CARLOS](Using-CARLOS)
 
-The same patient may appear on the schedule, in the eChart, and later in the Inbox or a tickler list. Each screen holds a different part of the record. The tables below help you find the right CARLOS view when a clinic task crosses those areas; your clinic determines how the work itself is organized.
+The same patient may appear on the schedule, in the eChart, and later in the Inbox or a tickler list. Each screen holds a different part of the record. The links below take you to the screen that holds each item.
 
 ## During a visit
 
 | If you are looking for | Open | Related view |
 | --- | --- | --- |
 | Booking or arrival status | [Appointments and schedules](Appointments-and-schedules) | [Patient registration](Patient-registration) for demographics. |
-| The current encounter | [Charts and encounter notes](Patient-chart-and-encounters) | [Follow a patient visit](Patient-visit-walkthrough) for the route from schedule to chart. |
+| The current encounter | [Charts and encounter notes](Patient-chart-and-encounters) | [One patient, three windows](Patient-visit-walkthrough) for the shortcuts on a schedule search result. |
 | A prescription or allergy entry | [Medications and allergies](Medications-and-allergies) | The patient chart for saved history. |
 | A completed form or measurement | [Forms and eForms](Forms-and-eForms) or [measurements](Preventive-care-and-measurements) | The saved chart entry and its history. |
 | A claim | [Billing and payments](Billing-and-payments) | The encounter and returned claim status. |
@@ -21,9 +21,9 @@ The same patient may appear on the schedule, in the eChart, and later in the Inb
 | An incoming result | [Laboratory results and reports](Laboratory-results-and-reports) | The patient chart or a linked [tickler](Follow-up-and-team-coverage). |
 | A consultation request or report | [Referrals and consultations](Referrals-and-consultations) | [Documents and faxes](Documents-and-faxes) for outgoing and incoming copies. |
 | A patient call or staff message | [Patient contact](Patient-contact-and-follow-up) or [messages](Messages-and-ticklers) | The chart or tickler list, if an item was saved there. |
-| A requested copy of a record | [Requests for patient records](Patient-record-requests) | The eChart **Print Notes** PDF and other chart sections. |
-| Items visible during colleague coverage | [Follow-up and team coverage](Follow-up-and-team-coverage) | The Inbox and tickler list for the permitted account or provider. |
-| An entry’s edit history | [Correct a chart entry](Chart-corrections) | [Privacy and audit](Privacy-and-audit) for authorized event views. |
+| A requested copy of a record | [Print Notes and chart sections](Patient-record-requests) | The eChart **Print Notes** PDF and other chart sections. |
+| A task assigned to a particular person | [Tickler filters and attachments](Follow-up-and-team-coverage) | The **Creator**, **MRP** and **Assigned To** filters work independently. |
+| An entry’s edit history | [Note revision history](Chart-corrections) | [Privacy and audit](Privacy-and-audit) for authorized event views. |
 
 ## If a screen or item is missing
 

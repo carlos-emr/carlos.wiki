@@ -16,4 +16,4 @@ If a feature is absent, note the account role, clinic configuration, and exact C
 
 ## Related pages
 
-[Clinic configuration](Clinic-configuration) · [Follow a patient visit](Patient-visit-walkthrough) · [When CARLOS is unavailable](Downtime-and-return-to-service)
+[Clinic configuration](Clinic-configuration) · [One patient, three windows](Patient-visit-walkthrough) · [When CARLOS is unavailable](Downtime-and-return-to-service)

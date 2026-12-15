@@ -1,61 +1,73 @@
-# Review allergies and prepare a prescription
+# Find your way around Rx and Allergies
 
-[Home](Home) / [Clinical staff](Clinical-staff) / [Renewals and reprints](Prescription-renewals)
+[Home](Home) / [eChart](Patient-chart-and-encounters) / [ReRx and Reprint](Prescription-renewals)
 
-Confirm the patient in **each** prescribing window. Compare the chart with the history obtained by the clinician. An empty allergy list leaves the history unresolved. This page explains the software controls. The prescriber is responsible for the clinical decision and any independent checks.
+Click **Rx** beside a name on the schedule, **Prescriptions** in the Master Record or **+** beside **Prescriptions** in the eChart. The window has its own patient name and birth date at the top. That’s useful when you have more than one window open.
 
-## Record or correct an allergy
+![Prescription profile with Drug Name, pharmacy selector, ReRx column and medication history](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/rx.png)
+
+*Drug Name is at the top. The existing entries are in the table below.*
+
+## How the search box works
+
+Start typing in **Drug Name**. The list drops down over the profile. The choices below the field include **All**, **Brand**, **Ingredient** and **Natural**. If the search list never appears, the [DrugRef service](Integrations-and-services) is one place to check.
+
+![Drug Name field with matching suggestions displayed over Jo’s empty profile](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/rx-picks.png)
+
+*The suggestions belong to the search box. The table underneath hasn’t changed.*
+
+Use the up and down arrows to move through the list. The blue row is the current highlight. **Enter** selects the highlighted suggestion.
+
+![A single suggestion highlighted in blue after pressing the down arrow](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/rx-move.png)
+
+*Moving the highlight leaves the search list open.*
+
+What happens if you press **Tab**? In this example the list closed, the search field cleared and no editor card opened.
+
+![Same profile after Tab closed the suggestion list without adding a card](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/rx-leave.png)
+
+*The empty profile is visible again.*
+
+## What’s on an editor card?
+
+A card has fields for instructions, quantity, repeats and dates. Leaving the instructions field can trigger a calculation. A manually typed quantity can remain after a change to the text. The [quantity calculation reference](https://github.com/carlos-emr/carlos/blob/6835fa59bad1d0febd437c206fd0ea4045b0a69a/docs/rx/prescribing-quantity-calculation.md) explains which values CARLOS can fill in.
+
+See [ReRx, staging and Reprint](Prescription-renewals) for a card beside the original profile and a look at the output controls.
+
+## Where are the allergy details?
+
+Open **Allergies** in the eChart. Existing entries appear with their amendment links. Search categories and **Custom Allergy** are on this screen too. An amendment keeps the previous entry in the archive. Archiving removes an entry from the active display.
 
 ![Allergy profile with existing entries, amendment links and search categories](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/allergy.png)
 
-*Review active entries, reaction descriptions and severity before adding or changing anything.*
+*The active list and the search area share one window.*
 
-1. In the eChart open **Allergies**. Review existing entries, including the allergen, reaction and timing, before adding another.
-2. Search for the allergen and verify the selected product or class. For an appropriate custom entry, type a description and choose **Custom Allergy**. Read the confirmation before continuing. A custom description may have limited automated checking.
-3. Check the drug or non-drug classification, reaction, severity, onset, life stage and start date against the history. Enter only information you can support. Save and reopen the list.
-4. To correct the entry, use its amendment action. Verify the replacement and check the archived original. Archiving alone removes an item from the active list. Review that consequence before confirming.
+**Custom Allergy** uses free text. The editor also has fields for classification, reaction, severity, onset, life stage and start date. A custom description may have limited automated checking.
+
+![Custom Allergy form showing classification, reaction, onset and severity fields](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/allergy-detail.png)
+
+*The training example shows the editor before saving.*
+
+### What do the two class shortcuts store?
+
+| Shortcut | Class recorded by CARLOS |
+| --- | --- |
+| Penicillin | PENICILLINS (`J01C`) |
+| Sulfa | SULFONAMIDES (`J01E`) |
+
+CARLOS can match a stored class and also look up ingredients using the drug identification number (DIN). **Not checked** means a check is incomplete. You can see that message and a class warning on the same screen. [How CARLOS matches allergy shortcuts](https://github.com/carlos-emr/carlos/blob/6835fa59bad1d0febd437c206fd0ea4045b0a69a/docs/rx-allergy-shortcuts.md)
+
+## What opens when I click Discon?
+
+**Discon** opens a confirmation window for the selected row. It displays the name, a reason selector and a comment field. **Cancel** closes the window. **Discontinue** confirms the change to the profile.
 
 <details>
-<summary>Show the Custom Allergy editor</summary>
+<summary>Show the Discon window</summary>
 
-![Custom Allergy form with fields for reaction, onset and severity](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/allergy-detail.png)
+![Discontinue dialog with the name, reason, comment, Cancel and Discontinue controls](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/rx-discontinue.png)
 
-*This unsaved training example shows the fields. Check the exact substance and whether a coded entry exists before using custom text.*
+*The screenshot stops at the confirmation window.*
 
 </details>
 
-### Interpret class shortcuts
-
-| Shortcut | Stored class | Why it matters |
-| --- | --- | --- |
-| Penicillin | PENICILLINS (`J01C`) | May trigger a class alert even when a particular brand was never entered. |
-| Sulfa | SULFONAMIDES (`J01E`) | This grouping includes trimethoprim. Review the documented substance and reaction. |
-
-For some products CARLOS also checks ingredients using the exact drug identification number (DIN). A missing product, partial ingredient list or failed lookup can leave a check incomplete. A confirmed warning and **Not checked** can appear together. Review both and follow the clinic’s verification process before proceeding. [How shortcut checks work](https://github.com/carlos-emr/carlos/blob/6835fa59bad1d0febd437c206fd0ea4045b0a69a/docs/rx-allergy-shortcuts.md)
-
-## Prepare and check the prescription
-
-![Prescription profile with drug search, pharmacy selector, ReRx column and medication history for an invented patient](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/rx.png)
-
-*Check the medication list and selected pharmacy before starting a prescription. · Beta11 demo*
-
-1. Open **Master Record → Prescriptions** or **+** beside **Prescriptions** in the eChart. Compare active, historical and staged items. For an existing item decide between [renewal and reprint](Prescription-renewals).
-2. Search the drug reference. Check the product, strength, form and identity. If search fails, ask the operator about [DrugRef](Integrations-and-services). Check all warnings, including incomplete checks.
-3. Review the directions, route, frequency and duration. Put monitoring instructions in a separate sentence. Spell out ambiguous abbreviations such as “OD”. Leave the directions field so the card can recalculate, then compare every calculated field with the intended order.
-4. Check **dispensing quantity and unit** independently. A course expressed in drops does not determine a number of bottles. A manually entered amount may remain after the directions change. Recheck repeats, dates, prescriber and pharmacy on every card.
-5. Inspect the final output for the correct patient, medication set and destination. Choose **Save Only** if the intention is to store without printing. Reopen the profile to confirm what was saved. Before repeating a print or fax, check the original job and coordinate with the person responsible for transmission.
-
-## Review a discontinuation
-
-Only an authorized clinician should act on a decision to discontinue a medication. In the correct profile, locate the exact entry before selecting **Discon**. Check the proposed reason, record the supporting comment and confirm only when appropriate. Reopen the profile to verify the change. Confirm separately that any patient and pharmacy communication required by the clinic has taken place.
-
-<details>
-<summary>Show the Discon confirmation dialog</summary>
-
-![Discontinue dialog with the selected medication, reason, comment, Cancel and Discontinue](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/rx-discontinue.png)
-
-*This example stops before confirmation. Check the medication and reason. Use Cancel to leave an unintended action.*
-
-</details>
-
-[Quantity examples](https://github.com/carlos-emr/carlos/blob/6835fa59bad1d0febd437c206fd0ea4045b0a69a/docs/rx/prescribing-quantities.md) · [Fax delivery](Fax-setup-and-delivery) · [Chart corrections](Chart-corrections)
+[Print history](Prescription-renewals) · [Fax status](Fax-setup-and-delivery) · [Search keyboard checks](https://github.com/carlos-emr/carlos/blob/6835fa59bad1d0febd437c206fd0ea4045b0a69a/scripts/rx-search-keyboard-playwright-checks.js)

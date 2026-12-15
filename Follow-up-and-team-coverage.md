@@ -1,31 +1,48 @@
-# Cover a colleague and hand back unfinished work
+# Find a tickler, its attachments and its notes
 
-[Home](Home) / [Clinical staff](Clinical-staff) / [Inbox routing](Inbox-routing-and-coverage)
+[Home](Home) / [Messages and ticklers](Messages-and-ticklers)
 
-Suppose a doctor will be away from Friday through Tuesday. A named covering clinician needs to know which results to expect, how to find them and who will contact each patient. A result in two Inboxes can still have no agreed owner.
+There are two searches on this screen. If you’re looking for a tickler for next week, start at the top. Typing in the little box above the list only narrows the rows you already have.
 
-## Before the absence
+## Bring the right dates into view
 
-1. Agree on the start and end of coverage, the queues included, the covering person and a backup for urgent work. Confirm the covering clinician can view the necessary lists under their own account. Request [access changes](Accounts-roles-and-access) before the handoff if needed.
-2. Compare outstanding reports, referrals, patient calls, medication requests and future tasks. Include work expected to arrive later. List who will act and when each overdue item will be escalated.
-3. Use patient-linked [ticklers](Messages-and-ticklers) for actions that must remain visible. Choose the correct service date and assignee. Have the recipient locate the task and open any attachment. Resolve missing permissions before relying on it.
-4. Record the agreed handoff in the approved clinical system. Do not change a patient’s responsible provider solely to route work for a short absence.
+1. Open **Tickler** on the schedule. Check **To** first. In this example it ends today, so next week’s reminders are out of view.
+2. Set **From** and **To** around the **Service Date**, or click **View All** beside Service Date for a wider view.
+3. Set **Assigned To** for the person who has the task. **Creator** is the person who entered it. **MRP** refers to the patient’s most responsible provider.
+4. Check **Filter**. The example shows **Active**. Click the blue **Search** button. **Save Settings** is beside it if you want to keep your choices.
 
-## During coverage
+![Tickler Manager with the To date, three provider selectors, Active filter and blue Search button](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/tick-default.png)
 
-| Worklist | What to check | When to leave work open |
-| --- | --- | --- |
-| [Inbox](Laboratory-results-and-reports) | Correct provider, received and observation dates, unacknowledged items, amendments and unmatched intake | The result is missing, identity is uncertain or a decision remains outstanding. |
-| [Tickler](Messages-and-ticklers) | Assignee, service date range, active and overdue work, comments and attachments | A contact attempt failed or the next action has no confirmed owner. |
-| [Consultations](Referrals-and-consultations) | Referral date, appointment date, last contact and incoming report | Only a booking or a transmission receipt has been received. |
-| [Messages](Messages-and-ticklers) | Patient link, intended recipient and full conversation | A reply answered a question but the requested action still needs tracking. |
+*The table shows Service Date and Date of Message in separate columns. A reminder entered today can have a later service date.*
 
-Record the clinical decision where it belongs in the chart. Update the task with the outcome and the next step. Acknowledging a result, completing a task and documenting patient contact are separate actions. Use the clinic’s urgent protocol when waiting for the next worklist review would be unsafe.
+## Find a word in those rows
 
-## Hand back
+Type part of the reminder in **Search** just above the table. Here, typing `appointment` reduces two rows to one. Clear the word to see the other row again.
 
-Review unresolved items together. For each, state what happened, what is due next, who accepts it and the escalation time. Reassign tasks only after agreeing on responsibility. Have the returning person find the items under their own filters. Check for late reports and unassigned work. End temporary access through the administrator once the handoff is complete.
+![The table search contains appointment and the count shows one row filtered from two](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/tick-query.png)
 
-**Training example** — A corrected lab report arrives on Monday. The covering clinician reviews the correction and records the decision. The call reaches voicemail. Tuesday’s task still needs an owner, a safe contact method and a time to try again. The returning doctor should be able to locate the correction and both contact attempts.
+*If you change Assigned To and still get an empty table, check this little box too.*
 
-[Patient contact](Patient-contact-and-follow-up) · [Fictional practice cases](Practice-clinic) · [Downtime](Downtime-and-return-to-service)
+## What does Save and Close save?
+
+In **Add Tickler**, open **Manage Attachments**. Each heading groups items from the linked patient. Expand the section you want and use the checkboxes. The right side is the preview area.
+
+![Manage Attachments with document checkboxes, lab entries and Save and Close at top right](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/tick-attach.png)
+
+*Ticking the Documents heading in the training chart selected eight entries at once.*
+
+Click **Save and Close** to return to the editor. The number beside **Manage Attachments** and the list underneath show what came back. You’re still editing the tickler. The reminder has its own **Save** button further down.
+
+![Add Tickler after closing the attachment picker with eight items listed under Documents](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/tick-ready.png)
+
+*The counter is handy when the list extends below the window.*
+
+## Why did a small note box open?
+
+The blue **Add Encounter Note** shortcut on a row opens **Edit Tickler Note**. There’s a text area and a line for the date, revision and editor. To change the assignment, status or message instead, open the [tickler editor](Messages-and-ticklers).
+
+![Edit Tickler Note window over the dimmed Tickler Manager](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/tick-note.png)
+
+*This small window has its own Save and Cancel controls.*
+
+[Messenger and patient links](Messenger-and-patient-links) · [Patient contact details](Patient-contact-and-follow-up) · [Inbox routing](Inbox-routing-and-coverage)

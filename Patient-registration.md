@@ -19,6 +19,18 @@ Start with **Search**, even when the caller believes this will be their first vi
 
 Choose **DOB**. The beta11 search accepts a full date (`1985-06-15`), a year and month (`1985-06`) or a year (`1985`). Start with the narrowest reliable value. Check **Inactive** or **All** if the person may have left and returned. A partial date can return many people, so verify the full date and another identifier before opening a chart.
 
+### Can I search by just the month?
+
+Yes. Select **DOB yyyy-mm-dd** and enter the year and month. We tried `1990-01` in the training clinic and got four matches. You can use the same box to narrow the list.
+
+![Patient Search with DOB selected and four fictional matches for January 1990](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/month-of-birth.png)
+
+*The search term appears again just above the rows.*
+
+![The full date 1990-01-15 leaves a single result for Jo Example-Robin](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/date-of-birth.png)
+
+*Adding the day narrowed this list to one name. Other patients can share a birthday.*
+
 ## Register someone new
 
 ![No results for a fictional family name with Create Demographic at the right](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/no-match.png)

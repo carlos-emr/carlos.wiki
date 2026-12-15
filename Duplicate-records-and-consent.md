@@ -1,32 +1,48 @@
-# Review possible duplicates and record consent
+# Find possible duplicates and the consent fields
 
-[Home](Home) / [Clinic administration](Clinic-administration) / [Registration](Patient-registration)
+[Home](Home) / [Patient Search](Patient-registration) / [Clinic administration](Clinic-administration)
 
-A search match, a merge and a consent choice are separate decisions. Do not create a second record to get around a restriction. Use a trained, authorised reviewer for suspected duplicates.
+Two records with the same name? **Patient Search** finds the records. A separate administration screen shows which records are linked by a merge. The electronic communication consent field lives on the individual Master Record.
 
-## Resolve a possible duplicate
+## See the two record searches
 
-1. Compare the identifiers in each Master Record against confirmed source information. Check the issuing authority, name history and date of birth. A shared family address or similar name is insufficient. Resolve inconsistent identifiers before proceeding.
-2. Check for source charts already linked to a primary chart. The source record may be intentionally read-only. If the primary cannot be resolved, keep the records unchanged and request technical review.
-3. Have the records lead review restrictions, assigned providers, outstanding appointments, unmatched reports, documents and billing on both records. Confirm which record should be primary. Preserve the decision and recovery plan in the approved private record.
-4. In a training rehearsal use **Administration → Data Management → Merge Patient Records**. Search, select both verified records and select **Main Record** for the intended primary. Review the selection again before **Merge Selected Records**. Confirmation changes chart relationships.
-5. Search again using each prior identifier. Verify the primary and read-only source links, access restrictions, clinical history and outstanding tasks. Escalate any missing material before further chart work. Reconcile with connected systems separately.
-
-For an incorrect merge, stop editing and notify the records lead. **Search Merged Records** provides a review path. An unmerge is a separate controlled change. It cannot automatically decide where information entered after the merge belongs.
+Open **Administration → Data Management → Merge Patient Records** with an authorized account. The screen offers **Name**, **Phone**, **DOB**, **Address** and **HIN**. These examples are searches only. We left every record unchanged.
 
 <details>
-<summary>Show the administrative menu for a confirmed duplicate</summary>
+<summary>Show the Data Management menu</summary>
 
-![Data Management menu distinguishing Merge Patient Records from provider reassignment, import and export](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/data-menu.png)
+![Data Management menu showing Merge Patient Records alongside provider reassignment, import and export](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/data-menu.png)
 
-*Only the authorized records lead should proceed with a confirmed merge. Similar names alone are insufficient.*
+*Merge Patient Records opens the search form.*
 
 </details>
 
-## Update one consent choice
+![Merge Patient Records with a shared search field above Search and Search Merged Records](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/merge-person.png)
 
-Open **Master Record → Edit**. Identify the specific consent type and confirm the decision under local policy. **Opt In** records agreement, **Opt Out** records refusal or withdrawal, and **Clear** removes the recorded choice after confirmation. Unset and opted out have distinct meanings. Leave unrelated choices unchanged.
+*The two buttons use the same field.*
 
-Choose **Update Record** and reopen the same record. Check the displayed state, date where provided and relevant history. If a validation message appears, verify the current saved values before re-entering the change. A preference for a phone number or an email address alone does not grant disclosure permission.
+**Search** looks for records that could be selected for a merge. We entered `Example` and found one row for Jo. The demographic number is a link. Look closely at the far left. There’s a square selection box and a round **Main Record** control.
 
-[Privacy and audit](Privacy-and-audit) · [Clinical corrections](Chart-corrections) · [Send a record](Patient-record-requests)
+![Search for Example showing one result, an unchecked selection box and a separate Main Record radio button](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/merge-sample.png)
+
+*Searching alone leaves both controls empty.*
+
+**Main Record** designates the primary record. **Merge Selected Records** changes the relationship between the selected records. A linked source record can become read-only. Similar names alone can’t establish a duplicate. Keep this action for confirmed duplicates under your clinic’s records policy.
+
+**Search Merged Records** opens the other list. In this example there are no merged records. The action beneath the table changes to **UnMerge Selected Records**. An unmerge is another change to the records. It can’t decide where entries made after the merge belong.
+
+![Search Merged Records results with no rows and an UnMerge Selected Records button](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/merge-check.png)
+
+*The heading at the top still says Merge Patient Records. The button beneath the results tells you which list is open.*
+
+## Find Electronic Communication Consent
+
+Open **Master Record → Edit → Privacy Consent**. Read the circles beside **Opt-In** and **Opt-Out**. The sentence above them describes what the field covers. It’s visible even when neither circle is filled.
+
+![Electronic Communication Consent with empty Opt-In and Opt-Out radio buttons and a Clear button](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/consent-scope.png)
+
+*Neither option is selected for Jo. You can still see the description above the buttons.*
+
+**Opt-In** and **Opt-Out** store different choices. **Clear** removes a recorded choice after confirmation. **Update Record** saves edits to the Master Record. Reopen the same record to see the current setting. The contact’s own **Consent to Contact** field is on [Manage Contacts](Contacts-and-care-team).
+
+[Phone and address history](Patient-contact-and-follow-up) · [Privacy and audit](Privacy-and-audit) · [Print Notes](Patient-record-requests)
