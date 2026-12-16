@@ -1,5 +1,3 @@
-[CARLOS](Home) · [2026.08.0-beta11](Validation-record) · [Using CARLOS](Using-CARLOS) · [Technical documentation](Technical-documentation)
+[Home](Home) · [All topics](Contents) · [Demos](Guided-demos) · [Practice files](Practice-files) · [Developers](Developer-guide) · [Get help](Help-and-support)
 
-[All topics](Contents) · [Demos](Guided-demos) · [Practice files](Practice-files) · [Get help](Help-and-support) · [Improve this page](Contributing-to-the-wiki)
-
-© 2026 CARLOS Contributors. Documentation licensed under [CC BY-SA 4.0](License), except where otherwise noted.
+[Beta 11 checks](Validation-record) · [Improve this guide](Contributing-to-the-wiki) · © 2026 CARLOS Contributors. [CC BY-SA 4.0](License) except where otherwise noted.

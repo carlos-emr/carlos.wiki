@@ -215,7 +215,7 @@ Use descriptive links, short paragraphs, and headings in order. Use small tables
 
 Keep instructions available as text. Give screenshots meaningful alternative text and a caption identifying the screen and verified version. Store approved images with the wiki, use fictional data, and check both the main screen and surrounding browser content. Add printable reference files only when the equivalent guidance is also readable in the wiki.
 
-Use labelled blockquotes for notes that must stand out. Never make meaning depend on colour or an icon. Within a guide, keep prerequisites, warnings, and recovery instructions outside collapsed sections; reserve those sections for optional examples or deeper explanations. In the sidebar, expandable topic groups can hold links, with section overviews and the full contents always visible.
+Keep warnings, prerequisites and recovery steps visible. Reserve collapsed sections for optional examples or background. Put a page link in Contents and in the matching topic overview. Only those overviews and the three permanent links belong in the sidebar.
 
 Use language-labelled code fences for commands, code, and output. Use Mermaid when a diagram clarifies a process or relationship, and include a text explanation beside it. Keep the diagram small and readable in light and dark themes.
 

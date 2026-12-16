@@ -2,6 +2,8 @@
 
 [Home](Home) / [Contribute](Contributing-to-the-wiki) / [Validation record](Validation-record)
 
+[Run the navigation review](Wiki-design-review) · [Capture a task](Developer-guide-screenshots) · [Check outstanding exceptions](Validation-record#what-needs-another-check)
+
 ## At release time
 
 1. Compare the published tag with the [reviewed source](Release-notes). If they differ, check the changed procedures and screenshots against the tag. Retain the old review identity until replacement evidence exists.

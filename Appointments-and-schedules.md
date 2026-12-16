@@ -2,6 +2,8 @@
 
 [Home](Home) / [Office staff](Office-staff) / [Patient registration](Patient-registration)
 
+**Practice demo** · [Check the two status buttons and the day sheet count](Demo-booking-history)
+
 Start with the **date, provider and site** on the day sheet. If the screen shows a group, check the column as well as the time. An available time opens a booking editor. A booked row contains separate links for the appointment, status and chart.
 
 Need a free half hour? [Search for a slot](Find-an-open-appointment). Have the same booking every Tuesday? [See the repeat window and the dates it creates](Repeat-appointments).

@@ -2,6 +2,8 @@
 
 [Home](Home) / [Running CARLOS](System-administration) / [Data transfer](Data-import-and-export)
 
+**Practice demo** · [Compare a received PDF with a two-file inventory](Demo-transfer-inventory)
+
 Use this route for a structured Clinical Data Set transfer with a registered source contract. For a database dump with an associated document archive and properties, see the separate [OSCAR19 procedure](Migrating-from-OSCAR19). An individual request for copies normally starts with [records disclosure](Patient-record-requests).
 
 ## Check the two notices

@@ -4,6 +4,17 @@
 
 Use these files with fictional records on an isolated installation. The collections contain working examples that you can open and inspect. Extract each ZIP on your computer first. Each file inside goes to a different upload screen depending on its type.
 
+## Compare the outputs
+
+| File | What it is for |
+| --- | --- |
+| [Desk receipt PDF](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/examples/Desk-receipt-print.pdf) | [Compare E-21](Demo-receipt-check) with the saved form and the filed PDF. |
+| [Desk pair XML](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/examples/desk-pair.xml) and [two CSV rows](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/examples/Desk-pair.csv) | [Follow the saved set](Demo-saved-set). The standalone template expects the two exact fictional IDs in that exercise. |
+| [Upgrade worksheet](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/examples/Upgrade-comparison.pdf) | [Record the same checks before and after](Upgrade-comparison) on one printed sheet. |
+| [Navigation review](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/examples/Navigation-review.pdf) | [Try ten tasks](Wiki-design-review) from Home. |
+
+The Desk pair template is separate from the twelve-report ZIP. Review any template before loading it in an isolated training installation.
+
 ## One PDF to split
 
 [Download Office-packet.pdf](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/examples/Office-packet.pdf) and follow [Take the middle sheet out](Demo-scan). You need the three pages in one incoming file. The middle sheet has an orange heading. After extraction, count the sheets in both files.
@@ -32,4 +43,4 @@ The reports don't create training records. A new demonstration clinic will usual
 
 Keep the practice clinic separate from live work. Record which examples you added before retiring a template or resetting a disposable training installation. A saved eForm, a filed document and a template each have their own list.
 
-[Twelve things to try in a practice clinic](Guided-demos) · [Build and test your first eForms](eForm-workshop) · [Twelve reports you can run in a practice clinic](Report-cookbook)
+[24 guided demos for your practice clinic](Guided-demos) · [Build and test your first eForms](eForm-workshop) · [Twelve reports you can run in a practice clinic](Report-cookbook)

@@ -4,7 +4,11 @@
 
 If you know what you’re looking for but can’t quite remember where it lives, start with the question that sounds familiar.
 
+[Did CARLOS save that change?](Downtime-and-return-to-service) · [Get help](Help-and-support)
+
 ## On the schedule
+
+Looking for [a moved booking](Move-or-copy), [an earlier eForm](Tip-older-form), [a completed tickler](Tip-completed-ticklers) or [a save after an interruption](Demo-save-check)?
 
 - [I know the patient is in CARLOS. Why can’t I find them?](Tip-patient-search)
 - [Where did my appointment go?](Tip-missing-appointment)

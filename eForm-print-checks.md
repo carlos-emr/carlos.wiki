@@ -2,6 +2,8 @@
 
 [Customization handbook](Customization-handbook) / [Forms and eForms](Forms-and-eForms)
 
+**Practice demo** · [Compare the editable receipt, print view and filed PDF](Demo-receipt-check)
+
 Use a training form with a long surname, a comment on the last line and a mark in a box near the edge. Open it in the chart, save it and reopen the saved copy. Now you have a particular version to compare with the output.
 
 ![Subject and patient form toolbar with Print and Download](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/walk-subject-and-patient-form-toolbar-with-print-and.png)

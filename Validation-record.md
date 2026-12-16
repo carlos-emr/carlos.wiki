@@ -146,12 +146,39 @@ The illustrated demos and practice downloads were checked on the same Ubuntu 26.
 
 ### Scope of the browser checks
 
-These were selected Playwright workflows and individual steps. A passing step applies to the action described. Several checks were repeated after the services restarted. Wider runs had failures outside the illustrated steps, including a print variation after an additional flowsheet change, appointment-card phone formatting, a multi-site tickler popup, a group note, a lab-to-flowsheet example missing a configured item, and further dashboard, billing, audit, consultation and eForm print scenarios. Those cases remain unverified. The examples use a local mail service, simulated input and fictional data. No external deliveries, real claims or full release regression run are claimed.
+These were selected Playwright workflows and individual steps. The reruns below narrow the earlier exceptions. Results apply to the named configuration and action. There was no full release regression or live delivery.
 
+
+## Expanded walkthroughs and second-host checks
+
+**16 December 2026 · revision `6835fa59bad`.** We checked the upstream revision again. The beta 11 tag was still absent. The following checks used the locally built Ubuntu 26.04 amd64 packages identified above and fictional data. The browsers ran against the isolated installations. Some scenarios extended CARLOS test fixtures to capture intermediate screens, compare two accounts or reopen the saved row. The results cover the selected steps.
+
+| Area | Evidence from the additional run |
+| --- | --- |
+| [Booking changes](Demo-booking-history) | Ontario. Four counted rows became three and then two. History retained both earlier times with distinct labels. The first edit closed before submission kept the old reason. |
+| [Draft recovery](Demo-save-check) | The author recovered the stored text after the test browser context was closed. The other provider had no copy. Saving produced one unsigned note and cleared the draft. |
+| [Documents](Demo-document-folders) and [tickler](Demo-tickler-file) | Two accounts opened document 4974 from different chart layouts. The sender and assignee could reopen the tickler and its single stored attachment. The assignee’s paperclip opened the PDF. |
+| [Inbox](Demo-two-inboxes) and [versions](Demo-report-versions) | After A acknowledged the report B retained it in New. Both review lines persisted. In a separate synthetic feed the correction opened as v2. The chart linked to that version, v1 retained its own review and the older Filed item was separately checked. |
+| [Receipt](Demo-receipt-check) | The filed PDF and browser print sample both contained East desk, E-21 and Practice desk. Nineteen print-decision tests passed. The toolbar check passed with the Desk receipt selected explicitly. It intercepted saves and printing. |
+| [Saved set](Demo-saved-set) | Two members were retained after one temporary surname change reduced the query to one row. The template export preserved both numbers and an empty CSV field. We restored the synthetic name. |
+| [Ontario](Demo-ontario-return) | The loaded return showed $56.40 invoiced and $34.70 paid. We reopened invoice 25 after a local training edit. No resubmission or later response was tested. |
+| [BC](Demo-bc-remittance) | The synthetic return had $54.50 billed and $23.00 paid. We checked the refusal, its linked local claim and the Billed and Summary PDF and CSV responses. |
+| [Fax](Demo-fax-status) | Tested queue filters using separate synthetic rows and one inactive-line fixture at three staged states. There was no external fax connection, gateway transition or receipt. |
+| [CDS](Demo-transfer-inventory) | On a disposable BC target the initial dry run stopped before writing because the baseline key was unavailable. After preparing the test key, the dry run planned four units. Execution completed four units and released maintenance. We reviewed the source-provider warning and matched the single imported PDF byte for byte. The other source file had been deliberately omitted from the handoff. |
+| [BC upgrade](Upgrade-comparison) | Separate from Ontario. The first beta 10 start needed more build-host space and an application restart. After the baseline checks passed, the five-package upgrade, migrations, service checks, six PDF hashes and three row counts agreed. |
+| [Restore](Restore-rehearsal) | A fresh backup and database drill ran on the BC source. Restored files and dump were transferred to another isolated Ubuntu host. The scratch database had 3,000 demographic, 11 appointment and 24 provider rows. The settings file was present and six PDF digests agreed. This did not test an application cutover, key-dependent integrations, off-site recovery or binary-log replay. |
+
+### What needs another check
+
+- **BC sequence link.** A separate Invoice List check showed `0000101` instead of the expected `0000102`. That assertion failed. Check the actual return details.
+- **eForm output.** Automatic template selection still opened a blank page. We did not capture a Download event on the reopened Desk receipt. The saved PDF check and the print decision tests have narrower scopes.
+- **Selected BC checks.** Consultation follow-up date changes and the audit report read checks passed. We did not test audit purging. The card preference check found a normalized phone number instead of the expected punctuation. A flowsheet print assertion, a missing configured item in another flowsheet and the group note selection check remained unresolved.
+- **Other scenarios.** The Ontario dashboard opened and matched the indicator counts, but a further drilldown did not open the expected popup. Earlier multi-site tickler routing and wider billing configuration checks remain open. A pictured task elsewhere does not establish that these cases passed.
+- **Release and delivery.** Recheck the published artifacts and address dataset. External services, independent delivery receipts and live payer decisions remain outside the test. The [navigation worksheet](Wiki-design-review) is for future reader trials. No timed user study was conducted.
 
 ## Documentation checks
 
-The manual’s page links and section anchors were checked locally, including reachability from Home, Contents and the sidebar. Source file links were compared with the pinned trees. A local Markdown preview in Chromium at 390 and 1,240 pixels checked the headings, collapsible navigation, link text, images and page widths. GitHub supplies its own styling.
+The local checks cover internal page links and section anchors, preserved page names, topic routes, image placement and referenced paths in the pinned source trees. The Chromium preview checks content at 390 and 1,240 pixels and with enlarged content. GitHub supplies its own styles. See [how to repeat the navigation review](Wiki-design-review).
 
 ## Source review and limitations
 
@@ -159,7 +186,7 @@ Guidance also draws on the project’s [technical notes](https://github.com/carl
 
 - Screen captures establish appearance. Some views were opened directly. A picture of a form or empty queue provides no evidence that a send, submission or transfer succeeded.
 - The review did not qualify BC billing, real payer submissions, external fax delivery, production lab and hospital feeds, national address data, or provincial and third-party services.
-- The migration and CDS guides require a separate rehearsal and reconciliation. The upgrade rehearsal covered one Ontario starting version. BC upgrades, early alpha transitions, a complete rollback to a replacement host and multi-provider acceptance remain untested.
+- Plan a separate site-specific migration or CDS rehearsal. The two upgrade rehearsals each started at beta 10. Early alpha upgrades, a full switch to a restored host and production recovery remain untested here.
 - This review cannot establish clinical suitability, regulatory compliance or release readiness. Complete the [local readiness work](Preparing-your-clinic) before clinical use.
 
 [Build a package set](Package-build-and-validation) · [Tests and quality](Testing-and-quality) · [Report a difference](Help-and-support)

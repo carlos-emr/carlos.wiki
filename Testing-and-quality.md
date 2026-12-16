@@ -4,6 +4,8 @@
 
 A useful test checks a behavior someone relies on, not merely that a method runs. Start with the clinic task affected by the change, then choose the smallest automated check that would catch the failure. Some changes also need a browser check because the saved state or visible status is what matters.
 
+[Try a focused browser check](Developer-playwright-walkthrough) · [Compare two provider settings](Developer-document-folders)
+
 ## Pick checks that match the change
 
 A pure Java rule can use a unit test. Database behavior needs an integration test with isolated data. A change to staff workflow needs a browser check that enters through the same UI links a person uses and verifies the saved result, not just a success message. Use synthetic patients and accounts, and cover both allowed and denied access where permissions matter.

@@ -4,6 +4,8 @@
 
 Use these checks on the destination server **before** installing anything. A successful simulation leaves the installed software unchanged. For older installations read [upgrade exceptions](Upgrade-compatibility) first.
 
+**Availability at review.** The [reviewed revision](Validation-record) identified beta 11. The tag and published package set were absent. The download and attestation steps below apply once the full release is available. The `+wikidemo1` suffix in the screenshots belongs to a local build.
+
 ## 1. Collect one release
 
 Open [CARLOS releases](https://github.com/carlos-emr/carlos/releases) and find **2026.08.0-beta11**. If only source archives, a tag or a partial upload are visible, wait for publication. Keep the working directory private and separate from earlier releases. Use a new directory in your Bash session.

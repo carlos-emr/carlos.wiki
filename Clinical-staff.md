@@ -2,11 +2,15 @@
 
 [Home](Home) / [Using CARLOS](Using-CARLOS) / [Screenshots by task](Screenshot-capture-queue)
 
+[Compare two dates](Tip-two-dates) · [Find an older form](Tip-older-form) · [Try the tracker](Demo-tracker)
+
 Click **E** beside the name on the schedule. The middle of the eChart is for notes. Down either side you’ll see coloured headings. Try clicking the heading itself to see what’s on file. On many sections, the small **+** beside it opens a new entry instead.
 
 ![Jo’s eChart with patient banner, middle note area and coloured side headings](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/tour-jo-chart-overview.png)
 
 *Jo has an open note in the middle and a dated tickler on the left. You can [try the note and reminder examples](Practice-clinic) on a training copy.*
+
+[Compare two layouts for Documents](Demo-document-folders) · [Check a recovered note](Demo-save-check)
 
 ## In the middle of the chart
 
@@ -23,6 +27,8 @@ Click **E** beside the name on the schedule. The middle of the eChart is for not
 | A particular range of dates to print | [Print Notes and the little green printers](Patient-record-requests) |
 
 ## Down the sides
+
+**Rx shortcuts** · [Find a pharmacy](Pharmacy-directory) · [Open Rx history and print controls](Rx-print-and-history)
 
 ![The eForms heading with its plus above three saved items and dates](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/tour-chart-saved-form-links.png)
 

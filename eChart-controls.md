@@ -2,6 +2,8 @@
 
 [Charts and notes](Patient-chart-and-encounters) / [Display settings](Chart-display-and-ChartSpace)
 
+**Practice demo** · [Compare the flat list and folders in two accounts](Demo-document-folders)
+
 Look just below the white editor in the middle of the chart. Hover over an icon until its label appears. The labels are particularly useful if your account has fewer buttons than the picture.
 
 ![eChart side panels surrounding the editor in Jo’s chart](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/walk-echart-side-panels-surrounding-the-editor-in-jo.png)

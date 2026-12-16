@@ -2,7 +2,9 @@
 
 [Home](Home) / [All topics](Contents) / [What was tested](Validation-record)
 
-**1,208 screenshots across 227 guides.** The left column opens the guide. The right column opens a full-size picture. The examples use fictional data on English Ontario and BC training installations. Your role, province, enabled services and personal settings can change what appears.
+**1,341 screenshots across 245 illustrated pages.** The left column opens the guide. The right column opens a full-size picture. The examples use fictional data on English Ontario and BC training installations. Your role, province, enabled services and personal settings can change what appears.
+
+**New walkthroughs** · [Across windows](#follow-a-change-across-windows) · [Upgrade and restore](#upgrade-and-restore) · [Developer examples](#code-tests-and-documentation)
 
 [Pictures from the guided demos and workshops](#pictures-from-the-guided-demos-and-workshops) · [Download practice files](Practice-files) · [All guided demos](Guided-demos)
 
@@ -958,7 +960,7 @@ For a question about one screen, [choose an illustrated tip](Quick-tips). Some p
 | [Build an Ontario billing form and check the result](Demo-billing) | [List of available forms over the billing grid](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/lesson-demo-billing-bo33.png) |
 | [Build an Ontario billing form and check the result](Demo-billing) | [Training groups in place of the original grid](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/lesson-demo-billing-bo34.png) |
 | [Build an Ontario billing form and check the result](Demo-billing) | [The chosen code carried into the entry area](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/lesson-demo-billing-bo35.png) |
-| [Twelve things to try in a practice clinic](Guided-demos) | [E-21 filed in Jo's document list](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/lesson-workstation-checks-afterdoc.png) |
+| [24 guided demos for your practice clinic](Guided-demos) | [E-21 filed in Jo's document list](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/lesson-workstation-checks-afterdoc.png) |
 | [Download the practice files](Practice-files) | [Three example eForms installed under their working names](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/lesson-eform-workshop-libreceipt.png) |
 | [Download the practice files](Practice-files) | [One report selected for upload](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/lesson-practice-files-rep03upload.png) |
 
@@ -1383,15 +1385,166 @@ For a question about one screen, [choose an illustrated tip](Quick-tips). Some p
 | [What does a valid card number message confirm?](Tip-card-check) | [Parsed fields and the coverage message above them](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/lesson-tip-card-check-hsw11.png) |
 | [Why does my colleague have a different button?](Tip-different-controls) | [User Management on the training administration panel](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/lesson-tip-different-controls-startuser.png) |
 
+## Follow a change across windows
+
+[All 24 demos](Guided-demos) · [Saved forms and reports](Practice-files) · [Upgrade worksheet](Upgrade-comparison) · [Developer examples](Developer-guide)
+
+### Bookings, records, billing and transfers
+
+| Open the guide | Open a screenshot |
+| --- | --- |
+| [Why did the day sheet go from four to two?](Demo-booking-history) | [Four coloured bookings in one provider column with the count beside the provider](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/trail-demo-booking-history-bkstart.png) |
+| [Why did the day sheet go from four to two?](Demo-booking-history) | [Appointment History before the changes with the two To Do times and two Billed times](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/trail-demo-booking-history-bkhiststart.png) |
+| [Why did the day sheet go from four to two?](Demo-booking-history) | [The 09:00 edit window with the current status and the No show button](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/trail-demo-booking-history-bkn.png) |
+| [Why did the day sheet go from four to two?](Demo-booking-history) | [The day sheet after the first change with three still counted](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/trail-demo-booking-history-bksheetn.png) |
+| [Why did the day sheet go from four to two?](Demo-booking-history) | [The reopened 09:00 appointment showing its saved No Show status](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/trail-demo-booking-history-bkaftern.png) |
+| [Why did the day sheet go from four to two?](Demo-booking-history) | [The 10:00 appointment before choosing Cancel Appt](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/trail-demo-booking-history-bkc.png) |
+| [Why did the day sheet go from four to two?](Demo-booking-history) | [Both earlier rows shaded on the day sheet and a count of two](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/trail-demo-booking-history-bksheetc.png) |
+| [Why did the day sheet go from four to two?](Demo-booking-history) | [Cancelled selected on the reopened 10:00 booking](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/trail-demo-booking-history-bkafterc.png) |
+| [Why did the day sheet go from four to two?](Demo-booking-history) | [Appointment History in the Master Record links for the practice chart](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/trail-demo-booking-history-bkchart.png) |
+| [Why did the day sheet go from four to two?](Demo-booking-history) | [Four retained appointments with No Show at 09:00 and Cancelled at 10:00](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/trail-demo-booking-history-bkhistend.png) |
+| [Did CARLOS keep the last change?](Demo-save-check) | [Original Reason and To Do status on the 09:00 appointment](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/trail-demo-save-check-bkedit.png) |
+| [Did CARLOS keep the last change?](Demo-save-check) | [New words typed in Reason while the original booking is still open](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/trail-demo-save-check-bkbefore.png) |
+| [Did CARLOS keep the last change?](Demo-save-check) | [Text being typed into the central eChart editor](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/trail-demo-save-check-dra01.png) |
+| [Did CARLOS keep the last change?](Demo-save-check) | [The first piece of text still in the note editor once a draft exists](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/trail-demo-save-check-dra05.png) |
+| [Did CARLOS keep the last change?](Demo-save-check) | [Original author’s editor after opening the same chart again](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/trail-demo-save-check-dra14.png) |
+| [Did CARLOS keep the last change?](Demo-save-check) | [A longer draft in the editor before the test window closed](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/trail-demo-save-check-dra16.png) |
+| [Did CARLOS keep the last change?](Demo-save-check) | [Restored longer text after returning to eChart in a new session](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/trail-demo-save-check-dra17.png) |
+| [Did CARLOS keep the last change?](Demo-save-check) | [The saved editor with rev 1 visible above the note controls](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/trail-demo-save-check-dra18.png) |
+| [Where did my documents go when I turned on folders?](Demo-document-folders) | [Documents in Jo’s eChart showing two titles in the ungrouped view](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/trail-demo-document-folders-grp09.png) |
+| [Where did my documents go when I turned on folders?](Demo-document-folders) | [Training receipt in Jo’s document viewer before comparing the layouts](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/trail-demo-document-folders-grp09file.png) |
+| [Where did my documents go when I turned on folders?](Demo-document-folders) | [Provider Preferences with the separate eChart section collapsed](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/trail-demo-document-folders-grp01.png) |
+| [Where did my documents go when I turned on folders?](Demo-document-folders) | [The folder choice directly below the timer preference](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/trail-demo-document-folders-grp02.png) |
+| [Where did my documents go when I turned on folders?](Demo-document-folders) | [Yes selected on the folder row above Save All Preferences](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/trail-demo-document-folders-grp03.png) |
+| [Where did my documents go when I turned on folders?](Demo-document-folders) | [The saved choice on returning to the eChart section](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/trail-demo-document-folders-grp05.png) |
+| [Where did my documents go when I turned on folders?](Demo-document-folders) | [The two collapsed folders in the Documents section](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/trail-demo-document-folders-grp06.png) |
+| [Where did my documents go when I turned on folders?](Demo-document-folders) | [Receipt exposed beneath eForm with the other folder still closed](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/trail-demo-document-folders-grp06open.png) |
+| [Where did my documents go when I turned on folders?](Demo-document-folders) | [Second account’s own document grouping preference](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/trail-demo-document-folders-grp07.png) |
+| [Where did my documents go when I turned on folders?](Demo-document-folders) | [Both document titles in the second provider’s flat list](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/trail-demo-document-folders-grp08.png) |
+| [Where did my documents go when I turned on folders?](Demo-document-folders) | [The same file and E-21 reference opened by the second account](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/trail-demo-document-folders-grp08file.png) |
+| [Follow a paperclip from one provider to another](Demo-tickler-file) | [Add Tickler for the training chart with the assignment field still to complete](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/trail-demo-tickler-file-tk01.png) |
+| [Follow a paperclip from one provider to another](Demo-tickler-file) | [Assignee and reminder on the new tickler before attaching a document](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/trail-demo-tickler-file-tk02.png) |
+| [Follow a paperclip from one provider to another](Demo-tickler-file) | [The attachment picker with separate sections for saved forms and documents](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/trail-demo-tickler-file-tk03.png) |
+| [Follow a paperclip from one provider to another](Demo-tickler-file) | [A single box ticked for Training receipt E-21 under Documents](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/trail-demo-tickler-file-tk04.png) |
+| [Follow a paperclip from one provider to another](Demo-tickler-file) | [The returned attachment name and count with a notice about the assignee’s access](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/trail-demo-tickler-file-tk05.png) |
+| [Follow a paperclip from one provider to another](Demo-tickler-file) | [Sender’s list with the new active reminder for Jo](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/trail-demo-tickler-file-tk06.png) |
+| [Follow a paperclip from one provider to another](Demo-tickler-file) | [Saved tickler showing the sender and the assigned provider](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/trail-demo-tickler-file-tk06edit.png) |
+| [Follow a paperclip from one provider to another](Demo-tickler-file) | [The individual row with the paperclip beside the task](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/trail-demo-tickler-file-tk07row.png) |
+| [Follow a paperclip from one provider to another](Demo-tickler-file) | [The assignee’s Edit Tickler window with the original message](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/trail-demo-tickler-file-tk07edit.png) |
+| [Follow a paperclip from one provider to another](Demo-tickler-file) | [The receipt PDF opened from the second account’s paperclip](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/trail-demo-tickler-file-tkfile.png) |
+| [One reference, a saved form and a PDF](Demo-receipt-check) | [Two matches for E-21 in Current eForms, one receipt and one slip](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/trail-demo-receipt-check-ereg.png) |
+| [One reference, a saved form and a PDF](Demo-receipt-check) | [Search narrowed to one saved receipt by its subject](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/trail-demo-receipt-check-eonly.png) |
+| [One reference, a saved form and a PDF](Demo-receipt-check) | [The reopened receipt with the last desk, reference and receiver filled in](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/trail-demo-receipt-check-eform.png) |
+| [One reference, a saved form and a PDF](Demo-receipt-check) | [Print layout of the saved Desk receipt without the editing toolbar](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/trail-demo-receipt-check-epreview.png) |
+| [One reference, a saved form and a PDF](Demo-receipt-check) | [Document Manager showing the receipt and a separate office letter](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/trail-demo-receipt-check-edoc.png) |
+| [One reference, a saved form and a PDF](Demo-receipt-check) | [One-page PDF opened from Document Manager](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/trail-demo-receipt-check-efiled.png) |
+| [One reference, a saved form and a PDF](Demo-receipt-check) | [The toolbar on a reopened receipt with Print, Download and Add to Documents](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/trail-demo-receipt-check-edl.png) |
+| [One reference, a saved form and a PDF](Demo-receipt-check) | [One receipt in Current eForms after the Download check](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/trail-demo-receipt-check-eagain.png) |
+| [One reference, a saved form and a PDF](Demo-receipt-check) | [The document list on reopening, still showing a single filed receipt](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/trail-demo-receipt-check-edagain.png) |
+| [Yesterday’s two names, today’s one match](Demo-saved-set) | [The column choices and the last name condition on opposite sides of the report](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/trail-demo-saved-set-setcols.png) |
+| [Yesterday’s two names, today’s one match](Demo-saved-set) | [Two demographic IDs in the criteria above the query buttons](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/trail-demo-saved-set-settwoask.png) |
+| [Yesterday’s two names, today’s one match](Demo-saved-set) | [Desk pair entered beside the patient set button](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/trail-demo-saved-set-setcreatedask.png) |
+| [Yesterday’s two names, today’s one match](Demo-saved-set) | [The saved run showing two results with different record numbers and a blank City for Ari](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/trail-demo-saved-set-setcreated.png) |
+| [Yesterday’s two names, today’s one match](Demo-saved-set) | [Desk pair offered in the Patient Set selector](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/trail-demo-saved-set-setoffer.png) |
+| [Yesterday’s two names, today’s one match](Demo-saved-set) | [Ari’s Master Record with the temporary practice surname](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/trail-demo-saved-set-setname.png) |
+| [Yesterday’s two names, today’s one match](Demo-saved-set) | [One result on running the original conditions again](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/trail-demo-saved-set-setone.png) |
+| [Yesterday’s two names, today’s one match](Demo-saved-set) | [The Desk pair XML selected on Add Template](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/trail-demo-saved-set-setxml.png) |
+| [Yesterday’s two names, today’s one match](Demo-saved-set) | [The membership report ready to run](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/trail-demo-saved-set-setrun.png) |
+| [Yesterday’s two names, today’s one match](Demo-saved-set) | [Two members with Yes for Jo and No for Ari in matches_now](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/trail-demo-saved-set-setcsv.png) |
+| [Yesterday’s two names, today’s one match](Demo-saved-set) | [Downloaded CSV with two adjacent commas representing the missing city](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/trail-demo-saved-set-rptcheck.png) |
+| [One report, two Inboxes](Demo-two-inboxes) | [Provider A’s expanded search with New selected and the practice surname filled in](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/trail-demo-two-inboxes-double09.png) |
+| [One report, two Inboxes](Demo-two-inboxes) | [First account’s single F report before either acknowledgement](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/trail-demo-two-inboxes-doubleanew.png) |
+| [One report, two Inboxes](Demo-two-inboxes) | [The single F report opened by A with the accession and review lines visible](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/trail-demo-two-inboxes-double15.png) |
+| [One report, two Inboxes](Demo-two-inboxes) | [New results for A after the first acknowledgement](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/trail-demo-two-inboxes-doubleaafter.png) |
+| [One report, two Inboxes](Demo-two-inboxes) | [B still sees the row under New and the count is now one](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/trail-demo-two-inboxes-doublebbefore.png) |
+| [One report, two Inboxes](Demo-two-inboxes) | [Report opened by B showing the first provider’s comment](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/trail-demo-two-inboxes-double20.png) |
+| [One report, two Inboxes](Demo-two-inboxes) | [A’s Acknowledged search with two in the Ack column](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/trail-demo-two-inboxes-doubleaall.png) |
+| [One report, two Inboxes](Demo-two-inboxes) | [Final report with two separate acknowledgement times and only one comment](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/trail-demo-two-inboxes-doublereviews.png) |
+| [Open the correction and go back to the original](Demo-report-versions) | [The first Inbox search before the second file was loaded](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/trail-demo-report-versions-verview1.png) |
+| [Open the correction and go back to the original](Demo-report-versions) | [The original report with its accession and 08:00 service time](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/trail-demo-report-versions-verview2.png) |
+| [Open the correction and go back to the original](Demo-report-versions) | [Two rows with the correction at noon and the original at eight](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/trail-demo-report-versions-verview3.png) |
+| [Open the correction and go back to the original](Demo-report-versions) | [Corrected report selected with version links and its own review status](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/trail-demo-report-versions-verview4.png) |
+| [Open the correction and go back to the original](Demo-report-versions) | [Original selected from the version links with its existing acknowledgement](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/trail-demo-report-versions-verview5.png) |
+| [Open the correction and go back to the original](Demo-report-versions) | [A single current link under Lab Result in the training eChart](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/trail-demo-report-versions-verview7.png) |
+| [Open the correction and go back to the original](Demo-report-versions) | [The chart link arriving on the noon correction](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/trail-demo-report-versions-verview8.png) |
+| [Open the correction and go back to the original](Demo-report-versions) | [Filed filter in the separate three-version exercise](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/trail-demo-report-versions-labv12.png) |
+| [Two PDFs left on the source list. Only one came through.](Demo-transfer-inventory) | [Two PDFs, two embedded items at the source, one in the handoff and the two source SHA-256 values](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/trail-demo-transfer-inventory-cdinventory.png) |
+| [Two PDFs left on the source list. Only one came through.](Demo-transfer-inventory) | [The schema check ending with handoff.xml validates](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/trail-demo-transfer-inventory-cdvalid.png) |
+| [Two PDFs left on the source list. Only one came through.](Demo-transfer-inventory) | [Dry run showing one source patient, four planned units and zero committed units](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/trail-demo-transfer-inventory-cddry.png) |
+| [Two PDFs left on the source list. Only one came through.](Demo-transfer-inventory) | [Execution result with a different run ID, four committed units and zero pending](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/trail-demo-transfer-inventory-cdrun.png) |
+| [Two PDFs left on the source list. Only one came through.](Demo-transfer-inventory) | [Final fields in the run result including report delivery and maintenance release](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/trail-demo-transfer-inventory-cdexit.png) |
+| [Two PDFs left on the source list. Only one came through.](Demo-transfer-inventory) | [The receiving system’s Demographic CDS Import page after admission was closed](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/trail-demo-transfer-inventory-cdintro.png) |
+| [Two PDFs left on the source list. Only one came through.](Demo-transfer-inventory) | [Receiving Master Record with the CDS source fields link and local chart number](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/trail-demo-transfer-inventory-cdmaster.png) |
+| [Two PDFs left on the source list. Only one came through.](Demo-transfer-inventory) | [Receiving document list with one imported report](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/trail-demo-transfer-inventory-cdlist.png) |
+| [Two PDFs left on the source list. Only one came through.](Demo-transfer-inventory) | [Imported report row with CDS and the source time notice](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/trail-demo-transfer-inventory-cdrow.png) |
+| [Two PDFs left on the source list. Only one came through.](Demo-transfer-inventory) | [Imported PDF opened on the receiving system](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/trail-demo-transfer-inventory-cdpdf.png) |
+| [Two PDFs left on the source list. Only one came through.](Demo-transfer-inventory) | [The document link, equal bytes and matching receipt digest on the receiving host](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/trail-demo-transfer-inventory-cdmatch.png) |
+| [Follow Ontario invoice 25 from the return to Edit](Demo-ontario-return) | [Ontario Upload MOH files page with the synthetic return selected](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/trail-demo-ontario-return-ora04.png) |
+| [Follow Ontario invoice 25 from the return to Edit](Demo-ontario-return) | [One payment row with the three report links and Settle](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/trail-demo-ontario-return-ora05.png) |
+| [Follow Ontario invoice 25 from the return to Edit](Demo-ontario-return) | [Summary with invoices 24 and 25, their claim numbers and the two amount columns](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/trail-demo-ontario-return-orasummary.png) |
+| [Follow Ontario invoice 25 from the return to Edit](Demo-ontario-return) | [Error report narrowed to the unpaid line for invoice 25](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/trail-demo-ontario-return-oraerrors.png) |
+| [Follow Ontario invoice 25 from the return to Edit](Demo-ontario-return) | [Total cheque amount and the sections under the return’s Report link](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/trail-demo-ontario-return-orareport.png) |
+| [Follow Ontario invoice 25 from the return to Edit](Demo-ontario-return) | [Reconciliation row after the Settle action](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/trail-demo-ontario-return-ora19.png) |
+| [Follow Ontario invoice 25 from the return to Edit](Demo-ontario-return) | [Billing History for the practice patient after settlement](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/trail-demo-ontario-return-orahistory.png) |
+| [Follow Ontario invoice 25 from the return to Edit](Demo-ontario-return) | [Billing Correction opened from the unpaid row](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/trail-demo-ontario-return-orainvoice.png) |
+| [Follow Ontario invoice 25 from the return to Edit](Demo-ontario-return) | [The practice line with two units before saving](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/trail-demo-ontario-return-oraedit.png) |
+| [Follow Ontario invoice 25 from the return to Edit](Demo-ontario-return) | [Billing Correction reset to an empty lookup after the save](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/trail-demo-ontario-return-orasaved.png) |
+| [Follow Ontario invoice 25 from the return to Edit](Demo-ontario-return) | [The same invoice numbers after the local edit with the second fee changed](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/trail-demo-ontario-return-oraafter.png) |
+| [Where did the other $31.50 go on this BC return?](Demo-bc-remittance) | [BC billing administration menu with the remittance and reconciliation choices](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/trail-demo-bc-remittance-bra02.png) |
+| [Where did the other $31.50 go on this BC return?](Demo-bc-remittance) | [Teleplan Billing Report Generator with the local training return selected](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/trail-demo-bc-remittance-bra04.png) |
+| [Where did the other $31.50 go on this BC return?](Demo-bc-remittance) | [Reconciliation list showing 54.50 billed, 23.00 paid and 23.00 cheque](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/trail-demo-bc-remittance-bra05.png) |
+| [Where did the other $31.50 go on this BC return?](Demo-bc-remittance) | [Practitioner summary and separate adjustment and message sections](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/trail-demo-bc-remittance-bratotals.png) |
+| [Where did the other $31.50 go on this BC return?](Demo-bc-remittance) | [The local S03 refusal and transferred S00 line sharing the same office number](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/trail-demo-bc-remittance-braviewgentas00.png) |
+| [Where did the other $31.50 go on this BC return?](Demo-bc-remittance) | [The linked BC claim with office number 0000007 and the return’s explanation](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/trail-demo-bc-remittance-brainvoice.png) |
+| [Where did the other $31.50 go on this BC return?](Demo-bc-remittance) | [Billed report for the refusal with the two zero payment rows](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/trail-demo-bc-remittance-braviewgentas01.png) |
+| [Where did the other $31.50 go on this BC return?](Demo-bc-remittance) | [Billed PDF from the practice remittance in Chromium’s PDF viewer](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/trail-demo-bc-remittance-brarep_msprem.png) |
+| [Where did the other $31.50 go on this BC return?](Demo-bc-remittance) | [Summary PDF with the payee and practitioner totals](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/trail-demo-bc-remittance-brarep_mspremsum.png) |
+| [The fax left Waiting. Where can I check it?](Demo-fax-status) | [Manage Faxes with the training patient selected and a list of several jobs](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/trail-demo-fax-status-queuelist.png) |
+| [The fax left Waiting. Where can I check it?](Demo-fax-status) | [Several different fax types and states for one practice patient](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/trail-demo-fax-status-queuerows.png) |
+| [The fax left Waiting. Where can I check it?](Demo-fax-status) | [A single waiting eForm and the status definitions below the results](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/trail-demo-fax-status-queuewaiting.png) |
+| [The fax left Waiting. Where can I check it?](Demo-fax-status) | [An empty Waiting result once the example has moved on](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/trail-demo-fax-status-queueotherwaiting.png) |
+| [The fax left Waiting. Where can I check it?](Demo-fax-status) | [The same recipient, type and timestamp with the simulated job reference in Sent](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/trail-demo-fax-status-queuesent.png) |
+| [The fax left Waiting. Where can I check it?](Demo-fax-status) | [Completed sample row with the same training reference](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/trail-demo-fax-status-queuecomplete.png) |
+| [The fax left Waiting. Where can I check it?](Demo-fax-status) | [Unknown rows in the training account](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/trail-demo-fax-status-queueotherunknown.png) |
+| [The fax left Waiting. Where can I check it?](Demo-fax-status) | [Two different error rows with their own dates](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/trail-demo-fax-status-queueothererror.png) |
+| [The fax left Waiting. Where can I check it?](Demo-fax-status) | [The separate incoming row under Received](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/trail-demo-fax-status-queueotherreceived.png) |
+
+### Upgrade and restore
+
+| Open the guide | Open a screenshot |
+| --- | --- |
+| [Compare an upgrade before reopening CARLOS](Upgrade-comparison) | [BC simulation proposing five upgrades and no removals](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/trail-upgrade-comparison-bcplan.png) |
+| [Compare an upgrade before reopening CARLOS](Upgrade-comparison) | [Full backup, restore drill and status on the BC beta 10 rehearsal server](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/trail-upgrade-comparison-bccopy.png) |
+| [Compare an upgrade before reopening CARLOS](Upgrade-comparison) | [Lines from the saved BC installation log with the old and new packages and the final check](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/trail-upgrade-comparison-drhistory.png) |
+| [Compare an upgrade before reopening CARLOS](Upgrade-comparison) | [New CLI, EMR and DrugRef versions with BC still selected and a silent package audit](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/trail-upgrade-comparison-drgrade.png) |
+| [Compare an upgrade before reopening CARLOS](Upgrade-comparison) | [Tail of each saved migration history, ending at 1.0.59.62 and 1.0.59.84](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/trail-upgrade-comparison-drmigrate.png) |
+| [Compare an upgrade before reopening CARLOS](Upgrade-comparison) | [Six matched PDF digests, the three pairs of counts and four active services](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/trail-upgrade-comparison-bccompare.png) |
+| [Compare an upgrade before reopening CARLOS](Upgrade-comparison) | [Blank before and after comparison worksheet for the operator](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/trail-upgrade-comparison-upgrade-comparison.png) |
+| [Check a backup on a second host](Restore-rehearsal) | [Two backup sets on the BC source with distinct database, binlog and files entries](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/trail-restore-rehearsal-drsource.png) |
+| [Check a backup on a second host](Restore-rehearsal) | [The selected files snapshot restored into a separate staging folder](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/trail-restore-rehearsal-drfiles.png) |
+| [Check a backup on a second host](Restore-rehearsal) | [Database snapshot restored into the other staging folder](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/trail-restore-rehearsal-drdb.png) |
+| [Check a backup on a second host](Restore-rehearsal) | [Second host showing the staged SQL path, the settings check and six matching files](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/trail-restore-rehearsal-drmanifest.png) |
+| [Check a backup on a second host](Restore-rehearsal) | [Source and recovered counts aligned side by side on the receiving host](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/trail-restore-rehearsal-drcompare.png) |
+
+### Code, tests and documentation
+
+| Open the guide | Open a screenshot |
+| --- | --- |
+| [Trace a setting from Preferences to eChart](Developer-document-folders) | [English resource string and eChart accordion target in the preferences JSP](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/trail-developer-document-folders-devlabel.png) |
+| [Trace a setting from Preferences to eChart](Developer-document-folders) | [The enum property name, default false and its typed accessor](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/trail-developer-document-folders-devenum.png) |
+| [Trace a setting from Preferences to eChart](Developer-document-folders) | [Logged-in provider lookup, the trimmed true comparison and the folder assignment](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/trail-developer-document-folders-devread.png) |
+| [Reproduce a guide with Playwright](Developer-playwright-walkthrough) | [Package script name and the JavaScript file it launches](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/trail-developer-playwright-walkthrough-devpaths.png) |
+| [Reproduce a guide with Playwright](Developer-playwright-walkthrough) | [Node test summary with nineteen passed and zero failed or skipped](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/trail-developer-playwright-walkthrough-devunit.png) |
+| [Capture a walkthrough readers can check](Developer-guide-screenshots) | [Ten reader tasks with fields for first click, elapsed time and wrong turns](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/trail-developer-guide-screenshots-navigation-review.png) |
+
 ## What to capture next
 
-| If the clinic needs an example of… | Set up this training case | Verify before publishing |
-| --- | --- | --- |
-| A corrected result | A matched original and a correction from the same fictional feed | Both versions, the date basis and the status fields are visible. |
-| Transfer review | A test CDS package with an attachment and a known discrepancy | The destination identifies the exception and a second reviewer can account for the attachment. |
-| Fax reconciliation | An approved test endpoint with a waiting job and a final receipt | The same attempt is identifiable without disclosing real numbers or account details. |
-| BC remittance | A BC training installation and fictional remittance | The example illustrates a real state difference, including any excluded amount. |
-| Recovery | A restored training host isolated from the sending services | The recovered database entry and document agree. No private server settings appear. |
+| Follow-up | What to verify before publishing |
+| --- | --- |
+| [Fax receipt](Demo-fax-status) | One approved test destination, a matching gateway receipt and the corresponding job. The current example is a simulation. |
+| [Invoice sequence](Demo-bc-remittance) | Two sequences for one claim and the exact link reached from Invoice List after the discrepancy is resolved. |
+| [Restore](Restore-rehearsal) | The complete application running against a recovered database and original files, with a named login and a reopened PDF. |
+| [Released packages](Upgrade-comparison) | Published checksums, matching packages and an upgrade from the stated prior version. |
 
 ## Replace an image safely
 

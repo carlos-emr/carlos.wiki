@@ -4,6 +4,8 @@
 
 Use this runbook for an **existing CARLOS Debian installation on Ubuntu 26.04 amd64**. The worked example moves from 2026.08.0-beta10 to a local build of 2026.08.0-beta11. [See exactly what passed](Validation-record#upgrade-rehearsal). For a published upgrade, wait for the complete release assets, checksums and attestations and review the [release notes](Release-notes).
 
+**[Print the comparison sheet](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/examples/Upgrade-comparison.pdf)** · [BC worked example](Upgrade-comparison) · [Second-host restore](Restore-rehearsal)
+
 **Before the window** · [Inventory](#record-the-starting-point) · [Exceptions](#preserve-clinic-settings-and-the-chart) · [Rehearse](#stage-and-rehearse)
 
 **During the window** · [Backup](#freeze-writes-and-back-up) · [Install](#upgrade-together) · [Check](#verify-before-reopening) · [Recover](Upgrade-recovery)
@@ -14,7 +16,7 @@ Moving from OSCAR19 is a separate [import and reconciliation](Migrating-from-OSC
 
 ## Record the starting point
 
-**1. Name the operator, clinical lead and person who can call a rollback.** Agree on downtime procedures, how to receive urgent results, the latest time to start recovery and who will authorize reopening. Allow for backup, migration, deployment, checks and a full restore. Measure each phase in rehearsal.
+**1. Agree on the window and recovery cutoff.** Name the operator and the person making the reopen decision. Record the time zone, the last permitted write, how work will be recorded during downtime and the latest time to start recovery.
 
 Run these commands on the current server. Save the results in the protected change record.
 
@@ -81,11 +83,21 @@ sudo carlos-ctl backup status
 
 Verify the destination and separate recovery keys. Confirm coverage for external storage and the planner. The scratch drill only tests the database dump. **If backup or recovery is uncertain, postpone the upgrade.** Follow [Backups and recovery](Backups-and-recovery).
 
+**What needs to agree before you run apt?**
+
+- The package directory still contains the verified target set and no unrelated packages.
+- The last write is covered by the recorded recovery point. Files, configuration, keys and the original packages are available.
+- No import or background writer is still changing records. The person responsible for recovery is available.
+
+If any item is uncertain, hold the change. A package downgrade alone cannot recover a database that has already migrated.
+
 ## Upgrade together
 
 **5. Use the verified directory on the destination.** Confirm `pwd`. Repeat the simulation immediately before the change. The following commands are for the standard package set.
 
 ```bash
+pwd
+ls -1 ./*.deb
 sudo apt-get -s install --no-remove ./*.deb
 ```
 
@@ -135,6 +147,8 @@ Look for a clean audit, healthy services, valid nginx configuration, a trusted c
 In rehearsal, also create and reopen a fictional appointment, encounter, PDF and follow-up. On a live system use authorized checks and prearranged test routes. Never transmit a test claim, prescription or fax to a real recipient.
 
 Compare [the same screens after the upgrade](Workstation-checks). Confirm the file behind the document row opens. Keep unresolved differences on the [recovery checklist](Upgrade-recovery).
+
+**Record the comparison** · [Read the last successful migration](Upgrade-comparison#after--read-the-evidence-in-order) · [Check one known appointment and file](Workstation-checks) · [Investigate a difference](Upgrade-recovery)
 
 ## Return to service
 

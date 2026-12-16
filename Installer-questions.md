@@ -6,6 +6,14 @@ Keep this page beside the terminal while apt runs. In the text installer, type a
 
 **Decide first** · [Network](#host-name-and-address) · [Billing](#billing-province) · [Memory](#java-heap) · [HTTPS](#certificate-and-email) · [Administrator](#initial-administrator) · [Training data](#demonstration-data)
 
+| Before starting | Have ready |
+| --- | --- |
+| Network | Full DNS name, intended listener and the certificate plan |
+| Database | Province and whether this is a disposable demo |
+| Handover | Who can collect the private first-login details and check the workstation |
+
+**The two choices to double-check** are [billing province](#billing-province) and [demonstration data](#demonstration-data). Leave demonstration data off for an empty clinic or an import target.
+
 ## Host name and address
 
 **1. Host name.** Enter the full DNS name staff will use, without `https://`, a port or a path. Check it resolves from a workstation. This becomes the nginx site name and the certificate name. `localhost` is suitable only on the same machine. Use the site name for remote access.

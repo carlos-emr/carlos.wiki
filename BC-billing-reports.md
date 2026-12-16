@@ -2,6 +2,8 @@
 
 [Home](Home) / [BC billing](BC-billing) / Reports
 
+**Practice demo** · [Find the $31.50 difference in a BC return](Demo-bc-remittance)
+
 Several BC screens have a button called **Create Report**. Look at the heading above it. On one screen you’ll get a list. On **Generate Teleplan File**, the same button can create a submission file and change the included claims.
 
 ## Where are the reports?

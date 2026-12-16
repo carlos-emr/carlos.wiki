@@ -57,7 +57,7 @@ Review the Markdown and new image files together. Stage only intended files and 
 - Give each topic a descriptive title and a stable filename, such as `Patient-registration.md`.
 - Link wiki pages by their page name without the file extension: `[Patient registration](Patient-registration)`.
 - Include a link back to the relevant section overview and add related pages.
-- Add new topics to [Contents](Contents) and the relevant overview. Keep the sidebar grouped by the two audiences, with running and developing as clear technical sections.
+- Link each new page from [Contents](Contents) and its topic overview. The sidebar has twelve overview links plus Home, Contents and Get help. Use the [screenshot guide](Developer-guide-screenshots) for examples and the image index.
 - Link to maintained project references where appropriate. Identify the branch or release so readers can judge whether the instructions apply.
 
 ## Review before marking a guide ready

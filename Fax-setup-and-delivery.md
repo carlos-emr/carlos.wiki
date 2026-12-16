@@ -2,6 +2,8 @@
 
 [Home](Home) / [Clinic administration](Clinic-administration) / [Documents and faxes](Documents-and-faxes)
 
+**Practice demo** · [Read the three simulated states for one job](Demo-fax-status)
+
 **SRFax is the supported fax transport in beta 11.** A clinical user can prepare a fax without being able to inspect the queue. Arrange a handoff to someone who can check **Administration → Faxes → Manage Faxes**.
 
 ![Faxes menu with Configure Fax and Manage Faxes](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/tour-fax-menu.png)

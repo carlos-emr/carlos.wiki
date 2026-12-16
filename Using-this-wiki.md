@@ -6,20 +6,16 @@ Start with the section that matches your work, or use [All topics](Contents) to 
 
 ## Choose a path
 
-- **[Using CARLOS](Using-CARLOS):** everyday work for office staff, clinical teams, and clinic managers.
-- **[Technical documentation](Technical-documentation):** two distinct sections for [running CARLOS](System-administration) and [developing CARLOS](Developer-guide). Server guides are intended for junior technical staff as well as experienced administrators.
-
-Help, the glossary, quick-reference sheets, and release information are shared. A task used by several roles has one guide, linked from each relevant section.
+- If the day sheet is new to you, [try the small search box](Your-first-day).
+- To find something that disappeared, start with [Quick answers](Quick-tips).
+- To follow a screen change, [choose a demo](Guided-demos) or [browse pictures by task](Screenshot-capture-queue).
+- For a server, [choose the installation or recovery route](Installation-paths). For code and tests, open [Developers](Developer-guide).
 
 ## Find a topic or return home
 
-The sidebar uses the same sections. Select a topic group, such as **Office staff** or **Install and configure**, to show its links. The section overviews, contents, and help links stay visible.
+The sidebar has twelve topic links. Choose one to open its overview. **Home**, **Contents** and **Get help** stay together at the top. GitHub also has its own Pages list.
 
-You can also use [All topics](Contents), which lists every guide without needing to expand a menu. [Clinic workflows](Clinic-workflows) groups guides by the work you’re doing; [Technical reference](Technical-reference) groups the details you may need to look up.
-
-At the top of each guide, the links beginning with **Home** show where you are and let you return to its section. At the bottom, you’ll find links to both sections and to help.
-
-If the sidebar is not visible on a smaller screen, use the links within the page and the footer.
+On a phone, the sidebar may appear below the article. The footer also has links to **All topics**, **Demos** and **Developers**. You can open [Contents](Contents) to search the full list without expanding a menu.
 
 ## Find something within a page
 
@@ -45,6 +41,6 @@ Use the version and review details to see whether a guide fits your clinic. Ask 
 
 ## Try the downloadable examples
 
-- [Twelve things to try in a practice clinic](Guided-demos)
+- [24 guided demos for your practice clinic](Guided-demos)
 - [Download the practice files](Practice-files)
 - [Twelve reports you can run in a practice clinic](Report-cookbook)

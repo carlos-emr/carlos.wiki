@@ -2,6 +2,8 @@
 
 [Home](Home) / [Upgrade CARLOS](Upgrades-and-migration) / Before the maintenance window
 
+**Before a version change** · [See both package versions in a rehearsal](Upgrade-comparison) · [Record the starting point](Upgrades-and-migration#record-the-starting-point)
+
 Use your **installed** version and local settings to choose the relevant checks. Record each decision in the change plan. Repeat the file inventory after writes stop so the last edits are included.
 
 ## Imports in progress

@@ -8,6 +8,8 @@ Use this page alongside the [server checks](Upgrades-and-migration#verify-before
 
 **Upgrade rehearsal** — Before the change, record the application version, role, clinic, chart number, one booking's time and status, a saved form subject and a document you can open. Keep the comparison sheet in the approved workspace. Repeat the same checks with the same role after the upgrade. Block outgoing deliveries on the rehearsal copy.
 
+Use the **same account, site, dates and filters** in both columns of the [comparison sheet](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/examples/Upgrade-comparison.pdf). If staff use more than one site or role, keep a separate comparison for each affected view.
+
 ## 1. Follow a known search result
 
 In **Search**, use a distinctive last name. Compare the numeric record identifier in the results with the Master Record. We used Jo Example-Robin, chart record **3017**. Your numbers will differ.

@@ -2,11 +2,15 @@
 
 [Home](Home) / [Using CARLOS](Using-CARLOS) / [Quick reference](Training-and-quick-reference)
 
+[Find a missing appointment](Tip-missing-appointment) · [Check the clinic filter](Tip-which-site) · [Try the two-site demo](Demo-sites)
+
 If you’re looking for a patient, click **Search** along the top of the schedule. Looking for a time? Click **S** beside the provider. Those two buttons open quite different windows.
 
 ![Search on the first line, date controls on the next and W and S beside the provider below](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/tour-office-schedule-top.png)
 
 *Start with [five things to try](Practice-clinic) to see both searches with a fictional patient.*
+
+[What changed after No show or Cancel Appt?](Demo-booking-history)
 
 ## On the schedule
 
@@ -24,6 +28,8 @@ If you know the date, look for a time in the first column. If you don’t, **S**
 ![Make an Appointment with 09:15 AM filled in and the empty Search Name field active](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/tour-opening-selected.png)
 
 ## In the patient record
+
+[Compare the two status fields](Patient-status-and-enrolment) · [Check patient contacts](Contacts-and-care-team)
 
 This list runs down the left of **M**. **Appointment History** and **Billing History** are near the top. **Documents** and **Current eForms** are under **Resources**.
 

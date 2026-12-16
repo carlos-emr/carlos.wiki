@@ -2,6 +2,8 @@
 
 [Home](Home) / [Technical documentation](Technical-documentation) / [Running CARLOS](System-administration)
 
+Have a structured XML or ZIP transfer instead of the source database and documents? Check the [transfer route](CDS-import-and-reconciliation) and [attachment comparison](Demo-transfer-inventory) first.
+
 Use this walkthrough when you have already copied an OSCAR19 (O19) database backup, its documents, and its deployed `oscar.properties` file onto a **new CARLOS server**. It takes you through checking those files, assessing the migration, importing with the built-in `carlos-ctl` tools, reviewing the result, and opening CARLOS for clinic use.
 
 This procedure is for the **Debian package installation on Ubuntu**, with a fresh CARLOS database that has never been used clinically. You need a server administrator account with `sudo` access and someone who can review the clinic's records, permissions, and integrations. Run the commands in a Bash terminal **on the new CARLOS server**, unless a step explicitly names another machine. Absolute paths are used, so your working directory does not matter.

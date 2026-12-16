@@ -1,13 +1,23 @@
-# Twelve things to try in a practice clinic
+# 24 guided demos for your practice clinic
 
 [Home](Home) / [All topics](Contents)
 
-Pick a task and follow it from the first click to the place where you can check the result. Every walkthrough uses fictional records. If you're looking at a live chart, leave it unchanged and follow the pictures here.
+**[Practice clinic](Practice-clinic) · [Practice files](Practice-files) · [Pictures by task](Screenshot-capture-queue)**
+
+Choose one window you know and follow the example into the next one. Every name, file and payment is fictional. You can read the pictures without signing in. Use a disposable training copy for any changes.
+
+[Front desk](#at-the-front-desk) · [Chart and Inbox](#in-the-chart-and-inbox) · [Forms and reports](#at-the-printer-and-in-reports) · [Billing and transfers](#billing-and-transfers)
+
+**Just getting oriented?** [Follow Jo from Schedule to eChart](Patient-visit-walkthrough) or [try your first search](Your-first-day).
+
+<a name="twelve-things-to-try-in-a-practice-clinic"></a>
 
 ## At the front desk
 
 | Try this | Look for |
 | --- | --- |
+| [Why four bookings became two](Demo-booking-history) | Compare No Show and Cancelled in Appointment History. |
+| [Did my last change stick?](Demo-save-check) | A booking closed before saving and a draft available after a browser interruption. |
 | [Fill an opening from a waiting list](Demo-opening) | The appointment on the schedule and the separate entry on the list. |
 | [Follow a booking across two sites](Demo-sites) | The same time and provider when you switch clinics. |
 | [Separate a three-page scan](Demo-scan) | The orange middle page in a new file. [Download the practice PDF](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/examples/Office-packet.pdf). |
@@ -18,6 +28,10 @@ Pick a task and follow it from the first click to the place where you can check 
 
 | Try this | Look for |
 | --- | --- |
+| [Where did my documents go?](Demo-document-folders) | Two providers, two layouts, the same receipt. |
+| [One report in two Inboxes](Demo-two-inboxes) | One New list empties while the other still has a row. |
+| [Read the version labels](Demo-report-versions) | Compare v1 and v2 with the chart link. |
+| [Open a tickler attachment](Demo-tickler-file) | Follow the assignee’s paperclip back to Jo’s PDF. |
 | [Find a result three ways](Demo-lab-views) | The same value and time in a report, a column and a row. |
 | [Run a lab macro](Demo-macro) | A comment on the result and a task in Tickler Manager. |
 | [Describe a hospital report](Demo-HRM) | A new description back in the Ontario HRM list. |
@@ -30,6 +44,9 @@ Pick a task and follow it from the first click to the place where you can check 
 
 | Try this | Look for |
 | --- | --- |
+| [Check the copies of E-21](Demo-receipt-check) | The saved receipt, print layout and stored PDF. |
+| [Where did the second name go?](Demo-saved-set) | Compare a fresh search with two saved members and their CSV. |
+| [Check a fax status](Demo-fax-status) | A simulated queue with no delivery receipt. |
 | [Save a desk slip and file the PDF](Demo-desk-slips) | E-21 in the saved form and the document list. |
 | [Follow a practice email](Demo-email) | The recipient in the confirmation and the attempt in Manage Emails. Use an isolated mail service. |
 | [Check the numbers behind a dashboard](Demo-dashboard) | Three matching rows in a CSV. |
@@ -37,6 +54,18 @@ Pick a task and follow it from the first click to the place where you can check 
 
 ![E-21 filed in Jo's document list](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/lesson-workstation-checks-afterdoc.png)
 
+## Billing and transfers
+
+| Try this | Look for |
+| --- | --- |
+| [Follow Ontario invoice 25](Demo-ontario-return) | Find the unpaid amount and the saved local edit. |
+| [Match a BC payment](Demo-bc-remittance) | Compare the office number, sequence and two downloads. |
+| [Find the missing PDF](Demo-transfer-inventory) | A completed test import with one file missing from the handoff. |
+
+![The Ontario example with one invoice in the error list](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/trail-demo-ontario-return-oraerrors.png)
+
+[Quick reference for a training session](Training-and-quick-reference)
+
 No training login yet? [Start with the pictures](Screenshot-capture-queue) or [set up a demonstration installation](Installation-and-deployment).
 
-[Download the practice files](Practice-files) · [Five things to try in a training copy](Practice-clinic) · [Quick answers for the clinic](Quick-tips)
+[Build an eForm](eForm-workshop) · [Run a report](Report-cookbook) · [Quick answers for the clinic](Quick-tips)

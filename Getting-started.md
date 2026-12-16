@@ -2,6 +2,8 @@
 
 [Home](Home) / [Using CARLOS](Using-CARLOS)
 
+[Practise with fictional records](Practice-clinic) · [Get help](Help-and-support)
+
 If you’ve just signed in, you’re probably looking at the schedule. That blue grid doubles as your way into the rest of CARLOS.
 
 ![One provider’s schedule with a yellow 09:00 booking and a green 10:30 booking](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/tour-start-day-sheet.png)
@@ -30,4 +32,17 @@ Browse the [screenshots by task](Screenshot-capture-queue). Click a description 
 ## Practise before your first day
 
 - [Download the practice files](Practice-files)
-- [Twelve things to try in a practice clinic](Guided-demos)
+- [24 guided demos for your practice clinic](Guided-demos)
+
+## Find a screen, term or setting
+
+**First sign-in**
+
+- [Which preference changes this screen?](Provider-preferences-reference)
+
+**Find your way**
+
+- [Documentation contents](Contents)
+- [Finding your way around this wiki](Using-this-wiki)
+- [How the CARLOS screens fit together](Clinic-workflows)
+- [Glossary](Glossary)

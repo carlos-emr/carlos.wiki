@@ -2,6 +2,8 @@
 
 [Home](Home) / [Help and support](Help-and-support) / [Server checks](Monitoring-and-troubleshooting)
 
+**Practice demo** · [Compare an interrupted booking edit with a recovered note](Demo-save-check)
+
 A spinning window after **Save**, **Send** or **Submit** leaves a question open. The server may have completed the action before the browser lost its connection. Check the saved list or history before repeating it.
 
 ## While a window is stuck

@@ -10,6 +10,13 @@ If you look after the server that runs CARLOS, begin here. You can start with ba
 
 ## Start here
 
+| The job | Open first | Check the result |
+| --- | --- | --- |
+| New or demonstration server | [Choose a starting point](Installation-paths) | [First sign-in](Installation-and-deployment#secure-the-first-account) |
+| Version change | [Upgrade runbook](Upgrades-and-migration) | [Before and after](Upgrade-comparison) |
+| Server replacement | [Restore rehearsal](Restore-rehearsal) | [Workstation checks](Workstation-checks) |
+| A check failed | [Recovery decisions](Upgrade-recovery) | [Reconcile interrupted work](Downtime-and-return-to-service) |
+
 1. [Learn the server basics](Server-basics): understand the parts of an installation and where you will run commands.
 2. [Check requirements and compatibility](Requirements-and-compatibility), then [install CARLOS on Ubuntu](Installation-and-deployment): prepare the host, install the matching packages, and check the result.
 3. [Set up backups and practise recovery](Backups-and-recovery): make sure you can restore the data and get CARLOS running again.
@@ -43,6 +50,7 @@ Compare the build shown in **About** with the [release notes](Release-notes) and
 
 ## Look up configuration
 
+- [carlos.properties](Carlos-properties-reference) lists application settings and their scope.
 - [Administration commands](Administration-command-reference) — what to run, what it changes, and how to read the result.
 - [Server configuration reference](Server-configuration-reference) — settings, defaults, and how changes take effect.
 - [Integrations and services](Integrations-and-services) — configuration and checks for supporting services.

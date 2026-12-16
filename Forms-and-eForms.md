@@ -2,9 +2,13 @@
 
 [Home](Home) / [Using CARLOS](Using-CARLOS) / [Clinical staff and doctors](Clinical-staff)
 
+[Split a practice scan](Demo-scan) · [Save a slip and a PDF](Demo-desk-slips)
+
 Click the **eForms** heading in the chart to see what’s on file. Click the **+** at the end of the very same bar to start a new copy. Jo has three saved copies of one template.
 
 ![The eForms heading with its plus above three saved items and dates](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/tour-chart-saved-form-links.png)
+
+[Compare a saved receipt and a PDF](Demo-receipt-check) · [Read a simulated fax queue](Demo-fax-status)
 
 ## Open and save a form
 
@@ -74,3 +78,45 @@ A signature-pad reference carried over from an older OSCAR19 installation may no
 - [Follow a reference from a blank slip to a filed PDF](Demo-desk-slips)
 - [What to check in the CARLOS email window](Email-from-an-eForm)
 - [Find and restore a deleted eForm](Recover-an-eForm)
+
+## Manage documents and eForm templates
+
+**Documents and faxes**
+
+- [Change a document’s description or replace its file](Document-details)
+- [Separate pages in Incoming Docs](Scan-and-separate)
+- [Use the shortcuts in Incoming Docs](Fast-document-entry)
+- [Combine two PDFs or send a copy back to a queue](Combine-and-refile-documents)
+- [Mark up a PDF and keep the original](Annotate-a-document)
+- [Put a description button on Incoming Docs](Document-description-templates)
+- [What does a macro do in the document viewer?](Document-macros)
+- [Print Notes and choose chart sections](Patient-record-requests)
+
+**Letters and saved forms**
+
+- [Reuse a letter and find the version that printed](Letter-templates-and-printing)
+- [Choose which copies appear in the eChart](eForm-latest-only)
+- [File an eForm as a chart document](eForm-to-documents)
+
+**Build an eForm**
+
+- [Why does the pencil sometimes open HTML?](eForm-editor-choice)
+- [Make a simple form in the Visual eForm Editor](Visual-eForm-editor)
+- [Turn a blank PDF into an eForm](Import-a-blank-PDF)
+- [Build a small eForm from an empty file](Build-a-small-eForm)
+- [Where did the form background go?](eForm-images)
+- [Use a stamp or a drawing area on a form](eForm-signatures)
+
+**Fields and output**
+
+- [Fill an eForm field from the chart](eForm-automatic-fields)
+- [What connects a field to its saved value?](eForm-field-names)
+- [Show a dated measurement on an eForm](eForm-measurements)
+- [Bring a value over from a different eForm](eForm-linked-values)
+- [Track down a blank or unexpected field](eForm-troubleshooting)
+
+**Template library**
+
+- [Install a ZIP or update a library form](Install-and-update-eForms)
+- [Export an eForm package and test the import](eForm-package)
+- [Replace a template without losing track of older copies](eForm-library-maintenance)

@@ -2,6 +2,8 @@
 
 [Ontario billing](Ontario-billing) / [Invoice Reports](Ontario-billing-reports)
 
+**Practice demo** · [Match a return to its invoice and a saved edit](Demo-ontario-return)
+
 There are three different lists worth knowing. **Invoice Reports** shows the bill’s state. A claims error report carries rejection information. **Billing Reconciliation** lists remittance advice files and their payment details.
 
 ## Find a rejection

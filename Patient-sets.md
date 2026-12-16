@@ -2,6 +2,8 @@
 
 [Reports](Reporting-and-data-quality) / [Demographic export](Data-import-and-export)
 
+**Practice demo** · [Rerun the search and check both names in the CSV](Demo-saved-set)
+
 You’ve run a demographic report and want the same people available by name on the export screen. Which Save button do you need?
 
 | Choose | What goes on file | Where you’ll find it |

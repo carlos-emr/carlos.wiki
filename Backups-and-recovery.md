@@ -4,6 +4,8 @@
 
 CARLOS keeps structured records in MariaDB and uploaded files in a document store. A recovery needs both. The Debian package schedules encrypted backups with restic, but installation is only the beginning of backup setup: the default repository is on the same server as CARLOS.
 
+[See a database and six PDFs restored to a second host](Restore-rehearsal) · [Print a comparison sheet](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/examples/Upgrade-comparison.pdf)
+
 ## Know what the backup includes
 
 The nightly backup produces separate snapshots for a database dump, closed binary logs, and files including patient documents and configuration. Together they can support point-in-time recovery. The server reads `RESTIC_REPOSITORY` and `RESTIC_PASSWORD` from the protected `/etc/carlos-emr/backup.env` file. Set the repository to storage outside this host and keep a separate copy of its password off the host; losing the password makes every retained encrypted backup unreadable. Also keep a separate protected copy of `encryption.util.secret.key` from `/etc/carlos-emr/carlos.properties`, which is needed to decrypt stored third-party credentials. A second synchronized server does not preserve an earlier clean state if damaged or deleted data is copied to it.

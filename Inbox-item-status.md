@@ -2,6 +2,8 @@
 
 [Inbox controls](Inbox-controls) / [Provider routing](Inbox-routing-and-coverage)
 
+**Practice demo** · [Follow one acknowledgement in two Inboxes](Demo-two-inboxes)
+
 Two people can open the same report and see different statuses. CARLOS keeps a link between the report and each provider’s Inbox. Start with the provider selector, then look at the individual row.
 
 ## One report on two lists

@@ -2,6 +2,8 @@
 
 [Home](Home) / [Technical documentation](Technical-documentation) / [Developing CARLOS](Developer-guide)
 
+[Read the code behind the Documents folders](Developer-document-folders) · [Run one Playwright exercise](Developer-playwright-walkthrough)
+
 A local CARLOS instance lets you follow a clinic task in the browser while you change the code behind it. Set up the services and fictional data first, then check that you can sign in and open a chart. The repository instructions give the exact commands for this release.
 
 ## Prepare a local workspace

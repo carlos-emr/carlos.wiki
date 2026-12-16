@@ -2,6 +2,8 @@
 
 [Home](Home) / [Developer guide](Developer-guide) / [Testing](Testing-and-quality)
 
+[Compare package versions across a rehearsal](Upgrade-comparison) · [Check a restored database and files](Restore-rehearsal)
+
 Use this workflow to investigate a candidate or reproduce a packaging change. For a server that will hold records, follow [installation from published assets](Installation-and-deployment) and the clinic’s review process. Local test builds are for isolated evaluation.
 
 ## Pin the inputs

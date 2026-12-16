@@ -2,6 +2,10 @@
 
 [Home](Home) / [Clinical staff](Clinical-staff) / [Tickler Manager](Follow-up-and-team-coverage)
 
+[One report in two Inboxes](Demo-two-inboxes) · [Open v1 and v2](Demo-report-versions) · [Check a paperclip](Demo-tickler-file)
+
+[Check the Inbox count](Tip-inbox-count) · [See completed ticklers](Tip-completed-ticklers) · [Try a lab macro](Demo-macro)
+
 Open **Inbox** from the schedule. Check whose work you are viewing before changing filters. A missing row can reflect a filter, an unmatched patient, a routing issue or a report that has not arrived.
 
 ## Find the right version
@@ -72,3 +76,27 @@ You can also [link a report to a tickler](Follow-up-and-team-coverage) from the 
 - [See the ticklers attached to one lab](Lab-linked-ticklers)
 - [Read the HRM list and open a report](Hospital-reports)
 - [Give a hospital report a searchable description](Demo-HRM)
+
+## Messages, ticklers and consultations
+
+**Ticklers**
+
+- [Send a message or assign a tickler](Messages-and-ticklers)
+- [Give a tickler a date and a reusable line of text](Tickler-shortcuts)
+- [Which ticklers did Check All select?](Tickler-bulk-actions)
+
+**Messages and email**
+
+- [Where does a message show the patient?](Messenger-and-patient-links)
+- [Attach a chart item to a message](Messenger-attachments)
+- [Put a group of names in Messenger](Messenger-groups)
+- [Put a linked message into the chart editor](Message-to-chart)
+- [What to check in the CARLOS email window](Email-from-an-eForm)
+- [Find a missing sender and review failed emails](Outgoing-email)
+
+**Consultations**
+
+- [Find a consultation and open its attachments](Referrals-and-consultations)
+- [Find the date, appointment instructions and last update on a request](Consult-dates)
+- [Read the status letters in Consultations](Consult-status)
+- [Why isn’t a consultant on the list?](Consultation-directory)

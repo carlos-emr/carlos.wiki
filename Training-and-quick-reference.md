@@ -57,7 +57,7 @@ For a connected example of these screens, open [One patient, three windows](Pati
 
 ## Download and try
 
-- [Twelve things to try in a practice clinic](Guided-demos)
+- [24 guided demos for your practice clinic](Guided-demos)
 - [Download the practice files](Practice-files)
 - [Twelve reports you can run in a practice clinic](Report-cookbook)
 - [Build and test your first eForms](eForm-workshop)

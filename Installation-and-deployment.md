@@ -2,7 +2,7 @@
 
 [Home](Home) / [Running CARLOS](System-administration) / New installation
 
-Use this guide for a **new, dedicated Ubuntu 26.04 LTS amd64 server**. Run commands in a terminal on that server using an account with `sudo`. Allow time for package downloads, the initial database setup and a few minutes for deployment.
+Start here with a **new, dedicated Ubuntu 26.04 LTS amd64 server** and a terminal account with `sudo`. Run one step at a time. Already have records or a document store? [Choose the right path first](Installation-paths).
 
 | Starting point | Path |
 | --- | --- |
@@ -43,11 +43,21 @@ Check for four candidates and Tomcat libraries **at least `11.0.27~us1-0ubuntu1~
 
 ## Download and check one release
 
-**2. [Download and verify the Debian packages](Download-and-verify-packages).** Follow that page through the apt simulation. The usual set includes CARLOS, DrugRef, `carlos-ctl` and two matching ModSecurity packages. Return here in the same directory. Stop if any checksum fails or apt proposes a removal or downgrade.
+**2. [Download and verify the Debian packages](Download-and-verify-packages).** Use a new directory for one release. Keep the terminal there. A standard installation includes CARLOS, DrugRef, `carlos-ctl` and both matching ModSecurity packages.
+
+**Before you install**, make sure the file checks succeeded and apt can resolve the complete set. If you changed terminals, return to that verified directory first. This previews the transaction without starting the installer.
+
+```bash
+pwd
+ls -1 ./*.deb
+sudo apt-get -s install --no-remove ./*.deb
+```
+
+The simulation should finish without a missing dependency or unexpected removal. A new host usually needs many supporting packages. [Check the package list](Download-and-verify-packages#3-preview-the-transaction) if the plan surprises you.
 
 ## Install the packages together
 
-**3. Start the installer.** Keep the [eight installer screens and answers](Installer-questions) open. Run the following from the verified directory and read the proposed changes before accepting.
+**3. Install once.** Have your server name, intended address, province and certificate choice ready. Keep the [eight installer screens and answers](Installer-questions) open. Run the following from the verified directory and read the proposed changes before accepting.
 
 ```bash
 sudo apt install --no-remove ./*.deb
@@ -122,6 +132,8 @@ Check for a recent success and restore drill. The drill restores a database into
 3. Verify the server time zone, local appointment times and printed dates. Confirm [clinic settings](Clinic-configuration), named staff access and [a practice visit](Practice-clinic) in the training environment. Record package versions, province, site URL, TLS owner, backup destination, last drill and any open issue in the handover.
 
 **Finish at a workstation.** After the initial setup, open the [illustrated workstation checks](Workstation-checks) with a named training account on the demo installation. For a new empty installation check the expected menus and settings, then complete [clinic readiness](Preparing-your-clinic).
+
+**At the end of setup** · [Practise with fictional records](Practice-clinic) · [Prepare an empty clinic](Preparing-your-clinic) · [Rehearse a restore](Restore-rehearsal)
 
 ## If a check fails
 

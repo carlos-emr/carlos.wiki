@@ -2,9 +2,13 @@
 
 [Home](Home) / [Clinic administration](Clinic-administration) / [Prevention reminders and reports](Recall-and-annual-review)
 
+[Try the dashboard](Demo-dashboard) · [Check a row count](Tip-report-counts)
+
 Turn the question into something the team can check. “How many patients were seen last month?” needs a definition of a completed visit, the sites and providers included, the date field being counted and whether two visits by one person count once or twice.
 
 If you already have the name of a report, try the [Template Library](Report-by-template). For a list of appointments, open the [day sheet report](Day-sheet-report). Ontario [invoice and payment reports](Ontario-billing-reports) and [BC billing reports](BC-billing-reports) have separate menus.
+
+[Compare a saved set with a new query](Demo-saved-set) · [Find an omitted attachment](Demo-transfer-inventory)
 
 ## Run and repeat a demographic search
 
@@ -78,3 +82,30 @@ BC billing CSV files use UTF-8. Import with a CSV reader that understands quoted
 - [Export a Provider Service Report by month](Provider-service-report)
 - [Find the same three codes in the chart and the registry report](Demo-registry)
 - [Take a dashboard total apart and check its CSV](Demo-dashboard)
+
+## Reports, dashboards and transfers
+
+**Report menus**
+
+- [Read the definition behind a dashboard number](Dashboard-indicators)
+- [Build a report table from completed eForms](eForm-reporting)
+
+**Worked examples**
+
+- [Which bookings fall in December?](Bookings-by-date)
+- [How many bookings and how many charts?](Count-bookings)
+- [Which bookings have no same-day copy of a form?](Report-form-check)
+- [Find documents by part of the description](Report-document-search)
+- [Count saved copies of one eForm](Report-form-copies)
+- [Look for records with matching details](Report-possible-duplicates)
+- [Count charts by assigned provider](Report-provider-list)
+- [Find blank phone or email fields](Report-contact-gaps)
+- [Find ticklers by message and assignee](Report-tickler-search)
+- [Search for a word in saved notes](Report-note-matches)
+- [Compare Ontario invoice counts by chart provider](Report-invoice-count)
+- [Count appointment statuses by day](Report-appointment-mix)
+
+**Transfers**
+
+- [Export a CDS package and confirm receipt](CDS-export-and-handoff)
+- [Import a CDS transfer and reconcile the charts](CDS-import-and-reconciliation)

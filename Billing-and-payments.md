@@ -2,6 +2,10 @@
 
 [Home](Home) / [Office staff](Office-staff) / [Screenshots](Screenshot-capture-queue#billing)
 
+**Follow a return** · [Ontario invoice 25](Demo-ontario-return) · [BC remittance](Demo-bc-remittance)
+
+[Build a practice form](Demo-billing) · [Check an invoice total](Report-invoice-count)
+
 Looking at the patient’s record and can’t find **Billing History**? On a BC installation the link in the left column is **Invoice List**. The billing menus depend on the province selected when the database was created.
 
 | I want to… | Ontario | British Columbia |
@@ -50,3 +54,16 @@ If the window closed unexpectedly, open the original invoice or batch again. Its
 - [Find a billing setting in Ontario or BC](Billing-menus)
 - [Build an Ontario billing form and check the result](Demo-billing)
 - [Look up a BC fee code and edit its associations](BC-billing-associations)
+
+## Find a billing task by province
+
+**Ontario**
+
+- [Find private codes, premiums and billing locations in Ontario](Ontario-billing-setup)
+- [Correct a saved Ontario invoice](Ontario-invoice-correction)
+- [Where did the rejected claim go?](Ontario-returns)
+- [See how a payment is split across an Ontario bill](Ontario-private-payments)
+
+**British Columbia**
+
+- [Create and reopen a private code in BC](BC-private-fees)

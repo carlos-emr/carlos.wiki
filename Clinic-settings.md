@@ -2,7 +2,11 @@
 
 [Home](Home) / [All topics](Contents)
 
+[Test a site change](Demo-sites) · [Compare two menus](Tip-different-controls)
+
 Start with the part of the screen you want to change. If it's just for you, look in [Personal Preferences](Personal-preferences). If several people need the same list or the same booking type, open **Administration** with a role that manages that setting.
+
+[Check appointment defaults](Appointment-type-defaults) · [See who controls document folders](Demo-document-folders)
 
 ## Schedule and staff
 
@@ -36,3 +40,23 @@ Start with the part of the screen you want to change. If it's just for you, look
 For an installation or upgrade, finish with the [workstation comparison](Workstation-checks).
 
 [Set up your own CARLOS workspace](Personal-preferences) · [Clinic administration](Clinic-administration) · [Check the clinic screens after an install or upgrade](Workstation-checks)
+
+## Clinic controls by area
+
+**Clinic and staff**
+
+- [Prepare your clinic for CARLOS](Preparing-your-clinic)
+- [Forms, templates and shortcuts](Customization-handbook)
+
+**Schedule setup**
+
+- [Set up provider schedules and booking options](Clinic-configuration)
+
+**Lists and displays**
+
+- [Which fields appear together in Vitals?](Measurement-groups)
+
+**Review changes**
+
+- [Review access and handle a privacy concern](Privacy-and-audit)
+- [Review converted phone and fax numbers](Phone-and-fax-review)

@@ -4,6 +4,10 @@
 
 **Keep clinical access and outbound integrations paused.** Tell the downtime lead what is unavailable and when you will reassess. Protect the last known good backup. If apt is still deploying, allow it to finish and monitor progress from another terminal.
 
+**Has anything been written since the backup?** If you cannot rule that out, preserve the current state and record the time range before considering a restore. A newer transaction may be missing from the older copy.
+
+[Locate the failure](#find-the-last-successful-step) · [Decide about recovery](#decide-whether-to-recover-the-old-installation) · [See a second-host restore](Restore-rehearsal) · [Compare the workstation](Workstation-checks)
+
 ## Find the last successful step
 
 Record the time and time zone, original and target versions, first error, last successful operation and whether any staff or system could have written data. Collect only the necessary output in a protected location. Logs can contain patient information.
