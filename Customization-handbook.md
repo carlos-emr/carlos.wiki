@@ -6,6 +6,10 @@ What are you starting with? A blank PDF, a ZIP from another installation and a f
 
 ## Create or install an eForm
 
+The **Forms/eForms** menu in Administration is a useful starting point. **Manage eForms** opens the library. **Visual eForm Editor** opens the design tools.
+
+![Administration Forms and eForms menu with Manage eForms, Visual eForm Editor and eForm Groups](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/tour-admin-forms-menu.png)
+
 1. [Choose an editor](eForm-editor-choice) to see why one pencil opens a layout and another opens HTML.
 2. [Start with a blank PDF](Import-a-blank-PDF), [build a form by hand](Visual-eForm-editor) or [install a ZIP](Install-and-update-eForms).
 3. [Connect fields to the chart](eForm-automatic-fields), [add images](eForm-images) and [choose between a stamp and a drawing area](eForm-signatures).
@@ -15,6 +19,10 @@ What are you starting with? A blank PDF, a ZIP from another installation and a f
 **Try the worked example.** Download [the blank two-page practice PDF](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/examples/Copy-request.pdf). You can follow the same example through [field detection](Import-a-blank-PDF), [a saved patient copy](Test-an-imported-eForm), [the printed pages](eForm-print-checks) and [a second installation](eForm-package).
 
 ![The practice form on the editor canvas after import](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/walk-two-pages-in-page-setup-after-apply.png)
+
+Here’s the same form after someone filled it in. The second page shows **Training desk** and extension **104**. [Open this particular saved copy](Forms-and-eForms#which-copy-did-i-save) to see how the subject makes it easy to find.
+
+![Office copy on page two with Training desk and extension 104](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/tour-forms-office-page.png)
 
 ## Reuse wording
 

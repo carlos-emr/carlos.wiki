@@ -13,11 +13,29 @@ Looking at the patient’s record and can’t find **Billing History**? On a BC 
 
 ## What the patient’s list tells you
 
+On the Ontario training copy we opened **M** and found **Billing History** directly below the **Billing** heading. **Create Invoice** opens a different window.
+
+![Billing History highlighted in the Master Record above Create Invoice and Hospital Billing](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/tour-ontario-patient-links.png)
+
 Open the Master Record, then the billing list. Look at the patient name at the top and the date range or search field above the rows. In this example the list has column headings but no matching invoices.
 
 ![Billing History with patient banner and columns for invoice number, doctor, appointment date, service code, diagnosis, balance and fee](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/billing-history.png)
 
 *The date and invoice number help distinguish two bills for the same patient.*
+
+## Looking for the report on the schedule?
+
+On the Ontario installation click **Report**, then **Generate a billing report**. It’s lower down the list than **Day Sheet**.
+
+![Report List with Generate a billing report below Waiting List](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/tour-report-list-billing.png)
+
+The report opens with separate **Unbilled** and **Billed** choices. Set the provider and dates for your search, choose the list you need and click **Create Report**. Here’s the form before running it.
+
+![Ontario Billing Report with Unbilled selected, two date boxes and Create Report](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/tour-ontario-report-selection.png)
+
+Looking for **Invoice Reports** or **Payment Received Report** instead? Open **Administration → Billing**. These links are near the bottom of the Ontario menu.
+
+![Ontario Billing menu with Invoice Reports and Payment Received Report near the bottom](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/tour-ontario-billing-menu.png)
 
 ## Does submitted mean paid?
 

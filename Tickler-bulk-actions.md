@@ -19,9 +19,27 @@ Look at the row count and the page number just below the table. **Check All** ap
 
 *Read across the checked rows before using **Complete Selected**.*
 
+### Check one row before completing it
+
+Here’s the [practice reminder](Practice-clinic#4-make-a-reminder-disappear-and-bring-it-back) narrowed down with **window**. We ticked just the box on Jo’s row and clicked **Complete Selected**.
+
+![One checked row for Jo above Complete Selected and Delete Selected](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/tour-tickler-one-checked.png)
+
+The active list reloaded with two other reminders. Even though Jo has disappeared, the [completed list](Tip-completed-ticklers#follow-jos-reminder) still has the message and service date.
+
+![Active list after completing Jo’s reminder with the other two active rows left](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/tour-tickler-after-completion.png)
+
 ## Bring a completed task back
 
 Use the pencil on the completed row. Change **Status** to **Active**, then choose **Update**. Go back to the active list and use a service date range that includes the task. A text filter from the earlier list can still narrow what you see.
+
+Here’s Jo’s reminder again. We changed **Complete** to **Active** without changing the service date. The original message and its date remain at the top.
+
+![Jo’s Edit Tickler window with Active selected and the original message still visible](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/tour-tickler-return-active.png)
+
+After **Update**, we searched the active list through **24 December**. The row for the 23rd was back. Compare it with the [completed row](Tip-completed-ticklers#follow-jos-reminder).
+
+![Jo back in the active list above the other two reminders after the status change](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/tour-tickler-back-in-list.png)
 
 **Delete** is a separate operation with a confirmation. The **Deleted** filter shows that status. If you just want to remove the ticks, use **Clear All**.
 
@@ -32,5 +50,9 @@ Use the pencil on the completed row. Change **Status** to **Active**, then choos
 ## Print a list
 
 The screen combines the filter panel and the result table. In print view the filters are hidden. Check the rows in the preview, particularly if the screen has more than one page.
+
+We tried it with **window** in the table search before completing Jo’s reminder. Here’s the page with print styling. The large service date panel is gone, but the table search and its count are still visible.
+
+![Print layout with one filtered reminder and the small table search still in view](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/tour-tickler-print-layout.png)
 
 [Suggested text and date shortcuts](Tickler-shortcuts) · [Attachments](Follow-up-and-team-coverage)

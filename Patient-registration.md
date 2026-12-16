@@ -49,9 +49,47 @@ Review [address and unit](Master-Record-and-addresses), telephone extensions, pr
 
 *Use Go to record to check the saved patient. The success message means the record was already created.*
 
+### Start from an empty appointment
+
+What if you’ve already clicked a time? Here’s the same registration from inside **Make an Appointment**. Our example starts at **11:30** on Tuesday, 22 December. Type the surname in **Patient** and click the magnifying glass.
+
+![The 11:30 appointment editor with Example-Brook in Patient and the search button beside it](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/tour-registration-from-booking.png)
+
+We searched for **Example-Brook**. Look for **Create Demographic** at the right of the results. Before adding anyone, try the other search options above and check for an existing record.
+
+![Booking search with No results were found, Inactive, All and the Create Demographic link](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/tour-registration-no-match.png)
+
+Choose **Create Demographic**. The small **Patient Search** at the top still contains the lookup term. Enter the name in the **Demographic** section below. Check the required fields further down, including the birth date. Choose **Add Record** when the details are complete.
+
+![Add a Demographic Record with Ari Example-Brook in the name fields and Add Record above them](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/tour-registration-ari.png)
+
+Here’s where that click took us. The **11:30** slot is back and **EXAMPLE-BROOK, ARI** is selected. Check the patient, time and provider. To keep the booking, finish the [appointment](Appointments-and-schedules#make-a-booking) and use **Add Appointment**.
+
+![Appointment editor back at 11:30 with Ari selected and Add Appointment still available](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/tour-registration-back-to-slot.png)
+
+### What if I close the booking at this point?
+
+We tried it on the training copy. We closed the editor before clicking **Add Appointment**, then used **Search** on the schedule. Ari was already in the list with a new demographic number.
+
+![Patient Search finds Ari under demographic number 3059 after the booking window closed](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/tour-registration-saved-person.png)
+
+Click that number. The blue banner confirms the name. **Appointment History** is the first link under **Appointment** on the left.
+
+![Ari’s Master Record with number 3059 and the Appointment History link](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/tour-registration-open-record.png)
+
+Open the history. Ari has **zero** appointments. We can return to the schedule and use this record for a booking. There’s no need to register Ari again.
+
+![Appointment History for Ari with no data and zero entries](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/tour-registration-empty-history.png)
+
 ## Change an existing record
 
 Choose **Edit** on the primary Master Record. Change only the intended fields and choose **Update Record**. Reopen the record and check the changed values. Verify the contact information in the next newly generated label or letter. Old documents can retain the previous address.
+
+![Separate home and work phone inputs with the home extension in its own box](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/tour-registration-extensions.png)
+
+![Update Record at the left of the bottom row and Back at the right](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/tour-registration-update-action.png)
+
+[Try changing just the extension and finding both versions](Practice-clinic#2-follow-a-phone-number).
 
 If another person edited the record while this window was open, compare the latest details before reapplying any changes. For an unintended wrong-patient edit, preserve the time and action privately and follow [chart correction](Chart-corrections) and privacy procedures.
 

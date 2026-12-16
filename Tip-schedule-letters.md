@@ -4,6 +4,10 @@
 
 Start by looking at where the letters sit. The ones beside the provider operate on a schedule. The ones beside a patient open records for that person.
 
+![Booked 09:00 row with E, B, M, Rx and P beside the name](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/tour-day-row-letters.png)
+
+*Here the links belong to the patient in the yellow row. Click the name itself for [the appointment editor](Appointments-and-schedules).*
+
 | Look for | What opens or changes |
 | --- | --- |
 | **W** by the provider | A week for that provider. |

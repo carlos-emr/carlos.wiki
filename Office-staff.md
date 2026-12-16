@@ -4,6 +4,10 @@
 
 If you’re looking for a patient, click **Search** along the top of the schedule. Looking for a time? Click **S** beside the provider. Those two buttons open quite different windows.
 
+![Search on the first line, date controls on the next and W and S beside the provider below](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/tour-office-schedule-top.png)
+
+*Start with [five things to try](Practice-clinic) to see both searches with a fictional patient.*
+
 ## On the schedule
 
 | I want to… | Open this guide |
@@ -13,7 +17,17 @@ If you’re looking for a patient, click **Search** along the top of the schedul
 | Repeat a booking every week | [Repeat dates and Appointment History](Repeat-appointments) |
 | Print one provider’s list | [Day sheet report](Day-sheet-report) |
 
+If you know the date, look for a time in the first column. If you don’t, **S** can offer a few choices. Click one to get the date and time filled in for you.
+
+![Three openings on 16 December with the 09:15 row highlighted between 09:00 and 09:30](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/tour-opening-middle-row.png)
+
+![Make an Appointment with 09:15 AM filled in and the empty Search Name field active](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/tour-opening-selected.png)
+
 ## In the patient record
+
+This list runs down the left of **M**. **Appointment History** and **Billing History** are near the top. **Documents** and **Current eForms** are under **Resources**.
+
+![Master Record links from Appointment History and Billing History down to Documents and Current eForms](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/tour-master-links.png)
 
 - [Patient Search and registration](Patient-registration) covers spelling, dates of birth, inactive records and **Create Demographic**.
 - [Master Record and addresses](Master-Record-and-addresses) shows the unit field and the label menu.
@@ -21,6 +35,10 @@ If you’re looking for a patient, click **Search** along the top of the schedul
 - [Duplicates and consent](Duplicate-records-and-consent) shows the two record searches and the electronic communication field.
 
 ## Messages and paperwork
+
+Look for the paperclip beside **Two practice attachments**. Jo’s name in the **Patient** column tells us which record is linked. The sender’s name is over on the left.
+
+![Messenger Inbox with Compose Message, Sent Messages and two messages linked to Jo](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/tour-first-day-messenger.png)
 
 [Attach a patient to a message](Messenger-and-patient-links) · [Create a tickler](Messages-and-ticklers) · [Find a reminder](Follow-up-and-team-coverage) · [Print Notes](Patient-record-requests) · [Letters](Letters-and-templates) · [Documents](Documents-and-faxes) · [Annotate a PDF](Annotate-a-document) · [Fax status](Fax-setup-and-delivery)
 

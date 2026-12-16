@@ -46,6 +46,28 @@ Click the asterisk beside the provider to show the reason alongside the booking.
 
 *After saving, find the patient in the intended column and check the occupied time.*
 
+### Follow Jo from 10:00 to 10:30
+
+Here’s another way to pick a patient. In the training clinic we clicked the **10:00** slot on Tuesday, 22 December. The **09:00** appointment above it belongs to someone else.
+
+![Tuesday 22 December on the day sheet with 09:00 occupied and an empty 10:00 slot](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/tour-tuesday-open-time.png)
+
+Start typing in **Patient**. There’s a suggestion just below the box. Check the name and date of birth before choosing it. For a patient without a record, see [how Ari’s details get back to the booking](Patient-registration#start-from-an-empty-appointment).
+
+![Example-Rob typed in Patient with Jo’s full name, birth date and status in the suggestion below](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/tour-booking-suggestion.png)
+
+Select the suggestion. Its name moves into the box. The time and duration still belong to the slot you opened.
+
+![Jo selected for the 10:00 appointment with the original 15 minute duration](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/tour-booking-chosen.png)
+
+We changed **Duration** to **30**, typed **Office tour** in **Reason** and **Main office** in **Location**. Check the top of the window once more, then click **Add Appointment**.
+
+![Jo’s completed appointment editor with 30 minutes, Office tour and Main office before saving](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/tour-booking-before-save.png)
+
+Click the asterisk by the provider to display reasons. Jo now has the yellow row at **10:00**. The **09:00** row above it still says **Follow-up**.
+
+![Tuesday’s day sheet with Follow-up at 09:00 and Office tour occupying 10:00 and 10:15](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/tour-booking-two-reasons.png)
+
 ## Change the time or record arrival
 
 Open the appointment link to edit the existing booking. Compare the original start and end times with the intended change, save the update and review the affected day sheets. Use **Update & Receipt** when the patient needs a receipt for the appointment. Review the patient, time and date on the generated PDF before printing. When moving between providers or using cut and paste, verify the destination patient and chart link and make sure the source is accounted for. A copy creates another booking. Avoid using it for a simple move.
@@ -56,9 +78,41 @@ Open the appointment link to edit the existing booking. Compare the original sta
 
 The status link on the day sheet **changes** the booking state when activated. Check the current status before clicking it. Where available use the editor's **Status** menu to select the intended state directly. For arrival, confirm that the clinic's arrival indicator appears on the correct row. Avoid cycling through statuses to discover their meanings.
 
+### Move the same booking
+
+Click **Example-rob** in the yellow row. Even though the day sheet shortened the name, you can see the selected patient and record number in the editor. Check the original **10:00** time and **Office tour** reason.
+
+![Edit an Appointment for Jo at 10:00 with To Do selected and the existing Office tour reason](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/tour-appointment-before-move.png)
+
+Change the start time to **10:30**. For this example we also selected **Here** in **Status** to show how a status colour carries over. The two controls work independently. Leave the status alone if you’re just moving the time.
+
+![Start Time changed to 10:30 AM and Here selected in green in the edit window](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/tour-appointment-change.png)
+
+Click **Update Appt**. Back on the schedule, find the original **10:00** time, then look two slots down. Jo’s row is now at **10:30**. Our clinic uses green for **Here**. Your [status colours](Clinic-configuration) can differ.
+
+![The same day sheet with 10:00 free, Jo in green at 10:30 and the earlier booking unchanged](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/tour-appointment-moved.png)
+
+Open **M → Appointment History**. Our 30-minute booking runs from **10:30** through **10:59**. There’s one row for Jo.
+
+![Jo’s Appointment History with a single 10:30 to 10:59 booking, status Here and reason Office tour](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/tour-appointment-here.png)
+
+[Compare the two bookings in the printed list](Day-sheet-report#compare-the-schedule-and-the-report)
+
 ## Cancel one visit
 
 Open the existing booking and use **Cancel Appt** or the cancellation status defined by the clinic. Review any warning about a billed appointment with the billing team. Verify the saved state using a view that includes cancelled appointments. **Delete Appt** removes a booking and is a different operation. For a series, check the affected dates and review the next occurrence separately.
+
+### What does Cancel Appt leave behind?
+
+In the training example we reopened Jo’s **Office tour**. Look across the buttons at the foot of the editor. **Cancel Appt** is between **Delete Appt** and **No show**. **Exit** leaves the editor.
+
+![Two rows of appointment actions including separate Delete Appt, Cancel Appt, No show and Exit controls](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/tour-appointment-action-row.png)
+
+We chose **Cancel Appt** and reopened **M → Appointment History**. The same time, provider and reason are still on file. **Status** now reads **Cancelled**.
+
+![Jo’s 10:30 entry after cancellation with Cancelled in Status and Comments](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/tour-appointment-cancelled.png)
+
+[Hide and show the grey row on the schedule](Tip-missing-appointment#try-the-eye-button)
 
 <details>
 <summary>Show the saved visit in Master Record → Appointment History</summary>

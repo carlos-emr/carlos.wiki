@@ -21,6 +21,30 @@ A row colour can draw your eye to an item. Use the printed status, category and 
 
 ![Search drawer on the left with patient, date, type and review filters](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/walk-search-drawer-on-the-left-with-patient-date.png)
 
+## Try the same list with and without dates
+
+Start at the left edge of the Inbox and click the vertical **Search** tab. In our isolated training copy we chose **Any Provider**, **All Patients** and **All** under **Review Status**. Under **Type** we left just **Include Documents** checked. We left both dates empty.
+
+![Search panel with blank dates, documents selected, labs and HRM cleared and review status All](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/tour-inbox-documents-filter.png)
+
+Click the blue **Search** button. The panel closes. Look above the rows for **Documents 2**, then below them for **Showing 1 to 2 of 2 entries**. The two document rows have different dates.
+
+![Inbox list with two documents, one dated June 29 and one dated June 24 and 27](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/tour-inbox-documents-two.png)
+
+Open **Search** again. Click a date field to bring up the calendar. Use the month and year at the top, then choose the day.
+
+![Calendar open beside the date range in the Inbox search panel](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/tour-inbox-date-picker.png)
+
+For the second run we selected **29 June 2025** for both **Start** and **End** and kept the same provider, patient, type and review choices.
+
+![Inbox search with both dates set to 2025-06-29 and only Include Documents checked](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/tour-inbox-one-day-filter.png)
+
+Click **Search** and let the count finish updating. **Documents 1** is above the table. The remaining row shows June 29 on both sides of the slash. Widen the dates and search again to see the other row.
+
+![One matching document and one entry in the table after restricting the search to June 29](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/tour-inbox-documents-one.png)
+
+For rows with two different dates, see [how the date setting affects the count](Tip-inbox-count).
+
 ## Which window did I open?
 
 **Incoming Docs** and **Pending Docs** take you to document lists. **Doc Upload** opens the upload form. A lab report link opens that report. A hospital report can show both the reported name and the linked CARLOS patient. The schedule’s **U** link opens unclaimed reports where enabled.

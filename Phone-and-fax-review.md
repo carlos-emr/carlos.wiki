@@ -22,6 +22,22 @@ Use this checklist when an upgrade or import changes the way numbers are stored.
 
 *Select a category on the left and check the table filter before interpreting an empty list.*
 
+### Three ways to narrow the list
+
+**Start with the category.** We clicked **Conflicting extensions** under **Worth a look**. The blue highlight tells you which list you’re reading.
+
+![Review categories with Conflicting extensions highlighted and Conversion history at the bottom](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/tour-phone-review-categories.png)
+
+**Check the table name.** Back in **To review**, we chose **demographic**, ticked **Group by value** and clicked **Apply**. “No matching entries” applies to this selection. Other tables and categories have their own results.
+
+![To review with demographic selected, Group by value on and no matching entries](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/tour-phone-review-filter.png)
+
+**Check the conversion itself.** Click **Conversion history** at the bottom of the list. This training run has separate rows for clinic phone and fax. Read **Details** and **Count** together.
+
+![Conversion history with the run information, clinic phone and fax rows, details and counts](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/tour-phone-review-history.png)
+
+For a closer look at a single record, [follow Jo’s extension through a change](Practice-clinic#2-follow-a-phone-number).
+
 ## Interpret the counts
 
 | Count | Meaning |

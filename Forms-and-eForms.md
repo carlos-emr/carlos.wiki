@@ -2,7 +2,9 @@
 
 [Home](Home) / [Using CARLOS](Using-CARLOS) / [Clinical staff and doctors](Clinical-staff)
 
-Opening an eForm from a patient chart can fill some fields from that chart. Saving creates a chart entry; printing or opening its PDF shows the pages someone would receive. These are different views of the same work, and checking the PDF can reveal a page break or carried-forward detail that is easy to miss in the editor.
+Click the **eForms** heading in the chart to see what’s on file. Click the **+** at the end of the very same bar to start a new copy. Jo has three saved copies of one template.
+
+![The eForms heading with its plus above three saved items and dates](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/tour-chart-saved-form-links.png)
 
 ## Open and save a form
 
@@ -17,6 +19,28 @@ Opening an eForm from a patient chart can fill some fields from that chart. Savi
 ![Add eForm picker with Search, template names, additional information and modified dates](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/choose-template.png)
 
 *Use Add eForm for a new entry. Look for the clinic-approved template and check its description and version.*
+
+## Which copy did I save?
+
+Open **Current eForms** for Jo. All three rows have the same name. Look one column to the right, under **Additional Information**. That’s where CARLOS put the subject.
+
+![Jo’s Current eForms with three Copy request rows and different subjects under Additional Information](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/tour-forms-three-copies.png)
+
+We wanted the one with extension **104** in the subject. Type **104** into the table’s **Search** box. The count below the row tells you it matched one of the three.
+
+![Search for 104 leaves the January office copy 104 entry and shows one of three results](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/tour-forms-subject-match.png)
+
+Click the blue form name. The first page of the [practice form](Test-an-imported-eForm) has the patient fields and the selected format. Scroll down to find the office copy.
+
+![Reopened Copy request showing the name and address fields on page one](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/tour-forms-first-page.png)
+
+![Office copy on page two with Training desk and extension 104](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/tour-forms-office-page.png)
+
+Look at the subject at the bottom. That’s the **104** we found in the list. A number typed only in a box on the form may never appear in that column.
+
+![January office copy 104 beside the Save, Print, Download and Close controls](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/tour-forms-subject-before-close.png)
+
+[Compare the PDF pages](eForm-print-checks) · [Choose a group](eForm-groups)
 
 ## See the output and delivery state
 

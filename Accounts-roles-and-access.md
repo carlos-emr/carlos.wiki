@@ -26,6 +26,16 @@ A **provider record** identifies a person in CARLOS. A **login record** lets the
 
 Delegated administrators have limits on who they can manage. Check active shared sites where site restrictions apply. Refer changes involving unrestricted privileges such as `_admin` or `_all` to an unrestricted administrator. Preserve an authorized route for managing administrators.
 
+### Find the provider number again
+
+Open **User Management → Search/Edit Provider Records**. Here we selected **Last Name**, typed the training surname and left **Active Only** checked.
+
+![Search a Provider with Last Name, Active Only and the training provider surname](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/tour-provider-search.png)
+
+Click **Search**. Check the name and the **Status** column. Click the **ID** at the left to open the record. The little search field above the rows narrows this table.
+
+![Single active provider match with an ID link, separate search field and Active status](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/tour-provider-match.png)
+
 ## Resolve a lockout
 
 <details>

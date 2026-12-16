@@ -10,4 +10,8 @@ First find the address block you’re looking at. One letter can show three diff
 
 If the address appears even on a blank sample, it could be fixed wording in the letter template or part of the background image. Open a fresh letter after changing a source field. Previously saved output can still contain the earlier text.
 
+Here’s the **Contact Information** panel on the provider account we used. The address boxes are empty here. If a letter still shows a clinic address, check the letterhead and template as well.
+
+![Provider Preferences with separate address, city, province, postal code, phone and fax fields](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/tour-provider-contact-panel.png)
+
 ![Patient letter with the addressee under the letterhead](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/walk-patient-letter-with-the-addressee-under-the-letterhead.png)

@@ -2,18 +2,30 @@
 
 [Home](Home) / [All topics](Contents) / [What was tested](Validation-record)
 
-**498 screenshots across 112 guides.** The left column opens the guide. The right column opens a full-size picture. The examples use fictional data on English Ontario and BC training installations. Your role, province, enabled services and personal settings can change what appears.
+**673 screenshots across 127 guides.** The left column opens the guide. The right column opens a full-size picture. The examples use fictional data on English Ontario and BC training installations. Your role, province, enabled services and personal settings can change what appears.
 
-[Getting started](#getting-started) · [Schedules](#schedules) · [Master Record](#master-record) · [Chart and notes](#chart-and-notes) · [Messages and reports](#messages-and-reports) · [Documents and forms](#documents-and-forms) · [Billing](#billing) · [Clinic administration](#clinic-administration) · [Installation and upgrade](#installation-and-upgrade) · [Schedule and registration](#schedule-and-registration) · [Charts and prescriptions](#charts-and-prescriptions) · [Messages and document handling](#messages-and-document-handling) · [Forms and customization](#forms-and-customization) · [Searches and exports](#searches-and-exports) · [Ontario payments and returns](#ontario-payments-and-returns) · [Quick answers](#quick-answers)
+**Follow a demo** · [Five things to try](Practice-clinic) · [Start with an empty booking](Patient-registration#start-from-an-empty-appointment) · [Move a booking](Appointments-and-schedules#move-the-same-booking) · [Check a recovered draft](Note-locks-and-recovery#did-it-keep-the-last-few-words) · [Find a filed letter](Letters-and-templates#where-did-my-letter-go)
+
+[Getting started](#getting-started) · [Schedules](#schedules) · [Master Record](#master-record) · [Chart and notes](#chart-and-notes) · [Messages and reports](#messages-and-reports) · [Documents and forms](#documents-and-forms) · [Billing](#billing) · [Clinic administration](#clinic-administration) · [Installation and upgrade](#installation-and-upgrade) · [Data transfers](#data-transfers) · [Schedule and registration](#schedule-and-registration) · [Charts and prescriptions](#charts-and-prescriptions) · [Messages and document handling](#messages-and-document-handling) · [Forms and customization](#forms-and-customization) · [Searches and exports](#searches-and-exports) · [Ontario payments and returns](#ontario-payments-and-returns) · [Quick answers](#quick-answers)
 
 ## Getting started
 
 | Guide | Open the full-size screenshot |
 | --- | --- |
+| [Your first five minutes in CARLOS](Your-first-day) | [Left end of the schedule with the empty search box below Schedule and beside the date](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/tour-quick-search-location.png) |
+| [Your first five minutes in CARLOS](Your-first-day) | [Right end of the same toolbar with Enter Lastname, GO, Group and the signed-in name](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/tour-provider-lookup-location.png) |
 | [Your first five minutes in CARLOS](Your-first-day) | [The schedule with the quick search results open below the upper left search box](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/quick-patient.png) |
 | [Your first five minutes in CARLOS](Your-first-day) | [A fictional patient search result with M, E and Rx shortcuts beside the name](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/quick-badges.png) |
 | [Your first five minutes in CARLOS](Your-first-day) | [Jo’s Master Record with a blue patient banner, a column of links on the left and Show all fields and Edit on the right](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/jo.png) |
 | [Your first five minutes in CARLOS](Your-first-day) | [Search Patient expanded above the Master Record, with the current patient still visible below](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/master-search.png) |
+| [Your first five minutes in CARLOS](Your-first-day) | [Search Patient with Example-Brook typed above Jo’s still-open Master Record](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/tour-master-second-name.png) |
+| [Your first five minutes in CARLOS](Your-first-day) | [Patient Search finds Ari under demographic number 3059 after the booking window closed](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/tour-registration-saved-person.png) |
+| [Your first five minutes in CARLOS](Your-first-day) | [Week view with the two Tuesday bookings in the December 22 column and separate columns for adjacent days](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/tour-week-two-bookings.png) |
+| [Your first five minutes in CARLOS](Your-first-day) | [Main schedule links above the date controls, Schedule, Today and Month](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/tour-schedule-menu.png) |
+| [Your first five minutes in CARLOS](Your-first-day) | [Messenger Inbox with Compose Message, Sent Messages and two messages linked to Jo](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/tour-first-day-messenger.png) |
+| [Your first five minutes in CARLOS](Your-first-day) | [Schedule Inbox with Preview Mode, Incoming Docs and Pending Docs](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/tour-first-day-inbox.png) |
+| [Your first five minutes in CARLOS](Your-first-day) | [Tickler Manager with To set to December 24 and Jo’s December 23 reminder in the first row](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/tour-tickler-in-range.png) |
+| [Your first five minutes in CARLOS](Your-first-day) | [Upper right of the schedule with the signed-in name beside the power symbol](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/tour-preferences-and-logout.png) |
 | [Sign in and navigate the day sheet](Signing-in-and-navigation) | [CARLOS sign-in panel with empty Username, Password and PIN fields](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/signin.png) |
 | [Sign in and navigate the day sheet](Signing-in-and-navigation) | [Daily schedule with the patient search, Inbox, Tickler and Msg links above the provider and date controls](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/schedule.png) |
 | [Sign in and navigate the day sheet](Signing-in-and-navigation) | [Provider Preferences showing Schedule and Appointments, group, hours and Save All Preferences](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/preferences.png) |
@@ -28,8 +40,55 @@
 | [Set up your own CARLOS workspace](Personal-preferences) | [Blank drawing area with Save Drawing, Clear and Delete Signature Stamp beneath it](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/stamp-tool.png) |
 | [Set up your own CARLOS workspace](Personal-preferences) | [Appointment Card settings for the clinic name, phone and fax printed on patient reminders](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/prefs-card.png) |
 | [One patient, three windows](Patient-visit-walkthrough) | [Jo’s expanded Master Record with demographics, contact information, Health Care Team and the Edit button](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/jo-open.png) |
+| [One patient, three windows](Patient-visit-walkthrough) | [Separate home and work phone inputs with the home extension in its own box](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/tour-registration-extensions.png) |
+| [One patient, three windows](Patient-visit-walkthrough) | [Update Record at the left of the bottom row and Back at the right](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/tour-registration-update-action.png) |
+| [One patient, three windows](Patient-visit-walkthrough) | [Jo’s eChart with patient banner, middle note area and coloured side headings](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/tour-jo-chart-overview.png) |
+| [One patient, three windows](Patient-visit-walkthrough) | [Green Health Care Team heading with a separate plus at the far right](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/tour-chart-team-heading.png) |
 | [One patient, three windows](Patient-visit-walkthrough) | [Jo’s eChart Health Care Team window listing a fictional contact and the relationship Neighbour](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/team-banner.png) |
+| [One patient, three windows](Patient-visit-walkthrough) | [Manage Health Care Team with the existing Neighbour row above the provider and Add controls](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/tour-chart-team-manager.png) |
+| [One patient, three windows](Patient-visit-walkthrough) | [Saved form rows, Jo’s signed practice note and the separate new note area](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/tour-jo-chart-centre.png) |
 | [One patient, three windows](Patient-visit-walkthrough) | [Jo’s Rx window with patient details at the top and an empty profile below the search box](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/rx-leave.png) |
+| [One patient, three windows](Patient-visit-walkthrough) | [Reprint expanded on Jo’s empty Rx profile with the profile headings below the blank area](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/tour-jo-empty-reprint.png) |
+| [One patient, three windows](Patient-visit-walkthrough) | [Compact Rx view with the Drug Name field and Reprint above the profile headings](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/tour-jo-compact-rx.png) |
+| [Five things to try in a training copy](Practice-clinic) | [Patient Search with Name selected and Example-Robin typed above Search, Inactive and All](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/tour-search-name.png) |
+| [Five things to try in a training copy](Practice-clinic) | [Jo’s Patient Search result with demographic number 3017, shortcuts, date of birth and phone](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/tour-search-match.png) |
+| [Five things to try in a training copy](Practice-clinic) | [Next available appointment search set to every weekday from 09:00 to 14:00 with three results](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/tour-opening-range.png) |
+| [Five things to try in a training copy](Practice-clinic) | [Three openings on 16 December with the 09:15 row highlighted between 09:00 and 09:30](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/tour-opening-middle-row.png) |
+| [Five things to try in a training copy](Practice-clinic) | [Make an Appointment with 09:15 AM filled in and the empty Search Name field active](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/tour-opening-selected.png) |
+| [Five things to try in a training copy](Practice-clinic) | [Master Record before the change with Jo’s home phone ending in 0124 and extension 45](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/tour-extension-original.png) |
+| [Five things to try in a training copy](Practice-clinic) | [Contact Information in edit mode with the original home number and 52 in the separate Ext box](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/tour-extension-edit.png) |
+| [Five things to try in a training copy](Practice-clinic) | [Contact Information after saving with 52 next to Phone H and separate History links](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/tour-extension-reopened.png) |
+| [Five things to try in a training copy](Practice-clinic) | [Home phone History with three dated entries including the change from x45 to x52](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/tour-extension-history.png) |
+| [Five things to try in a training copy](Practice-clinic) | [First line typed into the eChart editor above the encounter date and issue fields](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/tour-note-first-line.png) |
+| [Five things to try in a training copy](Practice-clinic) | [Note toolbar with the timer, floppy disk, blank page, blue arrow into a tray and printer at the far right](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/tour-note-toolbar.png) |
+| [Five things to try in a training copy](Practice-clinic) | [First line with a signature, Edit in the upper right corner and Rev 1 below it](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/tour-note-revision-one.png) |
+| [Five things to try in a training copy](Practice-clinic) | [First line and its signature above Second line in the reopened editor](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/tour-note-edit-second-line.png) |
+| [Five things to try in a training copy](Practice-clinic) | [Signed note with First line and Second line, two signature lines and the link beside Rev 2](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/tour-note-revision-two.png) |
+| [Five things to try in a training copy](Practice-clinic) | [Jo’s Note Revision History with the one-line and two-line versions followed by Text history](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/tour-note-compare.png) |
+| [Five things to try in a training copy](Practice-clinic) | [Add Tickler for Jo with 1w applied, an assignee, a reminder message and Save at the bottom](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/tour-tickler-next-week.png) |
+| [Five things to try in a training copy](Practice-clinic) | [Tickler Manager with To set to December 16 and no row for Jo](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/tour-tickler-before-range.png) |
+| [Five things to try in a training copy](Practice-clinic) | [Table search for window with Jo’s single reminder and the count filtered from three entries](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/tour-tickler-one-of-three.png) |
+| [Five things to try in a training copy](Practice-clinic) | [Print Dialog open over the lower right of the note editor in Jo’s chart](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/tour-print-dialog-position.png) |
+| [Five things to try in a training copy](Practice-clinic) | [Dates selected with empty From and To boxes](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/tour-print-empty-dates.png) |
+| [Five things to try in a training copy](Practice-clinic) | [Today has put 16 December in both date boxes](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/tour-print-today.png) |
+| [Five things to try in a training copy](Practice-clinic) | [All selected with the dates still visible and all five small printers grey](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/tour-print-all-after-dates.png) |
+| [Five things to try in a training copy](Practice-clinic) | [Green CPP printer with All still selected and the other four printers grey](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/tour-print-cpp-after-all.png) |
+| [Getting started with CARLOS](Getting-started) | [One provider’s schedule with a yellow 09:00 booking and a green 10:30 booking](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/tour-start-day-sheet.png) |
+| [Getting started with CARLOS](Getting-started) | [Typing just Example brings up a matching record above the schedule](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/tour-start-quick-name.png) |
+| [Quick reference for clinic work](Training-and-quick-reference) | [Search on the first line, date controls on the next and W and S beside the provider below](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/tour-office-schedule-top.png) |
+| [Quick reference for clinic work](Training-and-quick-reference) | [Search Patient, Show all fields and Edit directly under Next Appointment](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/tour-master-top-buttons.png) |
+| [Using CARLOS](Using-CARLOS) | [Tuesday’s day sheet with Follow-up at 09:00 and Office tour occupying 10:00 and 10:15](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/tour-booking-two-reasons.png) |
+| [Using CARLOS](Using-CARLOS) | [Jo’s blue Master Record banner and the Search Patient, Show all fields and Edit controls](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/tour-master-record-top.png) |
+| [Using CARLOS](Using-CARLOS) | [Patient-specific Tickler Manager with Filter set to Active and Jo’s practice reminder](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/tour-tickler-patient-list.png) |
+| [How the CARLOS screens fit together](Clinic-workflows) | [Tickler heading over Practice window che… and the date 23 December](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/tour-chart-reminder-link.png) |
+| [Find your way around the front desk](Office-staff) | [Master Record links from Appointment History and Billing History down to Documents and Current eForms](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/tour-master-links.png) |
+| [A closer look at the eChart](Clinical-staff) | [Note controls above Browse Notes, Load All Notes, Expand All Loaded Notes and Collapse All Loaded Notes](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/tour-echart-lower-controls.png) |
+| [A closer look at the eChart](Clinical-staff) | [The eForms heading with its plus above three saved items and dates](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/tour-chart-saved-form-links.png) |
+| [Help with common problems](Common-problems) | [Jo’s 10:30 entry after cancellation with Cancelled in Status and Comments](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/tour-appointment-cancelled.png) |
+| [Help with common problems](Common-problems) | [Open editor with a sentence ending in training desk and a Draft Saved time beneath the note](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/tour-draft-full-text.png) |
+| [CARLOS · Clinic and technical guides](Home) | [Quick search on the day sheet with Jo’s M, E and Rx shortcuts](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/tour-home-jo-shortcuts.png) |
+
+[Back to the task list](#screenshots-by-task)
 
 ## Schedules
 
@@ -47,7 +106,16 @@
 | [Book, move and cancel appointments](Appointments-and-schedules) | [Patient search during booking with a matching row, birth date and provider](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/pick-patient.png) |
 | [Book, move and cancel appointments](Appointments-and-schedules) | [Appointment editor with a selected fictional patient and a 30-minute follow-up at 9 am](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/booking-ready.png) |
 | [Book, move and cancel appointments](Appointments-and-schedules) | [New follow-up on the day sheet in the selected provider’s 9 am slot](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/day-booked.png) |
+| [Book, move and cancel appointments](Appointments-and-schedules) | [Tuesday 22 December on the day sheet with 09:00 occupied and an empty 10:00 slot](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/tour-tuesday-open-time.png) |
+| [Book, move and cancel appointments](Appointments-and-schedules) | [Example-Rob typed in Patient with Jo’s full name, birth date and status in the suggestion below](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/tour-booking-suggestion.png) |
+| [Book, move and cancel appointments](Appointments-and-schedules) | [Jo selected for the 10:00 appointment with the original 15 minute duration](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/tour-booking-chosen.png) |
+| [Book, move and cancel appointments](Appointments-and-schedules) | [Jo’s completed appointment editor with 30 minutes, Office tour and Main office before saving](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/tour-booking-before-save.png) |
 | [Book, move and cancel appointments](Appointments-and-schedules) | [Edit an Appointment showing Update Appt, Update and Receipt, Delete Appt and Cancel Appt](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/edit-visit.png) |
+| [Book, move and cancel appointments](Appointments-and-schedules) | [Edit an Appointment for Jo at 10:00 with To Do selected and the existing Office tour reason](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/tour-appointment-before-move.png) |
+| [Book, move and cancel appointments](Appointments-and-schedules) | [Start Time changed to 10:30 AM and Here selected in green in the edit window](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/tour-appointment-change.png) |
+| [Book, move and cancel appointments](Appointments-and-schedules) | [The same day sheet with 10:00 free, Jo in green at 10:30 and the earlier booking unchanged](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/tour-appointment-moved.png) |
+| [Book, move and cancel appointments](Appointments-and-schedules) | [Jo’s Appointment History with a single 10:30 to 10:59 booking, status Here and reason Office tour](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/tour-appointment-here.png) |
+| [Book, move and cancel appointments](Appointments-and-schedules) | [Two rows of appointment actions including separate Delete Appt, Cancel Appt, No show and Exit controls](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/tour-appointment-action-row.png) |
 | [Book, move and cancel appointments](Appointments-and-schedules) | [Appointment History showing a follow-up from 09:00 through 09:29 with status To Do](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/appointment-history.png) |
 | [Repeat an appointment](Repeat-appointments) | [Edit an Appointment with the R control on the bottom row near Cut and Copy](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/plain-visit.png) |
 | [Repeat an appointment](Repeat-appointments) | [Repeat Booking with Every 1 Week and an end date of 05/01/2027](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/repeat-setup.png) |
@@ -55,13 +123,21 @@
 | [Repeat an appointment](Repeat-appointments) | [Appointment History showing four Tuesdays with the same start time, duration and reason](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/repeats-saved.png) |
 | [Print a day sheet](Day-sheet-report) | [Report List showing the Day Sheet provider, date and hour selectors and the All appointments link](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/day-report.png) |
 | [Print a day sheet](Day-sheet-report) | [Day Sheet report showing one 09:00 appointment with Print, Exit and Show Only Self Booked](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/report-day.png) |
+| [Print a day sheet](Day-sheet-report) | [Report List with both dates set to 22 December and the morning hours selected](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/tour-day-sheet-one-morning.png) |
+| [Print a day sheet](Day-sheet-report) | [Day Sheet for December 22 from 9 to 12 with Follow-up at 09:00 and Office tour at 10:30](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/tour-day-sheet-two-visits.png) |
+| [Print a day sheet](Day-sheet-report) | [Print layout of the morning list without Print, Exit or the self-booked filter](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/tour-day-sheet-print-layout.png) |
+| [Print a day sheet](Day-sheet-report) | [Show Only Self Booked selected and column headings with no appointment rows](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/tour-day-sheet-self-booked.png) |
+| [Print a day sheet](Day-sheet-report) | [Fresh report after the cancellation showing only the earlier 09:00 row](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/tour-day-sheet-rerun.png) |
 | [Set up provider schedules and booking options](Clinic-configuration) | [Schedule Template Setting with provider selector, holidays, template codes and template settings](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/provider-schedule.png) |
 | [Set up provider schedules and booking options](Clinic-configuration) | [Public schedule template editor with template name, summary and time grid](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/template-settings.png) |
 | [Set up provider schedules and booking options](Clinic-configuration) | [Schedule Management menu showing Appointment Status Setting, Appointment Type List, groups and prevention notifications](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/schedule-menu.png) |
 | [Set up provider schedules and booking options](Clinic-configuration) | [Appointment Status Manager with colour samples and Edit and Disable links](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/status-admin.png) |
 | [Set up provider schedules and booking options](Clinic-configuration) | [Appointment Types showing duration, reason, notes, location and resources for three local types](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/appt-types.png) |
+| [Set up provider schedules and booking options](Clinic-configuration) | [Type menu open on a 1 pm booking showing the same extended, standard and virtual visits](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/tour-setup-types-in-booking.png) |
 | [Set up provider schedules and booking options](Clinic-configuration) | [Schedule group list with group names, members and the New Group/Add a Member button](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/group-admin.png) |
 | [Set up provider schedules and booking options](Clinic-configuration) | [New Group screen with a group name field and a checkbox beside each provider](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/group-edit.png) |
+
+[Back to the task list](#screenshots-by-task)
 
 ## Master Record
 
@@ -73,6 +149,12 @@
 | [Find, register or update a patient](Patient-registration) | [No results for a fictional family name with Create Demographic at the right](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/no-match.png) |
 | [Find, register or update a patient](Patient-registration) | [Add Record screen with name, contact details, birth date and coverage sections](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/new-patient.png) |
 | [Find, register or update a patient](Patient-registration) | [Successful Addition of a Demographic Record with the Go to record link](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/added.png) |
+| [Find, register or update a patient](Patient-registration) | [The 11:30 appointment editor with Example-Brook in Patient and the search button beside it](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/tour-registration-from-booking.png) |
+| [Find, register or update a patient](Patient-registration) | [Booking search with No results were found, Inactive, All and the Create Demographic link](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/tour-registration-no-match.png) |
+| [Find, register or update a patient](Patient-registration) | [Add a Demographic Record with Ari Example-Brook in the name fields and Add Record above them](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/tour-registration-ari.png) |
+| [Find, register or update a patient](Patient-registration) | [Appointment editor back at 11:30 with Ari selected and Add Appointment still available](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/tour-registration-back-to-slot.png) |
+| [Find, register or update a patient](Patient-registration) | [Ari’s Master Record with number 3059 and the Appointment History link](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/tour-registration-open-record.png) |
+| [Find, register or update a patient](Patient-registration) | [Appointment History for Ari with no data and zero entries](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/tour-registration-empty-history.png) |
 | [Master Record, addresses and patient labels](Master-Record-and-addresses) | [Fictional Master Record showing demographics, contacts, health care team, Show all fields and Edit](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/master.png) |
 | [Master Record, addresses and patient labels](Master-Record-and-addresses) | [Expanded Master Record with patient banner, special information and health care team](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/master-expanded.png) |
 | [Master Record, addresses and patient labels](Master-Record-and-addresses) | [Find Canadian address dialog showing a fictional Ottawa street and unit 5](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/address.png) |
@@ -97,6 +179,8 @@
 | [Find possible duplicates and the consent fields](Duplicate-records-and-consent) | [Search Merged Records results with no rows and an UnMerge Selected Records button](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/merge-check.png) |
 | [Find possible duplicates and the consent fields](Duplicate-records-and-consent) | [Electronic Communication Consent with empty Opt-In and Opt-Out radio buttons and a Clear button](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/consent-scope.png) |
 
+[Back to the task list](#screenshots-by-task)
+
 ## Chart and notes
 
 | Guide | Open the full-size screenshot |
@@ -117,6 +201,9 @@
 | [What changed in this note?](Chart-corrections) | [The original text, first signature and extra line in the editor for revision 1](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/jo-revision.png) |
 | [What changed in this note?](Chart-corrections) | [Reopened eChart with two signatures and a Rev 2 link on the revised entry](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/amended.png) |
 | [What changed in this note?](Chart-corrections) | [Note Revision History for Jo showing the two versions, dates, signer and text history](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/note-versions.png) |
+| [Recover an interrupted note without losing text](Note-locks-and-recovery) | [Reopened note ending partway through the word training with the remaining words missing](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/tour-draft-recovered-prefix.png) |
+| [Recover an interrupted note without losing text](Note-locks-and-recovery) | [Complete practice sentence and the new line Practice copy checked in the editor](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/tour-draft-text-completed.png) |
+| [Recover an interrupted note without losing text](Note-locks-and-recovery) | [Reopened editor showing both lines, an encounter date and rev 1 after Save](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/tour-draft-saved-reopened.png) |
 | [Print Notes and choose chart sections](Patient-record-requests) | [eChart with the Print Dialog open above the bottom row of note controls](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/print-panel.png) |
 | [Print Notes and choose chart sections](Patient-record-requests) | [Print Dialog with All selected and grey printer icons beside the five extra chart sections](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/print-all.png) |
 | [Print Notes and choose chart sections](Patient-record-requests) | [Dates selected with 15-Dec-2026 in both date fields after clicking Today](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/date-print.png) |
@@ -129,8 +216,14 @@
 | [Where did that measurement go?](Measurement-history) | [The value copied into the open encounter editor after submitting the Vitals window](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/entered-vitals.png) |
 | [Where did that measurement go?](Measurement-history) | [Reopened Vitals group with Last value, the saved comment and a black clock at the end of the row](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/measurement-last.png) |
 | [Where did that measurement go?](Measurement-history) | [Detail Results with the type, provider, measuring instruction, data, comment, observation date and date entered](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/bp-history.png) |
+| [Where do the stop signs on the schedule come from?](Recall-and-annual-review) | [Booked 09:00 row with E, B, M, Rx and P beside the name](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/tour-day-row-letters.png) |
+| [Where do the stop signs on the schedule come from?](Recall-and-annual-review) | [Day sheet with the dark detail panel open beside the 09:00 booking](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/tour-appointment-hover-panel.png) |
+| [Where do the stop signs on the schedule come from?](Recall-and-annual-review) | [Schedule Management menu with Prevention Notification Settings below the group controls](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/tour-admin-schedule-menu.png) |
+| [Where do the stop signs on the schedule come from?](Recall-and-annual-review) | [Display on Appointment Screen set to Enabled with a Save button beneath it](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/tour-notification-main-switch.png) |
 | [Where do the stop signs on the schedule come from?](Recall-and-annual-review) | [Appointment Prevention Notification Settings with a main switch and individual enabled and disabled choices](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/notify-admin.png) |
+| [Where do the stop signs on the schedule come from?](Recall-and-annual-review) | [Bottom of the individual notification choices with Save Custom below the rows](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/tour-notifications-save-custom.png) |
 | [Where do the stop signs on the schedule come from?](Recall-and-annual-review) | [Prevention Reporting with Patient Demographic Query, Prevention, As of and Run Report](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/recall-report.png) |
+| [Where do the stop signs on the schedule come from?](Recall-and-annual-review) | [Prevention Reporting with Local Test - Basic Demographics selected and the As of date visible](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/tour-prevention-report-query.png) |
 | [Find your way around Rx and Allergies](Medications-and-allergies) | [Prescription profile with Drug Name, pharmacy selector, ReRx column and medication history](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/rx.png) |
 | [Find your way around Rx and Allergies](Medications-and-allergies) | [Drug Name field with matching suggestions displayed over Jo’s empty profile](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/rx-picks.png) |
 | [Find your way around Rx and Allergies](Medications-and-allergies) | [A single suggestion highlighted in blue after pressing the down arrow](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/rx-move.png) |
@@ -140,6 +233,8 @@
 | [ReRx, Stage Medications and Reprint](Prescription-renewals) | [One ReRx box checked with the Stage Medications confirmation panel open](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/rx-select.png) |
 | [ReRx, Stage Medications and Reprint](Prescription-renewals) | [Staged card above the existing profile with allergy messages visible](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/rx-stage.png) |
 | [ReRx, Stage Medications and Reprint](Prescription-renewals) | [Reprint view listing previously generated prescription entries](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/rx-reprint.png) |
+
+[Back to the task list](#screenshots-by-task)
 
 ## Messages and reports
 
@@ -167,6 +262,7 @@
 | [Find an incoming report in the Inbox](Laboratory-results-and-reports) | [A fictional laboratory report with version choices, patient assignment, result status and review controls](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/lab-display.png) |
 | [Find an incoming report in the Inbox](Laboratory-results-and-reports) | [Fictional HRM report with demographics, linked chart, assigned providers and report class](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/hospital-report.png) |
 | [Who receives a result?](Inbox-routing-and-coverage) | [Lab Report Forwarding Rules with current status, recipients and the incoming report status setting](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/forwarding.png) |
+| [Who receives a result?](Inbox-routing-and-coverage) | [Labs and Inbox menu with Lab Forwarding Rules, Provider Linking Rules, Lab Display Settings and Add New Queue](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/tour-admin-inbox-menu.png) |
 | [Who receives a result?](Inbox-routing-and-coverage) | [Provider Linking Rules showing the clinic switch for also routing results to the MRP](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/linking.png) |
 | [Who receives a result?](Inbox-routing-and-coverage) | [Labs and Inbox menu with separate forwarding, provider linking and display settings](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/labs-menu.png) |
 | [Who receives a result?](Inbox-routing-and-coverage) | [Add New Inbox Queue showing the name field, Add button and the existing default queue](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/queue-list.png) |
@@ -182,6 +278,8 @@
 | [Find a program, a referral or a waitlist](Clinical-programs-and-waitlists) | [New Clinical Program with capacity, lead provider, waitlist, confidentiality and active settings](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/new-program.png) |
 | [Find a program, a referral or a waitlist](Clinical-programs-and-waitlists) | [Program Activity and Waitlist Report with date range, program filter and aggregate columns](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/program-report.png) |
 
+[Back to the task list](#screenshots-by-task)
+
 ## Documents and forms
 
 | Guide | Open the full-size screenshot |
@@ -194,19 +292,45 @@
 | [Mark up a PDF and keep the original](Annotate-a-document) | [Annotation tools with a yellow highlight, a black training note and two marks ready to save](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/marked-copy.png) |
 | [Mark up a PDF and keep the original](Annotate-a-document) | [Saved as a new document confirmation with a new document number and Open the saved copy link](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/saved-copy.png) |
 | [Mark up a PDF and keep the original](Annotate-a-document) | [Reopened PDF showing the saved highlight and note on the same fictional visit summary](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/reopen-copy.png) |
+| [Set up SRFax and reconcile delivery](Fax-setup-and-delivery) | [Faxes menu with Configure Fax and Manage Faxes](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/tour-fax-menu.png) |
+| [Set up SRFax and reconcile delivery](Fax-setup-and-delivery) | [Scheduler Health Status showing Scheduler Idle, no active fax accounts and Last Poll Cycle Never](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/tour-fax-idle.png) |
+| [Set up SRFax and reconcile delivery](Fax-setup-and-delivery) | [Disabled gateway with the Inbox Queue, polling checkbox, Test SRFax connection and Save Configuration](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/tour-fax-line-controls.png) |
+| [Set up SRFax and reconcile delivery](Fax-setup-and-delivery) | [Built-in fax status definitions including WAITING, SENT, COMPLETE, ERROR and RESOLVED](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/tour-fax-status-definitions.png) |
 | [Set up SRFax and reconcile delivery](Fax-setup-and-delivery) | [Manage Faxes showing date, number, provider and status filters plus the status definitions](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/fax.png) |
+| [Set up SRFax and reconcile delivery](Fax-setup-and-delivery) | [Search Faxes with one day in both date fields, WAITING selected and an empty results table](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/tour-fax-filtered-attempts.png) |
 | [Forms and eForms](Forms-and-eForms) | [Current eForms with no saved entries and links to Add eForm and Deleted eForms](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/patient-forms.png) |
 | [Forms and eForms](Forms-and-eForms) | [Add eForm picker with Search, template names, additional information and modified dates](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/choose-template.png) |
+| [Forms and eForms](Forms-and-eForms) | [Jo’s Current eForms with three Copy request rows and different subjects under Additional Information](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/tour-forms-three-copies.png) |
+| [Forms and eForms](Forms-and-eForms) | [Search for 104 leaves the January office copy 104 entry and shows one of three results](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/tour-forms-subject-match.png) |
+| [Forms and eForms](Forms-and-eForms) | [Reopened Copy request showing the name and address fields on page one](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/tour-forms-first-page.png) |
+| [Forms and eForms](Forms-and-eForms) | [Office copy on page two with Training desk and extension 104](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/tour-forms-office-page.png) |
+| [Forms and eForms](Forms-and-eForms) | [January office copy 104 beside the Save, Print, Download and Close controls](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/tour-forms-subject-before-close.png) |
+| [Generate a patient letter or compose one in the chart](Letters-and-templates) | [Print and label menu with Generate Letters above PDF Envelope and the label options](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/tour-letter-menu.png) |
+| [Generate a patient letter or compose one in the chart](Letters-and-templates) | [Practice address check selected with Jo as the only checked recipient](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/tour-letter-selected.png) |
+| [Generate a patient letter or compose one in the chart](Letters-and-templates) | [Document Manager with a row named 25-Practice address check and its creation time](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/tour-letter-filed.png) |
+| [Generate a patient letter or compose one in the chart](Letters-and-templates) | [Single-page PDF reopened from Documents with the training clinic letterhead and Jo’s address](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/tour-letter-pdf.png) |
+| [Generate a patient letter or compose one in the chart](Letters-and-templates) | [Add eForm filtered to the Rich Text Letter template for Jo](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/tour-letter-picker.png) |
 | [Generate a patient letter or compose one in the chart](Letters-and-templates) | [Rich Text Letter editor with a formatting toolbar and patient information controls at the right](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/rich-letter.png) |
+| [Generate a patient letter or compose one in the chart](Letters-and-templates) | [Rich Text Letter showing Jo’s address in the writing area and the subject below it](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/tour-letter-patient-layout.png) |
+| [Generate a patient letter or compose one in the chart](Letters-and-templates) | [Manage Letters with Download the starter template and Needs replacement on older entries](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/tour-letter-legacy-library.png) |
+| [Generate a patient letter or compose one in the chart](Letters-and-templates) | [Expanded placeholder list below Download the starter template](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/tour-letter-field-list.png) |
+| [Generate a patient letter or compose one in the chart](Letters-and-templates) | [The practice HTML file and its report name entered above Upload](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/tour-letter-html-upload.png) |
+| [Generate a patient letter or compose one in the chart](Letters-and-templates) | [New practice template with Preview in the row below the older templates](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/tour-letter-preview-available.png) |
 | [Maintain the eForm library](Form-template-management) | [Manage eForms library showing Upload and Import controls, role filter and a table of sample templates](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/forms.png) |
 | [Maintain the eForm library](Form-template-management) | [Import tab in eForm Library with a ZIP file chooser and Import button](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/import-form.png) |
 | [Maintain the eForm library](Form-template-management) | [eForm Groups showing a selected group and the list of templates it contains](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/group-forms.png) |
+
+[Back to the task list](#screenshots-by-task)
 
 ## Billing
 
 | Guide | Open the full-size screenshot |
 | --- | --- |
+| [Find a bill or a payment](Billing-and-payments) | [Billing History highlighted in the Master Record above Create Invoice and Hospital Billing](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/tour-ontario-patient-links.png) |
 | [Find a bill or a payment](Billing-and-payments) | [Billing History with patient banner and columns for invoice number, doctor, appointment date, service code, diagnosis, balance and fee](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/billing-history.png) |
+| [Find a bill or a payment](Billing-and-payments) | [Report List with Generate a billing report below Waiting List](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/tour-report-list-billing.png) |
+| [Find a bill or a payment](Billing-and-payments) | [Ontario Billing Report with Unbilled selected, two date boxes and Create Report](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/tour-ontario-report-selection.png) |
+| [Find a bill or a payment](Billing-and-payments) | [Ontario Billing menu with Invoice Reports and Payment Received Report near the bottom](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/tour-ontario-billing-menu.png) |
 | [Ontario claims, returns and reconciliation](Ontario-billing) | [Ontario Billing entry form with service codes, units, diagnosis, billing physician and visit settings](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/invoice.png) |
 | [Ontario claims, returns and reconciliation](Ontario-billing) | [Billing menu with Simulation OHIP File just above Generate OHIP File](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/billing-menu.png) |
 | [Ontario claims, returns and reconciliation](Ontario-billing) | [Simulation OHIP File with provider, dates and Summary View controls](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/simulation.png) |
@@ -237,16 +361,35 @@
 | [BC billing reports and Teleplan screens](BC-billing-reports) | [Teleplan Billing Report Generator with file chooser and Create Report](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/bc-file-picker.png) |
 | [BC billing reports and Teleplan screens](BC-billing-reports) | [Billing reconciliation table with payment date, amounts, balance, action and status columns](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/bc-reconciliation.png) |
 
+[Back to the task list](#screenshots-by-task)
+
 ## Clinic administration
 
 | Guide | Open the full-size screenshot |
 | --- | --- |
+| [Clinic administration](Clinic-administration) | [Administration Panel with the menu headings on the left and eight shortcut tiles on the right](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/tour-admin-panel.png) |
+| [Clinic administration](Clinic-administration) | [User Management expanded with separate provider search, login, role and unlock links](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/tour-admin-account-links.png) |
+| [Clinic administration](Clinic-administration) | [eChart menu open to Insert a Template, eChart Display Settings and Issue Editor](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/tour-admin-chart-links.png) |
+| [Prepare your clinic for CARLOS](Preparing-your-clinic) | [Administration headings including Forms and eForms and Schedule Management](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/tour-setup-admin-menu.png) |
+| [Prepare your clinic for CARLOS](Preparing-your-clinic) | [Appointment Types with the duration, reason, notes, location and resources for three training types](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/tour-setup-appointment-types.png) |
+| [Prepare your clinic for CARLOS](Preparing-your-clinic) | [Extended Visit selected with 30 minutes, Exam Room 2 and ROOM2 filled in](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/tour-setup-extended.png) |
+| [Prepare your clinic for CARLOS](Preparing-your-clinic) | [Same 1 pm slot with Standard Visit, 15 minutes, Exam Room 1 and ROOM1](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/tour-setup-standard.png) |
+| [Prepare your clinic for CARLOS](Preparing-your-clinic) | [Administration Forms and eForms menu with Manage eForms, Visual eForm Editor and eForm Groups](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/tour-admin-forms-menu.png) |
+| [Prepare your clinic for CARLOS](Preparing-your-clinic) | [Add eForm showing Copy request and Rich Text Letter in the Office forms group](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/tour-add-form-office-group.png) |
 | [Set up, change or close a staff account](Accounts-roles-and-access) | [Administration Panel with User Management expanded and separate links for provider, login and role](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/administration.png) |
 | [Set up, change or close a staff account](Accounts-roles-and-access) | [Add a Provider form with provider number, name, type, contact and professional identifiers](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/provider-add.png) |
 | [Set up, change or close a staff account](Accounts-roles-and-access) | [Update Provider Role showing the last-name filter, provider number, role, primary role and action columns](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/roles.png) |
+| [Set up, change or close a staff account](Accounts-roles-and-access) | [Search a Provider with Last Name, Active Only and the training provider surname](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/tour-provider-search.png) |
+| [Set up, change or close a staff account](Accounts-roles-and-access) | [Single active provider match with an ID link, separate search field and Active status](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/tour-provider-match.png) |
 | [Set up, change or close a staff account](Accounts-roles-and-access) | [User Management menu with separate entries for provider records, logins, role assignment and unlocking](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/users-menu.png) |
 | [Review converted phone and fax numbers](Phone-and-fax-review) | [Phone numbers to review with category list, table filter, grouping option and Apply](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/phone-queue.png) |
+| [Review converted phone and fax numbers](Phone-and-fax-review) | [Review categories with Conflicting extensions highlighted and Conversion history at the bottom](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/tour-phone-review-categories.png) |
+| [Review converted phone and fax numbers](Phone-and-fax-review) | [To review with demographic selected, Group by value on and no matching entries](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/tour-phone-review-filter.png) |
+| [Review converted phone and fax numbers](Phone-and-fax-review) | [Conversion history with the run information, clinic phone and fax rows, details and counts](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/tour-phone-review-history.png) |
 | [Review access and handle a privacy concern](Privacy-and-audit) | [Log Admin Report with provider, content type and date filters above empty results](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/audit.png) |
+| [Review access and handle a privacy concern](Privacy-and-audit) | [System Reports expanded to show Security Log Report](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/tour-audit-link.png) |
+| [Review access and handle a privacy concern](Privacy-and-audit) | [Log Admin Report before the search with one provider, Log in and the same start and end date](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/tour-audit-one-day.png) |
+| [Review access and handle a privacy concern](Privacy-and-audit) | [Single-day report for the training provider with timestamped login events and the Content Type selector back on Admin](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/tour-audit-events.png) |
 | [Why isn’t a consultant on the list?](Consultation-directory) | [Adjust Service Providers screen with the specialist directory and a blue menu down the left](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/consult-settings.png) |
 | [Why isn’t a consultant on the list?](Consultation-directory) | [Add Specialist with the Ontario physician search above the directory entry fields](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/add-specialist.png) |
 | [Why isn’t a consultant on the list?](Consultation-directory) | [Select Service page with service names to the right of the administration menu](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/service-list.png) |
@@ -261,12 +404,17 @@
 | [Run a report and explain the total](Reporting-and-data-quality) | [Report List with Day Sheet, Demographic Report Tool and Program Activity and Waitlist Report](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/reportindex.png) |
 | [Run a report and explain the total](Reporting-and-data-quality) | [Demographic Report Tool with output columns at left and selection criteria at right](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/demoreport.png) |
 | [Run a report and explain the total](Reporting-and-data-quality) | [Demographic Report Tool with a saved local query name and checkboxes for the output columns](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/query-start.png) |
+| [Run a report and explain the total](Reporting-and-data-quality) | [First three Search For checkboxes selected in the Demographic Report Tool](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/tour-report-output-fields.png) |
+| [Run a report and explain the total](Reporting-and-data-quality) | [Two numbers in Demographic IDs beside Run Query and an example set name below](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/tour-report-id-criteria.png) |
+| [Run a report and explain the total](Reporting-and-data-quality) | [Results with Jo Example-Robin under 3017 and Ari Example-Brook under 3059](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/tour-report-two-rows.png) |
 | [Run a report from the Template Library](Report-by-template) | [Template Library with Group set to All Templates, a Search field and one local test report](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/templates.png) |
 | [Run a report from the Template Library](Report-by-template) | [Provider Roster template with the Run Query button and links to its definition](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/rbt-config.png) |
 | [Run a report from the Template Library](Report-by-template) | [Report results showing fictional provider numbers, names, types and status in a searchable table](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/rbt-results.png) |
 | [Run a report from the Template Library](Report-by-template) | [Results filtered to receptionist with one row, a count of 24 original entries and export buttons](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/rbt-filter.png) |
 | [Run a report from the Template Library](Report-by-template) | [Template Groups page with a Group Name box, Add Group and no groups yet](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/template-groups.png) |
 | [Run a report from the Template Library](Report-by-template) | [Add Template file chooser with Upload and Add button](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/template-upload.png) |
+
+[Back to the task list](#screenshots-by-task)
 
 ## Installation and upgrade
 
@@ -298,6 +446,26 @@ These examples use Ubuntu 26.04, the beta11 candidate and a beta10 starting poin
 | [Server configuration reference](Server-configuration-reference) | [Installed Ubuntu package versions for OpenJDK, MariaDB, nginx, Tomcat libraries and ModSecurity integration](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/system-stack.png) |
 | [Routine server maintenance](Routine-maintenance) | [End of the CARLOS service check with database and backup status and a local-storage warning](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/assessment.png) |
 | [Routine server maintenance](Routine-maintenance) | [systemctl list-timers showing the backup, certificate renewal and backup verification units](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/timers.png) |
+
+[Back to the task list](#screenshots-by-task)
+
+## Data transfers
+
+| Guide | Open the full-size screenshot |
+| --- | --- |
+| [Data import and export](Data-import-and-export) | [Data Management with Demographic Export and Import New Demographic at the top](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/tour-data-transfer-menu.png) |
+| [Data import and export](Data-import-and-export) | [Demographic Export with the link to the background CDS 5.2 export](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/tour-data-transfer-link.png) |
+| [Export a CDS package and confirm receipt](CDS-export-and-handoff) | [CDS Export with separate notices about unavailable new exports and paused processing](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/tour-cds-export-paused.png) |
+| [Export a CDS package and confirm receipt](CDS-export-and-handoff) | [Authorizing provider, facility, OntarioMD 5.2 profile, roster choice and separate provider and patient number boxes](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/tour-cds-roster-scope.png) |
+| [Export a CDS package and confirm receipt](CDS-export-and-handoff) | [Clinical categories starting with Demographics and ending with Other records](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/tour-cds-category-list.png) |
+| [Export a CDS package and confirm receipt](CDS-export-and-handoff) | [Configured recipient ID alongside Configured audit transfer arrangement ID](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/tour-cds-recipient-audit.png) |
+| [Export a CDS package and confirm receipt](CDS-export-and-handoff) | [Empty Saved jobs controls showing Check submission, Open job, Refresh jobs and Start another submission](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/tour-cds-saved-jobs.png) |
+| [Import a CDS transfer and reconcile the charts](CDS-import-and-reconciliation) | [Demographic CDS Import with admission disabled and no approved sources configured](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/tour-cds-import-disabled.png) |
+| [Import a CDS transfer and reconcile the charts](CDS-import-and-reconciliation) | [Source and import options with XML or ZIP, source profile, provider, program, facility, merge and dry run](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/tour-cds-source-and-options.png) |
+| [Import a CDS transfer and reconcile the charts](CDS-import-and-reconciliation) | [Owned uploads with file transfer, page controls, byte counts and the Upload ID to resume field](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/tour-cds-upload-list.png) |
+| [Import a CDS transfer and reconcile the charts](CDS-import-and-reconciliation) | [Durable import runs with Open and reconnect, patient outcomes and a separate list for errors and warnings](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/tour-cds-run-lookup.png) |
+
+[Back to the task list](#screenshots-by-task)
 
 ## Schedule and registration
 
@@ -340,6 +508,8 @@ These examples use Ubuntu 26.04, the beta11 candidate and a beta10 starting poin
 | [Print an envelope, label or appointment card](Print-labels-and-envelopes) | [PDF Chart Label with a different order of fields](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/walk-pdf-chart-label-with-a-different-order-of.png) |
 | [Print an envelope, label or appointment card](Print-labels-and-envelopes) | [Print Label view with copy counts and positions](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/walk-print-label-view-with-copy-counts-and-positions.png) |
 | [Print an envelope, label or appointment card](Print-labels-and-envelopes) | [Appointment Card settings with their own clinic name and phone number](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/walk-appointment-card-settings-with-their-own-clinic-name.png) |
+| [Print an envelope, label or appointment card](Print-labels-and-envelopes) | [Edit an Appointment for the 09:00 visit showing Print Card near the lower left](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/tour-card-from-editor.png) |
+| [Print an envelope, label or appointment card](Print-labels-and-envelopes) | [Appointment Card for Tuesday December 22 at 9 am with the provider and Close and Print buttons](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/tour-card-preview.png) |
 | [Which preference changes this screen?](Provider-preferences-reference) | [Hours, slot length, weekend display, appointment links and Quick Links](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/walk-hours-slot-length-weekend-display-appointment-links-and.png) |
 | [Which preference changes this screen?](Provider-preferences-reference) | [Contact fields for printed output](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/walk-contact-fields-for-printed-output.png) |
 | [Which preference changes this screen?](Provider-preferences-reference) | [Prescription settings with an auto-save label beside the warning level](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/walk-prescription-settings-with-an-auto-save-label-beside.png) |
@@ -350,6 +520,8 @@ These examples use Ubuntu 26.04, the beta11 candidate and a beta10 starting poin
 | [Which preference changes this screen?](Provider-preferences-reference) | [Lab, Prevention and Messaging settings with favourite eForm group and macros](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/walk-lab-prevention-and-messaging-settings-with-favourite-eform.png) |
 | [Which preference changes this screen?](Provider-preferences-reference) | [Billing form and regional settings](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/walk-billing-form-and-regional-settings.png) |
 | [Which preference changes this screen?](Provider-preferences-reference) | [Account and Advanced links to separate settings windows](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/walk-account-and-advanced-links-to-separate-settings-windows.png) |
+
+[Back to the task list](#screenshots-by-task)
 
 ## Charts and prescriptions
 
@@ -405,6 +577,8 @@ These examples use Ubuntu 26.04, the beta11 candidate and a beta10 starting poin
 | [Create a field for a measurement group](Custom-measurement-types) | [Add Measurement Mapping with a list of available codes](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/walk-add-measurement-mapping-with-a-list-of-available.png) |
 | [Create a field for a measurement group](Custom-measurement-types) | [Remap Identifier Code with an existing source code selected](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/walk-remap-identifier-code-with-an-existing-source-code.png) |
 
+[Back to the task list](#screenshots-by-task)
+
 ## Messages and document handling
 
 | Guide | Open the full-size screenshot |
@@ -434,10 +608,20 @@ These examples use Ubuntu 26.04, the beta11 candidate and a beta10 starting poin
 | [Which ticklers did Check All select?](Tickler-bulk-actions) | [Second page of the Tickler results with its own page indicator](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/walk-second-page-of-the-tickler-results-with-its.png) |
 | [Which ticklers did Check All select?](Tickler-bulk-actions) | [Check All with the visible rows selected](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/walk-check-all-with-the-visible-rows-selected.png) |
 | [Which ticklers did Check All select?](Tickler-bulk-actions) | [Two individual check marks beside the tasks to complete](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/walk-two-individual-check-marks-beside-the-tasks-to.png) |
+| [Which ticklers did Check All select?](Tickler-bulk-actions) | [One checked row for Jo above Complete Selected and Delete Selected](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/tour-tickler-one-checked.png) |
+| [Which ticklers did Check All select?](Tickler-bulk-actions) | [Active list after completing Jo’s reminder with the other two active rows left](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/tour-tickler-after-completion.png) |
+| [Which ticklers did Check All select?](Tickler-bulk-actions) | [Jo’s Edit Tickler window with Active selected and the original message still visible](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/tour-tickler-return-active.png) |
+| [Which ticklers did Check All select?](Tickler-bulk-actions) | [Jo back in the active list above the other two reminders after the status change](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/tour-tickler-back-in-list.png) |
 | [Which ticklers did Check All select?](Tickler-bulk-actions) | [Edit Tickler with the status changed back to Active](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/walk-edit-tickler-with-the-status-changed-back-to.png) |
 | [Which ticklers did Check All select?](Tickler-bulk-actions) | [One remaining completed entry with a separate Delete Selected button](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/walk-one-remaining-completed-entry-with-a-separate-delete.png) |
+| [Which ticklers did Check All select?](Tickler-bulk-actions) | [Print layout with one filtered reminder and the small table search still in view](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/tour-tickler-print-layout.png) |
 | [Find your way around the Inbox](Inbox-controls) | [Five matching items in the training Inbox before narrowing the list](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/walk-five-matching-items-in-the-training-inbox-before.png) |
 | [Find your way around the Inbox](Inbox-controls) | [Search drawer on the left with patient, date, type and review filters](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/walk-search-drawer-on-the-left-with-patient-date.png) |
+| [Find your way around the Inbox](Inbox-controls) | [Search panel with blank dates, documents selected, labs and HRM cleared and review status All](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/tour-inbox-documents-filter.png) |
+| [Find your way around the Inbox](Inbox-controls) | [Inbox list with two documents, one dated June 29 and one dated June 24 and 27](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/tour-inbox-documents-two.png) |
+| [Find your way around the Inbox](Inbox-controls) | [Calendar open beside the date range in the Inbox search panel](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/tour-inbox-date-picker.png) |
+| [Find your way around the Inbox](Inbox-controls) | [Inbox search with both dates set to 2025-06-29 and only Include Documents checked](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/tour-inbox-one-day-filter.png) |
+| [Find your way around the Inbox](Inbox-controls) | [One matching document and one entry in the table after restricting the search to June 29](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/tour-inbox-documents-one.png) |
 | [Find your way around the Inbox](Inbox-controls) | [Preview Mode with actions above the selected report](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/walk-preview-mode-with-actions-above-the-selected-report.png) |
 | [Find your way around the Inbox](Inbox-controls) | [Document viewer with details to the right of the selected page](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/walk-document-viewer-with-details-to-the-right-of.png) |
 | [File, Forward and Acknowledge in the Inbox](Inbox-item-status) | [Lab display with the review controls for the first provider](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/walk-lab-display-with-the-review-controls-for-the.png) |
@@ -454,6 +638,7 @@ These examples use Ubuntu 26.04, the beta11 candidate and a beta10 starting poin
 | [Combine two PDFs or send a copy back to a queue](Combine-and-refile-documents) | [One selected document with the Refile button and default queue beneath it](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/walk-one-selected-document-with-the-refile-button-and.png) |
 | [Combine two PDFs or send a copy back to a queue](Combine-and-refile-documents) | [Incoming Docs with the default queue selected](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/walk-incoming-docs-with-the-default-queue-selected.png) |
 | [Change a document’s description or replace its file](Document-details) | [Single document and its row actions](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/walk-single-document-and-its-row-actions.png) |
+| [Change a document’s description or replace its file](Document-details) | [Edit Document showing the generated description 25-Practice address check and the PDF filename](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/tour-document-generated-name.png) |
 | [Change a document’s description or replace its file](Document-details) | [File row labelled blank to keep file with the Update button at the bottom](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/walk-file-row-labelled-blank-to-keep-file-with.png) |
 | [Change a document’s description or replace its file](Document-details) | [New PDF chosen in the same editor before Update](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/walk-new-pdf-chosen-in-the-same-editor-before.png) |
 | [Change a document’s description or replace its file](Document-details) | [Three pages available in the viewer after the replacement PDF was saved](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/walk-three-pages-available-in-the-viewer-after-the.png) |
@@ -462,6 +647,8 @@ These examples use Ubuntu 26.04, the beta11 candidate and a beta10 starting poin
 | [Put a description button on Incoming Docs](Document-description-templates) | [Personal list controls after clearing Use clinic default](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/walk-personal-list-controls-after-clearing-use-clinic-default.png) |
 | [Put a description button on Incoming Docs](Document-description-templates) | [Incoming Docs in Fast mode with description buttons for the selected type](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/walk-incoming-docs-in-fast-mode-with-description-buttons.png) |
 | [Put a description button on Incoming Docs](Document-description-templates) | [Description field filled with Office copy received](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/walk-description-field-filled-with-office-copy-received.png) |
+
+[Back to the task list](#screenshots-by-task)
 
 ## Forms and customization
 
@@ -529,6 +716,8 @@ These examples use Ubuntu 26.04, the beta11 candidate and a beta10 starting poin
 | [Reuse a letter and find the version that printed](Letter-templates-and-printing) | [The clinic letter starter on the same chart](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/walk-the-clinic-letter-starter-on-the-same-chart.png) |
 | [Reuse a letter and find the version that printed](Letter-templates-and-printing) | [Rich Text Letter in the shared library](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/walk-rich-text-letter-in-the-shared-library.png) |
 
+[Back to the task list](#screenshots-by-task)
+
 ## Searches and exports
 
 | Guide | Open the full-size screenshot |
@@ -548,6 +737,8 @@ These examples use Ubuntu 26.04, the beta11 candidate and a beta10 starting poin
 | [Make a small Report by Template report](Create-a-report-template) | [Stored XML for the report with two choices](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/walk-stored-xml-for-the-report-with-two-choices.png) |
 | [Take a report into a spreadsheet](Report-exports) | [Search hiding the training row in the results table](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/walk-search-hiding-the-training-row-in-the-results.png) |
 | [Take a report into a spreadsheet](Report-exports) | [The original query shown below the report](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/walk-the-original-query-shown-below-the-report.png) |
+
+[Back to the task list](#screenshots-by-task)
 
 ## Ontario payments and returns
 
@@ -570,6 +761,8 @@ These examples use Ubuntu 26.04, the beta11 candidate and a beta10 starting poin
 | [See how a payment is split across an Ontario bill](Ontario-private-payments) | [Final amount paid of 73.89 and a balance of zero](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/walk-final-amount-paid-of-73-89-and-a.png) |
 | [See how a payment is split across an Ontario bill](Ontario-private-payments) | [Payment Received Report with the third-party payments section](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/walk-payment-received-report-with-the-third-party-payments.png) |
 
+[Back to the task list](#screenshots-by-task)
+
 ## Quick answers
 
 For a question about one screen, [choose one of twelve illustrated tips](Quick-tips). Some pictures also appear with their longer guides above.
@@ -577,15 +770,36 @@ For a question about one screen, [choose one of twelve illustrated tips](Quick-t
 | Guide | Open the full-size screenshot |
 | --- | --- |
 | [Quick answers for the clinic](Quick-tips) | [Schedule controls with week and search shortcuts](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/walk-w-and-s-beside-the-provider-name.png) |
+| [Quick answers for the clinic](Quick-tips) | [Detail of the grey 10:30 row showing the red cross, shortened name, shortcuts and Office tour](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/tour-cancellation-closeup.png) |
+| [Quick answers for the clinic](Quick-tips) | [Practice address check row with its HTML file name and Preview button](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/tour-practice-template-row.png) |
+| [I know the patient is in CARLOS. Why can’t I find them?](Tip-patient-search) | [Phone selected and 6135550124 entered with the formatted number on Jo’s row](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/tour-search-by-phone.png) |
 | [I know the patient is in CARLOS. Why can’t I find them?](Tip-patient-search) | [Patient Search set to DOB with just the year and month entered](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/walk-patient-search-set-to-dob-with-just-the.png) |
 | [I know the patient is in CARLOS. Why can’t I find them?](Tip-patient-search) | [All search results for the full birth date with the status column](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/walk-all-search-results-for-the-full-birth-date.png) |
+| [I know the patient is in CARLOS. Why can’t I find them?](Tip-patient-search) | [Inactive search for Example-Robin with no matching rows](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/tour-search-inactive.png) |
+| [I know the patient is in CARLOS. Why can’t I find them?](Tip-patient-search) | [All includes Jo’s active record under the same surname with AC in Patient Status](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/tour-search-all.png) |
+| [Where did my appointment go?](Tip-missing-appointment) | [Schedule with a grey cancelled row at 10:30 and the yellow 09:00 row above it](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/tour-cancellation-visible.png) |
+| [Where did my appointment go?](Tip-missing-appointment) | [Same Tuesday after hiding cancelled bookings with only the 09:00 row visible](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/tour-cancellation-hidden.png) |
+| [Why does my chart look different from my colleague’s?](Tip-different-chart) | [View Full Chart, Filter and Calculators above Quick Open](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/tour-chart-filter-closed.png) |
+| [Why does my chart look different from my colleague’s?](Tip-different-chart) | [Open filter with separate Hide and Reset Filter buttons and four groups of controls](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/tour-chart-filter-open.png) |
+| [Where did my saved eForm go?](Tip-saved-eform) | [Empty Current eForms table with zero beside Local Admin Tests and three beside Office forms](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/tour-current-forms-wrong-group.png) |
+| [Where did my saved eForm go?](Tip-saved-eform) | [Show All in Current eForms displaying all three saved entries](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/tour-current-forms-show-all.png) |
 | [Where did my saved eForm go?](Tip-saved-eform) | [Three patient copies with subjects shown under Additional Information](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/walk-three-patient-copies-with-subjects-shown-under-additional.png) |
 | [Where did my saved eForm go?](Tip-saved-eform) | [The same list filtered to one saved copy by entering 104](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/walk-the-same-list-filtered-to-one-saved-copy.png) |
 | [How do I change my favourite eForms?](Tip-favourite-eforms) | [Office forms selected in Favourite eForm Group](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/walk-office-forms-selected-in-favourite-eform-group.png) |
 | [Why doesn’t the Inbox count match my list?](Tip-inbox-count) | [Expanded search with a specific patient and review status controls](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/walk-expanded-search-with-a-specific-patient-and-review.png) |
 | [Why doesn’t the Inbox count match my list?](Tip-inbox-count) | [Four items in the list with three documents and one lab in the category totals](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/walk-four-items-in-the-list-with-three-documents.png) |
+| [How do I find yesterday’s completed ticklers?](Tip-completed-ticklers) | [Completed filter with the end date set to 16 December and zero results](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/tour-completed-short-range.png) |
+| [How do I find yesterday’s completed ticklers?](Tip-completed-ticklers) | [Completed filter with To set to 24 December showing Jo’s single Complete reminder](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/tour-completed-wide-range.png) |
+| [How do I find yesterday’s completed ticklers?](Tip-completed-ticklers) | [Search for window in the table showing a Complete task, its service date and the edit pencil](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/tour-completed-message-found.png) |
+| [How do I find yesterday’s completed ticklers?](Tip-completed-ticklers) | [Edit Tickler with the original practice message above the Complete status and priority](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/tour-completed-open-task.png) |
 | [How do I find yesterday’s completed ticklers?](Tip-completed-ticklers) | [Completed filter with the two matching ticklers](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/walk-completed-filter-with-the-two-matching-ticklers.png) |
+| [Can I change a document description without uploading it again?](Tip-rename-document) | [Document Manager filtered to address with the edit pencil on the practice letter row](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/tour-rename-find-document.png) |
+| [Can I change a document description without uploading it again?](Tip-rename-document) | [Edit Document with the new description and the empty replacement file control above Update](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/tour-rename-edit-description.png) |
+| [Can I change a document description without uploading it again?](Tip-rename-document) | [Document Manager with Office tour - practice letter in the Document Description column](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/tour-rename-list-result.png) |
+| [Can I change a document description without uploading it again?](Tip-rename-document) | [The one-page practice letter reopened from the renamed row](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/tour-rename-original-pdf.png) |
+| [Where did that address on my letter come from?](Tip-letter-address) | [Provider Preferences with separate address, city, province, postal code, phone and fax fields](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/tour-provider-contact-panel.png) |
 | [Where did that address on my letter come from?](Tip-letter-address) | [Patient letter with the addressee under the letterhead](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/walk-patient-letter-with-the-addressee-under-the-letterhead.png) |
+| [Is a saved query the same as a patient set?](Tip-query-or-set) | [Saved query selector beside Load Query and manage](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/tour-report-load-query.png) |
 | [Is a saved query the same as a patient set?](Tip-query-or-set) | [Patient Set selector above the provider list and export categories](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/walk-patient-set-selector-above-the-provider-list-and.png) |
 
 ## What to capture next

@@ -47,6 +47,10 @@ Choose **Appointment Status Setting**. In **Appointment Status Manager**, read a
 
 *The short code and the longer description belong to the same status. The colours shown here are from the training clinic.*
 
+Here’s the result of selecting **Here** in the booking editor. Compare the green row with **Here** in the colour list above. [Follow this time change](Appointments-and-schedules#move-the-same-booking).
+
+![The same day sheet with 10:00 free, Jo in green at 10:30 and the earlier booking unchanged](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/tour-appointment-moved.png)
+
 ### Where’s the default length of a booking?
 
 Open **Appointment Type List**. The top row is for a new type. Existing types appear underneath with **Edit** beside them. In this example the extended visit is 30 minutes and the standard visit is 15.
@@ -54,6 +58,10 @@ Open **Appointment Type List**. The top row is for a new type. Existing types ap
 ![Appointment Types showing duration, reason, notes, location and resources for three local types](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/appt-types.png)
 
 *The type can fill in several fields at once when you open a booking.*
+
+Here’s the **Type** menu on the booking side. Compare the [two selections on the same 1 pm slot](Preparing-your-clinic#check-an-appointment-type).
+
+![Type menu open on a 1 pm booking showing the same extended, standard and virtual visits](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/tour-setup-types-in-booking.png)
 
 ### Who appears in the Group menu?
 

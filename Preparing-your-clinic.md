@@ -2,11 +2,41 @@
 
 [Home](Home) / [Using CARLOS](Using-CARLOS) / [Clinic administration](Clinic-administration)
 
-An appointment type entered in Administration should appear when staff book a visit. A form added to the library should be available from the chart. Those are examples of why setup is worth checking in two places: the setting itself and the screen that uses it.
+An appointment type entered in Administration should appear when staff book a visit. A form added to the library should be available from the chart. Try one of each in a training copy to see what comes across.
 
 ## See the shared settings
 
-The Administration navigation provides routes to staff accounts, provider records, appointment types, locations, forms, and reports. A change to an appointment type is visible in the schedule editor; a form library change appears when a form is opened from a chart. Those paired views help distinguish a saved setting from the way staff actually see it.
+Open **Administration** from the schedule. For this example, find **Schedule Management** and **Forms/eForms**. If either heading is missing, check which account you’re using.
+
+![Administration headings including Forms and eForms and Schedule Management](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/tour-setup-admin-menu.png)
+
+### Check an appointment type
+
+Open **Schedule Management → Appointment Type List**. Look at the first two saved rows. **Extended Visit** has a duration of 30 minutes and **Exam Room 2**. **Standard Visit** has 15 minutes and **Exam Room 1**.
+
+![Appointment Types with the duration, reason, notes, location and resources for three training types](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/tour-setup-appointment-types.png)
+
+Now open a free time on the day sheet and click **Type**. You can compare the durations right in the list.
+
+![Type menu open on a 1 pm booking showing the same extended, standard and virtual visits](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/tour-setup-types-in-booking.png)
+
+Choose the extended type. Check **Duration**, **Reason**, **Location**, **Notes** and **Resources**. The location now says **Exam Room 2** and the resource says **ROOM2**.
+
+![Extended Visit selected with 30 minutes, Exam Room 2 and ROOM2 filled in](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/tour-setup-extended.png)
+
+Switch to the standard type. The time is still **1 pm**. Now the length is **15** and the location is **Exam Room 1**. Click **Back** to leave this example without booking.
+
+![Same 1 pm slot with Standard Visit, 15 minutes, Exam Room 1 and ROOM1](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/tour-setup-standard.png)
+
+### Check a shared form
+
+Look for **eForm Groups** under **Forms/eForms**. We put two templates in **Office forms**. [The group guide](eForm-groups) shows how to check the members.
+
+![Administration Forms and eForms menu with Manage eForms, Visual eForm Editor and eForm Groups](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/tour-admin-forms-menu.png)
+
+Open a fictional patient’s chart, click **+** beside **eForms** and choose **Office forms**. Look for both templates by name. The number in brackets here counts the templates staff can start.
+
+![Add eForm showing Copy request and Rich Text Letter in the Office forms group](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/tour-add-form-office-group.png)
 
 ## Check where each setting appears
 

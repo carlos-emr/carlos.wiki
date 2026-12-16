@@ -22,6 +22,10 @@ Why can the same report appear in two Inboxes? CARLOS can link an incoming repor
 
 ## Configure the clinic rule
 
+Expand **Labs/Inbox** in Administration. The links for forwarding, provider linking and adding a queue are in the same short list.
+
+![Labs and Inbox menu with Lab Forwarding Rules, Provider Linking Rules, Lab Display Settings and Add New Queue](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/tour-admin-inbox-menu.png)
+
 **Administration → Labs/Inbox → Provider Linking Rules** affects the whole clinic. **Save** stores the switch setting. Reopening the page shows the current value. The rule leaves previously received results where they are.
 
 ![Provider Linking Rules showing the clinic switch for also routing results to the MRP](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/linking.png)

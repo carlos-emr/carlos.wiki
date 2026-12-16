@@ -4,7 +4,15 @@
 
 Click **E** beside the name on the schedule. The middle of the eChart is for notes. Down either side you’ll see coloured headings. Try clicking the heading itself to see what’s on file. On many sections, the small **+** beside it opens a new entry instead.
 
+![Jo’s eChart with patient banner, middle note area and coloured side headings](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/tour-jo-chart-overview.png)
+
+*Jo has an open note in the middle and a dated tickler on the left. You can [try the note and reminder examples](Practice-clinic) on a training copy.*
+
 ## In the middle of the chart
+
+![Note controls above Browse Notes, Load All Notes, Expand All Loaded Notes and Collapse All Loaded Notes](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/tour-echart-lower-controls.png)
+
+*Look just below the editor for two rows of controls. The icons work on the note. The longer buttons let you browse and expand what’s already there.*
 
 | What you’re looking for | Where to look |
 | --- | --- |
@@ -16,6 +24,10 @@ Click **E** beside the name on the schedule. The middle of the eChart is for not
 
 ## Down the sides
 
+![The eForms heading with its plus above three saved items and dates](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/tour-chart-saved-form-links.png)
+
+*The labels below **eForms** are shortened here. Click the heading for the [full list and subjects](Forms-and-eForms#which-copy-did-i-save). The plus takes you to the list of templates.*
+
 - [Measurements](Measurement-history) shows how to find the previous value using the clock.
 - [Preventions](Preventive-care-and-measurements) shows dates, statuses and individual reminders. [Day sheet notifications](Recall-and-annual-review) have their own display settings.
 - [Rx and Allergies](Medications-and-allergies) covers the search list and warning labels. [ReRx and Reprint](Prescription-renewals) shows how the two screens differ.
@@ -24,6 +36,8 @@ Click **E** beside the name on the schedule. The middle of the eChart is for not
 - [Messenger](Messenger-and-patient-links) can open with the patient already linked. The [Health Care Team](Contacts-and-care-team) shows people linked to the record.
 
 ## Back on the schedule
+
+![Main schedule links above the date controls, Schedule, Today and Month](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/tour-schedule-menu.png)
 
 The [Inbox](Laboratory-results-and-reports) and [Tickler Manager](Follow-up-and-team-coverage) each have their own provider and date filters. If two Inboxes have different lists, see [provider routing](Inbox-routing-and-coverage).
 

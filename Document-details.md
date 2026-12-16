@@ -8,6 +8,12 @@ Open **Master Record → Documents**. Find the row by its date and description. 
 
 ## Only the title needs changing
 
+Compare **Description** near the top with **File Name** about halfway down the window. In this example a generated letter got its description from the template. We can give it a title that will be easier to find later.
+
+![Edit Document showing the generated description 25-Practice address check and the PDF filename](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/tour-document-generated-name.png)
+
+[See the same document after a change of description](Tip-rename-document).
+
 Change **Description**. The document type and observation date have separate fields. **File Name** identifies the stored file. The **File** row further down the window is where you can choose a replacement. Leave the file chooser empty. Click **Update**. When the edit window closes, find the row under its new description. If you changed the type as well, check the type filter.
 
 Open the description to see the PDF again. The saved title lives in the document list. Changing it leaves the wording printed inside the PDF alone.

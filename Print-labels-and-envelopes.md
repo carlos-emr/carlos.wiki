@@ -44,4 +44,14 @@ Open **Provider Preferences → Appointment Card**. Look at the printed clinic n
 
 ![Appointment Card settings with their own clinic name and phone number](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/walk-appointment-card-settings-with-their-own-clinic-name.png)
 
+## Open the card from a booking
+
+Click a booked name on the schedule. Look in the second row of controls beneath **Update Appt**. **Print Card** is at the left, next to **Label**.
+
+![Edit an Appointment for the 09:00 visit showing Print Card near the lower left](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/tour-card-from-editor.png)
+
+Choose **Print Card**. Check the provider at the top and the patient, date and time on the last two lines. This example is the Tuesday **09:00** booking in [the day sheet report](Day-sheet-report#compare-the-schedule-and-the-report). You can close this window without printing.
+
+![Appointment Card for Tuesday December 22 at 9 am with the provider and Close and Print buttons](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/tour-card-preview.png)
+
 [Letter addresses](Tip-letter-address) · [Print Notes](Patient-record-requests)

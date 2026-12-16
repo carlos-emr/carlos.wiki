@@ -4,6 +4,22 @@
 
 Use this table when you need to find an appointment status, a result, or an open tickler. It points to the CARLOS view that holds the information and to a fuller guide for that screen.
 
+## Three places to look first
+
+**At the top of the schedule** you can search for a person, change the date or pick a provider’s **W** or **S**. The two rows of letters are easy to mix up.
+
+![Search on the first line, date controls on the next and W and S beside the provider below](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/tour-office-schedule-top.png)
+
+**Inside M**, look in the upper right. **Search Patient** brings up a search, **Show all fields** expands this record and **Edit** opens its fields.
+
+![Search Patient, Show all fields and Edit directly under Next Appointment](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/tour-master-top-buttons.png)
+
+**Below a note**, the floppy disk is **Save**, the blue arrow into a tray is **Sign & Save** and the printer is **Print Notes**. Point to an icon to see its label.
+
+![Note toolbar with the timer, floppy disk, blank page, blue arrow into a tray and printer at the far right](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/tour-note-toolbar.png)
+
+[Try the buttons on fictional records](Practice-clinic) · [See how the saved note looks](Note-locks-and-recovery)
+
 ## Find the screen you need
 
 | In CARLOS | What the screen shows | Full guide |

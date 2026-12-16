@@ -12,6 +12,10 @@ If you know what you’re looking for but can’t quite remember where it lives,
 
 ![Schedule controls with week and search shortcuts](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/walk-w-and-s-beside-the-provider-name.png)
 
+The letters in a patient row are a second set of shortcuts. This is a grey cancelled booking. The appointment status and the record links are both still visible.
+
+![Detail of the grey 10:30 row showing the red cross, shortened name, shortcuts and Office tour](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/tour-cancellation-closeup.png)
+
 ## In the chart and Inbox
 
 - [Why does my chart look different from my colleague’s?](Tip-different-chart)
@@ -21,11 +25,19 @@ If you know what you’re looking for but can’t quite remember where it lives,
 - [Why doesn’t the Inbox count match my list?](Tip-inbox-count)
 - [How do I find yesterday’s completed ticklers?](Tip-completed-ticklers)
 
+![Tickler heading over Practice window che… and the date 23 December](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/tour-chart-reminder-link.png)
+
+*Can’t see the whole message? Click **Tickler** for the [patient’s list](Clinic-workflows#one-reminder-in-three-places).*
+
 ## Documents, letters and reports
 
 - [Can I change a document description without uploading it again?](Tip-rename-document)
 - [Where did that address on my letter come from?](Tip-letter-address)
 - [Is a saved query the same as a patient set?](Tip-query-or-set)
+
+![Practice address check row with its HTML file name and Preview button](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/tour-practice-template-row.png)
+
+*Looking for this row? Open **Generate Letters → Manage**. The [letter example](Letters-and-templates) shows the template and the copy in Documents.*
 
 [Find a button in the eChart](eChart-controls) · [Look up a preference](Provider-preferences-reference) · [Find a field in the Master Record](Master-Record-fields)
 

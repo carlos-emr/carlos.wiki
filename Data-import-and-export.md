@@ -6,6 +6,14 @@ Moving data is a clinic project as well as a technical one. Before writing a fil
 
 ## Transfer patient records in CDS format
 
+Start in **Administration → Data Management**. In our beta11 installation the menu labels are **Demographic Export** and **Import New Demographic**. The second opens the page titled **Demographic CDS Import**.
+
+![Data Management with Demographic Export and Import New Demographic at the top](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/tour-data-transfer-menu.png)
+
+For the outbound workflow, open **Demographic Export** and look for the **CDS 5.2 export (runs in the background)** link at the top. The patient set and export template controls below belong to the other export form.
+
+![Demographic Export with the link to the background CDS 5.2 export](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/tour-data-transfer-link.png)
+
 Use [CDS export and handoff](CDS-export-and-handoff) for the sending clinic and [CDS import and reconciliation](CDS-import-and-reconciliation) for the receiving clinic. Agree on identifiers, attachments, exceptions and outstanding work before exporting. Arrange a secure receipt and compare representative records on both sides before closing the transfer. For disaster recovery use a [complete backup](Backups-and-recovery).
 
 ## Import an OSCAR19 clinic from existing backups

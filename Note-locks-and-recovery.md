@@ -20,6 +20,24 @@ If you dismiss the **Exit** confirmation, the open editor and text remain. Confi
 
 Use **Save** when ready to keep the recovered note. Reopen and verify it. A successful save clears that draft.
 
+### Did it keep the last few words?
+
+Look at the end of the line in these pictures. We used [Ari’s fictional record](Patient-registration#start-from-an-empty-appointment) and typed a sentence about a blue folder. The **Draft Saved** time appeared under **Assign Issues**. We clicked **Exit**, then dismissed the question about closing the encounter. The whole line was still visible, right through “training desk.”
+
+![Open editor with a sentence ending in training desk and a Draft Saved time beneath the note](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/tour-draft-full-text.png)
+
+In this training run we then confirmed **Exit** and reopened Ari’s chart as the same author. The reopened draft ends at “the t”. The rest of the sentence was visible when we left. It hadn’t made it into that draft.
+
+![Reopened note ending partway through the word training with the remaining words missing](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/tour-draft-recovered-prefix.png)
+
+**Check the end of the text as well as the beginning.** If your original editor is still open, keep it available while you compare. In this example we knew the exact words from the exercise. We completed the line and added “Practice copy checked.”
+
+![Complete practice sentence and the new line Practice copy checked in the editor](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/tour-draft-text-completed.png)
+
+We clicked the floppy disk **Save** and reopened the chart. Look below the last line, on the right. The encounter date and **rev 1** are now visible. Both lines are intact. We can still edit this entry. For the separate signing controls, see [two versions of a signed note](Practice-clinic#3-see-two-versions-of-the-same-note).
+
+![Reopened editor showing both lines, an encounter date and rev 1 after Save](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/tour-draft-saved-reopened.png)
+
 ## Reconcile the two windows
 
 1. Establish which window can save. Keep both in a private workspace until the difference is resolved. Avoid email, personal notes, screenshots and public support tickets for clinical text.

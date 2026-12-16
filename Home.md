@@ -2,6 +2,10 @@
 
 New to the blue schedule? [Try the search box with Jo](Your-first-day), a fictional patient in our training clinic. You can open the [Master Record, eChart and Rx window](Patient-visit-walkthrough) from one row.
 
+![Quick search on the day sheet with Jo’s M, E and Rx shortcuts](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/tour-home-jo-shortcuts.png)
+
+[Follow a booking from the empty slot to the saved row](Appointments-and-schedules#follow-jo-from-1000-to-1030) · [Compare two versions of a note](Practice-clinic#3-see-two-versions-of-the-same-note) · [Find a saved letter](Letters-and-templates#where-did-my-letter-go)
+
 **Looking for a picture?** [Browse screenshots by task](Screenshot-capture-queue). Each picture links back to a guide with the buttons, the fields and what you’ll see next.
 
 **[All topics](Contents)** · [Five things to try](Practice-clinic) · [Troubleshooting](Common-problems) · [Downtime](Downtime-and-return-to-service) · [Get help](Help-and-support)

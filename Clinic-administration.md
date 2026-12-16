@@ -10,6 +10,20 @@ The settings inside CARLOS shape the work everyone else sees. This section is fo
 
 For a new installation, [Prepare your clinic for CARLOS](Preparing-your-clinic) maps the shared settings to the screens staff use. For an account or access question, [Accounts, roles, and access](Accounts-roles-and-access) shows the Administration views involved.
 
+### Get back to the right menu
+
+Click **Administration** on the schedule. The tiles are shortcuts. The headings down the left open the longer lists. For instance, **Schedule Setting** has a tile, while **Appointment Type List** is under **Schedule Management**.
+
+![Administration Panel with the menu headings on the left and eight shortcut tiles on the right](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/tour-admin-panel.png)
+
+**User Management** is where you can look up a provider or a login. If you’re checking an existing record, start with the corresponding search.
+
+![User Management expanded with separate provider search, login, role and unlock links](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/tour-admin-account-links.png)
+
+**eChart** holds shared chart settings and the reusable text editor. To change your own view, click [your name on the schedule](Provider-preferences-reference).
+
+![eChart menu open to Insert a Template, eChart Display Settings and Issue Editor](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/tour-admin-chart-links.png)
+
 ## Which setting changes what I see?
 
 - A name missing from a consultant list? [Open the service and its members](Consultation-directory).

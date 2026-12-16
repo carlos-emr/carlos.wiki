@@ -6,6 +6,12 @@ You’ve signed in and you’re looking at a blue grid. Where do you start? Try 
 
 ## Try the little search box
 
+Look just below **Schedule**. Click the empty box on the far left. The other name box, beside **GO** on the right, belongs to the provider controls.
+
+![Left end of the schedule with the empty search box below Schedule and beside the date](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/tour-quick-search-location.png)
+
+![Right end of the same toolbar with Enter Lastname, GO, Group and the signed-in name](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/tour-provider-lookup-location.png)
+
 In our training copy we typed **Example-Robin**. Jo appeared under the box. The schedule stayed on the screen underneath.
 
 ![The schedule with the quick search results open below the upper left search box](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/quick-patient.png)
@@ -40,11 +46,38 @@ Click **Search Patient** at the top right. CARLOS opens a search area above the 
 
 *The name in the blue bar tells you which record is open while you type.*
 
+We typed **Example-Brook** in the new search box. The surname in the box has changed. The banner still says **EXAMPLE-ROBIN, JO**.
+
+![Search Patient with Example-Brook typed above Jo’s still-open Master Record](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/tour-master-second-name.png)
+
+Click **Search**. You’ll get a results list. Click the demographic number to open the other person’s record and check the new banner.
+
+![Patient Search finds Ari under demographic number 3059 after the booking window closed](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/tour-registration-saved-person.png)
+
 ## Back on the schedule
 
-- **Today** brings the calendar back to today. **W** (Week view) shows a whole week for one provider.
-- **Inbox** opens reports and incoming documents. **Msg** opens internal messages. They have separate lists.
-- **Tickler** opens dated tasks. Its filters decide which rows you see.
-- Your name opens [personal preferences](Personal-preferences). **Log Out** ends the session.
+Click **W** beside a provider for the week. In our example the two Tuesday appointments sit in one column. Follow the date across the top, then read down to find a time.
+
+![Week view with the two Tuesday bookings in the December 22 column and separate columns for adjacent days](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/tour-week-two-bookings.png)
+
+Back in the day view, **Today** brings the dates back to today. The top row holds separate links for **Inbox**, **Tickler** and **Msg**.
+
+![Main schedule links above the date controls, Schedule, Today and Month](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/tour-schedule-menu.png)
+
+Choose **Msg** to open internal messages. The heading on this window also says **Inbox**. Look for **Compose Message** and **Sent Messages** to recognise Messenger.
+
+![Messenger Inbox with Compose Message, Sent Messages and two messages linked to Jo](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/tour-first-day-messenger.png)
+
+Choose **Inbox** on the schedule for incoming documents and reports. Look for the queue names and the preview controls here.
+
+![Schedule Inbox with Preview Mode, Incoming Docs and Pending Docs](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/tour-first-day-inbox.png)
+
+Choose **Tickler** for dated tasks. The blue **Search** button runs the filters. Try the [two searches in the practice guide](Practice-clinic#4-make-a-reminder-disappear-and-bring-it-back).
+
+![Tickler Manager with To set to December 24 and Jo’s December 23 reminder in the first row](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/tour-tickler-in-range.png)
+
+Click your name at the far right of the schedule to open [personal preferences](Personal-preferences). The power symbol beside it is **Log Out**. Save any work first.
+
+![Upper right of the schedule with the signed-in name beside the power symbol](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/tour-preferences-and-logout.png)
 
 [Find the next opening](Find-an-open-appointment) · [See one chart in several windows](Patient-visit-walkthrough) · [All illustrated guides](Screenshot-capture-queue)

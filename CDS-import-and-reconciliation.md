@@ -4,6 +4,16 @@
 
 Use this route for a structured Clinical Data Set transfer with a registered source contract. For a database dump with an associated document archive and properties, see the separate [OSCAR19 procedure](Migrating-from-OSCAR19). An individual request for copies normally starts with [records disclosure](Patient-record-requests).
 
+## Check the two notices
+
+![Data Management with Demographic Export and Import New Demographic at the top](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/tour-data-transfer-menu.png)
+
+Click **Import New Demographic**. Here’s the page it opens. The first notice concerns new runs. The second tells us that there are no approved source and profile choices on the training installation. You can still look up an existing run if you have access.
+
+![Demographic CDS Import with admission disabled and no approved sources configured](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/tour-cds-import-disabled.png)
+
+The following pictures show the controls in that state. No file was submitted.
+
 ## Prepare a rehearsal
 
 1. Have the sender confirm the source profile, patient list, categories, exclusions, relative attachment paths, original manifest and audit evidence. Supported inbound profiles are `pcon-2024-02` and `omd-5.2`. The schema alone cannot identify the agreed contract.
@@ -14,11 +24,25 @@ Use this route for a structured Clinical Data Set transfer with a registered sou
 
 ## Preview and execute separately
 
-Open **Administration → Data Management → Demographic Import** with authorised administrator or delegated CDS import write access and the required patient scope. The paired CLI is `carlos-ctl cds-import` and needs its own delegation. Record the exact settings, including facility, provider and identity decisions. Existing-chart merge starts off.
+Open **Administration → Data Management → Import New Demographic** with authorised administrator or delegated CDS import write access and the required patient scope. The paired CLI is `carlos-ctl cds-import` and needs its own delegation. Record the exact settings, including facility, provider and identity decisions. Existing-chart merge starts off.
+
+Under **Source and import options**, the approved source is a separate choice from the file. Look below the provider and facility for **Merge clinical data** and **Dry run**. Confirm the intended settings each time.
+
+![Source and import options with XML or ZIP, source profile, provider, program, facility, merge and dry run](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/tour-cds-source-and-options.png)
 
 - Review the discovered XML files, attachments and byte totals separately from patient counts. Keep incomplete or unreadable entries on the discrepancy list. If disk reserve stops an upload, restore capacity and continue the existing upload.
 - Run the preview. **DRY_RUN_COMPLETE** means the plan is sealed without clinical writes. Resolve schema, identity and storage findings before accepting execution.
 - Keep the run ID. After a lost response, inspect that run before submitting anything again. Compare committed, prior, pending, failed and held occurrences with the source. An accepted upload or a running worker cannot establish completeness.
+
+### Which number do I need?
+
+**If you’re looking for the file**, use **Owned uploads and transfer recovery**. Click **Refresh uploads / first page**. Read the received and expected byte counts together. The box underneath is for an upload ID.
+
+![Owned uploads with file transfer, page controls, byte counts and the Upload ID to resume field](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/tour-cds-upload-list.png)
+
+**If you’re looking for a run**, go down to **Durable import runs**. Put the run ID beside **Open / reconnect**. The patient outcomes and diagnostic items have separate **Next page** buttons. A single screen can show only part of either list.
+
+![Durable import runs with Open and reconnect, patient outcomes and a separate list for errors and warnings](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/tour-cds-run-lookup.png)
 
 ## Reconcile each exception
 

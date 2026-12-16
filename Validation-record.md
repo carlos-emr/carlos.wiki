@@ -113,6 +113,22 @@ Playwright opened the real screens in packaged Chromium. Some pictures focus on 
 - **Measurements.** One entry attempt for the new counter returned an unconfirmed save. No row was present when we checked. We loaded three fictional observations directly to check the table and native graph separately. The automated graph test required Tesseract, which was absent. We compared the dates and points visually. This does not validate saving that custom entry.
 - **Scope.** These are selected application checks and walkthroughs. Some automation captured only the steps relevant to the guides. They do not constitute a complete test suite or a release sign-off. Screens can differ with the role, province, clinic settings and available integrations.
 
+## Walkthrough checks on the Ontario training copy
+
+We reopened the Ubuntu 26.04 installation of the same beta11 candidate with external networking off. Playwright used the application through local HTTPS. The examples below use invented patients, account names and documents. Dates and generated numbers belong to that copy.
+
+| Example | What we verified |
+| --- | --- |
+| [Register from an appointment](Patient-registration#start-from-an-empty-appointment) | **Add Record** returned Ari to the same provider, date and 11:30 start time. Closing before **Add Appointment** left a searchable record with an empty appointment history. |
+| [Move and cancel](Appointments-and-schedules#move-the-same-booking) | Jo’s 10:00 booking moved to 10:30. We checked the green **Here** row, weekly view, report and 10:30–10:59 history entry. We cancelled that booking, hid and showed its row and ran the report again. |
+| [Practice exercises](Practice-clinic) | Changed one extension and read both values in history. Signed a fictional note twice and opened both versions. Created a dated tickler, narrowed the table and checked its status after completion. Changed the print selections without printing. |
+| [Recover an interrupted entry](Note-locks-and-recovery#did-it-keep-the-last-few-words) | Leaving after an automatic draft save while typing recovered only the beginning of the sentence. We restored the missing ending in the training copy, clicked **Save** and saw both complete lines under **rev 1** after reopening. A draft timestamp cannot confirm the last keystroke. |
+| [Letters](Letters-and-templates#where-did-my-letter-go) and [forms](Forms-and-eForms#which-copy-did-i-save) | Uploaded an edited copy of the built-in HTML starter, generated a letter for one fictional patient and opened the PDF filed in Documents. Changed its description and reopened the page. Located a separate saved eForm by subject and inspected its second page. |
+| [Report selection](Reporting-and-data-quality#try-a-report-with-two-known-records) | Two demographic IDs returned two records with the three requested columns. The set name was typed to show the control. That example stops before saving the set. |
+| [Transfers](Data-import-and-export) and [fax](Fax-setup-and-delivery) | Opened the controls and read the disabled or idle notices. The screenshots cover the menu, scope and recovery controls. No CDS job was submitted and no fax left the training system. |
+
+The browser checks for draft recovery, switching notes with unsaved changes, and appointment cancellation and no-show passed. The new-patient booking check reported an aborted script request on two runs, including one without capture. A separate step-by-step walkthrough and a final standalone run of the unchanged check both reached the original booking with the new patient selected. The cause of the intermittent abort remains unconfirmed.
+
 ## Documentation checks
 
 The manual’s page links and section anchors were checked locally, including reachability from Home, Contents and the sidebar. Source file links were compared with the pinned trees. A local Markdown preview in Chromium at 390 and 1,240 pixels checked the headings, collapsible navigation, link text, images and page widths. GitHub supplies its own styling.

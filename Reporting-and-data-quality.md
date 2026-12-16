@@ -30,6 +30,22 @@ If you already have the name of a report, try the [Template Library](Report-by-t
 
 </details>
 
+### Try a report with two known records
+
+We wanted a list containing just Jo and Ari. In **Search For**, we ticked three boxes. **Demographic #**, **Last Name** and **First Name** are the three columns we want to read.
+
+![First three Search For checkboxes selected in the Demographic Report Tool](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/tour-report-output-fields.png)
+
+Further down, **Demographic ID(s)** takes the record numbers. We entered `3017,3059`, then clicked **Run Query**. The heading under the controls reads **Search Returned 2 Results**. **Desk practice** is an example name typed into the patient set box after the run.
+
+![Two numbers in Demographic IDs beside Run Query and an example set name below](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/tour-report-id-criteria.png)
+
+Here are the two rows. Check the number next to each name against the [Master Record](Patient-registration). If you try this on another training installation, use the numbers from your own two fictional records.
+
+![Results with Jo Example-Robin under 3017 and Ari Example-Brook under 3059](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/tour-report-two-rows.png)
+
+[Save the conditions or the list of people](Tip-query-or-set) · [Where a set name can be shortened](Patient-sets)
+
 ## Investigate a difference
 
 | Observation | Compare |

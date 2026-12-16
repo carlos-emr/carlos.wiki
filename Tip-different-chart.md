@@ -12,4 +12,14 @@ Start with **Provider Preferences → eChart**. Two accounts can have different 
 
 Save the preferences and open a fresh chart window. If a whole feature is absent, [account permissions](Accounts-roles-and-access) and features enabled for the clinic can also affect what appears.
 
+### Compare the controls above the note
+
+With the filter closed, **Quick Open** sits directly below the buttons.
+
+![View Full Chart, Filter and Calculators above Quick Open](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/tour-chart-filter-closed.png)
+
+Click **Filter**. The **Providers**, **Role**, **Sort** and **Issues** choices take up the space above Quick Open. **Hide** folds them away. Use **Reset Filter** to clear the selection.
+
+![Open filter with separate Hide and Reset Filter buttons and four groups of controls](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/tour-chart-filter-open.png)
+
 ![eChart settings that control the visibility of individual chart items](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/walk-chart-display-switches-and-chartspace-options.png)

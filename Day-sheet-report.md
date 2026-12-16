@@ -24,4 +24,28 @@ The heading gives the provider, date and hours. The columns include the appointm
 
 Choose **Print** to open the browser’s print dialog. **Exit** closes the report. If the schedule has changed since you opened this list, run the report again to get the new rows.
 
+## Compare the schedule and the report
+
+Remember [Jo’s Office tour](Appointments-and-schedules#move-the-same-booking)? We ran the list after moving it to **10:30**. We used **22 December** in both date fields, chose **9 am** through **12 pm** and clicked **All appointments**.
+
+![Report List with both dates set to 22 December and the morning hours selected](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/tour-day-sheet-one-morning.png)
+
+The date near **Print** is the day we ran the report. The line **under** the controls is the date we asked for. Look in **Comments** for **Office tour**.
+
+![Day Sheet for December 22 from 9 to 12 with Follow-up at 09:00 and Office tour at 10:30](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/tour-day-sheet-two-visits.png)
+
+Here’s the same list with the browser’s print styling. The controls have gone. The provider, hours and two appointment rows remain.
+
+![Print layout of the morning list without Print, Exit or the self-booked filter](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/tour-day-sheet-print-layout.png)
+
+### Why did the report go blank?
+
+We checked **Show Only Self Booked** and the list was empty, even before we cancelled Jo’s appointment. Clear the checkbox before changing the dates.
+
+![Show Only Self Booked selected and column headings with no appointment rows](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/tour-day-sheet-self-booked.png)
+
+After cancelling Jo’s booking we ran **All appointments** again for the same morning. Only the 09:00 row appeared. To see the cancellation itself, open [Appointment History](Tip-missing-appointment).
+
+![Fresh report after the cancellation showing only the earlier 09:00 row](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/tour-day-sheet-rerun.png)
+
 [Find an open appointment](Find-an-open-appointment) · [Search by patient](Patient-registration) · [More reports](Reporting-and-data-quality)

@@ -14,6 +14,24 @@ The same patient may appear on the schedule, in the eChart, and later in the Inb
 | A completed form or measurement | [Forms and eForms](Forms-and-eForms) or [measurements](Preventive-care-and-measurements) | The saved chart entry and its history. |
 | A claim | [Billing and payments](Billing-and-payments) | The encounter and returned claim status. |
 
+## One reminder in three places
+
+Here’s the [reminder we made for Jo](Practice-clinic#4-make-a-reminder-disappear-and-bring-it-back). Notice how much of the wording you can see in each window.
+
+**In the eChart**, find the orange **Tickler** strip. The wording underneath is shortened, but the service date is visible.
+
+![Tickler heading over Practice window che… and the date 23 December](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/tour-chart-reminder-link.png)
+
+**Click the word Tickler** to get the patient’s list. You can now read the message and see who it’s assigned to. The filter above it says **Active**.
+
+![Patient-specific Tickler Manager with Filter set to Active and Jo’s practice reminder](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/tour-tickler-patient-list.png)
+
+**From the schedule**, open **Tickler** and choose a date range that includes the 23rd. There are other patients on this list. Look for the same service date and message.
+
+![Tickler Manager with To set to December 24 and Jo’s December 23 reminder in the first row](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/tour-tickler-in-range.png)
+
+If you’re looking at a different list, check the [date, assignee and status](Follow-up-and-team-coverage).
+
 ## When other work appears
 
 | If you are looking for | Open | Related view |
