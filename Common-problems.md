@@ -24,6 +24,14 @@ If the application is unavailable, [When CARLOS is unavailable](Downtime-and-ret
 
 If the problem continues, tell your clinic support person the time, the screen, and the message you saw. Use your clinic’s approved channel for any patient details. A clear description of the task that failed is usually enough to begin troubleshooting.
 
+## More illustrated guides
+
+- [Quick answers for the clinic](Quick-tips)
+- [I know the patient is in CARLOS. Why can’t I find them?](Tip-patient-search)
+- [Where did my appointment go?](Tip-missing-appointment)
+- [Why doesn’t the Inbox count match my list?](Tip-inbox-count)
+- [Where did my saved eForm go?](Tip-saved-eform)
+
 ## Related pages
 
 [Help and support](Help-and-support) · [Signing in and finding your way](Signing-in-and-navigation) · [When CARLOS is unavailable](Downtime-and-return-to-service)

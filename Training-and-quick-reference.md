@@ -28,6 +28,13 @@ The same patient may appear in several of these places. A status in one view doe
 
 For a connected example of these screens, open [One patient, three windows](Patient-visit-walkthrough). [Common problems](Common-problems) helps when a screen or item is missing.
 
+## More illustrated guides
+
+- [Quick answers for the clinic](Quick-tips)
+- [Which preference changes this screen?](Provider-preferences-reference)
+- [What do the little buttons in the eChart do?](eChart-controls)
+- [What goes where on the Master Record?](Master-Record-fields)
+
 ## Related pages
 
 [Glossary](Glossary) · [Help and support](Help-and-support)

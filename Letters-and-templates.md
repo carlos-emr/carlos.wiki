@@ -29,3 +29,10 @@ Save the form, reopen it and inspect the PDF rather than relying on text size in
 - After a validation error, correct the named issue and verify the list before uploading again. Keep an approved copy and a record of the version in use.
 
 [Template authoring reference](https://github.com/carlos-emr/carlos/blob/6835fa59bad1d0febd437c206fd0ea4045b0a69a/docs/patient-letter-templates.md) · [Form library](Form-template-management) · [Contacts](Patient-contact-and-follow-up)
+
+## More illustrated guides
+
+- [Reuse a letter and find the version that printed](Letter-templates-and-printing)
+- [Where did that address on my letter come from?](Tip-letter-address)
+- [Why is the signature missing from my PDF?](Tip-missing-signature)
+- [Use a stamp or a drawing area on a form](eForm-signatures)

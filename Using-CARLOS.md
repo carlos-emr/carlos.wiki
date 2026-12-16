@@ -2,6 +2,10 @@
 
 [Home](Home) / [Getting started](Getting-started) / [Screenshots by task](Screenshot-capture-queue)
 
+**[Quick tips](Quick-tips)** · [Why is my appointment missing?](Tip-missing-appointment) · [Where did the eForm go?](Tip-saved-eform) · [What do the schedule letters mean?](Tip-schedule-letters)
+
+**[Customization handbook](Customization-handbook)** · [Turn a PDF into an eForm](Import-a-blank-PDF) · [Make a note template](Encounter-templates) · [Set up a provider’s week](Build-a-provider-schedule) · [Make a report](Create-a-report-template)
+
 ## What’s on your screen?
 
 **A blue grid with times down the left** means you’re on the [schedule](Appointments-and-schedules). The letters beside each name open the patient’s records. The letters above the column work on the provider’s schedule.

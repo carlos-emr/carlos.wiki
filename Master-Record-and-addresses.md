@@ -50,3 +50,9 @@ Expand **PDF / Labels** from the record with Enter or Space. Tab to the appropri
 *The menu opens upwards. Envelope, address label, chart label and lab label are separate choices.*
 
 [Contacts and care team](Contacts-and-care-team) · [Appointment booking](Appointments-and-schedules) · [Patient contact](Patient-contact-and-follow-up) · [Record requests](Patient-record-requests)
+
+## More illustrated guides
+
+- [What goes where on the Master Record?](Master-Record-fields)
+- [Why are there two status fields?](Patient-status-and-enrolment)
+- [Print an envelope, label or appointment card](Print-labels-and-envelopes)

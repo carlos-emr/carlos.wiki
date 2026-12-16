@@ -46,3 +46,10 @@ For a reusable clinic template, open [Report by Template](Report-by-template) an
 BC billing CSV files use UTF-8. Import with a CSV reader that understands quoted fields and embedded newlines. Preserve leading zeros in identifiers and any intentional guard tabs on text. Dx Research Excel exports store values as text. Keep the original intact and do analysis on an approved copy. Check warnings and totals before distributing results through the clinic’s authorized channel. Apply the clinic’s retention rules to downloads and printouts.
 
 [Spreadsheet format details](https://github.com/carlos-emr/carlos/blob/6835fa59bad1d0febd437c206fd0ea4045b0a69a/docs/spreadsheet-exports.md) · [Privacy and audit](Privacy-and-audit) · [Data transfers](Data-import-and-export)
+
+## More illustrated guides
+
+- [Save a group of patients from a report](Patient-sets)
+- [Is a saved query the same as a patient set?](Tip-query-or-set)
+- [Take a report into a spreadsheet](Report-exports)
+- [Make a small Report by Template report](Create-a-report-template)

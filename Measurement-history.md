@@ -35,3 +35,8 @@ Reopen **Vitals**. There’s a **Last value** line under the input row, even tho
 **Observation Date** is the date in the input row. **Date Entered** records when CARLOS received the entry. They happen to match in this example. The controls beneath the table include **Print Page**, **Close** and **Plot**. The checkbox at the far right sits under **Delete**.
 
 Missing a row from the input screen? The [clinic’s measurement groups](Measurement-groups) determine which fields appear together.
+
+## More illustrated guides
+
+- [See dated measurements on a graph](Measurement-plots)
+- [Create a field for a measurement group](Custom-measurement-types)

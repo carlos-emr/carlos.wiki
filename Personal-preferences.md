@@ -95,3 +95,9 @@ Review the clinic name, phone and fax printed on reminder cards. Use the correct
 **If the change does not appear**, reopen Preferences to verify the saved value. Check for an existing browser window, a different signed-in account or a clinic-wide control. Restore the previous value if needed. Report the section and option name without sharing a patient screen.
 
 [Personal chart display](Chart-display-and-ChartSpace) · [Appointments](Appointments-and-schedules) · [Manage accounts](Accounts-roles-and-access)
+
+## More illustrated guides
+
+- [Which preference changes this screen?](Provider-preferences-reference)
+- [How do I change my favourite eForms?](Tip-favourite-eforms)
+- [Why does my chart look different from my colleague’s?](Tip-different-chart)

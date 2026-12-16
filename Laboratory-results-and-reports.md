@@ -56,3 +56,9 @@ Forwarding applies to the selected report. The recipient and receipt apply to th
 You can also [link a report to a tickler](Follow-up-and-team-coverage) from the attachment picker. The tickler’s service date and assignee are stored on that task.
 
 [Check provider routing](Inbox-routing-and-coverage) · [Document intake](Documents-and-faxes) · [Patient contact](Patient-contact-and-follow-up) · [Tickler attachments](Follow-up-and-team-coverage) · [Integrations](Integrations-and-services)
+
+## More illustrated guides
+
+- [Find your way around the Inbox](Inbox-controls)
+- [File, Forward and Acknowledge in the Inbox](Inbox-item-status)
+- [Why doesn’t the Inbox count match my list?](Tip-inbox-count)

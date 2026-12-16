@@ -41,3 +41,9 @@ Click **Reprint** above the profile. Find the original entry by date and open it
 For fax status, open [Manage Faxes](Fax-setup-and-delivery). The prescription profile shows the saved entry, the print list shows previous outputs and the fax queue shows the transmission state.
 
 [DrugRef](Integrations-and-services) · [eChart](Patient-chart-and-encounters) · [Personal preferences](Personal-preferences)
+
+## More illustrated guides
+
+- [Find Rx favourites and use the timeline](Rx-favourites-and-timeline)
+- [Check a prescription preview or an interrupted save](Rx-print-and-history)
+- [Which pharmacy appears first in Rx?](Preferred-pharmacies)

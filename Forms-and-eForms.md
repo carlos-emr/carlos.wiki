@@ -30,6 +30,14 @@ A signature-pad reference carried over from an older OSCAR19 installation may no
 
 [Write a patient letter](Letters-and-templates) · [Verify a fax](Fax-setup-and-delivery) · [Report a rendering problem](Help-and-support)
 
+## More illustrated guides
+
+- [Where did my saved eForm go?](Tip-saved-eform)
+- [How do I change my favourite eForms?](Tip-favourite-eforms)
+- [My form looks right on screen. What about the PDF?](eForm-print-checks)
+- [Put forms together in a group](eForm-groups)
+- [Forms, templates and shortcuts](Customization-handbook)
+
 ## Related pages
 
 [Documents and faxes](Documents-and-faxes) · [Clinic configuration](Clinic-configuration)

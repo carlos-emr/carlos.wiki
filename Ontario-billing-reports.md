@@ -76,3 +76,9 @@ The two setup screens below change options available in billing. They have their
 These screenshots demonstrate the controls with fictional data. No claim was sent and no payer return was imported.
 
 [BC billing reports](BC-billing-reports) · [Billing and payments](Billing-and-payments)
+
+## More illustrated guides
+
+- [Correct a saved Ontario invoice](Ontario-invoice-correction)
+- [Where did the rejected claim go?](Ontario-returns)
+- [See how a payment is split across an Ontario bill](Ontario-private-payments)

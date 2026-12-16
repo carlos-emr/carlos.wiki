@@ -51,6 +51,13 @@ For a patient’s requested chart copy, [Print Notes and chart sections](Patient
 
 [Mark up a PDF and keep the original](Annotate-a-document) · [Trace a queued or failed fax](Fax-setup-and-delivery) · [Review an ambiguous destination](Phone-and-fax-review)
 
+## More illustrated guides
+
+- [Change a document’s description or replace its file](Document-details)
+- [Can I change a document description without uploading it again?](Tip-rename-document)
+- [Put a description button on Incoming Docs](Document-description-templates)
+- [Combine two PDFs or send a copy back to a queue](Combine-and-refile-documents)
+
 ## Related pages
 
 [Forms and eForms](Forms-and-eForms) · [Messages, tasks, and reminders](Messages-and-ticklers)

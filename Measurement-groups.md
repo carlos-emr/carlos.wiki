@@ -52,3 +52,8 @@ Choose **Add Measurement Group**. The first screen asks for a new group name and
 *If you want to see which fields are already in Vitals, use Edit Measurement Group.*
 
 [Measurements in the eChart](Preventive-care-and-measurements) · [Clinic settings](Clinic-configuration) · [Inbox routing](Inbox-routing-and-coverage)
+
+## More illustrated guides
+
+- [Create a field for a measurement group](Custom-measurement-types)
+- [See dated measurements on a graph](Measurement-plots)

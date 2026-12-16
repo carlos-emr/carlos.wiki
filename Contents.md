@@ -4,7 +4,7 @@
 
 All the wiki’s guides are listed below. Choose [Using CARLOS](Using-CARLOS) for clinic tasks or [Technical documentation](Technical-documentation) for installation, maintenance, and development.
 
-[Using CARLOS](#using-carlos) · [Technical documentation](#technical-documentation) · [Shared resources](#shared-resources) · [Improve the documentation](#improve-the-documentation)
+[Using CARLOS](#using-carlos) · [Quick answers](#quick-answers) · [Forms](#forms-and-customization) · [Technical documentation](#technical-documentation) · [Shared resources](#shared-resources) · [Improve the documentation](#improve-the-documentation)
 
 Use the [validation record](Validation-record) to see which beta11 workflows were exercised in the demo. The [image index](Screenshot-capture-queue) lists the illustrated guides.
 
@@ -85,6 +85,82 @@ Use the [validation record](Validation-record) to see which beta11 workflows wer
 - [Report by Template](Report-by-template) — Run a saved report, search the rows and find the template groups.
 - [Privacy and audit](Privacy-and-audit) — Find audit events and understand what the report can show.
 - [Maintain forms and templates](Form-template-management) — Review and update the clinic’s form library.
+
+### Quick answers
+
+- [Quick answers for the clinic](Quick-tips)
+- [I know the patient is in CARLOS. Why can’t I find them?](Tip-patient-search)
+- [Where did my appointment go?](Tip-missing-appointment)
+- [What do the letters on the schedule mean?](Tip-schedule-letters)
+- [Why does my chart look different from my colleague’s?](Tip-different-chart)
+- [Where did my saved eForm go?](Tip-saved-eform)
+- [Why is the signature missing from my PDF?](Tip-missing-signature)
+- [How do I change my favourite eForms?](Tip-favourite-eforms)
+- [Why doesn’t the Inbox count match my list?](Tip-inbox-count)
+- [How do I find yesterday’s completed ticklers?](Tip-completed-ticklers)
+- [Can I change a document description without uploading it again?](Tip-rename-document)
+- [Where did that address on my letter come from?](Tip-letter-address)
+- [Is a saved query the same as a patient set?](Tip-query-or-set)
+
+### Schedule and registration
+
+- [Set up a provider’s first week](Build-a-provider-schedule)
+- [Change one day, leave the rest of the week alone](Schedule-exceptions)
+- [What goes where on the Master Record?](Master-Record-fields)
+- [Why are there two status fields?](Patient-status-and-enrolment)
+- [Print an envelope, label or appointment card](Print-labels-and-envelopes)
+- [Which preference changes this screen?](Provider-preferences-reference)
+
+### Charts and prescriptions
+
+- [What do the little buttons in the eChart do?](eChart-controls)
+- [Insert reusable text with Quick Open](Encounter-templates)
+- [Which pharmacy appears first in Rx?](Preferred-pharmacies)
+- [Add a branch or change a pharmacy’s contact details](Pharmacy-directory)
+- [Find Rx favourites and use the timeline](Rx-favourites-and-timeline)
+- [Check a prescription preview or an interrupted save](Rx-print-and-history)
+- [See dated measurements on a graph](Measurement-plots)
+- [Create a field for a measurement group](Custom-measurement-types)
+
+### Messages and document handling
+
+- [Attach a chart item to a message](Messenger-attachments)
+- [Put a group of names in Messenger](Messenger-groups)
+- [Give a tickler a date and a reusable line of text](Tickler-shortcuts)
+- [Which ticklers did Check All select?](Tickler-bulk-actions)
+- [Find your way around the Inbox](Inbox-controls)
+- [File, Forward and Acknowledge in the Inbox](Inbox-item-status)
+- [Combine two PDFs or send a copy back to a queue](Combine-and-refile-documents)
+- [Change a document’s description or replace its file](Document-details)
+- [Put a description button on Incoming Docs](Document-description-templates)
+
+### Forms and customization
+
+- [Forms, templates and shortcuts](Customization-handbook)
+- [Turn a blank PDF into an eForm](Import-a-blank-PDF)
+- [Make a simple form in the Visual eForm Editor](Visual-eForm-editor)
+- [Why does the pencil sometimes open HTML?](eForm-editor-choice)
+- [Fill an eForm field from the chart](eForm-automatic-fields)
+- [Where did the form background go?](eForm-images)
+- [Use a stamp or a drawing area on a form](eForm-signatures)
+- [Put forms together in a group](eForm-groups)
+- [Install a ZIP or update a library form](Install-and-update-eForms)
+- [Try an older eForm on a CARLOS training chart](Test-an-imported-eForm)
+- [My form looks right on screen. What about the PDF?](eForm-print-checks)
+- [Export an eForm package and test the import](eForm-package)
+- [Reuse a letter and find the version that printed](Letter-templates-and-printing)
+
+### Searches and exports
+
+- [Save a group of patients from a report](Patient-sets)
+- [Make a small Report by Template report](Create-a-report-template)
+- [Take a report into a spreadsheet](Report-exports)
+
+### Ontario payments and returns
+
+- [Correct a saved Ontario invoice](Ontario-invoice-correction)
+- [Where did the rejected claim go?](Ontario-returns)
+- [See how a payment is split across an Ontario bill](Ontario-private-payments)
 
 ## Technical documentation
 

@@ -1,0 +1,32 @@
+# Quick answers for the clinic
+
+[Home](Home) / [All guides](Contents) / [Screenshots](Screenshot-capture-queue)
+
+If you know what you’re looking for but can’t quite remember where it lives, start with the question that sounds familiar.
+
+## On the schedule
+
+- [I know the patient is in CARLOS. Why can’t I find them?](Tip-patient-search)
+- [Where did my appointment go?](Tip-missing-appointment)
+- [What do the letters on the schedule mean?](Tip-schedule-letters)
+
+![Schedule controls with week and search shortcuts](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/walk-w-and-s-beside-the-provider-name.png)
+
+## In the chart and Inbox
+
+- [Why does my chart look different from my colleague’s?](Tip-different-chart)
+- [Where did my saved eForm go?](Tip-saved-eform)
+- [Why is the signature missing from my PDF?](Tip-missing-signature)
+- [How do I change my favourite eForms?](Tip-favourite-eforms)
+- [Why doesn’t the Inbox count match my list?](Tip-inbox-count)
+- [How do I find yesterday’s completed ticklers?](Tip-completed-ticklers)
+
+## Documents, letters and reports
+
+- [Can I change a document description without uploading it again?](Tip-rename-document)
+- [Where did that address on my letter come from?](Tip-letter-address)
+- [Is a saved query the same as a patient set?](Tip-query-or-set)
+
+[Find a button in the eChart](eChart-controls) · [Look up a preference](Provider-preferences-reference) · [Find a field in the Master Record](Master-Record-fields)
+
+[Common problems](Common-problems) · [Where the settings live](Provider-preferences-reference) · [Help and support](Help-and-support)

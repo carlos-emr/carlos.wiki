@@ -28,3 +28,12 @@ Click **E** beside the name on the schedule. The middle of the eChart is for not
 The [Inbox](Laboratory-results-and-reports) and [Tickler Manager](Follow-up-and-team-coverage) each have their own provider and date filters. If two Inboxes have different lists, see [provider routing](Inbox-routing-and-coverage).
 
 [One patient, three windows](Patient-visit-walkthrough) · [Common problems](Common-problems) · [All topics](Contents)
+
+## More illustrated guides
+
+- [What do the little buttons in the eChart do?](eChart-controls)
+- [Insert reusable text with Quick Open](Encounter-templates)
+- [Find Rx favourites and use the timeline](Rx-favourites-and-timeline)
+- [Which pharmacy appears first in Rx?](Preferred-pharmacies)
+- [File, Forward and Acknowledge in the Inbox](Inbox-item-status)
+- [See dated measurements on a graph](Measurement-plots)

@@ -49,3 +49,8 @@ Click the word **Messenger** beside the **+** in the chart. The heading now says
 *This exchange stayed inside the training clinic. The demo account sent a message to itself.*
 
 Looking for a message you’ve already sent? Use **Back To Inbox → Sent Messages**. For a dated reminder, open [Tickler Manager](Follow-up-and-team-coverage).
+
+## More illustrated guides
+
+- [Attach a chart item to a message](Messenger-attachments)
+- [Put a group of names in Messenger](Messenger-groups)

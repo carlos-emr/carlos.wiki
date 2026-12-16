@@ -2,7 +2,7 @@
 
 [Home](Home) / [Release notes](Release-notes) / [Maintenance checklist](Documentation-roadmap)
 
-**Review date** 15 December 2026 · **Target** CARLOS 2026.08.0-beta11 · **Source** [6835fa59bad](https://github.com/carlos-emr/carlos/commit/6835fa59bad1d0febd437c206fd0ea4045b0a69a)
+**Review dates** 15–16 December 2026 · **Target** CARLOS 2026.08.0-beta11 · **Source** [6835fa59bad](https://github.com/carlos-emr/carlos/commit/6835fa59bad1d0febd437c206fd0ea4045b0a69a)
 
 This record describes a documentation review on a pre-release build. Check the tag, release artifacts and local configuration before relying on a procedure for a different installation. A task described in this manual may be based on a source review alone. The tables below identify what ran.
 
@@ -86,6 +86,32 @@ We used Playwright with two isolated Ubuntu 26.04 installations of the same loca
 | [BC billing](BC-payments) | The BC schema was installed separately. First login and `carlos-ctl check` passed. We loaded a fictional private invoice of 23.00 as test data and recorded a cash payment of 5.00 in the browser. Both the invoice and list showed 18.00 owing. This checks the local payment display and arithmetic, without testing invoice creation, MSP codes, remittance handling or Teleplan delivery. |
 
 We also opened configuration and lookup screens for the illustrated guides. Screens showing controls alone do not establish that an external lookup, merge, upload, transmission, print or administrative change completed.
+
+## Training examples and limits
+
+We used the same beta11 candidate in separate Ontario and BC demonstration installations on Ubuntu 26.04. The containers had no external network. Every patient, message and payment in these examples is fictional. Some test names start with `FAKE-PW` and a string of letters and numbers. The long suffix lets the test find its own entries.
+
+Playwright opened the real screens in packaged Chromium. Some pictures focus on a menu, a row or a section of a longer window. Label, envelope and eForm output examples show pages rendered from the files CARLOS generated. The [practice PDF](Import-a-blank-PDF) and [two report definitions](Create-a-report-template) are the same inputs used for the examples.
+
+| Walkthrough | What we checked |
+| --- | --- |
+| [Schedules](Build-a-provider-schedule) | Created two provider templates. On a provider without existing hours we applied the morning grid to Tuesday and Wednesday, then changed Tuesday alone. The day sheets showed four codes starting at 14:00 and 09:00 respectively. The calendar can open on the current month even for a later effective period. |
+| [Templates](Encounter-templates) and [pharmacies](Preferred-pharmacies) | Saved Office copy, found it with Quick Open and inserted its text. Created and edited a directory branch, linked it to a test chart, removed the preference and checked the directory separately. Verified that a preview can suppress pharmacy details and that a reprint can include them again. |
+| [Tickler](Tickler-bulk-actions) and [Messenger](Messenger-attachments) | Checked selection on a paged list, completion, reactivation and the deleted filter. Created a contact group and selected it in the editor. Sent a linked message to the same training account and saw two separate downloads on the received message. |
+| [Documents](Combine-and-refile-documents) | Checked an edited description, combined PDF page count, an identical copy in the default queue and a replacement PDF with a different page count. Checked a clinic description button in Fast mode. |
+| [Inbox](Inbox-item-status) | Two separate provider reviews retained their own state. Checked forwarding, filing and multiple versions. The same date filter counted three documents and one lab in service/observation mode and one document and two labs in received/created mode. |
+| [Reports](Create-a-report-template) | Checked a one-row patient set in the export selector. A 21-character name was stored as 20 characters. Ran both XML examples and compared the first result with the downloaded CSV and XLSX. |
+| [Ontario payments](Ontario-private-payments) | Three payments on a fictional 73.89 invoice left 65.25, 53.23 and 0.00. Compared item allocations, history, balances and invoice output. Imported a synthetic remittance and a claims error file. Verified a paid item and a rejected item separately. No file went to a payer. |
+| [eForms](eForm-package) | Imported the two-page PDF, reviewed the proposed fields and saved a template. Exported the ZIP on Ontario and imported it on BC. Both backgrounds loaded and the saved extension reopened as 202 on BC. Also checked radio groups, independent boxes, an image and a drawn test mark after save, reopen and clear. |
+| [Measurement settings](Custom-measurement-types) | Created a type and group and checked the chart menu. Separate automated checks covered type, group and mapping changes. The [graph example](Measurement-plots) used three preloaded rows with known values, dates and a different order of entry. |
+
+### Exceptions to keep in mind
+
+- **PDF import and printing.** Text recognition was unavailable in this offline example. Embedded PDF controls were detected. The importer also proposed unwanted fields. Both systems printed the end of the footer on a third page for the two-page example. The pictures show that result. Physical printers and label stock were not tested.
+- **Messenger.** The automated attachment check stopped on `net::ERR_ABORTED` while returning from Attach, including a retry without screenshots. Download of a pre-existing PDF, transferred items and Preview had already passed. A separate browser walkthrough reached the received message and both download buttons. The full automated check remains unresolved.
+- **eForm groups.** A scripted selection check failed twice. In a separate browser walkthrough we created Office forms, selected it, added two templates and saw the different counts in Add eForm and Current eForms. The selection failure remains open.
+- **Measurements.** One entry attempt for the new counter returned an unconfirmed save. No row was present when we checked. We loaded three fictional observations directly to check the table and native graph separately. The automated graph test required Tesseract, which was absent. We compared the dates and points visually. This does not validate saving that custom entry.
+- **Scope.** These are selected application checks and walkthroughs. Some automation captured only the steps relevant to the guides. They do not constitute a complete test suite or a release sign-off. Screens can differ with the role, province, clinic settings and available integrations.
 
 ## Documentation checks
 

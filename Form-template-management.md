@@ -46,3 +46,11 @@ Check expanded sizes as well as the compressed download. The eForm importer allo
 These limits apply to eForm library imports. Patient [CDS transfers](CDS-import-and-reconciliation) have their own process.
 
 [Library permissions](https://github.com/carlos-emr/carlos/blob/6835fa59bad1d0febd437c206fd0ea4045b0a69a/docs/eform-library-privilege.md) · [Import limits](https://github.com/carlos-emr/carlos/blob/6835fa59bad1d0febd437c206fd0ea4045b0a69a/docs/eform-zip-import-limits.md) · [Fax delivery](Fax-setup-and-delivery)
+
+## More illustrated guides
+
+- [Forms, templates and shortcuts](Customization-handbook)
+- [Turn a blank PDF into an eForm](Import-a-blank-PDF)
+- [Install a ZIP or update a library form](Install-and-update-eForms)
+- [Try an older eForm on a CARLOS training chart](Test-an-imported-eForm)
+- [Export an eForm package and test the import](eForm-package)

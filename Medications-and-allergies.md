@@ -71,3 +71,10 @@ CARLOS can match a stored class and also look up ingredients using the drug iden
 </details>
 
 [Print history](Prescription-renewals) · [Fax status](Fax-setup-and-delivery) · [Search keyboard checks](https://github.com/carlos-emr/carlos/blob/6835fa59bad1d0febd437c206fd0ea4045b0a69a/scripts/rx-search-keyboard-playwright-checks.js)
+
+## More illustrated guides
+
+- [Which pharmacy appears first in Rx?](Preferred-pharmacies)
+- [Add a branch or change a pharmacy’s contact details](Pharmacy-directory)
+- [Find Rx favourites and use the timeline](Rx-favourites-and-timeline)
+- [Check a prescription preview or an interrupted save](Rx-print-and-history)

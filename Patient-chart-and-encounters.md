@@ -55,3 +55,9 @@ Below the text you’ll find **Encounter Date**, **Enc Type** and **Assign Issue
 A signed note shows a signature line and a number beside **Rev**. [See the same entry at Rev 1 and Rev 2](Chart-corrections). If a line arrived from the Vitals window, you can also [find the measurement in its own history](Measurement-history).
 
 [Medications and allergies](Medications-and-allergies) · [Measurements](Preventive-care-and-measurements) · [Forms](Forms-and-eForms) · [Tickler Manager](Follow-up-and-team-coverage)
+
+## More illustrated guides
+
+- [What do the little buttons in the eChart do?](eChart-controls)
+- [Insert reusable text with Quick Open](Encounter-templates)
+- [Why does my chart look different from my colleague’s?](Tip-different-chart)

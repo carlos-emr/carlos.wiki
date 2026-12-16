@@ -46,3 +46,9 @@ The blue **Add Encounter Note** shortcut on a row opens **Edit Tickler Note**. T
 *This small window has its own Save and Cancel controls.*
 
 [Messenger and patient links](Messenger-and-patient-links) · [Patient contact details](Patient-contact-and-follow-up) · [Inbox routing](Inbox-routing-and-coverage)
+
+## More illustrated guides
+
+- [Give a tickler a date and a reusable line of text](Tickler-shortcuts)
+- [Which ticklers did Check All select?](Tickler-bulk-actions)
+- [How do I find yesterday’s completed ticklers?](Tip-completed-ticklers)

@@ -32,3 +32,10 @@ The same patient may appear on the schedule, in the eChart, and later in the Inb
 For settings used by the whole team, see [Clinic administration](Clinic-administration).
 
 [Quick reference for clinic work](Training-and-quick-reference) · [All topics](Contents)
+
+## More illustrated guides
+
+- [Quick answers for the clinic](Quick-tips)
+- [Find your way around the Inbox](Inbox-controls)
+- [Change a document’s description or replace its file](Document-details)
+- [Save a group of patients from a report](Patient-sets)

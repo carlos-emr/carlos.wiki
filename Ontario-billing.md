@@ -50,3 +50,9 @@ Under **Administration → Billing → Invoice Reports**, select the period and 
 A blank error list cannot establish full payment. Check totals and carry unresolved lines into the next reconciliation. Keep any private invoice receipts and balances separate from public claim settlement.
 
 [Billing overview](Billing-and-payments) · [Reporting](Reporting-and-data-quality) · [MCEDT account changes](https://github.com/carlos-emr/carlos/blob/6835fa59bad1d0febd437c206fd0ea4045b0a69a/docs/mcedt-account-deployment.md)
+
+## More illustrated guides
+
+- [Correct a saved Ontario invoice](Ontario-invoice-correction)
+- [Where did the rejected claim go?](Ontario-returns)
+- [See how a payment is split across an Ontario bill](Ontario-private-payments)

@@ -61,3 +61,8 @@ Two clinicians can see different layouts for the same patient. Open **Edit your 
 Administrators set the default under **Administration → eChart → eChart Display Settings**. The presentation called “legacy eChart” here still uses the modern note store. Operators must preserve that store during [upgrades](Upgrades-and-migration).
 
 [Chart note locks](Note-locks-and-recovery) · [Documents and faxes](Documents-and-faxes) · [Chart corrections](Chart-corrections)
+
+## More illustrated guides
+
+- [Which preference changes this screen?](Provider-preferences-reference)
+- [Why does my chart look different from my colleague’s?](Tip-different-chart)

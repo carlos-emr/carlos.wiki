@@ -24,6 +24,11 @@ The project's migration tooling has specific scope and assumptions. Use a mainta
 
 Include attachments, relationships, and open work in the reconciliation, not only patient counts. Have the people who use those records check representative examples before the destination becomes the working system.
 
+## More illustrated guides
+
+- [Save a group of patients from a report](Patient-sets)
+- [Is a saved query the same as a patient set?](Tip-query-or-set)
+
 ## Related pages
 
 [Prepare your clinic for CARLOS](Preparing-your-clinic) · [Reporting and data quality](Reporting-and-data-quality) · [Upgrades and migration](Upgrades-and-migration)

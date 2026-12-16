@@ -80,3 +80,9 @@ Open **Administration → System Management → Customize Measurements**. **Edit
 Make one change at a time and record who approved it, the prior value and where to check the effect. Review letterhead and contact details on a newly generated form, a changed document category in filing, and an Inbox change with a synthetic message. Keep personal display settings separate from clinic defaults.
 
 [Account setup](Accounts-roles-and-access) · [Chart display](Chart-display-and-ChartSpace) · [Inbox routing](Inbox-routing-and-coverage) · [Form library](Form-template-management)
+
+## More illustrated guides
+
+- [Set up a provider’s first week](Build-a-provider-schedule)
+- [Change one day, leave the rest of the week alone](Schedule-exceptions)
+- [Put a group of names in Messenger](Messenger-groups)

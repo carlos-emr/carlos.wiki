@@ -49,3 +49,9 @@ Open **Template Groups**. Enter a **Group Name** and choose **Add Group**. If th
 For an existing template, **View Template XML**, **Edit Template** and **Delete Template** appear beneath the run button when available. The [Demographic Report Tool](Reporting-and-data-quality) has its own saved searches.
 
 [Day sheet report](Day-sheet-report) · [Program activity](Clinical-programs-and-waitlists) · [Privacy and audit](Privacy-and-audit)
+
+## More illustrated guides
+
+- [Make a small Report by Template report](Create-a-report-template)
+- [Take a report into a spreadsheet](Report-exports)
+- [Save a group of patients from a report](Patient-sets)

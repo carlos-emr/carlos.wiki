@@ -32,3 +32,13 @@ Start with [Billing and payments](Billing-and-payments). The menu labels differ 
 - [BC billing](BC-billing) · [See a part payment](BC-payments) · [BC reports](BC-billing-reports)
 
 [Sign in](Signing-in-and-navigation) · [Common problems](Common-problems) · [All screenshots](Screenshot-capture-queue)
+
+## More illustrated guides
+
+- [I know the patient is in CARLOS. Why can’t I find them?](Tip-patient-search)
+- [Where did my appointment go?](Tip-missing-appointment)
+- [What do the letters on the schedule mean?](Tip-schedule-letters)
+- [What goes where on the Master Record?](Master-Record-fields)
+- [Print an envelope, label or appointment card](Print-labels-and-envelopes)
+- [Attach a chart item to a message](Messenger-attachments)
+- [Combine two PDFs or send a copy back to a queue](Combine-and-refile-documents)

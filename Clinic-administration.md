@@ -33,6 +33,16 @@ Use these guides for the settings and shared work your clinic manages inside CAR
 
 For outage planning, see [When CARLOS is unavailable](Downtime-and-return-to-service). Your technical team can use [Data import and export](Data-import-and-export) when planning a transfer.
 
+## More illustrated guides
+
+- [Forms, templates and shortcuts](Customization-handbook)
+- [Set up a provider’s first week](Build-a-provider-schedule)
+- [Change one day, leave the rest of the week alone](Schedule-exceptions)
+- [Add a branch or change a pharmacy’s contact details](Pharmacy-directory)
+- [Put a group of names in Messenger](Messenger-groups)
+- [Create a field for a measurement group](Custom-measurement-types)
+- [Make a small Report by Template report](Create-a-report-template)
+
 ## Related pages
 
 [All documentation](Contents) · [Help and support](Help-and-support) · [Glossary](Glossary)

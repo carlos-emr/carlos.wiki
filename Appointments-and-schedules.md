@@ -78,3 +78,10 @@ Open the existing booking and use **Cancel Appt** or the cancellation status def
 | A reminder linked to the patient | [Tickler Manager](Follow-up-and-team-coverage) uses its own service date and status. |
 
 [M, E and Rx](Patient-visit-walkthrough) · [Patient contact](Patient-contact-and-follow-up) · [Training](Practice-clinic)
+
+## More illustrated guides
+
+- [Where did my appointment go?](Tip-missing-appointment)
+- [What do the letters on the schedule mean?](Tip-schedule-letters)
+- [Set up a provider’s first week](Build-a-provider-schedule)
+- [Change one day, leave the rest of the week alone](Schedule-exceptions)

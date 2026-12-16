@@ -1,0 +1,7 @@
+<report title="Office format" description="Choose an output label" active="1">
+  <query>SELECT '{format}' AS selected_format</query>
+  <param id="format" type="list" description="Format">
+    <choice id="paper">Paper</choice>
+    <choice id="pdf">PDF</choice>
+  </param>
+</report>

@@ -48,3 +48,11 @@ Changing the status to completed takes the row out of **Active**. Use the status
 **Restricted attachment** can mean your account lacks access to that type of record. An item refiled to a different patient can also drop out of the list.
 
 [Lab reports](Laboratory-results-and-reports) · [Referrals](Referrals-and-consultations) · [Patient contact](Patient-contact-and-follow-up) · [Attachments reference](https://github.com/carlos-emr/carlos/blob/6835fa59bad1d0febd437c206fd0ea4045b0a69a/docs/tickler-attachments.md)
+
+## More illustrated guides
+
+- [Give a tickler a date and a reusable line of text](Tickler-shortcuts)
+- [Which ticklers did Check All select?](Tickler-bulk-actions)
+- [How do I find yesterday’s completed ticklers?](Tip-completed-ticklers)
+- [Attach a chart item to a message](Messenger-attachments)
+- [Put a group of names in Messenger](Messenger-groups)

@@ -6,11 +6,15 @@ New to the blue schedule? [Try the search box with Jo](Your-first-day), a fictio
 
 **[All topics](Contents)** · [Five things to try](Practice-clinic) · [Troubleshooting](Common-problems) · [Downtime](Downtime-and-return-to-service) · [Get help](Help-and-support)
 
+**[Quick tips](Quick-tips)** · [Why is my appointment missing?](Tip-missing-appointment) · [Where did the eForm go?](Tip-saved-eform) · [What do the schedule letters mean?](Tip-schedule-letters)
+
+**[Customization handbook](Customization-handbook)** · [Turn a PDF into an eForm](Import-a-blank-PDF) · [Make a note template](Encounter-templates) · [Set up a provider’s week](Build-a-provider-schedule) · [Make a report](Create-a-report-template)
+
 ## Where do I find it?
 
 | I want to… | Open |
 | --- | --- |
-| Set up my workspace | [Sign in and navigate](Signing-in-and-navigation) · [Personal preferences](Personal-preferences) |
+| Set up my workspace | [Sign in and navigate](Signing-in-and-navigation) · [Personal preferences](Personal-preferences) · [Settings by screen](Provider-preferences-reference) |
 | Find or register a patient | [Search and registration](Patient-registration) · [Addresses and labels](Master-Record-and-addresses) · [Phone history](Patient-contact-and-follow-up) · [Contacts](Contacts-and-care-team) |
 | Book, move or check in a visit | [Appointments](Appointments-and-schedules) · [Find an opening](Find-an-open-appointment) · [Repeat a booking](Repeat-appointments) · [Day sheet report](Day-sheet-report) |
 | Write a note or see a previous version | [Encounter notes](Patient-chart-and-encounters) · [Interrupted edits](Note-locks-and-recovery) · [Corrections](Chart-corrections) · [ChartSpace](Chart-display-and-ChartSpace) |
@@ -23,6 +27,10 @@ New to the blue schedule? [Try the search box with Jo](Your-first-day), a fictio
 | Look up a payment | [Ontario invoice reports](Ontario-billing-reports) · [BC payments](BC-payments) · [BC reports](BC-billing-reports) |
 
 [Using CARLOS](Using-CARLOS) · [Office staff](Office-staff) · [Doctors and clinical staff](Clinical-staff) · [Clinic managers](Clinic-administration) · [Quick reference](Training-and-quick-reference)
+
+## Look up a control
+
+[Fields on the Master Record](Master-Record-fields) · [Buttons on the eChart](eChart-controls) · [Inbox filters](Inbox-controls) · [Pharmacy lists](Preferred-pharmacies) · [PDFs and labels](Print-labels-and-envelopes)
 
 ## Set up and maintain CARLOS
 

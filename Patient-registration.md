@@ -56,3 +56,9 @@ Choose **Edit** on the primary Master Record. Change only the intended fields an
 If another person edited the record while this window was open, compare the latest details before reapplying any changes. For an unintended wrong-patient edit, preserve the time and action privately and follow [chart correction](Chart-corrections) and privacy procedures.
 
 [Change phone or fax](Patient-contact-and-follow-up) · [Appointments](Appointments-and-schedules) · [Record requests](Patient-record-requests)
+
+## More illustrated guides
+
+- [I know the patient is in CARLOS. Why can’t I find them?](Tip-patient-search)
+- [What goes where on the Master Record?](Master-Record-fields)
+- [Why are there two status fields?](Patient-status-and-enrolment)
