@@ -4,11 +4,11 @@
 
 Find a word with **Ctrl+F** or **⌘F**. A section title opens its overview. Each guide below also opens directly.
 
-[Start here](#start-here) · [Front desk](#front-desk) · [Chart and Rx](#chart-and-rx) · [Inbox and messages](#inbox-and-messages)
+[Start here](#start-here) · [Install, migrate or upgrade](#install-migrate-or-upgrade) · [Front desk](#front-desk) · [Chart and Rx](#chart-and-rx) · [Inbox and messages](#inbox-and-messages)
 
 [Documents and forms](#documents-and-forms) · [Billing](#billing) · [Reports and data](#reports-and-data) · [Clinic settings](#clinic-settings)
 
-[Install and upgrade](#install-and-upgrade) · [Demos and practice](#demos-and-practice) · [Quick answers](#quick-answers) · [Developers](#developers)
+[Demos and practice](#demos-and-practice) · [Quick answers](#quick-answers) · [Developers](#developers)
 
 <a name="using-carlos"></a><a name="getting-started"></a>
 
@@ -331,7 +331,9 @@ Identify which setting belongs to a provider, a site or the whole clinic.
 
 <a name="technical-documentation"></a><a name="running-carlos"></a><a name="learn-and-prepare"></a><a name="operate-and-maintain"></a><a name="look-up-configuration"></a>
 
-## [Install and upgrade](System-administration)
+<a name="install-and-upgrade"></a>
+
+## [Install, migrate or upgrade](System-administration)
 
 Choose a fresh install, an upgrade, a migration or recovery.
 
@@ -344,7 +346,7 @@ Choose a fresh install, an upgrade, a migration or recovery.
 - [Answer the CARLOS installer questions](Installer-questions)
 - [Choose the right starting point for your server](Installation-paths)
 
-**Upgrade and restore**
+**Migration, upgrades and recovery**
 
 - [Upgrade CARLOS on Ubuntu](Upgrades-and-migration)
 - [Check compatibility before upgrading](Upgrade-compatibility)

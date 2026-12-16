@@ -2,7 +2,7 @@
 
 [Home](Home) / [Contribute](Contributing-to-the-wiki) / [Writing guide](Writing-guide)
 
-[Home](Home) offers sixteen task shortcuts. [Contents](Contents) lists every guide. The sidebar links to twelve overviews and keeps Home, Contents and Get help together. Test those routes independently, including [Developers](Developer-guide) and [Install and upgrade](System-administration).
+From [Home](Home), check that [installation](Installation-and-deployment), [OSCAR19 migration](Migrating-from-OSCAR19) and [upgrades](Upgrades-and-migration) each take one click. Try each section link with the sidebar hidden, including [Developers](Developer-guide). [Contents](Contents) lists every guide. The sidebar links to twelve overviews and keeps Home, Contents and Get help together.
 
 ## Try these routes after editing
 

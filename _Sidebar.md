@@ -1,6 +1,7 @@
 **[Home](Home) · [Contents](Contents) · [Get help](Help-and-support)**
 
 - [Start here](Getting-started)
+- **[Install, migrate or upgrade](System-administration)**
 - [Front desk](Office-staff)
 - [Chart and Rx](Clinical-staff)
 - [Inbox and messages](Laboratory-results-and-reports)
@@ -9,7 +10,6 @@
 - [Reports and data](Reporting-and-data-quality)
 
 - [Clinic settings](Clinic-settings)
-- [Install and upgrade](System-administration)
 
 - [Demos and practice](Guided-demos)
 - [Quick answers](Quick-tips)

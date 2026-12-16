@@ -2,26 +2,22 @@
 
 [Home](Home) / [Technical documentation](Technical-documentation) / Running CARLOS
 
-If you look after the server that runs CARLOS, begin here. You can start with basic computer experience: [Server basics](Server-basics) explains the services, terminal, and first checks before you install or change anything. The guides then take you through preparation, installation, backups, upgrades, and troubleshooting. Work with the clinic when a change affects care or availability.
-
-[CDS exports](CDS-export-and-handoff) · [CDS imports](CDS-import-and-reconciliation) · [Contact number conversion](Phone-and-fax-review)
-
-**Already running CARLOS?** [Upgrade step by step](Upgrades-and-migration) · [Check compatibility](Upgrade-compatibility) · [Recover a failed upgrade](Upgrade-recovery)
+Choose the row that matches your starting point. If you’re new to managing a server, [learn the basics](Server-basics) or [compare the setup options](Installation-paths) first.
 
 ## Start here
 
-| The job | Open first | Check the result |
+| What you have | Open first | Check the result |
 | --- | --- | --- |
-| New or demonstration server | [Choose a starting point](Installation-paths) | [First sign-in](Installation-and-deployment#secure-the-first-account) |
-| Version change | [Upgrade runbook](Upgrades-and-migration) | [Before and after](Upgrade-comparison) |
-| Server replacement | [Restore rehearsal](Restore-rehearsal) | [Workstation checks](Workstation-checks) |
-| A check failed | [Recovery decisions](Upgrade-recovery) | [Reconcile interrupted work](Downtime-and-return-to-service) |
+| A new Ubuntu 26.04 server | [Install CARLOS](Installation-and-deployment) | [Check the running system](Installation-and-deployment#check-the-running-system) |
+| OSCAR19 backups | [Migrate from OSCAR19](Migrating-from-OSCAR19) | [Review the imported clinic](Migrating-from-OSCAR19#8-start-carlos-and-check-the-migrated-clinic) |
+| An older CARLOS version | [Upgrade CARLOS](Upgrades-and-migration) | [Compare before and after](Upgrade-comparison) |
+| A replacement server | [Move CARLOS](Installation-paths#i-am-replacing-a-server) | [Rehearse a restore](Restore-rehearsal) |
+| A CDS transfer package | [Import records](CDS-import-and-reconciliation) | [Compare attachments](Demo-transfer-inventory) |
+| An upgrade that stopped | [Find the recovery steps](Upgrade-recovery) | [Check interrupted work](Downtime-and-return-to-service) |
 
-1. [Learn the server basics](Server-basics): understand the parts of an installation and where you will run commands.
-2. [Check requirements and compatibility](Requirements-and-compatibility), then [install CARLOS on Ubuntu](Installation-and-deployment): prepare the host, install the matching packages, and check the result.
-3. [Set up backups and practise recovery](Backups-and-recovery): make sure you can restore the data and get CARLOS running again.
-4. If moving an OSCAR19 clinic, follow [Migrate from OSCAR19](Migrating-from-OSCAR19) before signing in to the unused target. Work with the clinic on [getting ready to use CARLOS](Preparing-your-clinic) and other [data transfers](Data-import-and-export) before live use.
-5. Plan [regular maintenance](Routine-maintenance) and learn [how to investigate problems](Monitoring-and-troubleshooting).
+**Moving from OSCAR19?** Choose the matching billing province, decline demonstration data and complete the experimental import on the unused CARLOS installation **before first sign-in**.
+
+[Check upgrade compatibility](Upgrade-compatibility) · [Set up backups](Backups-and-recovery) · [Check the clinic screens](Workstation-checks)
 
 ## What to expect from these guides
 
@@ -37,13 +33,15 @@ Compare the build shown in **About** with the [release notes](Release-notes) and
 - [Download and verify packages](Download-and-verify-packages) — inventory, checksums, provenance and apt preview.
 - [Answer the installer questions](Installer-questions) — eight screens with the decisions to make at each one.
 - [Migrate from OSCAR19](Migrating-from-OSCAR19) — a complete walkthrough using existing backups and the built-in assessment, import, resume, and cleanup tools.
-- [Data import and export](Data-import-and-export) — planning and validating a transfer.
+- [Data import and export](Data-import-and-export) covers transfer planning and verification.
+- [CDS export and handoff](CDS-export-and-handoff) shows how to prepare a package for another clinic.
+- [Contact number conversion](Phone-and-fax-review) explains how to check imported phone and fax numbers.
 
 ## Operate and maintain
 
 - [Routine server maintenance](Routine-maintenance) — recurring checks and responsibilities.
 - [Backups and recovery](Backups-and-recovery) — backup and restore procedures.
-- [Upgrades and migration](Upgrades-and-migration) — changing a release or moving an installation.
+- [Upgrade CARLOS](Upgrades-and-migration) walks through changing versions on an existing server.
 - [Monitoring and troubleshooting](Monitoring-and-troubleshooting) — investigating symptoms and failures.
 - [Performance and capacity](Performance-and-capacity) — slow responses, resource use, and growth.
 - [Server security](Server-security) — deployment access, updates, and security practices.
@@ -59,7 +57,7 @@ For the full reference list, see [Technical reference](Technical-reference).
 
 ## Work with your clinic team
 
-[Clinic administration](Clinic-administration) covers settings inside CARLOS, such as staff accounts and schedules. The [developer guide](Developer-guide) covers changing the software.
+[Prepare your clinic](Preparing-your-clinic) before opening the new installation to staff. [Clinic administration](Clinic-administration) covers settings inside CARLOS, such as staff accounts and schedules. The [developer guide](Developer-guide) covers changing the software.
 
 [Get help](Help-and-support) · [Glossary](Glossary) · [All topics](Contents)
 
