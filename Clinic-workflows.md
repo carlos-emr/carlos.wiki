@@ -60,7 +60,7 @@ For settings used by the whole team, see [Clinic administration](Clinic-administ
 
 ## Examples you can follow on screen
 
-- [24 guided demos for your practice clinic](Guided-demos)
+- [34 guided demos for your practice clinic](Guided-demos)
 - [Fill an opening from the waiting list](Demo-opening)
 - [Where did that macro put the tickler?](Demo-macro)
 - [Take a dashboard total apart and check its CSV](Demo-dashboard)

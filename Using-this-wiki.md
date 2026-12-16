@@ -41,6 +41,6 @@ Use the version and review details to see whether a guide fits your clinic. Ask 
 
 ## Try the downloadable examples
 
-- [24 guided demos for your practice clinic](Guided-demos)
+- [34 guided demos for your practice clinic](Guided-demos)
 - [Download the practice files](Practice-files)
 - [Twelve reports you can run in a practice clinic](Report-cookbook)

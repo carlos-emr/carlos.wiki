@@ -2,7 +2,7 @@
 
 [Home](Home) / [All topics](Contents) / [Developers](Developer-guide)
 
-A useful pair of screenshots answers two questions. What did I click? What should I find when I come back?
+Show the control that starts the action and the result the reader can find after reopening.
 
 ## Pick a result that can be checked twice
 
@@ -31,6 +31,25 @@ Keep an overview when the location matters. A row by itself is useful for readin
 ![The whole Document Manager with the patient banner and file list](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/trail-demo-receipt-check-edoc.png)
 
 ![The same receipt row at reading size](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/lesson-eform-to-documents-paperline.png)
+
+## Find every guide using a screenshot
+
+**[Download the screenshot review sheet (CSV)](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/examples/Screenshot-review.csv)**. Each row describes one PNG. The page list covers inline uses. The [picture index](Screenshot-capture-queue) and offline collections are maintained separately.
+
+Try a change to the province menu. Filter **Topic** for `Billing province`. Compare all three states. The Ontario view uses the original file name, while the two new choices have their own images.
+
+![Ontario selected in the original province image](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/prompt-province.png)
+
+![BC selected in the second province image](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/guide11-installer-questions-prompt-03b-province-bc.png)
+
+![The other option selected in the third province image](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/guide11-installer-questions-prompt-03c-province-other.png)
+
+1. Check **Source revision**, **Build**, **Role** and **Province**. Earlier images retain an earlier wiki reference when their exact capture details are unknown. Fill in missing evidence from the original session or recapture it.
+2. Compare the **SHA-256** with the image under review. A changed digest identifies different bytes. It can't tell you whether the instructions are still correct.
+3. Open every guide listed in **Inline pages**. Check the step before the image, its alternative text and the result below. Refresh the [installer PDF and ZIP](Installer-questions) as well if a dialog changed.
+4. Keep the previous review, make a row for the new build and enter a review date and outcome. Keep an older row when the release differs. Never change a candidate label just because the release number looks similar.
+
+The sheet records a link and file check separately from the next screen review. Open it as UTF-8 and keep revision and hash columns as text.
 
 ## Publish the smallest useful sequence
 

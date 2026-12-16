@@ -2,6 +2,8 @@
 
 [Letters](Letters-and-templates) / [Customization handbook](Customization-handbook)
 
+For the **Generate Letters** menu on a master record, [compare the two filed versions of Desk memo 42](Demo-letter-change). The shared HTML template has its own manager.
+
 Open a **Rich Text Letter** from the chart. The large writing area contains the current letter. The sidebar gives you tools for bringing in a starting layout, adding a closing and placing a signature.
 
 ![Rich Text Letter editor with the template list and insert buttons](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/walk-rich-text-letter-editor-with-the-template-list.png)

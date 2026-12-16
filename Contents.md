@@ -337,6 +337,10 @@ Identify which setting belongs to a provider, a site or the whole clinic.
 
 Choose a fresh install, an upgrade, a migration or recovery.
 
+**Receiving a backup**
+
+- [What must arrive before an OSCAR19 import?](Migration-handover)
+
 **Plan and install**
 
 - [Server basics](Server-basics)
@@ -382,6 +386,19 @@ Choose a fresh install, an upgrade, a migration or recovery.
 ## [Demos and practice](Guided-demos)
 
 Use fictional records, follow a walkthrough or download a training file.
+
+**More practice walkthroughs**
+
+- [I closed the window after Cut. Where did my booking go?](Demo-cut-recovery)
+- [Does an edit change the whole series?](Demo-repeat-exception)
+- [Who sees a forwarded item?](Demo-forwarded-item)
+- [Will an older eForm still open?](Demo-older-form)
+- [Which letter did the template change?](Demo-letter-change)
+- [Which copy did I just annotate?](Demo-annotated-copy)
+- [Rehearse an OSCAR19 import from receipt to first sign-in](Demo-migration-check)
+- [Where did the upgrade stop?](Demo-upgrade-stop)
+- [Where did my tickler go when I switched clinics?](Demo-two-sites)
+- [A staff change on the schedule. What else changed?](Demo-staff-change)
 
 **First exercises**
 
@@ -435,6 +452,11 @@ Use fictional records, follow a walkthrough or download a training file.
 
 Start with a symptom, find a saved item or get help after an interruption.
 
+**Windows and notices**
+
+- [Where did that chart open?](Tip-chart-window)
+- [Why is that notice still on Schedule?](Tip-expiry)
+
 **Troubleshooting**
 
 - [Help with common problems](Common-problems)
@@ -486,6 +508,10 @@ Start with a symptom, find a saved item or get help after an interruption.
 ## [Developers](Developer-guide)
 
 Trace an implementation, test a change or maintain the wiki.
+
+**Trace a result**
+
+- [Follow one report from the screen into a CSV](Developer-report-export)
 
 **Build and test**
 

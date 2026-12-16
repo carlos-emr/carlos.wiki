@@ -41,6 +41,20 @@ apt-cache policy tomcat11-common libtomcat11-java modsecurity-crs libnginx-mod-h
 
 Check for four candidates and Tomcat libraries **at least `11.0.27~us1-0ubuntu1~26.04.1`**. If any are missing or too old, [fix the Ubuntu sources](Requirements-and-compatibility#check-package-sources-and-services) first. Leave the separate `tomcat11` service uninstalled.
 
+### Two installations side by side
+
+In our Ontario rehearsal the same Debian packages produced two quite different starting points. One had fictional records for practice. The second was kept empty for an import. The first difference to look for is the answer to **Demonstration data**.
+
+| Check | Training copy | Empty clinic or OSCAR19 target |
+| --- | --- | --- |
+| Demonstration data | **Yes** on an isolated, disposable server only | **No** |
+| After the package check | [Explore the training copy](Practice-clinic) | New clinic → finish setup. Migration → [review the handover](Migration-handover) |
+| Before signing in | Use the approved practice account | For a migration, wait until the import and settings review are complete |
+
+This is how we checked the OS and architecture on the receiving machine. The two disk paths shared the same volume. Their free space counts once. The small amount left in this disposable test container is **not** a sizing recommendation.
+
+![Ubuntu 26.04.1 amd64 with the same filesystem listed for both disk paths](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/guide11-installation-and-deployment-hostname11.png)
+
 ## Download and check one release
 
 **2. [Download and verify the Debian packages](Download-and-verify-packages).** Use a new directory for one release. Keep the terminal there. A standard installation includes CARLOS, DrugRef, `carlos-ctl` and both matching ModSecurity packages.
@@ -56,6 +70,18 @@ sudo apt-get -s install --no-remove ./*.deb
 The simulation should finish without a missing dependency or unexpected removal. A new host usually needs many supporting packages. [Check the package list](Download-and-verify-packages#3-preview-the-transaction) if the plan surprises you.
 
 ## Install the packages together
+
+[Keep the full installer beside your terminal (PDF)](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/examples/CARLOS-DEB-installer.pdf) · [All 16 screenshots and text (ZIP)](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/examples/CARLOS-DEB-screenshots.zip)
+
+### How to read the package list
+
+Compare the two CARLOS versions. Our test packages include the local suffix `+wikidemo1`. The CLI has its own version number, as do the two ModSecurity packages. Do this comparison **after** verifying the downloads.
+
+![Names and versions read from all five local training packages](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/guide11-installation-and-deployment-deblist.png)
+
+We kept the simulation output in a file and picked out these five lines for the picture. Check the **whole** apt plan on your host, including dependencies, removals and errors.
+
+![Five local package entries from the fresh Ubuntu installation simulation](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/guide11-installation-and-deployment-installplan.png)
 
 **3. Install once.** Have your server name, intended address, province and certificate choice ready. Keep the [eight installer screens and answers](Installer-questions) open. Run the following from the verified directory and read the proposed changes before accepting.
 
@@ -108,6 +134,18 @@ sudo carlos-ctl logs | grep -i "renderer startup check" | tail -n 1
 
 Open `https://your-server-name/` from an intended workstation, substituting your DNS name. With a loopback-only listener, check from the host or via the configured proxy. Confirm the CARLOS sign-in screen at `/carlos/`. Check certificate trust, name and expiry before entering credentials. [Certificate choices and replacement](Installer-questions#certificate-and-email) explain how to replace a temporary certificate.
 
+### What did this server get?
+
+On the receiving machine, the package answers said `on` and `false`. An independent count found zero patient rows. This read-only comparison was made before the first interactive login. The CARLOS importer's own checks still decide whether a target is unused.
+
+![Ontario package settings with demonstration data off and zero patient rows](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/guide11-installation-and-deployment-demoempty.png)
+
+The practice copy has a different answer. Once you’ve checked the province and confirmed that this is a disposable training installation, [start the practice exercises](Practice-clinic). If the wrong dataset landed on a migration target, pause and prepare a fresh one.
+
+A fresh health check can pass while still reporting that the first backup and restore drill haven’t run. Read those lines before the final summary.
+
+![Fresh installation check with backup and restore drill reminders](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/guide11-installation-and-deployment-insthealthy.png)
+
 ## Set up backups and the certificate
 
 **5. Prove recovery and confirm certificate renewal.** Set the protected `RESTIC_REPOSITORY` in `/etc/carlos-emr/backup.env` to off-host storage. Secure separate copies of `RESTIC_PASSWORD` and the application encryption key. Arrange backup failure alerts. [Backups and recovery](Backups-and-recovery) covers the files, keys and recovery drill.
@@ -134,6 +172,10 @@ Check for a recent success and restore drill. The drill restores a database into
 **Finish at a workstation.** After the initial setup, open the [illustrated workstation checks](Workstation-checks) with a named training account on the demo installation. For a new empty installation check the expected menus and settings, then complete [clinic readiness](Preparing-your-clinic).
 
 **At the end of setup** · [Practise with fictional records](Practice-clinic) · [Prepare an empty clinic](Preparing-your-clinic) · [Rehearse a restore](Restore-rehearsal)
+
+**Where is the file?** We verified the owner, mode and location without opening the file. The example shows `600 root root`. This is all the operator needs to include in a handover about the file’s presence.
+
+![File metadata for the initial administrator file with no private values](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/guide11-installation-and-deployment-adminloc.png)
 
 ## If a check fails
 

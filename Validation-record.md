@@ -6,6 +6,24 @@
 
 This record describes a documentation review on a pre-release build. Check the tag, release artifacts and local configuration before relying on a procedure for a different installation. A task described in this manual may be based on a source review alone. The tables below identify what ran.
 
+## December 16 walkthrough checks
+
+**Release status.** The CARLOS checkout was `6835fa59bad1d0febd437c206fd0ea4045b0a69a`. No public beta 11 tag was available at this check. The local application and DrugRef packages were `2026.08.0~beta11+wikidemo1`. The build differences below still apply.
+
+| Question | Evidence from the disposable installations |
+|---|---|
+| [Which installer screens can appear?](Installer-questions) | Compared the DEB's templates and configuration with the checkout. Eight questions, four conditional notices and four alternate menu selections are pictured. Conditional notices are labelled replays. |
+| [Did the import run?](Demo-migration-check) | Ontario, demonstration data off. The first fictional source stopped. A second fixture used local accounts. Source and receiver assessments, preview, automatic backup, actual import, verification, service check and the initial administrator session completed. Four patients, two appointments, 1,169 table checks, two original PDFs compared byte for byte, one absent source document and one orphan file. The settings review did not switch on external services. |
+| [Can we distinguish upgrade stops?](Demo-upgrade-stop) | A deliberately incomplete simulation returned 100. On the same isolated BC receiver a controlled pause after unpacking showed iU. After configuration, the package check passed and all three counts and six PDF digests agreed. This was a planned pause before configuration, with no forced crash or interrupted DDL. |
+| [Did the restored application work?](Restore-rehearsal#open-the-restored-chart-on-the-receiving-server) | Separate matching-version exercise using a BC backup, another host, local deployment settings and no network cutover. An early service check failed and the repeat passed. We corrected document ownership in the isolated copy. The file served from the chart then matched the original 47,212 bytes by SHA-256. |
+| [Do edits survive reopening?](Guided-demos) | Observed Cut recovery, one change in a three-date series, separate chart windows, provider-specific Inbox state, a consultation attachment and a local pharmacy preview. Compared two filed letter templates, two form libraries, a real PDF download and a second annotation save. Both earlier PDFs kept their hashes. |
+| [What differed between reports?](Developer-report-export) | Desk pair returned two rows in the source, no result after the XML alone moved. The selected-provider dashboard opened three detail rows and exported the matching CSV. The Ontario example distinguished a repeat from a −5.00 adjustment. The BC example reproduced the [missing second line](BC-billing-reports#which-return-did-the-invoice-link-open). |
+| [Which staff screens were checked?](Clinic-administration) | Compared two active tickler recipients and a control, separate clinic filters, a retained inactive assignee, provider reassignment counts, a login report and an immediate Clinic Message expiry. These were separate exercises. |
+
+**Scope of the browser evidence.** Selected Playwright scenarios and extra capture steps used synthetic records. These results cover the named observations only. A clinic-default dashboard window, a later multisite window, a separate pharmacy preview route and a generic print scenario did not complete in the broader runs. A later pharmacy history step closed its page. Successful narrower comparisons are described on the relevant pages. The retired System Messages checks skipped. The current **Clinic Messages** editor was exercised directly. No external transmission or payer acceptance is implied.
+
+**Documentation check.** The [screenshot inventory](Developer-guide-screenshots#find-every-guide-using-a-screenshot) tracks 1,541 images. [Thirteen route checks](Wiki-design-review#include-readers-setting-up-a-server) cover the original clinic tasks plus install, migration and replacement host. Reader timings and final release verification remain separate checks.
+
 ## Build and installation
 
 | Check | Result and scope |
@@ -186,7 +204,7 @@ Guidance also draws on the project’s [technical notes](https://github.com/carl
 
 - Screen captures establish appearance. Some views were opened directly. A picture of a form or empty queue provides no evidence that a send, submission or transfer succeeded.
 - The review did not qualify BC billing, real payer submissions, external fax delivery, production lab and hospital feeds, national address data, or provincial and third-party services.
-- Plan a separate site-specific migration or CDS rehearsal. The two upgrade rehearsals each started at beta 10. Early alpha upgrades, a full switch to a restored host and production recovery remain untested here.
+- Plan a separate site-specific migration or CDS rehearsal. The Ontario and BC upgrade rehearsals started at beta 10. Early alpha upgrades, a full switch to a restored host and production recovery remain untested here.
 - This review cannot establish clinical suitability, regulatory compliance or release readiness. Complete the [local readiness work](Preparing-your-clinic) before clinical use.
 
 [Build a package set](Package-build-and-validation) · [Tests and quality](Testing-and-quality) · [Report a difference](Help-and-support)

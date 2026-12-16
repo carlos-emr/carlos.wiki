@@ -59,3 +59,32 @@ A generation run adds an activity record and can update claim status. **Send** i
 These screenshots show the local BC installation. No Teleplan file was transmitted and no payer response was used.
 
 [BC invoice list](BC-billing) · [Payment example](BC-payments) · [Other reports](Reporting-and-data-quality)
+
+## Which return did the invoice link open?
+
+**Open discrepancy on the beta 11 candidate.** We created two synthetic BC invoices and three remittance lines. The first invoice had two sequences. Its link showed the earlier number. A separate invoice opened its expected line. The comparison below is entirely local.
+
+Start in **Invoice List**. Use the filters to narrow the period, then find the invoice in **Edit Invoices**. Read the sequence on the row itself.
+
+![Invoice filters and the Edit Invoices table headings](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/guide11-bc-billing-reports-msp05.png)
+
+![Two training invoices with linked sequences and distinct amounts](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/guide11-bc-billing-reports-msp07.png)
+
+| Office number | Lines supplied to the test | Link shown | Rows that opened |
+|---|---|---|---|
+| 0000019 | 0000101 for 33.70 and 0000102 for 15.00 billed, zero paid | **0000101** | One, 33.70 paid |
+| 0000020 | 0000201 for 45.00 | **0000201** | One, 45.00 paid |
+
+Open the first sequence and compare **Office No**, **Service Code**, **Billed Amount** and **Paid Amount**. Our window showed **1 Record found**. The second line for that office number, service code 00110, was missing here.
+
+![First office number with a single 33.70 line in the returned report](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/guide11-bc-billing-reports-mspfirst.png)
+
+Return to the list and check the second office number before opening its link.
+
+![Second link on the 45.00 row in the same filtered list](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/guide11-bc-billing-reports-msp08.png)
+
+![Second office number with its expected single 45.00 line](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/guide11-bc-billing-reports-mspsecond.png)
+
+We reproduced the first discrepancy on a second set of synthetic invoice numbers. Treat the sequence link as a view into the data. If the list and the return disagree, retain the original report and record the office number, expected and displayed sequences, amounts and CARLOS build for restricted support review. Leave the difference open until it's accounted for.
+
+[Compare billed and paid amounts in a separate saved BC report](Demo-bc-remittance).

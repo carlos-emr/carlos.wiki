@@ -18,6 +18,8 @@ Set up a local copy with [Development environment](Development-environment), the
 
 To see the clinic work behind a feature, use [Using CARLOS](Using-CARLOS). If you maintain a server, [Running CARLOS yourself](System-administration) covers that work.
 
+**Try a focused change** · [Trace the installer email question](Package-build-and-validation#why-did-the-installer-skip-the-email-question) · [Follow the report export](Developer-report-export) · [Find every use of a screenshot](Developer-guide-screenshots#find-every-guide-using-a-screenshot)
+
 ## In this guide
 
 These guides cover a change from local setup through review and release.

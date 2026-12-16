@@ -2,6 +2,8 @@
 
 [Home](Home) / [Technical documentation](Technical-documentation) / [Running CARLOS](System-administration)
 
+**Still preparing the transfer?** [Print the receiving checklist](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/examples/CARLOS-migration-handover.pdf) or [compare the input files](Migration-handover) first. The [illustrated migration rehearsal](Demo-migration-check) follows a fictional database from assessment to verification. A [CDS transfer](CDS-import-and-reconciliation) uses different tools.
+
 Have a structured XML or ZIP transfer instead of the source database and documents? Check the [transfer route](CDS-import-and-reconciliation) and [attachment comparison](Demo-transfer-inventory) first.
 
 Use this walkthrough when you have already copied an OSCAR19 (O19) database backup, its documents, and its deployed `oscar.properties` file onto a **new CARLOS server**. It takes you through checking those files, assessing the migration, importing with the built-in `carlos-ctl` tools, reviewing the result, and opening CARLOS for clinic use.
@@ -10,7 +12,7 @@ This procedure is for the **Debian package installation on Ubuntu**, with a fres
 
 > **Experimental feature:** `carlos-ctl import-o19` is labelled experimental. Rehearse the complete import and recovery on a separate, protected copy before the final cutover. A successful command needs both technical and clinic review before the migrated system is used for care.
 
-**Version checked:** CARLOS `2026.08.0-beta11` and `carlos-ctl` `1.5.2`, reviewed against their source on **2026-12-15**. This is a source-verified procedure; it has not been run against your server or your backups. The [release operator procedure](https://github.com/carlos-emr/carlos/blob/6835fa59bad1d0febd437c206fd0ea4045b0a69a/docs/o19-import-deb.md) and the installed `man carlos-ctl` are the detailed references. Podman installations have different paths and host commands; use their deployment's migration instructions.
+**Version checked:** CARLOS `2026.08.0-beta11` and `carlos-ctl` `1.5.2`, reviewed against source and a [fictional Ontario import](Demo-migration-check) on **December 15–16, 2026**. Run a new rehearsal with your own protected backups before cutover. The [release operator procedure](https://github.com/carlos-emr/carlos/blob/6835fa59bad1d0febd437c206fd0ea4045b0a69a/docs/o19-import-deb.md) and the installed `man carlos-ctl` are the detailed references. Podman installations have different paths and host commands; use their deployment's migration instructions.
 
 **On this page:** [What the tools do](#what-the-tools-do) · [Prepare the server](#1-prepare-the-new-server) · [Check the backups](#2-check-the-three-backups) · [Source digests](#3-decide-how-to-verify-the-source-backup) · [Assessment](#4-assess-the-backup) · [Dry run](#5-preview-the-import-and-settings) · [Import](#6-run-the-import) · [Settings](#7-review-and-apply-the-translated-settings) · [Validation](#8-start-carlos-and-check-the-migrated-clinic) · [Cutover and cleanup](#9-back-up-complete-cutover-and-clean-up) · [Resume and rollback](#resume-or-roll-back-a-migration) · [Troubleshooting](#troubleshooting)
 
@@ -156,6 +158,18 @@ sudo tar -tzf /srv/migration/o19-documents.tar.gz > /dev/null
 
 Replace `oscar` with the recovered context's real directory name. Include the complete context, including images and HRM reports, rather than just scanned PDFs. The importer renames the context to `carlos`, restores it under `/var/lib/carlos-emr/CarlosDocument/carlos/`, assigns application ownership, and checks database references against the files. HRM reports are relocated into `document/` and their database paths updated; conflicting filenames are reported rather than overwritten.
 
+### What a complete delivery looks like
+
+The two archives and one properties file below came from an Ontario practice database. The final JSON file holds the source content digests. Your filenames and sizes will differ.
+
+![Complete rehearsal delivery with four matching file checksums](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/guide11-migrating-from-oscar19-o19input.png)
+
+A matching checksum tells you that the file arrived unchanged. CARLOS also compares what’s **inside** the backup with the database references. In this example one file was missing before the archive was made.
+
+![Missing scan reported by document number and filename despite the matching archive checksum](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/guide11-migrating-from-oscar19-o19absent.png)
+
+[Compare a missing archive and a missing scan](Migration-handover#two-ways-a-file-can-be-missing) before deciding whether the source must be prepared again.
+
 ## 3. Decide how to verify the source backup
 
 There are two distinct checks:
@@ -250,6 +264,16 @@ An acknowledgement records a decision with consequences for the clinic's data or
 | `content-migration` | Migrated or preserved values disagree with the expected values. Investigate the named records before considering acceptance. |
 
 The standalone assessment evaluates the six classes through `carry-credentials` plus `keep-unrepairable-text`, `appointment-status-codes` and `locked-notes`. Bundle verification applies separately. The dry run also checks document references against the archive. Assessment and dry-run acknowledgements are **not saved as approval for the real import**; include the approved flags again on the real command.
+
+### Read the decision before the next command
+
+Here the source assessment found three issues and returned `no-go`. The clinic example relied on a sign-in method that CARLOS does not provide. This is a stop. There is no acknowledgement for it.
+
+![Initial source assessment with an unsupported directory login and a no-go verdict](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/guide11-migrating-from-oscar19-o19first.png)
+
+A second fictional source configuration used local accounts. It still needed review of archived forms and text repair. A different result on the receiving host is possible because it can also inspect the CARLOS installation, attachment files and mapping rules.
+
+![Second source assessment with two findings and a go-with-acknowledgements verdict](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/guide11-migrating-from-oscar19-o19needs.png)
 
 ## 5. Preview the import and settings
 

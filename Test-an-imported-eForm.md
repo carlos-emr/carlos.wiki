@@ -2,6 +2,8 @@
 
 [Install a form](Install-and-update-eForms) / [Customization handbook](Customization-handbook)
 
+**Try it in a practice clinic.** [Open the same older-style form in two libraries and compare the saved answers](Demo-older-form).
+
 Start with the imported version before changing its layout. A blank preview tells you what the template looks like. A saved entry tells you which information came back.
 
 ## Try the same form twice

@@ -2,6 +2,8 @@
 
 [Home](Home) / [Clinic administration](Clinic-administration) / [Results](Laboratory-results-and-reports)
 
+**Two people see different queues.** [Follow the same entry across two logins](Demo-forwarded-item).
+
 Why can the same report appear in two Inboxes? CARLOS can link an incoming report to the provider named on it and to the patient’s **Most Responsible Provider** (MRP). The clinic setting, the incoming identifiers and the patient match all affect the recipient list.
 
 ## Trace a missing result

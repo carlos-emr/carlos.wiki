@@ -2,6 +2,8 @@
 
 [Home](Home) / [Getting started](Getting-started) / [First day](Your-first-day)
 
+**More than one record open?** [Check which window has the chart, master record or day sheet](Tip-chart-window).
+
 ## Open your workspace
 
 ![CARLOS sign-in panel with empty Username, Password and PIN fields](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/signin.png)

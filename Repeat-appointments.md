@@ -2,6 +2,8 @@
 
 [Home](Home) / [Office staff](Office-staff) / [Appointments](Appointments-and-schedules)
 
+**Changing just one day?** [Compare all three dates after editing the middle booking](Demo-repeat-exception).
+
 Suppose there’s already a booking for Tuesday, December 15 at 9 a.m. You’d like to see the same entry on the next three Tuesdays. Start with the booking you’ve already saved.
 
 ## Where’s the repeat button?

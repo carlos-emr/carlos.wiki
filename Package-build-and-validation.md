@@ -43,6 +43,50 @@ for deb in ./*.deb; do
 done
 ```
 
+## Why did the installer skip the email question?
+
+Start at the [certificate screens](Installer-questions#certificate-and-email). This test used the local **2026.08.0~beta11+wikidemo1** candidate. The alternate menu selections were replayed from the package's debconf templates in an isolated environment. No certificate was requested.
+
+![Five local package versions for this check](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/guide11-installation-and-deployment-deblist.png)
+
+### Compare the submitted package with the checkout
+
+On a disposable builder, choose **one** application DEB and extract its control files into a new private directory. This reads the package without installing it.
+
+```bash
+control=$(mktemp -d)
+dpkg-deb --control "$deb" "$control"
+grep '^Template:' "$control/templates"
+cmp "$control/templates" debian/carlos-emr.templates
+cmp "$control/config" debian/carlos-emr.config
+```
+
+Set `deb` to the verified application package path before running the block from the source root. Our capture used `/run/wiki-control` on a clean container. The package contains twelve templates.
+
+![Template names extracted from the built application DEB](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/guide11-package-build-and-validation-templist.png)
+
+![Both packaged control files matching their source files byte for byte](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/guide11-package-build-and-validation-tempdiff.png)
+
+### Read the condition, then test both paths
+
+[The configuration script](https://github.com/carlos-emr/carlos/blob/6835fa59bad1d0febd437c206fd0ea4045b0a69a/debian/carlos-emr.config) reads `carlos-emr/tls-mode`. It asks for `carlos-emr/acme-email` only when that value is `acme`. Look at the surrounding branch as well as the [template text](https://github.com/carlos-emr/carlos/blob/6835fa59bad1d0febd437c206fd0ea4045b0a69a/debian/carlos-emr.templates).
+
+![Configuration branch around the conditional email prompt](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/guide11-package-build-and-validation-tempacme.png)
+
+![ACME selected in the package's TLS question](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/guide11-installer-questions-prompt-05b-tls-acme.png)
+
+![The email question on the ACME path](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/prompt-email.png)
+
+For a repeatable review, compare the self-signed, ACME and manual selections in separate clean configurations. Expect the email field only on the ACME path. Confirm that the next common question still appears on the other two paths.
+
+### Check the notices too
+
+Four of the prompts are associated with installation events in [postinst](https://github.com/carlos-emr/carlos/blob/6835fa59bad1d0febd437c206fd0ea4045b0a69a/debian/carlos-emr.postinst). They won't all appear in one successful installation.
+
+![Four post-installation debconf calls in the package](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/guide11-package-build-and-validation-templpost.png)
+
+Use the [full image index](Installer-questions) to compare each condition. Keep replays labelled, use a fictional address and leave actual initial sign-in details off screen.
+
 ## Test on a second machine or container
 
 Follow the [package validation runbook](https://github.com/carlos-emr/carlos/blob/6835fa59bad1d0febd437c206fd0ea4045b0a69a/docs/ui-tests/deb-install-validation.md). Choose a fresh systemd environment for each billing province. Confirm external delivery and live integrations are disconnected. Use a fictional dataset only on the disposable target. Apply the verified set together.

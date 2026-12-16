@@ -6,6 +6,8 @@ If you know what you’re looking for but can’t quite remember where it lives,
 
 [Did CARLOS save that change?](Downtime-and-return-to-service) · [Get help](Help-and-support)
 
+[Where did that chart open?](Tip-chart-window) · [Why is that notice still on Schedule?](Tip-expiry)
+
 ## On the schedule
 
 Looking for [a moved booking](Move-or-copy), [an earlier eForm](Tip-older-form), [a completed tickler](Tip-completed-ticklers) or [a save after an interruption](Demo-save-check)?

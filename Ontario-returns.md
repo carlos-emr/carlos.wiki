@@ -38,3 +38,41 @@ For example, one return might contain a paid line and a rejected line. A settled
 ![Upload MOH files with a synthetic return file selected](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/walk-upload-moh-files-with-a-synthetic-return-file.png)
 
 [Payment Received Report](Ontario-billing-reports) · [BC returns](BC-billing-reports)
+
+## Did the return arrive twice?
+
+Start with the **payment date**, record count and amount in **Billing Reconciliation**. The read date can be the same on two different files. Our isolated Ontario copy used invented returns, including dates in 2004. No file went to a payer.
+
+Here's the **Upload MOH files** window with a practice file chosen. We controlled the file contents so we could tell an identical replay from a new adjustment. On a working system, use the existing rows to check a suspected duplicate before considering another upload.
+
+![Practice file selected in the Ontario upload panel](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/guide11-ontario-returns-retr04.png)
+
+The original row has payment date **20040615**, **2/2** and **34.70**. Its **Error**, **Summary** and **Report** links answer different questions. [Read the original example](Demo-ontario-return) for the individual amounts.
+
+![First return with its three viewing links and Settle action](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/guide11-ontario-returns-retr05.png)
+
+After the test settlement, **Settle** disappeared. The same row was still available to read. The paid claim was settled and the rejected claim stayed billed.
+
+![Original return after settlement with the viewing links still present](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/guide11-ontario-returns-retr17.png)
+
+We presented the very same bytes again in the test. There was still only one original return. The stored header and detail counts and the financial effect stayed the same.
+
+![One original row after the identical practice file was read again](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/guide11-ontario-returns-retr19.png)
+
+### A different file for the same claim
+
+The next file carried an adjustment. Now there are **two** rows. The new one has payment date **20040616**, **1/1** and **−5.00**. The earlier row is still **34.70**.
+
+![Separate negative adjustment above the original return](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/guide11-ontario-returns-retr23.png)
+
+In **Report**, read the cheque amount. In **Summary**, match the billing number and read the sign on the **Paid** amount.
+
+![Adjustment report with a negative five-dollar cheque amount](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/guide11-ontario-returns-retrreport.png)
+
+![Summary showing billing number 29, zero invoiced and minus five paid](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/guide11-ontario-returns-retrsum.png)
+
+After the adjustment was settled and the same adjustment file read again, the list still showed those two returns. The two amounts net to **29.70**. The local test also checked that the rejected and unrelated records kept their previous values.
+
+![Both original and adjustment visible with no further Settle links](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/guide11-ontario-returns-retr28.png)
+
+If your figures differ, keep the filenames, read and payment dates, counts and report totals together for the billing administrator. A repeated date alone won't tell you whether the file is a duplicate.

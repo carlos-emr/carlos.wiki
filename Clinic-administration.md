@@ -2,6 +2,8 @@
 
 [Home](Home) / [Using CARLOS](Using-CARLOS)
 
+**Schedule banner still there?** [Find Clinic Messages, compare expiry times and reload the schedule](Tip-expiry).
+
 The settings inside CARLOS shape the work everyone else sees. This section is for the people who manage staff access, shared forms, schedules, reports, and the clinic’s use of the application. Begin with the issue in front of you, and check a change from a staff account after saving it. Server maintenance has its own [Running CARLOS](System-administration) section.
 
 [Check contact numbers](Phone-and-fax-review) · [Configure faxes](Fax-setup-and-delivery) · [Route results](Inbox-routing-and-coverage) · [Train staff](Practice-clinic)

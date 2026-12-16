@@ -19,6 +19,8 @@ Choose the row that matches your starting point. If you’re new to managing a s
 
 [Check upgrade compatibility](Upgrade-compatibility) · [Set up backups](Backups-and-recovery) · [Check the clinic screens](Workstation-checks)
 
+**Keep these beside the terminal** · [All installer dialogs](Installer-questions) · [Migration handover](Migration-handover) · [Import rehearsal](Demo-migration-check) · [Where an upgrade stopped](Demo-upgrade-stop) · [Reopen a restored chart](Restore-rehearsal#open-the-restored-chart-on-the-receiving-server)
+
 ## What to expect from these guides
 
 Procedures say where to run a command, what result to expect, and what to check in the browser afterward. Reference pages collect settings and commands when you need a quick answer. For work that changes data or takes CARLOS offline, agree on a recovery path before starting.
@@ -31,7 +33,7 @@ Compare the build shown in **About** with the [release notes](Release-notes) and
 - [Requirements and compatibility](Requirements-and-compatibility) — reference for choosing and checking a setup.
 - [Install CARLOS on Ubuntu](Installation-and-deployment) — the guided setup path, from preflight checks through first sign-in.
 - [Download and verify packages](Download-and-verify-packages) — inventory, checksums, provenance and apt preview.
-- [Answer the installer questions](Installer-questions) — eight screens with the decisions to make at each one.
+- [Answer the installer questions](Installer-questions) — eight questions, four conditional dialogs and an illustrated download.
 - [Migrate from OSCAR19](Migrating-from-OSCAR19) — a complete walkthrough using existing backups and the built-in assessment, import, resume, and cleanup tools.
 - [Data import and export](Data-import-and-export) covers transfer planning and verification.
 - [CDS export and handoff](CDS-export-and-handoff) shows how to prepare a package for another clinic.

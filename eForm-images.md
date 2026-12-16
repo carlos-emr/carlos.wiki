@@ -2,6 +2,41 @@
 
 [Customization handbook](Customization-handbook) / [eForm library](Form-template-management)
 
+## When the form opens but the header doesn't
+
+Here are two small practice packages. They have different names so you can install them side by side in a **training library** without overwriting a working image. One is deliberately incomplete.
+
+| Download | What to expect |
+|---|---|
+| [Desk mark missing (ZIP)](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/examples/Desk-mark-missing.zip) | The form imports. Its requested PNG is absent. |
+| [Desk mark complete (ZIP)](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/examples/Desk-mark-complete.zip) | The ZIP contains the template, its properties and its matching PNG. |
+
+In **Manage eForms → Import**, choose the missing example first. Import the ZIP as it is.
+
+![Import tab with the deliberately incomplete ZIP selected](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/guide11-eform-images-missingzip.png)
+
+The importer can accept HTML that refers to a file it doesn't have. Open the form on a training chart. The small broken-image symbol and **Training desk header** text are the clues.
+
+![Header description visible where the green image should appear](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/guide11-eform-images-imgmissing.png)
+
+Now import the complete example. Check the result in the library before opening another copy.
+
+![Import tab with the second practice ZIP selected](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/guide11-eform-images-completezip.png)
+
+![Import result for the complete example](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/guide11-eform-images-completedone.png)
+
+Open **Image Library** and search for `Desk-mark`. The name we found was `Desk-mark-complete-header.png`. The spelling, capitals and extension match the reference in that template.
+
+![Filtered image library with the single matching PNG](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/guide11-eform-images-imgnames.png)
+
+Open **Desk mark complete**. We measured an image width of 250 pixels here. The broken example had a width of zero on both test installations.
+
+![Header loaded successfully above the chart name in the receiving clinic](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/guide11-eform-images-bimgcomplete.png)
+
+**Why use different filenames?** A copy left over in the receiving library can make an incomplete ZIP appear to work. A template name and an image name are separate. Check the name that follows the image path in the HTML, then check the library. Have the form author package the correct asset. Replacing a shared file can change other forms.
+
+[Follow the complete form through Save and reopen](Demo-older-form).
+
 If a form has boxes in all the right places but no page behind them, look at the image it uses. The template can be present in the library even when one of its files is missing.
 
 ## Find an image

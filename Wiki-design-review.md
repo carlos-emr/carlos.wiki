@@ -33,6 +33,18 @@ From [Home](Home), check that [installation](Installation-and-deployment), [OSCA
 
 The proposed target is at least nine destinations in 30 seconds each without hints. Aim for two clicks from Home. The automated route check establishes that links exist. Reader timing still requires observation.
 
+## Include readers setting up a server
+
+[Print all 13 tasks on one page](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/examples/Navigation-check.pdf). Give the reader the task before showing the expected route. Use a fresh copy for each person. Keep the three additional results separate so the original ten remain comparable.
+
+| Ask the reader to find | Route checked from Home | Links followed |
+|---|---|---:|
+| Installing on Ubuntu | [Install CARLOS on Ubuntu 26.04](Installation-and-deployment) | 1 |
+| Bringing an OSCAR19 backup | [Migrate from OSCAR19](Migrating-from-OSCAR19) | 1 |
+| Checking a replacement server | [Server setup](System-administration) → [Check a backup on a second host](Restore-rehearsal) | 2 |
+
+**Automated check, December 16, 2026.** Chromium followed all thirteen routes from the existing Home page. The longest used two links. Keyboard checks visited the Home and sidebar links at desktop and phone widths and with the desktop page zoomed. These are navigation checks. No timed reader sessions have been recorded for this revision.
+
 ## Check the rendered pages
 
 - With the keyboard, follow a sidebar topic, a task link and a section bookmark. Tab to a sample disclosure, expand it and read the contents. Return to Home from the footer.

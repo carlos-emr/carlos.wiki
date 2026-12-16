@@ -35,3 +35,25 @@ If you’re just trying to hide the pharmacy on one printout, there’s a separa
 *The directory on the right is unchanged.*
 
 ![Rx after returning from the preferred list](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/walk-rx-after-returning-from-the-preferred-list.png)
+
+## Compare the preference with the printed block
+
+The **Pharmacy** line in Rx and the pharmacy details on a particular preview can look different. In this training chart the preferred directory entry has the long test name ending in **Pharmacy**.
+
+![Rx view with the selected pharmacy name in the header](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/guide11-preferred-pharmacies-pharm01.png)
+
+Here is the local **Save And Print** preview from that record. Compare the pharmacy label with the name on the chart. The page-size message beside it belongs to this layout.
+
+![Local preview with the pharmacy information block and the page-size message](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/guide11-preferred-pharmacies-pharm07.png)
+
+The left side is the page. The controls on the right affect the preview. Look for **Remove pharmacy info** beside the block.
+
+![Print view before the pharmacy block was removed](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/guide11-preferred-pharmacies-pharm09.png)
+
+We used **Remove pharmacy info** in this practice preview. The block and its page-size reminder disappeared. A separate notice about the missing fax number remained.
+
+![Same preview with the pharmacy area empty](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/guide11-preferred-pharmacies-pharm11.png)
+
+The block also stayed off when a change refreshed the preview. Back in Rx, the chart still showed the pharmacy. To check the stored choice, reopen the preference list and read the first row. This exercise used the local preview only.
+
+![Rx window after the preview check with the chart preference retained](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/guide11-preferred-pharmacies-pharm14.png)

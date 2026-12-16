@@ -2,6 +2,8 @@
 
 [Home](Home) / [All topics](Contents) / [Front desk](Office-staff)
 
+**Lost the destination window?** [Follow an unfinished Cut and the eventual saved move](Demo-cut-recovery).
+
 For a simple change of time, open the booking, change the time and choose [Update Appt](Appointments-and-schedules#move-the-same-booking). For a second booking, try **Copy**. Here’s the difference on two training schedules.
 
 ## Make a second booking with Copy

@@ -54,6 +54,45 @@ The parameter ID matches the name in braces. The menu displays **Paper** and **P
 
 ![The selected_format column containing the lower-case choice ID pdf](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/walk-the-selected-format-column-containing-the-lower-case.png)
 
+## Move a template between two clinics
+
+**[Download the blank comparison sheet (PDF)](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/examples/Report-comparison.pdf)** · [Practice definition (XML)](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/examples/desk-pair.xml) · [Source result for this run (CSV)](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/examples/Desk-pair-source.csv)
+
+When the report works at one desk and comes back empty at another, start by checking what actually travelled. In this exercise we moved the **definition** between two practice clinics. The source had the [Desk pair patient set](Demo-saved-set). Its two fictional members and their local identifiers matter to this query.
+
+### At the first clinic
+
+In **Report By Template**, open **Desk pair - check membership**. Read the description before choosing **Run Query**.
+
+![First clinic's query page for the Desk pair report](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/trail-demo-saved-set-setrun.png)
+
+The source returned two records in identifier order. Both match flags were **Yes** in this run. Ari's city was blank. Choose **Export to CSV** and compare the first line and both records with the file above.
+
+![Two results on the first system with the second city empty](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/guide11-create-a-report-template-srccsv.png)
+
+### At the second clinic
+
+1. Use an account permitted to manage templates. Review the query first. This practice report is restricted to the two invented records.
+2. Choose **Add Template**. Select the same XML and use **Upload & Add**.
+
+![Desk pair XML selected for upload on the receiver](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/trail-demo-saved-set-setxml.png)
+
+![Receiver confirming the template was saved](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/lesson-report-cookbook-rep06feedback.png)
+
+3. Locate the new title in **Template Library**. Check the report group and the access expected by the person who will run it.
+
+![Two templates in the receiving clinic's library](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/guide11-create-a-report-template-tranlist.png)
+
+4. Open it and read the description again. We used the same definition with no changes to the query.
+
+![Same definition ready to run at the receiving clinic](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/trail-demo-saved-set-setrun.png)
+
+![Report returning no results in the new library](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/guide11-create-a-report-template-trancsv.png)
+
+**“The query returned no results”** is what we saw. CARLOS accepted the template. This clinic didn't have the matching local combination of set membership and fictional records. It offered no results table to export. On the worksheet that is **zero screen rows** and **no file**.
+
+The older [Desk pair CSV](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/examples/Desk-pair.csv) shows a different point in the exercise, after a temporary name change. Keep the definition, input conditions and export together when comparing results. [Trace the columns into the file](Developer-report-export).
+
 ## Keep a working version
 
 **View Template XML** shows what CARLOS stored. Retain a copy before using **Edit Template**. Report definitions can read clinic data. Keep shared templates limited to reviewed, read-only reports and only the columns needed in their output.

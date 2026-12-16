@@ -2,6 +2,8 @@
 
 [Home](Home) / [Upgrade CARLOS](Upgrades-and-migration) / Recovery
 
+**[Compare two stopping points in pictures](Demo-upgrade-stop)** · The version on disk can say beta 11 while configuration is still waiting.
+
 **Keep clinical access and outbound integrations paused.** Tell the downtime lead what is unavailable and when you will reassess. Protect the last known good backup. If apt is still deploying, allow it to finish and monitor progress from another terminal.
 
 **Has anything been written since the backup?** If you cannot rule that out, preserve the current state and record the time range before considering a restore. A newer transaction may be missing from the older copy.

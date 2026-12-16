@@ -2,6 +2,8 @@
 
 [Home](Home) / [Running CARLOS](System-administration) / Upgrade
 
+**[See a stopped upgrade](Demo-upgrade-stop)** · [Recover an interrupted upgrade](Upgrade-recovery) · [Check a move to another host](Restore-rehearsal)
+
 Use this runbook for an **existing CARLOS Debian installation on Ubuntu 26.04 amd64**. The worked example moves from 2026.08.0-beta10 to a local build of 2026.08.0-beta11. [See exactly what passed](Validation-record#upgrade-rehearsal). For a published upgrade, wait for the complete release assets, checksums and attestations and review the [release notes](Release-notes).
 
 **[Print the comparison sheet](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/examples/Upgrade-comparison.pdf)** · [BC worked example](Upgrade-comparison) · [Second-host restore](Restore-rehearsal)

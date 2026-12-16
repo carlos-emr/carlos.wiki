@@ -2,6 +2,8 @@
 
 [Home](Home) / [Clinic administration](Clinic-administration)
 
+**Staff change.** [Compare the provider association, schedule, existing tickler and activity report](Demo-staff-change).
+
 A **provider record** identifies a person in CARLOS. A **login record** lets them sign in. **Roles and rights** determine which tasks they can perform. A name on a schedule alone tells you very little about access.
 
 ## A new staff member starts on Monday

@@ -2,6 +2,8 @@
 
 [Home](Home) / [Clinical staff](Clinical-staff) / [Documents](Documents-and-faxes)
 
+**Which row should I open?** [Compare the original, a saved highlight and a second edit on page two](Demo-annotated-copy).
+
 Use **Annotate** when the chart should retain both the source PDF and a marked copy. You need document write permission. A signature requires your own configured provider stamp. Faxing also needs fax permission and an active account.
 
 > **Highlighting does not redact text.** The original content can remain readable underneath. For disclosure, use the clinic's approved redaction and verification process.

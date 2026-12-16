@@ -2,6 +2,8 @@
 
 [Home](Home) / [Messages and ticklers](Messages-and-ticklers)
 
+**Multisite practice.** [Track two ticklers through the clinic and assignee filters](Demo-two-sites).
+
 **Practice demo** · [Open the assignee’s paperclip and check the file](Demo-tickler-file)
 
 There are two searches on this screen. If you’re looking for a tickler for next week, start at the top. Typing in the little box above the list only narrows the rows you already have.

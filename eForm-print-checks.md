@@ -8,6 +8,48 @@ Use a training form with a long surname, a comment on the last line and a mark i
 
 ![Subject and patient form toolbar with Print and Download](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/walk-subject-and-patient-form-toolbar-with-print-and.png)
 
+## Follow a saved answer into two PDFs
+
+The three things to look for are a subject in **Current eForms**, a file in the browser's downloads and a row in **Documents**. Each answers a different question. We used [Desk mark complete](Demo-older-form) and the code **Maple 12** on a training record.
+
+### What did Save keep?
+
+Search **Current eForms** for `Header review 12`. Open the saved subject. This is the editable form, with its code still in the box.
+
+![Saved form found by subject in Current eForms](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/guide11-eform-print-checks-recvlist.png)
+
+![Reopened training form showing the code and lower toolbar](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/guide11-eform-print-checks-recvopen.png)
+
+### What will fit on paper?
+
+This is Chromium's print layout for that saved form. The toolbar disappears. We checked that the header and the code were still visible. A print layout alone doesn't show that CARLOS stored a PDF.
+
+![Browser print layout of the same form with its editing toolbar hidden](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/guide11-eform-print-checks-recvprint.png)
+
+Older templates can handle printing differently. A form that reports an unchanged state can offer a save prompt after printing. An edited form or one without that change detection can save automatically. Cancelling a later save prompt can't recall a print job. See [the receipt comparison](Demo-receipt-check) before assuming that two templates behave alike.
+
+### Did Download work?
+
+We used **Download** on this saved instance. Chromium received a one-page PDF. Notice the subject and the text at the bottom, beyond what the browser print layout showed.
+
+![Downloaded one-page PDF with Maple 12, the subject and the printed footer](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/guide11-eform-print-checks-actual.png)
+
+When we looked up the subject again, one editable instance matched.
+
+![One matching form in Current eForms after the download](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/guide11-eform-print-checks-dlafterlist.png)
+
+### Is it in the chart as a document?
+
+We reopened the entry and chose **Add to Documents**. The master record's **Documents** list then had an **eForm** row labelled **Header review 12**.
+
+![Document Manager showing the filed eForm above the two training letters](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/guide11-eform-print-checks-filelist.png)
+
+This is the PDF read from that stored document. We checked the same header, value, subject and final line in both outputs. Keep the subject handy if a window closes before you see a confirmation.
+
+![Stored document PDF with the same Desk code and printed footer](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/guide11-eform-print-checks-actual.png)
+
+A previous [Desk receipt test](Demo-receipt-check) didn't capture a browser download. Here we received and opened the file. The form name and the exact button matter when reporting a difference.
+
 ## Check the page breaks
 
 Open the PDF and look at the thumbnail strip. Does the page count match the template? Try the first box on page one, the last line on page two and a checkbox near the right edge. A landscape sheet can have different margins from a portrait one when both use the editor’s common page size.

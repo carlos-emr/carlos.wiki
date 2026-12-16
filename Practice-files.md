@@ -39,8 +39,20 @@ The Desk pair template is separate from the twelve-report ZIP. Review any templa
 
 The reports don't create training records. A new demonstration clinic will usually have different names and dates. The [record selection notes](Report-cookbook#which-records-are-included) explain what to expect.
 
+## Try a transfer or a setup check
+
+| Exercise | Files |
+|---|---|
+| [Follow every installer question](Installer-questions) | [Print the illustrated index](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/examples/CARLOS-DEB-installer.pdf) · [Download all 16 PNGs](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/examples/CARLOS-DEB-screenshots.zip) |
+| [Receive a migration bundle](Migration-handover) | [Blank handover sheet](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/examples/CARLOS-migration-handover.pdf) |
+| [Find a missing header](eForm-images) | [Missing header ZIP](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/examples/Desk-mark-missing.zip) · [Complete form ZIP](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/examples/Desk-mark-complete.zip) |
+| [Compare a report at two clinics](Create-a-report-template) | [Desk pair XML](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/examples/desk-pair.xml) · [Source CSV](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/examples/Desk-pair-source.csv) · [Blank comparison sheet](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/examples/Report-comparison.pdf) |
+| [Review a screenshot change](Developer-guide-screenshots) | [Image and page inventory](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/examples/Screenshot-review.csv) |
+
+Use the two Desk mark packages in a training library. One deliberately lacks a file. Keep any real migration or report evidence out of these examples.
+
 ## After the exercise
 
 Keep the practice clinic separate from live work. Record which examples you added before retiring a template or resetting a disposable training installation. A saved eForm, a filed document and a template each have their own list.
 
-[24 guided demos for your practice clinic](Guided-demos) · [Build and test your first eForms](eForm-workshop) · [Twelve reports you can run in a practice clinic](Report-cookbook)
+[34 guided demos for your practice clinic](Guided-demos) · [Build and test your first eForms](eForm-workshop) · [Twelve reports you can run in a practice clinic](Report-cookbook)
