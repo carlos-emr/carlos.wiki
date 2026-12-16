@@ -2,6 +2,8 @@
 
 [Home](Home) / [Using CARLOS](Using-CARLOS) / [Office staff](Office-staff)
 
+**Working on a practice file?** [Compare Add Document, Add Link and Add HTML](Document-entry-choices) · [Check a filtered list](Demo-document-filters) · [See a page rotate](Demo-page-preview)
+
 An incoming document can sit unmatched in the Inbox or be filed to a patient chart. An outgoing fax starts from the document or form being sent and has its own queue entry. Looking at the chart tells you where the file was stored; looking at the fax status tells you what happened to the send attempt.
 
 ## Find and file an incoming document

@@ -2,6 +2,8 @@
 
 [Home](Home) / [All topics](Contents) / [Clinic settings](Clinic-settings)
 
+**Starting here?** After the operator clears this copy for use, [sign in with your own account](Your-first-day#sign-in), then check the account, date and provider before the first search. [Try the route in pictures](Demo-first-session).
+
 Use this page alongside the [server checks](Upgrades-and-migration#verify-before-reopening). It makes a short comparison you can repeat on an isolated rehearsal copy. The pictures show the **beta11 endpoint** of a training installation. They don't show a transfer of this fictional chart from an earlier release.
 
 **New demonstration installation** — Choose a fictional chart and add a [practice form and PDF](Demo-desk-slips) if needed. An empty production installation won't contain these examples. Keep a [migration target](Migrating-from-OSCAR19) unused until its import instructions call for sign-in.
@@ -9,6 +11,14 @@ Use this page alongside the [server checks](Upgrades-and-migration#verify-before
 **Upgrade rehearsal** — Before the change, record the application version, role, clinic, chart number, one booking's time and status, a saved form subject and a document you can open. Keep the comparison sheet in the approved workspace. Repeat the same checks with the same role after the upgrade. Block outgoing deliveries on the rehearsal copy.
 
 Use the **same account, site, dates and filters** in both columns of the [comparison sheet](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/examples/Upgrade-comparison.pdf). If staff use more than one site or role, keep a separate comparison for each affected view.
+
+### Start at the address you will actually use
+
+Open the address supplied by the operator. Confirm that the site and certificate are expected, then follow [the sign-in steps](Your-first-day#sign-in). Check your account, site, date and provider. On an empty first installation you can [test navigation without adding any records](Demo-first-session).
+
+![The schedule on the newly installed training system](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/learn11-workstation-checks-emptyprovider.png)
+
+If an upgrade moved you to a new host, [compare the source and receiver](Receiver-checks) before interpreting an empty result.
 
 ## 1. Follow a known search result
 

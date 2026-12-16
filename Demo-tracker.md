@@ -2,6 +2,10 @@
 
 [Home](Home) / [All topics](Contents) / [Guided demos](Guided-demos)
 
+**Before you start** · A configured practice tracker, test record and permission to edit the display.
+
+**[Sign in](Your-first-day#sign-in) to the [practice clinic](Practice-setup).** Open **Health Tracker → Add Measurements**. Record the starting layout.
+
 Start with a training chart whose tracker offers **Add Measurements**. Our chart already contains a dated measurement. The exercise changes which cards appear for the signed-in provider.
 
 ## 1. Read the blue message
@@ -45,3 +49,9 @@ Return to the editor and select **Custom**. Find HT and use its trash icon. Go b
 For a clean practice chart, remove the first addition in **Custom** too. Only remove entries you created for this exercise.
 
 [Read a flowsheet and preview a selection](Health-Tracker) · [Do I want Revert or the trash icon?](Tip-revert) · [Set up a flowsheet and see who gets each row](Flowsheet-settings)
+
+## Check the result and finish
+
+Reopen the same display and check the remaining card. Return your display to its original arrangement.
+
+[Return to the day sheet](Tip-back-to-schedule) · [Log out](Your-first-day#log-out)

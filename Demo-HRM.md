@@ -2,6 +2,10 @@
 
 [Home](Home) / [All topics](Contents) / [Guided demos](Guided-demos)
 
+**Before you start** · HRM access, a sample report and its date.
+
+**[Sign in](Your-first-day#sign-in) to the [practice clinic](Practice-setup).** Open **HRM Documents** for the sample record.
+
 Try this in a training chart with an imported HRM report. You'll give the row a name you can find again, then look at two other things CARLOS can link to it. The last exercise uses a second example report.
 
 ## 1. Find the row before you change it
@@ -49,3 +53,9 @@ This second practice report opens from the same list. Choose **Tickler**. Check 
 ![Tickler editor opened directly from the report](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/lesson-demo-hrm-hrk05.png)
 
 [Read the HRM list and open a report](Hospital-reports) · [Where is the previous version of an HRM report?](Tip-earlier-report) · [Send a message or assign a tickler](Messages-and-ticklers)
+
+## Check the result and finish
+
+Reopen the dated report and search for the saved description. Leave the original report available.
+
+[Return to the day sheet](Tip-back-to-schedule) · [Log out](Your-first-day#log-out)

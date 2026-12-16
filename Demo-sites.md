@@ -2,6 +2,10 @@
 
 [Home](Home) / [All topics](Contents) / [Guided demos](Guided-demos)
 
+**Before you start** · Two enabled practice sites and a booking with a known location.
+
+**[Sign in](Your-first-day#sign-in) to the [practice clinic](Practice-setup).** Choose the all-clinic view on **Schedule**. Write down the date, provider and time.
+
 Use a multi-site training login and a day with appointments at both locations. Our example has a provider at **SA**, a provider at **SB** and a booking we'll move. Leave the date and group unchanged throughout.
 
 ## 1. Compare the views
@@ -45,3 +49,9 @@ Return to the day sheet and choose **SA**. Its provider now has one visible book
 Finish by putting the practice appointment back at its original site.
 
 [Add a clinic to the site list](Satellite-sites) · [Which clinic is this window using?](Site-filters) · [Why is a booking visible only under all clinics?](Tip-which-site)
+
+## Check the result and finish
+
+Return to the starting site and check the same slot. A filter change alone leaves the booking where it was.
+
+[Return to the day sheet](Tip-back-to-schedule) · [Log out](Your-first-day#log-out)

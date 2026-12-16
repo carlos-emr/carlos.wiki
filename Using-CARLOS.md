@@ -2,6 +2,8 @@
 
 [Home](Home) / [Getting started](Getting-started) / [Screenshots by task](Screenshot-capture-queue)
 
+**Starting here?** [Sign in with your own account](Your-first-day#sign-in), then check the name beside the power button. [Try the route in pictures](Demo-first-session).
+
 **[Quick tips](Quick-tips)** · [Why is my appointment missing?](Tip-missing-appointment) · [Where did the eForm go?](Tip-saved-eform) · [What do the schedule letters mean?](Tip-schedule-letters)
 
 **[Customization handbook](Customization-handbook)** · [Turn a PDF into an eForm](Import-a-blank-PDF) · [Make a note template](Encounter-templates) · [Set up a provider’s week](Build-a-provider-schedule) · [Make a report](Create-a-report-template)
@@ -45,7 +47,7 @@
 
 ## Learn by trying a task
 
-- [34 guided demos for your practice clinic](Guided-demos)
+- [55 guided demos for your practice clinic](Guided-demos)
 - [Download the practice files](Practice-files)
 - [Build and test your first eForms](eForm-workshop)
 - [Twelve reports you can run in a practice clinic](Report-cookbook)

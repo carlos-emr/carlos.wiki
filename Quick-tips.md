@@ -4,9 +4,19 @@
 
 If you know what you’re looking for but can’t quite remember where it lives, start with the question that sounds familiar.
 
-[Did CARLOS save that change?](Downtime-and-return-to-service) · [Get help](Help-and-support)
+[First sign-in](Your-first-day) · [Did CARLOS save that change?](Downtime-and-return-to-service) · [Get help](Help-and-support)
 
 [Where did that chart open?](Tip-chart-window) · [Why is that notice still on Schedule?](Tip-expiry)
+
+## Sign in and find your schedule
+
+- [What address, username and PIN do I need?](Tip-sign-in-details)
+- [I just signed in. Why are there three password boxes?](Tip-password-prompt)
+- [Sign in came back while I was working. Did it save?](Tip-sign-in-returned)
+- [I’m signed in. Why is the grid empty?](Tip-empty-day)
+- [How do I get back to the day sheet?](Tip-back-to-schedule)
+- [Where has the Administration link gone?](Tip-missing-menu)
+- [Why didn’t Today take me back to my booking?](Tip-calendar-date)
 
 ## On the schedule
 
@@ -73,3 +83,22 @@ The letters in a patient row are a second set of shortcuts. This is a grey cance
 - [Where did the PDF go after Add to Documents?](Tip-eForm-PDF)
 
 [Work through a full example](Guided-demos) · [Browse the pictures](Screenshot-capture-queue)
+
+## Search and save
+
+- [Why can’t I find Jo from the pictures?](Tip-missing-Jo)
+- [Why does Chart No find nothing for 3017?](Tip-two-numbers)
+- [Which search box is for a patient?](Tip-two-search-boxes)
+- [I clicked a button. How do I check what changed?](Tip-check-a-save)
+- [Is the text in the editor a saved note?](Tip-draft-or-note)
+
+## Files, reports and support
+
+- [The heading is there. Where did the rows go?](Tip-empty-table)
+- [My colleague sees two rows. Why do I see one?](Tip-empty-report)
+- [Why did I get a setup screen instead of a PDF?](Tip-print-view)
+- [Is my download also on the chart?](Tip-download-location)
+- [The file picker wants a ZIP. Should I extract it?](Tip-file-choice)
+- [My report upload stopped. Was anything added?](Tip-report-upload)
+- [How can one form name appear four times?](Tip-forms-one-title)
+- [Where do I find the build number for support?](Tip-build-number)

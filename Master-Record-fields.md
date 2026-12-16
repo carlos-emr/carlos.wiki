@@ -57,3 +57,21 @@ Where enabled, waiting list fields hold a list name, note and referral date. **S
 - [Use a card reader in patient search and registration](Health-card-reader)
 - [Look up activity on a single Master Record](Chart-audit-view)
 - [Reassign charts to another provider by last name](Update-patient-provider)
+
+## Follow the fields from top to bottom
+
+On **M**, choose **Show all fields** if a field seems to be missing. Jo’s record has entries where Ari’s is still blank.
+
+![Jo’s field labels and populated values with Show all fields active](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/learn11-master-record-fields-jofields.png)
+
+![The expanded display on the newly registered practice record](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/learn11-master-record-fields-arifields.png)
+
+**Edit** turns the entries into a form. The top holds names and contact information. Continue down for the other sections. You don’t have to save to look around.
+
+![The top of the Master Record editor](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/learn11-master-record-fields-changetop.png)
+
+![The same form farther down the page](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/learn11-master-record-fields-changemiddle.png)
+
+![The end of the editor with Update Record and the output controls](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/learn11-master-record-fields-changeend.png)
+
+**Back** and **Update Record** do different jobs. If you changed anything you intend to keep, choose **Update Record** and reopen the record to check it. [See the extension and address history](Demo-contact-history).

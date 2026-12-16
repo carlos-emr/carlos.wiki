@@ -2,6 +2,8 @@
 
 [Charts and notes](Patient-chart-and-encounters) / [Display settings](Chart-display-and-ChartSpace)
 
+[See the whole chart and both side columns](Chart-map) · [Find an earlier entry without typing](Demo-note-lists) · [Check draft and saved text](Tip-draft-or-note)
+
 **Practice demo** · [Compare the flat list and folders in two accounts](Demo-document-folders)
 
 Look just below the white editor in the middle of the chart. Hover over an icon until its label appears. The labels are particularly useful if your account has fewer buttons than the picture.

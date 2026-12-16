@@ -2,6 +2,10 @@
 
 [Home](Home) / [All topics](Contents) / [Guided demos](Guided-demos)
 
+**Before you start** · Document editing access and a disposable two-page copy.
+
+**[Sign in](Your-first-day#sign-in) to the [practice clinic](Practice-setup).** Open the sample through **M → Documents**.
+
 A first highlight, a second edit and now three rows in **Documents**. Here's how we kept track of them with a two-page practice PDF.
 
 ## 1. Look at the original
@@ -69,3 +73,9 @@ These are the two pages of the last saved file. The second save left the bytes o
 **If a confirmation doesn't appear**, look in Documents before submitting again. Compare the newest title, time and contents. A highlight leaves the underlying content readable. It can't be used for redaction.
 
 [Mark up a PDF and keep the original](Annotate-a-document) · [Change a document’s description or replace its file](Document-details) · [Documents and faxes](Documents-and-faxes)
+
+## Check the result and finish
+
+Reopen both titles. Check the mark on the expected page of the copy and compare the original.
+
+[Return to the day sheet](Tip-back-to-schedule) · [Log out](Your-first-day#log-out)

@@ -56,3 +56,15 @@ The blue **Add Encounter Note** shortcut on a row opens **Edit Tickler Note**. T
 - [Give a tickler a date and a reusable line of text](Tickler-shortcuts)
 - [Which ticklers did Check All select?](Tickler-bulk-actions)
 - [How do I find yesterday’s completed ticklers?](Tip-completed-ticklers)
+
+## Which date did the search actually use?
+
+Look again after you leave the date field. In this attempt, both **From** and **To** ended up at December 21. The December 23 task could never appear in that one-day range.
+
+![Empty practice list with both ends of the date range set to December 21](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/learn11-follow-up-and-team-coverage-onedate.png)
+
+We opened the search again, checked the end date, searched and typed the surname in the smaller box. The date of the message and the service date are different.
+
+![Search with the later end date and one matching task](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/learn11-follow-up-and-team-coverage-tmonly.png)
+
+[See all three searches side by side](Demo-task-search).

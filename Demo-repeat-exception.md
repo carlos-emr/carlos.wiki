@@ -2,6 +2,10 @@
 
 [Home](Home) / [All topics](Contents) / [Guided demos](Guided-demos)
 
+**Before you start** · An empty provider column, one fictional person and schedule editing access.
+
+**[Sign in](Your-first-day#sign-in) to the [practice clinic](Practice-setup).** Choose **Schedule** and mark three free dates.
+
 Three dates, one note to change. We made this booking in the practice clinic to see what happens when someone opens just the February appointment from **Schedule**.
 
 ## Start near the end of a month
@@ -53,3 +57,9 @@ We opened each date again from the schedule. On a busy day the blocks can look i
 The stored list also contained exactly three bookings. Only the middle note changed. This check covers **Update** on an individual booking. For a second view of the dates, open the same patient's [Appointment History](Demo-booking-history). Check the date range there before looking for a missing day.
 
 [Repeat an appointment](Repeat-appointments) · [Why did the day sheet go from four to two?](Demo-booking-history) · [Change one day, leave the rest of the week alone](Schedule-exceptions)
+
+## Check the result and finish
+
+Reopen all three dates and compare the middle entry with both neighbours. The series remains in the practice calendar.
+
+[Return to the day sheet](Tip-back-to-schedule) · [Log out](Your-first-day#log-out)

@@ -2,6 +2,10 @@
 
 [Home](Home) / [All topics](Contents) / [Guided demos](Guided-demos)
 
+**Before you start** · A practice waiting-list entry, a spare slot and scheduling access.
+
+**[Sign in](Your-first-day#sign-in) to the [practice clinic](Practice-setup).** Open **M → Waiting List** for that fictional patient.
+
 Try this on a training schedule with one person on a [waiting list](Appointment-waiting-list) and a free time. In this example we keep the entry on purpose so you can see the two places CARLOS stores the result.
 
 ## Check an entry first
@@ -49,3 +53,9 @@ To finish the exercise use **Remove** on the list entry and confirm. Compare the
 Check the appointment history again. Leave the appointment controls alone while you’re working on the list.
 
 [Keep an appointment waiting list](Appointment-waiting-list) · [Why is someone still waiting after I booked them?](Tip-still-waiting) · [Find the next opening on a schedule](Find-an-open-appointment)
+
+## Check the result and finish
+
+Compare the appointment on the day sheet with the entry on the list. Record both outcomes before repeating.
+
+[Return to the day sheet](Tip-back-to-schedule) · [Log out](Your-first-day#log-out)

@@ -2,6 +2,10 @@
 
 [Home](Home) / [All topics](Contents) / [Guided demos](Guided-demos)
 
+**Before you start** · Operator access and a disposable server with a checked recovery copy.
+
+**Start on the receiving side.** Begin at the shell with [the upgrade comparison](Upgrade-comparison). Keep users out during package work. [Sign in](Signing-in-and-navigation) only when the operator releases the system for the workstation check.
+
 **Keep the clinic closed to new writes while an upgrade is unresolved.** Read the first error, make sure the package manager has finished, then check the installed state. A version number alone can be misleading.
 
 We used one isolated BC practice server for two successive checks on Ubuntu 26.04. The first stopped at simulation. In the second we deliberately paused the rehearsal after unpacking. There was no power failure or interrupted database operation. On a clinic server use the [normal upgrade](Upgrades-and-migration) with the complete, verified package set.
@@ -78,3 +82,9 @@ Our comparison kept the same row order on both sides.
 The filenames in this check refer to our own comparison files. CARLOS doesn't generate `documents.sha` or `counts` for you. Keep your own baseline with the rehearsal record. Check a permitted sign-in, a known record, a document and the clinic's configured services before allowing work to resume. For a host replacement, [test the move separately](Restore-rehearsal).
 
 [When an upgrade stops or checks fail](Upgrade-recovery) · [Upgrade CARLOS on Ubuntu](Upgrades-and-migration) · [Download and verify the Debian packages](Download-and-verify-packages) · [Check a backup on a second host](Restore-rehearsal)
+
+## Check the result and finish
+
+Recheck both package versions and service health before the workstation handover. These staged pauses belong in a rehearsal only.
+
+[Workstation checks](Workstation-checks)

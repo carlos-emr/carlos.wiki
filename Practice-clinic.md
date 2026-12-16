@@ -2,6 +2,12 @@
 
 [Home](Home) / [Getting started](Getting-started) / [Screenshots by task](Screenshot-capture-queue)
 
+**Start at the training sign-in page.** [Enter your own Username, Password and PIN](Your-first-day#sign-in). Check the account and date. You can follow the pictures without signing in. [Choose substitutes for Jo and Ari](Practice-records) before you try changes. Keep the training copy separate from live systems.
+
+![Empty training sign-in form](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/learn11-your-first-day-arrform.png)
+
+[Which demos can I try on this copy?](Practice-setup) · [Record your local names and numbers](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/examples/Practice-setup.pdf)
+
 Follow Jo through five small experiments. You can use the pictures on their own. To try the buttons yourself, use an isolated training copy with invented records, a training account and external delivery switched off. A signed practice entry stays in the record.
 
 [Find a time](#1-find-a-name-and-find-a-time) · [Phone history](#2-follow-a-phone-number) · [Note versions](#3-see-two-versions-of-the-same-note) · [Tickler dates](#4-make-a-reminder-disappear-and-bring-it-back) · [Print options](#5-put-two-dates-in-the-print-window)
@@ -122,7 +128,7 @@ Click the little printer beside **CPP**. Only that printer turns green. The circ
 
 ## Ready for a longer example?
 
-- [34 guided demos for your practice clinic](Guided-demos)
+- [55 guided demos for your practice clinic](Guided-demos)
 - [Download the practice files](Practice-files)
 - [Follow a reference from a blank slip to a filed PDF](Demo-desk-slips)
 - [Take the middle sheet out of a three-page scan](Demo-scan)

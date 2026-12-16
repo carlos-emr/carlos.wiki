@@ -2,6 +2,8 @@
 
 [Home](Home) / [Reporting](Reporting-and-data-quality) / [Clinic administration](Clinic-administration)
 
+[Search for a title and export the two rows](Demo-template-search) · [Check an upload that stopped](Tip-report-upload) · [Run a query without installing a template](Demo-local-pair)
+
 A colleague gives you the name of a report. Where do you type it? Open **Administration → Reports → Report by Template**. Use the **Search** box above the list. If the name doesn’t turn up, change **Group** to **All Templates** and try again.
 
 ![Template Library with Group set to All Templates, a Search field and one local test report](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/templates.png)

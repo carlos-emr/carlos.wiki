@@ -2,7 +2,7 @@
 
 [Home](Home) / [Getting started](Getting-started) / [First day](Your-first-day)
 
-**More than one record open?** [Check which window has the chart, master record or day sheet](Tip-chart-window).
+[Try a complete session](Demo-first-session) · [Check a password prompt](Tip-password-prompt) · [Find an open window](Tip-chart-window)
 
 ## Open your workspace
 
@@ -10,10 +10,43 @@
 
 *Use the address supplied by the clinic. · Beta11 demo*
 
-1. Use the secure clinic address provided by your administrator. Check the site name before entering anything. Stop and contact support for an unexpected certificate or sign-in page.
-2. Enter your own **Username**, **Password** and **PIN**, then choose **Sign in**. Complete a required password change or second-factor prompt privately. If the account is locked, ask the [account administrator](Accounts-roles-and-access) for help.
-3. Check your name in the upper menu. On the schedule, check the date, group and provider heading before opening an appointment. **Today** returns to the current day. The date opens a calendar. **Month** shows the monthly view.
-4. Use **Search** for a known patient or the links on a booked appointment. Recheck the patient and a second identifier in every window. Finish edits and confirm the save before switching patients.
+Open the clinic’s usual CARLOS address. A new workstation may have both a training shortcut and a live one. Check the address with your clinic if you’re in doubt. Stop at an unexpected site or certificate warning.
+
+**Username** is your sign-in name. Enter your **Password** in the middle box. Move to **PIN** at the bottom. Tab moves between the three boxes. The eyes beside the private fields can expose what you’ve typed. Keep those values private.
+
+![Focus on the third field, PIN, below Password](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/learn11-signing-in-and-navigation-arrpin.png)
+
+Choose **Sign in** once. [If the account is unavailable](Tip-sign-in-details), ask the clinic administrator for help.
+
+## What appears after Sign in
+
+You may land directly on the day sheet. On the new installation we also saw **Change your password**. It appeared after we submitted our initial credentials.
+
+![Change your password on the first visit to a newly installed practice system](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/learn11-signing-in-and-navigation-firstprompt.png)
+
+Enter the password you just used in **Enter your Old Password**. Use **Choose a New Password** for the replacement. Check the requirements on your own screen. Type the new value again under **Confirm your New Password** and choose **Update**.
+
+![The three empty password fields, requirements, match indicator and Update](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/learn11-signing-in-and-navigation-firstfields.png)
+
+If Sign in returns, use the new password. If the change doesn’t complete, leave the private fields out of screenshots and [ask your clinic administrator](Tip-password-prompt).
+
+Some sites ask for a verification code. Use the method set up for your own account. The temporary code belongs on that prompt. Keep the original PIN field for your CARLOS PIN.
+
+## Check the workspace
+
+Read the name beside the power symbol, then **Group** below it.
+
+![The account above the provider field and selected group](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/learn11-signing-in-and-navigation-deskwho.png)
+
+Next, look across the page for the date. The provider heading sits just above the grid. **Today** returns to the current date. The date opens a small calendar.
+
+![The December 22 day sheet with menu, date, shortcuts and provider name](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/learn11-signing-in-and-navigation-deskmenu.png)
+
+Click a menu label such as **Search**. In this run it opened a second window. Closing the empty search window left us on the same day.
+
+![Day sheet visible again after closing Patient Search](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/learn11-signing-in-and-navigation-welcomereturn.png)
+
+[What all the buttons do](Schedule-controls) · [Which window is which](Window-map)
 
 ## Find a work area
 
@@ -38,6 +71,12 @@ The English day sheet offers these shortcuts when the browser passes the key com
 
 Some installations open a window while others keep the section in the current workspace. If a click appears to do nothing, check for another window and your browser’s site-specific popup notice before repeating an action. For an absent menu, check access and clinic configuration.
 
+## Does the menu stay on the screen?
+
+In **Provider Preferences → Display & UI**, look at **Schedule Navigation**. Here you can see the choices for Popups, Tabs and Same tab with schedule menu. Check the current setting first. [Compare all three ways back](Window-map).
+
+![Provider Preferences with Display and UI open below the schedule and consultation sections](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/learn11-signing-in-and-navigation-prefslayout.png)
+
 ## Change a personal preference
 
 Choose your name (**Edit your personal setting**). In **Schedule & Appointments**, review start and end hours, slot interval, group and weekend visibility. Choose **Save All Preferences** and reopen the schedule. A personal display change does not create provider availability. For bookable hours use [Schedule Setting](Clinic-configuration).
@@ -51,5 +90,9 @@ Choose your name (**Edit your personal setting**). In **Schedule & Appointments*
 ## Leave a shared computer
 
 Confirm any outstanding saves, close patient windows and use **Log Out** at the upper right. Check that the sign-in page returns. Lock the workstation when stepping away. Closing a tab alone may leave the account available to the next person.
+
+![Log Out highlighted beside the account name](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/learn11-your-first-day-welcomeout.png)
+
+![Sign in is visible again and the day sheet has gone](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/learn11-your-first-day-welcomeend.png)
 
 [Common problems](Common-problems) · [Privacy and audit](Privacy-and-audit) · [Help](Help-and-support)

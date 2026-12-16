@@ -20,6 +20,13 @@ To see the clinic work behind a feature, use [Using CARLOS](Using-CARLOS). If yo
 
 **Try a focused change** · [Trace the installer email question](Package-build-and-validation#why-did-the-installer-skip-the-email-question) · [Follow the report export](Developer-report-export) · [Find every use of a screenshot](Developer-guide-screenshots#find-every-guide-using-a-screenshot)
 
+## Repeat a documentation check
+
+1. [Build the three training states](Developer-training-install) and identify the package in About.
+2. [Run the four selected browser checks](Developer-screen-tests) on the appropriate province.
+3. [Compare actual PDF and CSV files](Developer-verify-downloads) with the screen that produced them.
+4. [Review the route from Home](Developer-review-route) and confirm saved results after reopening.
+
 ## In this guide
 
 These guides cover a change from local setup through review and release.

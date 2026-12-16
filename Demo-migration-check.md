@@ -2,6 +2,10 @@
 
 [Home](Home) / [All topics](Contents) / [Guided demos](Guided-demos)
 
+**Before you start** · A disposable blank receiver, operator access and a fictional source bundle.
+
+**Start on the receiving side.** Start with [the migration handover](Migration-handover). **Keep the destination closed to sign-ins until import and verification are complete.** [Sign in](Signing-in-and-navigation) only when the operator releases the system for the workstation check.
+
 **Experimental • Ontario • Ubuntu 26.04 • beta 11 candidate • carlos-ctl 1.5.2**
 
 What should you expect between “we have the backup” and “the schedule opens”? We ran the packaged importer in an isolated container, using a fictional OSCAR19 source and a newly installed, empty CARLOS database. They were separate databases on the same disposable host. For commands and prerequisites, keep the [migration guide](Migrating-from-OSCAR19) beside this walkthrough.
@@ -91,3 +95,9 @@ We used the generated migration administrator through the normal first sign-in a
 **Keep the cutover on hold** if a required account or file hasn't been accounted for. Our practice report flagged an account without an active role and an expired login. The administrator's session says nothing about either person's access. Review the roles report, check the permitted accounts individually and retain the original archive and recovery point. This exercise stopped before clinic cutover or cleanup.
 
 [What must arrive before an OSCAR19 import?](Migration-handover) · [Migrate from OSCAR19 to CARLOS](Migrating-from-OSCAR19) · [Check a backup on a second host](Restore-rehearsal)
+
+## Check the result and finish
+
+Keep the source and verification results. Release the rehearsal only for the checks shown here, then sign out. Do not switch production traffic.
+
+[Workstation checks](Workstation-checks)

@@ -2,6 +2,8 @@
 
 [Home](Home) / [Office staff](Office-staff) / [Find a tickler](Follow-up-and-team-coverage)
 
+**Looking for something already there?** [Compare the three lists](Demo-three-lists) · [Find two message attachments](Demo-message-search) · [Use the two Tickler searches](Demo-task-search)
+
 Use **Msg** for a conversation. A **tickler** keeps a specific action visible by assignee, date, priority and status. For example, a colleague might answer a question about an appointment in a message while the task to confirm its new time remains open.
 
 ## Send a patient-related message

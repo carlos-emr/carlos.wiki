@@ -1,6 +1,10 @@
-# 34 guided demos for your practice clinic
+# 55 guided demos for your practice clinic
 
 [Home](Home) / [All topics](Contents)
+
+<a name="34-guided-demos-for-your-practice-clinic"></a>
+
+**[Start with a full sign-in and sign-out](Demo-first-session)** · [Pick a starting point](Practice-setup) · [Choose two fictional records](Practice-records) · [Print the practice sheet](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/examples/Practice-setup.pdf)
 
 <a name="24-guided-demos-for-your-practice-clinic"></a>
 
@@ -8,16 +12,29 @@
 
 Choose one window you know and follow the example into the next one. Every name, file and payment is fictional. You can read the pictures without signing in. Use a disposable training copy for any changes.
 
-[Server](#at-the-server) · [Front desk](#at-the-front-desk) · [Chart and Inbox](#in-the-chart-and-inbox) · [Forms and reports](#at-the-printer-and-in-reports) · [Billing and transfers](#billing-and-transfers)
+[Sign in](#start-with-sign-in) · [Server](#at-the-server) · [Front desk](#at-the-front-desk) · [Chart and Inbox](#in-the-chart-and-inbox) · [Forms and reports](#at-the-printer-and-in-reports) · [Billing and transfers](#billing-and-transfers)
 
 **Just getting oriented?** [Follow Jo from Schedule to eChart](Patient-visit-walkthrough) or [try your first search](Your-first-day).
 
 <a name="twelve-things-to-try-in-a-practice-clinic"></a>
 
+## Start with sign-in
+
+| Try this | Look for |
+| --- | --- |
+| [From the sign-in page back to Sign in](Demo-first-session) | Check your name, open Search and return to the sign-in screen. No patient record needed. |
+| [Add Jo and Ari to an empty practice list](Demo-practice-pair) | Create two fictional records and keep their local numbers for the other demos. |
+| [One birthday, two names and a single number](Demo-two-names) | Try a date of birth and then a demographic number. Compare the matches. |
+
 ## At the front desk
 
 | Try this | Look for |
 | --- | --- |
+| [Jump two weeks and find your way back](Demo-calendar-hop) | Read the date before and after changing the number of weeks. |
+| [Why are two names showing under a count of one?](Demo-cancelled-row) | Toggle the cancelled row and compare the count over the column. |
+| [Block a practice slot, then open it again](Demo-time-block) | Reopen a blocked time and check whether the slot is available again. |
+| [Which extension was on the record yesterday?](Demo-contact-history) | Compare the saved number with an older entry. |
+| [Try both Add links and leave the contact list unchanged](Demo-contact-cancel) | Distinguish personal and professional contacts by the fields on each added row. |
 | [I closed the window after Cut. Where did my booking go?](Demo-cut-recovery) | Compare an abandoned Paste with a move that was saved. |
 | [Does an edit change the whole series?](Demo-repeat-exception) | Open three dates after changing the middle booking. |
 | [A staff change on the schedule. What else changed?](Demo-staff-change) | Check provider associations, bookings, ticklers and the log separately. |
@@ -33,6 +50,12 @@ Choose one window you know and follow the example into the next one. Every name,
 
 | Try this | Look for |
 | --- | --- |
+| [An empty document list and three notes underneath](Demo-note-lists) | Change a document filter and check which rows stay in the note list. |
+| [Inbox, Msg or Tickler? Open all three from one schedule](Demo-three-lists) | Compare the headings and search boxes in the three windows. |
+| [Find a message and count its attachments](Demo-message-search) | Match a subject to the files in that message. |
+| [Two Search controls in Tickler Manager](Demo-task-search) | Compare a date search with a text filter on the results. |
+| [Five documents, then three, then none](Demo-document-filters) | Change the type, then the status. Restore the original list. |
+| [Which page will rotate in Incoming Docs?](Demo-page-preview) | Identify the selected page before trying a rotation on a practice file. |
 | [Who sees a forwarded item?](Demo-forwarded-item) | Compare sender and recipient queues after forwarding. |
 | [Where did my tickler go when I switched clinics?](Demo-two-sites) | Match a reminder across clinic and assignee filters. |
 | [Which copy did I just annotate?](Demo-annotated-copy) | Find the original PDF and two saved edits. |
@@ -52,6 +75,11 @@ Choose one window you know and follow the example into the next one. Every name,
 
 | Try this | Look for |
 | --- | --- |
+| [Four saved forms, one filed document](Demo-find-a-form) | Compare a saved instance with its copy under Documents. |
+| [From eleven saved forms to three and back](Demo-form-groups) | Follow the group selection as the number of visible forms changes. |
+| [Make a row disappear and bring it back](Demo-filter-rows) | Clear a table filter and recover the rows that disappeared. |
+| [Run the same report on two training copies](Demo-local-pair) | Use the built-in report on Ontario and BC with different local record numbers. |
+| [Find the existing template and check the CSV](Demo-template-search) | Find a template already on the server and compare a five-column export. |
 | [Will an older eForm still open?](Demo-older-form) | Try one template in two practice clinics. |
 | [Which letter did the template change?](Demo-letter-change) | Compare the last line on two stored letters. |
 | [Check the copies of E-21](Demo-receipt-check) | The saved receipt, print layout and stored PDF. |
@@ -68,6 +96,8 @@ Choose one window you know and follow the example into the next one. Every name,
 
 | Try this | Look for |
 | --- | --- |
+| [Two ways to check an empty Ontario invoice list](Demo-ontario-filters) | Compare Billing History with an invoice report for the same person. |
+| [How did one BC invoice become three?](Demo-bc-filters) | Compare the invoice list before and after changing the filters. |
 | [Follow Ontario invoice 25](Demo-ontario-return) | Find the unpaid amount and the saved local edit. |
 | [Match a BC payment](Demo-bc-remittance) | Compare the office number, sequence and two downloads. |
 | [Find the missing PDF](Demo-transfer-inventory) | A completed test import with one file missing from the handoff. |

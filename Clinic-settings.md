@@ -60,3 +60,7 @@ For an installation or upgrade, finish with the [workstation comparison](Worksta
 
 - [Review access and handle a privacy concern](Privacy-and-audit)
 - [Review converted phone and fax numbers](Phone-and-fax-review)
+
+## From account setup to a working schedule
+
+- [A provider, a sign-in and a role for the same person](Staff-account-map)

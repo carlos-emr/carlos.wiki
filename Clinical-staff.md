@@ -2,6 +2,8 @@
 
 [Home](Home) / [Using CARLOS](Using-CARLOS) / [Screenshots by task](Screenshot-capture-queue)
 
+**Starting here?** [Sign in with your own account](Your-first-day#sign-in), then find a fictional record and choose **E** for the eChart. [Try the route in pictures](Demo-first-session).
+
 [Compare two dates](Tip-two-dates) · [Find an older form](Tip-older-form) · [Try the tracker](Demo-tracker)
 
 Click **E** beside the name on the schedule. The middle of the eChart is for notes. Down either side you’ll see coloured headings. Try clicking the heading itself to see what’s on file. On many sections, the small **+** beside it opens a new entry instead.
@@ -68,3 +70,7 @@ The [Inbox](Laboratory-results-and-reports) and [Tickler Manager](Follow-up-and-
 - [Put Rx favourites into groups](Rx-favourite-groups)
 - [What does the asterisk on an Rx card open?](Rx-examples)
 - [Switch views in the Rx profile and leave an action unfinished](Rx-profile-views)
+
+## Look around an open chart
+
+- [Read the eChart one area at a time](Chart-map)

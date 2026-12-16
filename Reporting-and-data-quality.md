@@ -2,6 +2,12 @@
 
 [Home](Home) / [Clinic administration](Clinic-administration) / [Prevention reminders and reports](Recall-and-annual-review)
 
+**New to reports?** Open **Report** above the day sheet. That opens the **Report List**. For [the two-person exercise](Demo-local-pair), choose **Demographic Report Tool**. For the [template library](Demo-template-search), start in **Administration** instead.
+
+![Report on the schedule menu](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/learn11-reporting-and-data-quality-navtoreport.png)
+
+![Report List under the main menu with the Demographic Report Tool link](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/learn11-reporting-and-data-quality-bucketreport.png)
+
 [Try the dashboard](Demo-dashboard) · [Check a row count](Tip-report-counts)
 
 Turn the question into something the team can check. “How many patients were seen last month?” needs a definition of a completed visit, the sites and providers included, the date field being counted and whether two visits by one person count once or twice.

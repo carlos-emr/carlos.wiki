@@ -55,3 +55,24 @@ The proposed target is at least nine destinations in 30 seconds each without hin
 - Check repository links at the revision they name. Link release-dependent details to a specific revision and use [the validation record](Validation-record) for scope and known gaps.
 
 [GitHub sidebar and footer](https://docs.github.com/en/communities/documenting-your-project-with-wikis/creating-a-footer-or-sidebar-for-your-wiki) · [Collapsible sections](https://docs.github.com/en/get-started/writing-on-github/working-with-advanced-formatting/organizing-information-with-collapsed-sections)
+
+## Check the sign-in routes
+
+Start at [Home](Home) with no article open. Follow the visible links in each row. Confirm the destination heading, then try the first instruction on a training copy if you have the required access. A browser link check ends at the heading.
+
+| Starting link | What to find |
+| --- | --- |
+| [First five minutes](Your-first-day) | Find the three sign-in fields before a schedule appears. |
+| [Getting started](Getting-started) | Open [Sign in and navigate](Signing-in-and-navigation) and find the password prompt. |
+| [Guided demos](Guided-demos) | Try [one complete session](Demo-first-session) without choosing a record. |
+| [Guided demos](Guided-demos) | Find [two local searches](Demo-local-pair) without installing a template. |
+| [Front desk](Office-staff) | Compare the [search criteria](Search-criteria). |
+| [Chart](Clinical-staff) | Locate the [chart map](Chart-map). |
+| [Inbox](Laboratory-results-and-reports) | Find the [search panel](Inbox-search-panel). |
+| [Forms and eForms](Forms-and-eForms) | Compare [the document entry choices](Document-entry-choices). |
+| [Billing](Billing-and-payments) | Choose the [matching province](Billing-by-province). |
+| [Server](System-administration) | Find the [first checks after installation](After-installation). |
+| [Clinic settings](Clinic-settings) | Find the [account and provider links](Staff-account-map). |
+| [Developers](Developer-guide) | Locate [the four browser checks](Developer-screen-tests). |
+
+[Print the review sheet](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/examples/Guide-review.pdf) · [Repeat the review](Developer-review-route)

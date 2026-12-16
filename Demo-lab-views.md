@@ -2,6 +2,10 @@
 
 [Home](Home) / [All topics](Contents) / [Guided demos](Guided-demos)
 
+**Before you start** · A test report already linked to a fictional chart and access to results.
+
+**[Sign in](Your-first-day#sign-in) to the [practice clinic](Practice-setup).** Choose **Inbox**. Use the pictured fixture if manual entry isn’t available.
+
 Use the [two-row practice report](Create-a-lab-result). The aim is to follow one date from a report to a chart view and back again. All of the values in these pictures are fictional.
 
 ## Match the practice setup
@@ -45,3 +49,9 @@ Return to **Grid Display** and read the notice above the values. CARLOS builds t
 ![The full Grid Display notice above the dated entries](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/lesson-create-a-lab-result-lm23.png)
 
 [Where does a manually entered lab result go?](Create-a-lab-result) · [Look at one result across dates](Cumulative-results) · [Find and change a measurement mapping](Lab-mapping)
+
+## Check the result and finish
+
+Match the original reference and date in each view. Leave the example unchanged for another reader.
+
+[Return to the day sheet](Tip-back-to-schedule) · [Log out](Your-first-day#log-out)

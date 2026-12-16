@@ -2,6 +2,10 @@
 
 [Home](Home) / [All topics](Contents) / [Guided demos](Guided-demos)
 
+**Before you start** · Two enabled training sites, a practice provider and a dated task.
+
+**[Sign in](Your-first-day#sign-in) to the [practice clinic](Practice-setup).** Start in **Tickler**. Write down the original site and assignee.
+
 The clinic selector can change the list of names you can choose. A row disappearing from a filtered list doesn't establish that it has been reassigned. We followed **MRP-A** across two clinic filters in a multisite practice copy. A second task, **MRP-B**, made it easy to spot a switch.
 
 ## Start with the name in the composer
@@ -56,3 +60,9 @@ Opening the two recipient rows led back to the corresponding training records. T
 If a colleague sees the row and you can't, start with the saved assignee and compare the filters in both windows. Avoid creating a second reminder just to make one appear in your current list.
 
 [Find a tickler, its attachments and its notes](Follow-up-and-team-coverage) · [Send a message or assign a tickler](Messages-and-ticklers)
+
+## Check the result and finish
+
+Compare the same task under both site choices. Restore the starting site and filters before you leave.
+
+[Return to the day sheet](Tip-back-to-schedule) · [Log out](Your-first-day#log-out)

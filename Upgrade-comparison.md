@@ -74,6 +74,8 @@ Compare the last successful entries in both `db-info` outputs and check for fail
 
 Here the three rows of `paste counts after` are demographics, appointments and providers in that order. These filenames belonged to our comparison, so use your own evidence. A count can stay the same while an individual record changes.
 
+[Read a service check line by line](Read-the-service-check) · [Compare before and after](Receiver-checks)
+
 ## Last check · work from a workstation
 
 Open an existing booking, saved entry and previously stored PDF under a named account. Compare a familiar report with the same filters and dates. The pictures below show the **Ontario workstation example** used to illustrate this part of the sheet.

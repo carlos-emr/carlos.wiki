@@ -2,6 +2,10 @@
 
 [Home](Home) / [All topics](Contents) / [Guided demos](Guided-demos)
 
+**Before you start** · Two isolated form libraries, a fictional chart on each and import access.
+
+**[Sign in](Your-first-day#sign-in) to the [practice clinic](Practice-setup).** Download the [complete Desk mark ZIP](Practice-files#try-a-transfer-or-a-setup-check) and keep it zipped for **Import**.
+
 Try a small form you can recognize at a glance. **Desk mark** has a green header, a chart name supplied by CARLOS and a code you enter yourself. It uses two conventions from older forms, the `oscarDB="patient_name"` field and the `${oscar_image_path}` image reference described [in the image guide](eForm-images).
 
 We imported a newly written ZIP into two separate beta 11 practice clinics. This checks the form library. For a database and its existing answers, use the [migration checks](Migrating-from-OSCAR19).
@@ -55,3 +59,9 @@ We saved `Maple 14` under a different subject, closed the window and found the f
 **What did the ZIP carry?** The layout and its bundled image. The saved answer stayed with its chart. This example exercises one field binding and an image. A form that also loads scripts, references other forms or asks for a particular measurement needs its own check. Keep the old saved instance available for comparison.
 
 [Try an older eForm on a CARLOS training chart](Test-an-imported-eForm) · [Where did the form background go?](eForm-images) · [My form looks right on screen. What about the PDF?](eForm-print-checks) · [One reference, a saved form and a PDF](Demo-receipt-check)
+
+## Check the result and finish
+
+Find the template and its image at the destination. Check the previously saved response on the source chart separately.
+
+[Return to the day sheet](Tip-back-to-schedule) · [Log out](Your-first-day#log-out)

@@ -2,6 +2,10 @@
 
 [Home](Home) / [All topics](Contents) / [Guided demos](Guided-demos)
 
+**Before you start** · Administrator access, two spare providers and fictional linked items.
+
+**[Sign in](Your-first-day#sign-in) to the [practice clinic](Practice-setup).** Open **Administration → User Management** in a resettable practice copy. Follow the pictures on any shared installation.
+
 The name on a master record, the column holding an appointment and the person assigned a tickler are three different places to look. We used separate practice examples to make each one visible. None of these screens alone can confirm a complete staff transfer.
 
 ## Identify the record first
@@ -59,3 +63,9 @@ In **System Reports**, use the log report for the relevant provider and date ran
 A login entry can confirm a recorded event. It can't tell you where tomorrow's appointment is booked. For a handover, record the answers separately for **login access**, **provider association**, **future schedule** and **open assignments**.
 
 [Set up, change or close a staff account](Accounts-roles-and-access) · [Where did my tickler go when I switched clinics?](Demo-two-sites) · [Why did the day sheet go from four to two?](Demo-booking-history)
+
+## Check the result and finish
+
+Compare provider links, bookings and tasks independently. Keep the change history. Reset only the isolated exercise copy.
+
+[Return to the day sheet](Tip-back-to-schedule) · [Log out](Your-first-day#log-out)

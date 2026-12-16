@@ -2,6 +2,10 @@
 
 [Home](Home) / [All topics](Contents) / [Guided demos](Guided-demos)
 
+**Before you start** · Form access, the [three training templates](Practice-files#three-eforms) and one fictional chart.
+
+**[Sign in](Your-first-day#sign-in) to the [practice clinic](Practice-setup).** Open **M → Current eForms**.
+
 In this exercise Jo’s first copy goes to the west desk. A second goes east. Can you still find the first reference when you open a receipt for the second? Use the [training files](eForm-workshop) on one fictional chart.
 
 ## First slip
@@ -57,3 +61,9 @@ Open **Current eForms** and search for **E-21**. There are two entries with that
 ![Original slip still searchable by W-17](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/lesson-build-a-small-eform-westmatch.png)
 
 [Build and test your first eForms](eForm-workshop) · [Bring a value over from a different eForm](eForm-linked-values) · [File an eForm as a chart document](eForm-to-documents)
+
+## Check the result and finish
+
+Reopen the two slips by reference. The submitted instances remain on the chart for the [receipt check](Demo-receipt-check).
+
+[Return to the day sheet](Tip-back-to-schedule) · [Log out](Your-first-day#log-out)

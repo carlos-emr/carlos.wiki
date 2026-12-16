@@ -2,7 +2,11 @@
 
 [Home](Home) / [All topics](Contents) / [Guided demos](Guided-demos)
 
-**Two practice accounts · Ontario beta 11 candidate.** Jo’s name appears on a saved form and a PDF. Which one is behind the paperclip? Use a sender and an assignee who can both open Jo’s training record and the filed document. The long FAKE name belongs to the sender. The second account appears as **carlosdoc, doctor**.
+**Before you start** · Ontario beta 11 practice copy · Two training accounts in separate profiles, a shared fictional chart and a test file.
+
+**[Sign in](Your-first-day#sign-in) to the [practice clinic](Practice-setup).** Open **M → Tickler** as the sender. Use the other profile for the recipient.
+
+Jo’s name appears on a saved form and a PDF. Which one is behind the paperclip? Use a sender and an assignee who can both open Jo’s training record and the filed document. The long FAKE name belongs to the sender. The second account appears as **carlosdoc, doctor**.
 
 ## Sender · start in Jo’s Master Record
 
@@ -53,3 +57,9 @@ Click the **paperclip** on the task row. Check the reference **E-21** and **Rece
 **No row?** Check service date, assignee and [completed items](Tip-completed-ticklers). **A row but no usable file link?** Check the name under Manage Attachments and whether the same account can open the file under **Documents**. Ask the administrator about access if the document is unavailable there too.
 
 [Find a tickler, its attachments and its notes](Follow-up-and-team-coverage) · [Send a message or assign a tickler](Messages-and-ticklers) · [How do I find yesterday’s completed ticklers?](Tip-completed-ticklers)
+
+## Check the result and finish
+
+Check the paperclip under the intended recipient. The task and attachment remain after logout. Close both profiles.
+
+[Return to the day sheet](Tip-back-to-schedule) · [Log out](Your-first-day#log-out)

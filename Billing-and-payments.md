@@ -67,3 +67,10 @@ If the window closed unexpectedly, open the original invoice or batch again. Its
 **British Columbia**
 
 - [Create and reopen a private code in BC](BC-private-fees)
+
+## Read the provincial screens
+
+- [Start in the billing window your installation has](Billing-by-province)
+- [An invoice number, a payment period or a patient statement?](Ontario-report-chooser)
+- [Read a BC invoice row from left to right](BC-invoice-columns)
+- [Which BC screen will create this report?](BC-report-chooser)

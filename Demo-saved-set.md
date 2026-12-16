@@ -2,7 +2,11 @@
 
 [Home](Home) / [All topics](Contents) / [Guided demos](Guided-demos)
 
-**Reporting access · Ontario beta 11 practice clinic.** A report found Jo and Ari. The next time we ran the same search we got Jo alone. Was Ari still in the patient set? We kept the two record numbers so we could tell.
+**Before you start** · Ontario beta 11 practice copy · Reporting access and [two known local IDs](Practice-records).
+
+**[Sign in](Your-first-day#sign-in) to the [practice clinic](Practice-setup).** Choose **Report → Demographic Report Tool**. [Run the query without an upload](Demo-local-pair) first.
+
+A report found Jo and Ari. The next time we ran the same search we got Jo alone. Was Ari still in the patient set? We kept the two record numbers so we could tell.
 
 ## Choose the columns and the criteria
 
@@ -38,6 +42,10 @@ Back in the report tool, leave **EXAMPLE-** and both IDs in place. Use **Run Que
 
 Return to **Demographic Export**. **Desk pair** is still on the list. How many people does it contain?
 
+### Following along with different numbers?
+
+Use [the built-in report](Demo-local-pair) for the query and search for the set name in Demographic Export. The XML below deliberately fixes the two numbers in our original example. Don’t use that template to infer who is in your own set. [Find an already installed copy by title](Demo-template-search).
+
 ## Check the membership and CSV
 
 We used [this small report template](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/examples/desk-pair.xml) in **Report By Template**. It reads the two training IDs from the saved set and checks their current names against the prefix. It deliberately limits the output to these specific fictional records. On another database you may get no rows.
@@ -68,3 +76,9 @@ The set holds **record numbers**. The names and cities displayed here came from 
 **Seeing something else?** Check the exact set name, whether a previous set already used that name, the two IDs and the results limit. **Save Query** keeps search conditions. It serves a different purpose from saving the returned members.
 
 [Save a group of patients from a report](Patient-sets) · [Is a saved query the same as a patient set?](Tip-query-or-set) · [Twelve reports you can run in a practice clinic](Report-cookbook)
+
+## Check the result and finish
+
+Check the set name and query count separately. Restore any changed fictional surname. A saved set persists.
+
+[Return to the day sheet](Tip-back-to-schedule) · [Log out](Your-first-day#log-out)

@@ -2,6 +2,8 @@
 
 [Home](Home) / [Office staff](Office-staff) / [Appointments](Appointments-and-schedules)
 
+**Here for the practice clinic?** [Register Jo and Ari in pictures](Demo-practice-pair) or [try the five search criteria](Search-criteria) on an existing fictional record.
+
 Start with **Search**, even when the caller believes this will be their first visit. An existing record may use an earlier surname, a different spelling or a previous contact number. A duplicate can split results, medication history and follow-up.
 
 ## Find the Master Record

@@ -49,6 +49,20 @@ Under **Manage Attachments**, choose a category such as **Documents** or **Labs*
 
 On installations using Ocean, an integration can collect and archive queued attachments. Reopen the list to see what’s still queued.
 
+## Which list am I searching?
+
+Here’s the **Consultations** link on the schedule. On this installation the list opened below the main menu. Check **Team**, **Provider**, **Start**, **End** and **Include Completed**.
+
+![The Consultations link beside Msg and eDoc](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/learn11-referrals-and-consultations-navtocons.png)
+
+![Team, provider and period filters above the shared list](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/learn11-referrals-and-consultations-filtercons.png)
+
+![Multiple entries in the schedule’s consultation list](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/learn11-referrals-and-consultations-bucketcons.png)
+
+Here’s **M → Consultations** for Jo. The heading includes her name. This list has zero rows even though the wider list above has several. The two searches cover different records.
+
+![Consultation Requests for Jo with an empty result table](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/learn11-referrals-and-consultations-conslist.png)
+
 ## Find a request again
 
 Open **Consultations** on the schedule. Check the date basis before widening the range. A request made in December for an appointment in January can appear in different months depending on the date you picked.

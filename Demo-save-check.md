@@ -2,6 +2,10 @@
 
 [Home](Home) / [All topics](Contents) / [Guided demos](Guided-demos)
 
+**Before you start** · A sample booking, a disposable note and a separate training browser.
+
+**[Sign in](Your-first-day#sign-in) to the [practice clinic](Practice-setup).** Open the practice day sheet. Read the interruption example before trying any edits.
+
 An edit box still has your words in it. Has anything been saved yet? Here are two different answers from the Ontario beta 11 practice clinic.
 
 **For desk and chart users.** These were controlled interruptions on fictional records. If a real editor is still open with text you need, keep that window available. Use your clinic’s approved recovery process. You can follow the pictures without closing anything.
@@ -53,3 +57,9 @@ Read the last few words. A draft can end earlier than you remember if the latest
 **Where do I check later?** Open [Browse Notes](Browse-notes), find the entry by date and author and compare the end of the saved text. An editable draft, a saved revision and a signature are three separate things. [See a second example where the last words were missing](Note-locks-and-recovery).
 
 [Did CARLOS save that before the connection dropped?](Downtime-and-return-to-service) · [Recover an interrupted note without losing text](Note-locks-and-recovery) · [Find and print one encounter note](Browse-notes)
+
+## Check the result and finish
+
+Reopen the booking and the chart separately. Check the saved ending. Avoid repeating the interruption with real work.
+
+[Return to the day sheet](Tip-back-to-schedule) · [Log out](Your-first-day#log-out)

@@ -2,6 +2,10 @@
 
 [Home](Home) / [All topics](Contents) / [Guided demos](Guided-demos)
 
+**Before you start** · Registry and report access, a disposable chart and the sample rows shown below.
+
+**[Sign in](Your-first-day#sign-in) to the [practice clinic](Practice-setup).** Choose **E → Disease Registry**. Follow the pictures if your library differs.
+
 Use a disposable training record. Our example starts with three test codes and ends with one row in each of three statuses. The codes are there only to make the rows easy to follow.
 
 ## 1. Build a small example
@@ -51,3 +55,9 @@ Select the training **Provider**. Choose **Active** and click **Search**. Repeat
 Use **Clear** beside **Add** to remove the selected codes before building another search. The chart entries stay in place.
 
 [Find a registry entry and read its history](Disease-Registry) · [Make a reusable Disease Registry quick list](Registry-quick-lists) · [Why do I get three rows for one person?](Tip-report-counts)
+
+## Check the result and finish
+
+Compare each saved row with the report under the same selection. Changes to the practice chart can survive logout.
+
+[Return to the day sheet](Tip-back-to-schedule) · [Log out](Your-first-day#log-out)

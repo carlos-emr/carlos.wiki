@@ -2,6 +2,10 @@
 
 [Home](Home) / [All topics](Contents) / [Guided demos](Guided-demos)
 
+**Before you start** · Permission to edit personal macros and a sample report in a training Inbox.
+
+**[Sign in](Your-first-day#sign-in) to the [practice clinic](Practice-setup).** Open your name on the schedule and find **Lab Recall Macros**.
+
 In this training example the task is **Find the training packet**. Look for those words in Tickler Manager after the lab window closes. The comment on the report will say something different.
 
 ## Set up two recognizable pieces of text
@@ -47,3 +51,9 @@ Here's the same relationship on a different practice report, this time using **T
 [Follow the separate linked-task example](Lab-linked-ticklers).
 
 [Make a lab macro and check its two results](Lab-macros) · [Where did the Macros menu go?](Tip-missing-macro) · [How do I find yesterday’s completed ticklers?](Tip-completed-ticklers)
+
+## Check the result and finish
+
+Find the generated task by its practice text. Check both the saved macro and the task before removing any training shortcut.
+
+[Return to the day sheet](Tip-back-to-schedule) · [Log out](Your-first-day#log-out)

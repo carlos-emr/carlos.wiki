@@ -2,6 +2,10 @@
 
 [Home](Home) / [All topics](Contents) / [Guided demos](Guided-demos)
 
+**Before you start** · Incoming Docs access and [the whole practice PDF](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/examples/Office-packet.pdf).
+
+**[Sign in](Your-first-day#sign-in) to the [practice clinic](Practice-setup).** Open **Inbox → Incoming Docs** on the training queue.
+
 [Download the original three-page practice PDF](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/examples/Office-packet.pdf). The sheets have green, orange and blue headings. They all belong to the same fictional person. The coloured headings make it easy to spot a missing or reversed page.
 
 Use a training queue. Have the practice PDF placed in the **File** source for that queue using the clinic’s configured intake route. A document already saved in a chart will appear in a different list.
@@ -45,3 +49,9 @@ Select the second file. Its one sheet should be orange. Change **View as** to **
 ![PDF preview with just one orange sheet in the thumbnail column](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/lesson-demo-scan-scanpdfend.png)
 
 [Separate pages in Incoming Docs](Scan-and-separate) · [Use the shortcuts in Incoming Docs](Fast-document-entry) · [Documents and faxes](Documents-and-faxes)
+
+## Check the result and finish
+
+Count the pages in both outputs. Keep the unmodified local source for the next exercise.
+
+[Return to the day sheet](Tip-back-to-schedule) · [Log out](Your-first-day#log-out)

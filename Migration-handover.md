@@ -6,6 +6,8 @@
 
 An OSCAR19 transfer needs a database **and** its files **and** the settings that tell you how the source used them. Keep one set together, including the assessment and a record of when writes stopped. The CARLOS importer is **experimental**.
 
+[Compare the two servers](Receiver-checks) · [Print the comparison sheet](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/examples/Receiver-checks.pdf)
+
 ## At the sending end
 
 Record the source version, province, bundle reference, freeze time and time zone. Use one consistent point for the dump, its documents and the source comparison. Agree on a protected transfer and where the source will be retained.

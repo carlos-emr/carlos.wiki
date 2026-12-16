@@ -2,6 +2,8 @@
 
 [Home](Home) / [Your first five minutes](Your-first-day) / [Quick reference](Training-and-quick-reference)
 
+**Starting here?** [Sign in with your own account](Your-first-day#sign-in), then look for the small patient search box under **Schedule**. [Try the route in pictures](Demo-first-session).
+
 Jo has a record in our training clinic. You can get to three different places from the same search result without booking an appointment. Type the surname in the little search box on the schedule, then look beside Jo’s name.
 
 ![M, E and Rx beside Jo’s name in the schedule search result](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/quick-badges.png)
@@ -65,3 +67,11 @@ Here’s the top of the window after closing it. For an example with entries, se
 ![Compact Rx view with the Drug Name field and Reprint above the profile headings](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/tour-jo-compact-rx.png)
 
 If your search result is missing a shortcut, the [access guide](Accounts-roles-and-access) explains how roles affect what’s available.
+
+## Check the chart before you leave
+
+Here’s Jo’s full eChart after the later form exercises. The centre now holds several saved entries. The name in the upper left still identifies whose chart we’re viewing.
+
+![Jo’s eChart with the same banner and new entries in the centre](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/learn11-patient-visit-walkthrough-jchart.png)
+
+[Look around the chart without editing anything](Chart-map), then return to **Schedule**. [Log out](Your-first-day#log-out) when you’re done.

@@ -2,6 +2,8 @@
 
 [Inbox search](Laboratory-results-and-reports) / [Routing](Inbox-routing-and-coverage)
 
+**Start with the arrow beside Search.** [Follow the expanded search panel](Inbox-search-panel) from provider and patient to status and the end of loading.
+
 Start in **Inbox** on the schedule. In list view it helps to read the screen in three passes. The filters say which records CARLOS can show. The categories divide the matching items. The row links open individual reports or documents.
 
 ![Five matching items in the training Inbox before narrowing the list](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/walk-five-matching-items-in-the-training-inbox-before.png)

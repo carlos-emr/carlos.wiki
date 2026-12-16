@@ -120,3 +120,7 @@ A signature-pad reference carried over from an older OSCAR19 installation may no
 - [Install a ZIP or update a library form](Install-and-update-eForms)
 - [Export an eForm package and test the import](eForm-package)
 - [Replace a template without losing track of older copies](eForm-library-maintenance)
+
+## Find a document or a saved form
+
+- [Add Document, Add Link or Add HTML?](Document-entry-choices)

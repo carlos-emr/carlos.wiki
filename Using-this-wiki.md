@@ -6,7 +6,7 @@ Start with the section that matches your work, or use [All topics](Contents) to 
 
 ## Choose a path
 
-- If the day sheet is new to you, [try the small search box](Your-first-day).
+- To get started, [sign in and try the small search box](Your-first-day). You can also [practise on an empty system](Demo-first-session).
 - To find something that disappeared, start with [Quick answers](Quick-tips).
 - To follow a screen change, [choose a demo](Guided-demos) or [browse pictures by task](Screenshot-capture-queue).
 - For a server, [choose the installation or recovery route](Installation-paths). For code and tests, open [Developers](Developer-guide).
@@ -27,7 +27,7 @@ A link to a particular section can be bookmarked or shared with a colleague.
 
 Choose a **walkthrough** to move through related CARLOS screens, such as the schedule, chart, and task list during a visit. A **task guide** explains one tool or action. Use a **reference** to look up details and an **explanation** to understand how something works. **Troubleshooting** starts with the problem you’re having. The clinic guides describe what the application can do within a workflow; they do not set that workflow for your clinic.
 
-Screenshots illustrate selected actions with fictional data. The [image index](Screenshot-capture-queue) links to the instructions for each view.
+Screenshots use fictional data. [Pick two records on your own practice copy](Practice-records) or [print a one-page sheet](Practice-files#one-page-practice-sheets) to keep beside you. The [image index](Screenshot-capture-queue) links to the instructions for each view.
 
 ## Know what is ready
 
@@ -41,6 +41,6 @@ Use the version and review details to see whether a guide fits your clinic. Ask 
 
 ## Try the downloadable examples
 
-- [34 guided demos for your practice clinic](Guided-demos)
+- [55 guided demos for your practice clinic](Guided-demos)
 - [Download the practice files](Practice-files)
 - [Twelve reports you can run in a practice clinic](Report-cookbook)

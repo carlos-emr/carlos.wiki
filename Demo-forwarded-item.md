@@ -2,6 +2,10 @@
 
 [Home](Home) / [All topics](Contents) / [Guided demos](Guided-demos)
 
+**Before you start** · Two authorised training accounts, separate browser profiles and a new sample Inbox item.
+
+**[Sign in](Your-first-day#sign-in) to the [practice clinic](Practice-setup).** Each person opens **Inbox → Search** on the same fictional patient.
+
 After a forward, you can still see the item in your own Inbox. Is there a second copy somewhere? We used two training logins and followed a single synthetic lab entry. The two views refer to the **same result**. Each provider has a separate queue entry.
 
 ## At the first desk
@@ -57,3 +61,9 @@ Only the sender's filing state changed. The recipient's row remained, and filing
 If two people report different lists, compare the signed-in provider, filter, item type and date before forwarding again. Check a document's chart association separately in [Documents](Documents-and-faxes). Forwarding a lab between Inboxes didn't create a new chart document.
 
 [Who receives a result?](Inbox-routing-and-coverage) · [Find your way around the Inbox](Inbox-controls) · [File, Forward and Acknowledge in the Inbox](Inbox-item-status)
+
+## Check the result and finish
+
+Compare the item under each account. Forwarding changes routing. Finish by signing out in both profiles.
+
+[Return to the day sheet](Tip-back-to-schedule) · [Log out](Your-first-day#log-out)

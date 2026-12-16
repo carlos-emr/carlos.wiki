@@ -2,6 +2,8 @@
 
 [Home](Home) / [All topics](Contents) / [Front desk](Office-staff)
 
+[Try the before-and-after exercise with two free times](Demo-time-block). It uses a spare column in a disposable training calendar.
+
 For a meeting on one day, try **(Do Not Book)** in a free time slot. This makes a visible entry on the day sheet. For a recurring pattern, see [the provider schedule](Build-a-provider-schedule).
 
 ![Day sheet with a free time on the training schedule](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/lesson-block-schedule-time-dn01.png)

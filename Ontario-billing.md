@@ -2,6 +2,8 @@
 
 [Home](Home) / [Office staff](Office-staff) / [Billing](Billing-and-payments)
 
+[Choose a report window](Ontario-report-chooser) · [Check an empty invoice list](Demo-ontario-filters) · [Compare the two provincial menus](Billing-by-province)
+
 Use this page for an Ontario installation. The clinic's billing lead supplies current fee rules, service codes, program and authorization. Keep a claim identifier and its batch or return reference in the approved billing system. A name and service date alone can match several bill lines.
 
 For an existing number or a date range, [find an invoice, payment or year-end statement](Ontario-billing-reports).

@@ -2,11 +2,23 @@
 
 [Master Record](Master-Record-and-addresses) / [Personal preferences](Personal-preferences)
 
+**[Compare all four PDFs on the same record](Label-output)** · [Print the workstation sheet](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/examples/Print-check.pdf)
+
 There are two places to look for patient labels. On the Master Record display, open **PDF / Labels**. In **Edit**, scroll towards the bottom and look for **Print / Labels**. That menu opens upwards.
 
 ![The PDF and Labels toolbar expanded above the Master Record](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/walk-the-pdf-and-labels-toolbar-expanded-above-the.png)
 
 ![Print and Labels list in the editor with the envelope and label choices](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/walk-print-and-labels-list-in-the-editor-with.png)
+
+### Already in Edit?
+
+At the bottom right look for **Print / Labels**. Open the menu. The list appears above the button, with the ordinary print choices as well as the PDF layouts.
+
+![The editor with the output menu open at the bottom right](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/learn11-print-labels-and-envelopes-changeprint.png)
+
+![Close view of the upward-opening Print and Labels choices](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/learn11-print-labels-and-envelopes-changelabels.png)
+
+If you just changed the address, check the saved record before comparing the label. The [four illustrated PDFs](Label-output) use the address on a saved training chart.
 
 ## Choose an output
 

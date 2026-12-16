@@ -2,6 +2,10 @@
 
 [Home](Home) / [All topics](Contents) / [Guided demos](Guided-demos)
 
+**Before you start** · Letter template management access and a spare practice template.
+
+**[Sign in](Your-first-day#sign-in) to the [practice clinic](Practice-setup).** In **M → Generate Letters** choose **Manage Letters**. Use a dedicated test title.
+
 Two letters share an address and a date. Only one directs the visitor to Counter B. Here's how we told them apart in **Documents**, even after the clinic added a new template.
 
 This exercise uses **Generate Letters** on the master record. If your window has a writing area and a **Closing Salutation** button, you're using the [Rich Text Letter editor](Letter-templates-and-printing).
@@ -53,3 +57,9 @@ We read both stored PDFs after making B. The earlier page still ended in **Count
 **A useful habit** is to check the closing line in the PDF you actually intend to use. A template preview can tell you how a layout looks. The document row tells you which version was filed.
 
 [Reuse a letter and find the version that printed](Letter-templates-and-printing) · [Generate a patient letter or compose one in the chart](Letters-and-templates) · [Where did that address on my letter come from?](Tip-letter-address)
+
+## Check the result and finish
+
+Open both dated copies under Documents. The template and any filed PDFs remain separate. Retain the copies for comparison.
+
+[Return to the day sheet](Tip-back-to-schedule) · [Log out](Your-first-day#log-out)

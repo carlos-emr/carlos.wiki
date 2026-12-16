@@ -2,6 +2,8 @@
 
 [Home](Home) / [Clinical staff](Clinical-staff) / [Tickler Manager](Follow-up-and-team-coverage)
 
+**Starting here?** [Sign in with your own account](Your-first-day#sign-in), then choose **Inbox** above the day sheet. [Try the route in pictures](Demo-first-session).
+
 [One report in two Inboxes](Demo-two-inboxes) · [Open v1 and v2](Demo-report-versions) · [Check a paperclip](Demo-tickler-file)
 
 [Check the Inbox count](Tip-inbox-count) · [See completed ticklers](Tip-completed-ticklers) · [Try a lab macro](Demo-macro)
@@ -100,3 +102,7 @@ You can also [link a report to a tickler](Follow-up-and-team-coverage) from the 
 - [Find the date, appointment instructions and last update on a request](Consult-dates)
 - [Read the status letters in Consultations](Consult-status)
 - [Why isn’t a consultant on the list?](Consultation-directory)
+
+## Find the right list
+
+- [What did the Inbox search include?](Inbox-search-panel)

@@ -2,7 +2,11 @@
 
 [Home](Home) / [All topics](Contents) / [Guided demos](Guided-demos)
 
-**BC billing access · beta 11 practice installation.** This return has a **$54.50** billed amount and a **$23.00** cheque. We’ll follow the remaining **$31.50** to an office claim, then check the downloads.
+**Before you start** · BC beta 11 practice copy · BC billing access and an already loaded fictional multi-line return.
+
+**[Sign in](Your-first-day#sign-in) to the [practice clinic](Practice-setup).** Open **Administration → Billing**. Use the pictures if you don’t have that return.
+
+This return has a **$54.50** billed amount and a **$23.00** cheque. We’ll follow the remaining **$31.50** to an office claim, then check the downloads.
 
 The example uses a fictional remittance and a simulated transferred line. No file went to a payer. If the return is already in CARLOS, start at the reconciliation list.
 
@@ -61,3 +65,9 @@ Open **PDF** beside **Summary**. The Summary CSV contains a **Remittance** row a
 **Watch the sequence.** In a separate two-sequence check, **Invoice List** displayed `0000101` where the test expected the newer `0000102`. We could not verify that the link always shows the latest number. Compare the payment date, office number and actual remittance details before relying on it.
 
 [BC billing reports and Teleplan screens](BC-billing-reports) · [See a payment change a BC invoice](BC-payments) · [BC billing in CARLOS](BC-billing)
+
+## Check the result and finish
+
+Compare both lines against the invoice link. Keep the discrepancy open. Do not submit, adjust or reimport a claim.
+
+[Return to the day sheet](Tip-back-to-schedule) · [Log out](Your-first-day#log-out)

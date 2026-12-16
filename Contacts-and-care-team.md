@@ -68,3 +68,15 @@ With the **Health Care Team** feature enabled, **Master Record → Edit** also o
 *The surrounding Waiting List and Patient Notes sections help locate the team controls on a long record.*
 
 [Change a phone number](Patient-contact-and-follow-up) · [Patient search](Patient-registration) · [Master Record fields](Master-Record-and-addresses)
+
+## Does the record already have a contact?
+
+A new record can have empty sections. On Ari’s record we selected the first **[Add]**. Even with an empty name, a complete row of choices appears.
+
+![An empty personal-contact row with its own Search and contact options](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/learn11-contacts-and-care-team-peoplefirst.png)
+
+Here is a row that was saved earlier in Jo’s record. The name and selected relationship came back when we reopened the page.
+
+![A saved personal contact under Jo’s banner](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/learn11-contacts-and-care-team-ctlist.png)
+
+[Compare both Add buttons and leave without submitting](Demo-contact-cancel).

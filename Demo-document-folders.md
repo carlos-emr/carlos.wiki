@@ -2,6 +2,10 @@
 
 [Home](Home) / [All topics](Contents) / [Guided demos](Guided-demos)
 
+**Before you start** · A chart with at least two filed examples and permission to change your display.
+
+**[Sign in](Your-first-day#sign-in) to the [practice clinic](Practice-setup).** Open **E → Documents**. Note the original folder setting.
+
 Jo has two documents. With one setting you can turn two titles into two folder names. The quickest way to see what changed is to follow one file all the way through.
 
 **Start in a training chart** with permission to view its documents and edit your preferences. We used two providers on the Ontario beta 11 candidate. [Prepare the receipt](Demo-desk-slips) or pick another distinctive fictional file.
@@ -59,3 +63,9 @@ The second provider opened Jo’s chart. Both file titles appeared immediately. 
 **To switch back**, select **No**, save and reopen the chart. The first picture shows that restored view. If a title is still missing, check the patient banner and open **Documents** itself. Compare the description, date and type there. Changing the layout leaves access and document types alone.
 
 [What do the little buttons in the eChart do?](eChart-controls) · [Follow a reference from a blank slip to a filed PDF](Demo-desk-slips) · [Why does my colleague have a different button?](Tip-different-controls)
+
+## Check the result and finish
+
+Find each description again. Restore your original folder preference and check the list after reopening.
+
+[Return to the day sheet](Tip-back-to-schedule) · [Log out](Your-first-day#log-out)

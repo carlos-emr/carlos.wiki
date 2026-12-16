@@ -23,6 +23,16 @@ Find the right window, learn the labels and set up a personal workspace.
 - [Set up your own CARLOS workspace](Personal-preferences)
 - [Which preference changes this screen?](Provider-preferences-reference)
 
+**Practice records and screen controls**
+
+- [Which two records can I use instead of Jo and Ari?](Practice-records)
+- [Set up a practice session you can repeat](Practice-setup)
+- [Which file goes in which window?](Practice-downloads)
+- [A map of the buttons above the schedule](Schedule-controls)
+- [Where did CARLOS open that screen?](Window-map)
+- [What will this button save?](Save-buttons)
+- [Which settings change my own view?](Personal-or-clinic)
+
 **Find your way**
 
 - [CARLOS guides](Home)
@@ -38,6 +48,11 @@ Find the right window, learn the labels and set up a personal workspace.
 ## [Front desk](Office-staff)
 
 Find a person, change a booking or check what appears on the schedule.
+
+**Find a record, check a slot or print a label**
+
+- [Which PDF did the label menu make?](Label-output)
+- [Five searches for one fictional record](Search-criteria)
 
 **Search and registration**
 
@@ -77,6 +92,10 @@ Find a person, change a booking or check what appears on the schedule.
 ## [Chart and Rx](Clinical-staff)
 
 Find a chart entry, check a saved version and navigate the Rx windows.
+
+**Look around an open chart**
+
+- [Read the eChart one area at a time](Chart-map)
 
 **Chart layout**
 
@@ -120,6 +139,10 @@ Find a chart entry, check a saved version and navigate the Rx windows.
 
 Trace a result, a task, a consultation request or an outgoing message.
 
+**Find the right list**
+
+- [What did the Inbox search include?](Inbox-search-panel)
+
 **Inbox and results**
 
 - [Find your way around the Inbox](Inbox-controls)
@@ -161,6 +184,10 @@ Trace a result, a task, a consultation request or an outgoing message.
 ## [Documents and forms](Forms-and-eForms)
 
 Scan a file, prepare a letter, retrieve a saved form or maintain a template.
+
+**Find a document or a saved form**
+
+- [Add Document, Add Link or Add HTML?](Document-entry-choices)
 
 **Documents and faxes**
 
@@ -218,6 +245,13 @@ Scan a file, prepare a letter, retrieve a saved form or maintain a template.
 ## [Billing](Billing-and-payments)
 
 Choose Ontario or British Columbia before opening a billing task.
+
+**Read the provincial screens**
+
+- [Start in the billing window your installation has](Billing-by-province)
+- [An invoice number, a payment period or a patient statement?](Ontario-report-chooser)
+- [Read a BC invoice row from left to right](BC-invoice-columns)
+- [Which BC screen will create this report?](BC-report-chooser)
 
 **Choose a province**
 
@@ -293,6 +327,10 @@ Run a report, check the rows, export a file or compare a transfer.
 
 Identify which setting belongs to a provider, a site or the whole clinic.
 
+**From account setup to a working schedule**
+
+- [A provider, a sign-in and a role for the same person](Staff-account-map)
+
 **Clinic and staff**
 
 - [Clinic administration](Clinic-administration)
@@ -336,6 +374,12 @@ Identify which setting belongs to a provider, a site or the whole clinic.
 ## [Install, migrate or upgrade](System-administration)
 
 Choose a fresh install, an upgrade, a migration or recovery.
+
+**Get from setup to a working day sheet**
+
+- [From the last installer dialog to a working sign-in](After-installation)
+- [Read a service check before handing over the browser](Read-the-service-check)
+- [Which server am I checking after a move?](Receiver-checks)
 
 **Receiving a backup**
 
@@ -386,6 +430,30 @@ Choose a fresh install, an upgrade, a migration or recovery.
 ## [Demos and practice](Guided-demos)
 
 Use fictional records, follow a walkthrough or download a training file.
+
+**From sign-in to the last check**
+
+- [From the sign-in page back to Sign in](Demo-first-session)
+- [Add Jo and Ari to an empty practice list](Demo-practice-pair)
+- [One birthday, two names and a single number](Demo-two-names)
+- [Jump two weeks and find your way back](Demo-calendar-hop)
+- [Why are two names showing under a count of one?](Demo-cancelled-row)
+- [Make a row disappear and bring it back](Demo-filter-rows)
+- [Run the same report on two training copies](Demo-local-pair)
+- [Block a practice slot, then open it again](Demo-time-block)
+- [An empty document list and three notes underneath](Demo-note-lists)
+- [Inbox, Msg or Tickler? Open all three from one schedule](Demo-three-lists)
+- [Find a message and count its attachments](Demo-message-search)
+- [Four saved forms, one filed document](Demo-find-a-form)
+- [Which extension was on the record yesterday?](Demo-contact-history)
+- [Try both Add links and leave the contact list unchanged](Demo-contact-cancel)
+- [Five documents, then three, then none](Demo-document-filters)
+- [Which page will rotate in Incoming Docs?](Demo-page-preview)
+- [Two ways to check an empty Ontario invoice list](Demo-ontario-filters)
+- [How did one BC invoice become three?](Demo-bc-filters)
+- [Find the existing template and check the CSV](Demo-template-search)
+- [From eleven saved forms to three and back](Demo-form-groups)
+- [Two Search controls in Tickler Manager](Demo-task-search)
 
 **More practice walkthroughs**
 
@@ -452,6 +520,29 @@ Use fictional records, follow a walkthrough or download a training file.
 
 Start with a symptom, find a saved item or get help after an interruption.
 
+**Quick answers by screen**
+
+- [What address, username and PIN do I need?](Tip-sign-in-details)
+- [I just signed in. Why are there three password boxes?](Tip-password-prompt)
+- [Sign in came back while I was working. Did it save?](Tip-sign-in-returned)
+- [I’m signed in. Why is the grid empty?](Tip-empty-day)
+- [How do I get back to the day sheet?](Tip-back-to-schedule)
+- [Where has the Administration link gone?](Tip-missing-menu)
+- [Why can’t I find Jo from the pictures?](Tip-missing-Jo)
+- [Why does Chart No find nothing for 3017?](Tip-two-numbers)
+- [Which search box is for a patient?](Tip-two-search-boxes)
+- [I clicked a button. How do I check what changed?](Tip-check-a-save)
+- [Is the text in the editor a saved note?](Tip-draft-or-note)
+- [The heading is there. Where did the rows go?](Tip-empty-table)
+- [My colleague sees two rows. Why do I see one?](Tip-empty-report)
+- [Why did I get a setup screen instead of a PDF?](Tip-print-view)
+- [Is my download also on the chart?](Tip-download-location)
+- [The file picker wants a ZIP. Should I extract it?](Tip-file-choice)
+- [My report upload stopped. Was anything added?](Tip-report-upload)
+- [Where do I find the build number for support?](Tip-build-number)
+- [How can one form name appear four times?](Tip-forms-one-title)
+- [Why didn’t Today take me back to my booking?](Tip-calendar-date)
+
 **Windows and notices**
 
 - [Where did that chart open?](Tip-chart-window)
@@ -508,6 +599,13 @@ Start with a symptom, find a saved item or get help after an interruption.
 ## [Developers](Developer-guide)
 
 Trace an implementation, test a change or maintain the wiki.
+
+**Reproduce the walkthroughs**
+
+- [Reproduce the three training installations](Developer-training-install)
+- [Match four browser checks to the reader’s screen](Developer-screen-tests)
+- [Check a PDF or CSV beyond the browser preview](Developer-verify-downloads)
+- [Review a guide from its first click to its last](Developer-review-route)
 
 **Trace a result**
 

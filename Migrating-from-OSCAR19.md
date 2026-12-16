@@ -396,6 +396,8 @@ Sign in through the new server's HTTPS address with that account and complete th
 
 O19 permitted login names that CARLOS's login form refuses. Names containing punctuation such as `.`, `_`, `@`, or `-` import intact but need renaming through **Administration > Security** before those users can sign in.
 
+**At the new sign-in page?** Follow the import account instructions above. [Compare the password prompt](Signing-in-and-navigation#what-appears-after-sign-in) and [check which server you opened](Receiver-checks). Keep the original system and the receiving copy clearly labelled.
+
 ### Read the reports
 
 Files below are under `/var/lib/carlos-emr/o19-import/`. Review them privately; detailed files can identify patients or staff. Share only appropriately redacted extracts.

@@ -2,6 +2,8 @@
 
 [Customization handbook](Customization-handbook) / [eForm library](Form-template-management)
 
+Keep both Desk mark ZIP files intact. The other practice collection holds individual HTML files. [See which download goes into which window](Practice-downloads).
+
 ## When the form opens but the header doesn't
 
 Here are two small practice packages. They have different names so you can install them side by side in a **training library** without overwriting a working image. One is deliberately incomplete.

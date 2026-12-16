@@ -56,3 +56,21 @@ Expand **PDF / Labels** from the record with Enter or Space. Tab to the appropri
 - [What goes where on the Master Record?](Master-Record-fields)
 - [Why are there two status fields?](Patient-status-and-enrolment)
 - [Print an envelope, label or appointment card](Print-labels-and-envelopes)
+
+## When the search opens over the current record
+
+Choose **Search Patient** while Jo’s record is open. Look at the name above the new search area and the number below it.
+
+![Jo’s Master Record with Patient Search inserted above her demographic information](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/learn11-master-record-and-addresses-embeddedsearch.png)
+
+Type **Example-Brook**. The new text is a search term. Jo still owns the fields on the screen.
+
+![Ari’s surname in the search area under Jo’s banner](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/learn11-master-record-and-addresses-inlinename.png)
+
+Choose **Search**. Look for the new name and local number in the results before opening that record.
+
+![Patient Search showing 3059 after searching from Jo’s record](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/learn11-master-record-and-addresses-inlinematch.png)
+
+![Ari’s Master Record with the new name and number on the display](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/learn11-master-record-and-addresses-ariread.png)
+
+[Try two different searches for the same people](Demo-two-names) · [Check the number fields](Tip-two-numbers)

@@ -61,3 +61,13 @@ For a particular day, click the date on the day sheet. Pick the month in the cal
 
 - [Keep an appointment waiting list](Appointment-waiting-list)
 - [Fill an opening from the waiting list](Demo-opening)
+
+## Why has the first suggestion changed?
+
+In this separate practice run, **09:00** was the first opening. After the test added a booking there, the same range began at **09:15**.
+
+![First search showing 09:00 and then 09:15](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/learn11-find-an-open-appointment-qappt08.png)
+
+![Next search with 09:15 as the first result](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/learn11-find-an-open-appointment-qappt09.png)
+
+Search again if you’ve had the results open for a while. If you’re trying to confirm the previous booking, check the person’s **Appointment History** instead. [Follow an entry from the history row](Demo-cancelled-row).

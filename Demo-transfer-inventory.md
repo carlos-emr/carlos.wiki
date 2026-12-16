@@ -2,6 +2,10 @@
 
 [Home](Home) / [All topics](Contents) / [Guided demos](Guided-demos)
 
+**Before you start** · Records and operator access, a disposable receiver and two fictional source PDFs.
+
+**Start on the receiving side.** Begin with the source inventory. Only open the destination chart after the rehearsal import is complete. [Sign in](Signing-in-and-navigation) only when the operator releases the system for the workstation check.
+
 **Transfer rehearsal · records administrator and server operator.** The receiving system says **COMPLETE**. Jo’s chart has one imported PDF. Can both be true when the source inventory calls for two? Here’s where the second file went.
 
 This example shows a deliberate discrepancy in an isolated BC beta 11 candidate, using a fictional OMD 5.2 XML package. The test deliberately left one attachment out **before** import. For a real discrepancy, pause the handoff and reconcile it with the sender. The exercise is safe to read without starting an import.
@@ -68,3 +72,9 @@ The test traced document **22** to demographic **3001**. The receiver held one i
 The import finished the work it received. The **transfer remains incomplete**. Preserve both inventories, record the discrepancy, and have the sender account for the missing file before deciding on any further run. A successful status lookup or a second upload cannot establish that a missing source file was included.
 
 [Import a CDS transfer and reconcile the charts](CDS-import-and-reconciliation) · [Export a CDS package and confirm receipt](CDS-export-and-handoff) · [Data import and export](Data-import-and-export)
+
+## Check the result and finish
+
+Keep the missing item on the comparison sheet. A completed job alone doesn’t reconcile the transfer.
+
+[Workstation checks](Workstation-checks)

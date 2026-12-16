@@ -8,6 +8,14 @@ When something looks wrong, start with what you can see and what you were trying
 
 Check that you are using your clinic's CARLOS address and your own account. Confirm that the keyboard is entering the expected characters and try once more. If the account is locked, the password is forgotten, or a menu item is absent, contact your clinic administrator; repeated guesses can make access harder to restore. A missing option may be a role setting rather than a software fault.
 
+### Which screen are you on?
+
+- [Sign in is asking for my PIN](Tip-sign-in-details)
+- [Change your password is asking for three entries](Tip-password-prompt)
+- [The login form came back during an edit](Tip-sign-in-returned)
+- [The account works but the schedule looks empty](Tip-empty-day)
+- [The link is missing on the schedule](Tip-missing-menu)
+
 ## You cannot find a patient or appointment
 
 Check spelling, previous names, date, provider, and schedule location. Compare the identifiers shown before changing a patient record. An empty search does not show whether an inactive or duplicate record exists; an authorized person may need to inspect those views before a new record is created.

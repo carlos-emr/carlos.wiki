@@ -29,3 +29,11 @@ Open **Master Record → Current eForms**. Find the saved form. Then open **Mast
 The document holds the PDF produced at filing time. When checking a later change, open the particular document and compare it with the saved form. If a window closes without a clear result, look in both lists before repeating the action.
 
 [Where did the PDF go after Add to Documents?](Tip-eForm-PDF) · [Follow a reference from a blank slip to a filed PDF](Demo-desk-slips) · [Change a document’s description or replace its file](Document-details)
+
+## Recognise the filed row
+
+A saved response can have a subject in **Additional Information**. A filed copy can show that same wording under **Document Description**. Here **Header review 12** appears in the list above two letters.
+
+![The eForm row above the two Desk memos in Document Manager](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/learn11-eform-to-documents-formline.png)
+
+[Compare the four saved responses with the one filed document](Demo-find-a-form).

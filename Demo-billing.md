@@ -2,6 +2,10 @@
 
 [Home](Home) / [All topics](Contents) / [Guided demos](Guided-demos)
 
+**Before you start** · Ontario billing configuration access and a spare practice form name.
+
+**[Sign in](Your-first-day#sign-in) to the [practice clinic](Practice-setup).** Choose **Administration → Billing → Manage Billing Form**.
+
 Use the Ontario training installation. This exercise creates a form with three groups and checks how it looks in an open bill. It stops before submission. Use fictional codes and a new form identifier reserved for the exercise.
 
 ## 1. Name the form
@@ -51,3 +55,9 @@ Open **Ontario Billing** for a fictional chart. Choose the practice form and com
 If the wrong set appears, check the form name and which grid you saved. To change a fee, return to the [private code editor](Ontario-billing-setup).
 
 [Find private codes, premiums and billing locations in Ontario](Ontario-billing-setup) · [Ontario claims, returns and reconciliation](Ontario-billing) · [Find a billing setting in Ontario or BC](Billing-menus)
+
+## Check the result and finish
+
+Reopen the new form by name and compare the entries. A library entry remains for other practice users.
+
+[Return to the day sheet](Tip-back-to-schedule) · [Log out](Your-first-day#log-out)

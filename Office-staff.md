@@ -2,6 +2,8 @@
 
 [Home](Home) / [Using CARLOS](Using-CARLOS) / [Quick reference](Training-and-quick-reference)
 
+**Starting here?** [Sign in with your own account](Your-first-day#sign-in), then choose **Search** in the menu to find a fictional record. [Try the route in pictures](Demo-first-session).
+
 [Find a missing appointment](Tip-missing-appointment) · [Check the clinic filter](Tip-which-site) · [Try the two-site demo](Demo-sites)
 
 If you’re looking for a patient, click **Search** along the top of the schedule. Looking for a time? Click **S** beside the provider. Those two buttons open quite different windows.
@@ -78,3 +80,8 @@ Start with [Billing and payments](Billing-and-payments). The menu labels differ 
 - [Keep and recover a Scratch Pad draft](Scratch-pad)
 - [Read the status letters in Consultations](Consult-status)
 - [Find the date, appointment instructions and last update on a request](Consult-dates)
+
+## Find a record, check a slot or print a label
+
+- [Which PDF did the label menu make?](Label-output)
+- [Five searches for one fictional record](Search-criteria)

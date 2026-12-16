@@ -2,6 +2,8 @@
 
 [Home](Home) / [Office staff](Office-staff) / [Patient registration](Patient-registration)
 
+**New to the grid?** [Find the controls](Schedule-controls) · [Try a calendar jump](Demo-calendar-hop) · [Check a row against the provider count](Demo-cancelled-row)
+
 **Practice demo** · [Check the two status buttons and the day sheet count](Demo-booking-history)
 
 Start with the **date, provider and site** on the day sheet. If the screen shows a group, check the column as well as the time. An available time opens a booking editor. A booked row contains separate links for the appointment, status and chart.
@@ -149,3 +151,21 @@ We chose **Cancel Appt** and reopened **M → Appointment History**. The same ti
 - [Book the same person with two providers](Group-appointments)
 - [Block a time on the schedule](Block-schedule-time)
 - [Follow one appointment between two clinic locations](Demo-sites)
+
+## Four views of one date
+
+Use **Month** to find the day in the month. For a closer look at one provider, select the provider heading in the day view. Look for **All** beside the date to widen the view again.
+
+![A month on the same training calendar](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/learn11-appointments-and-schedules-gomonth.png)
+
+![Provider view with All beside the date](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/learn11-appointments-and-schedules-gozoom.png)
+
+For a comparison across dates, pick the small circle by the provider name. Look for time along the top of **Flip View**. **Day Page** returns to the calendar grid.
+
+![Flip View with dates in rows and time across the columns](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/learn11-appointments-and-schedules-goflip.png)
+
+When you’re back, compare the date, provider and reason text. Here we opened the reasons with the asterisk.
+
+![The day sheet with the reasons visible beside both rows](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/learn11-appointments-and-schedules-deskexpand.png)
+
+[Try the controls one at a time](Schedule-controls).

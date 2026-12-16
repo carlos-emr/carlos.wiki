@@ -2,6 +2,10 @@
 
 [Home](Home) / [All topics](Contents) / [Guided demos](Guided-demos)
 
+**Before you start** · Schedule editing access, a practice booking and two possible destinations.
+
+**[Sign in](Your-first-day#sign-in) to the [practice clinic](Practice-setup).** On **Schedule**, check the original time before using Cut.
+
 **Cut takes the booking off the schedule immediately.** Closing the next window doesn’t put it back. Here’s what happened to a fictional 09:00 booking in the Ontario beta 11 training clinic. We left the original browser session open.
 
 ## The first slot
@@ -49,3 +53,9 @@ After we changed the duration to 15 and clicked **Add Appointment**, 14:30 appea
 **Already signed out?** In a separate training check, a new session did not offer the old Paste action. Check the intended provider, date, both slots and [Appointment History](Demo-booking-history) first. If the stored result is unclear, ask the person who manages the schedule to reconcile it before you make another booking.
 
 [What happens when I copy or cut a booking?](Move-or-copy) · [Why did the day sheet go from four to two?](Demo-booking-history) · [Book, move and cancel appointments](Appointments-and-schedules)
+
+## Check the result and finish
+
+Return to the source and destination dates. Locate the one saved booking in history before moving anything else.
+
+[Return to the day sheet](Tip-back-to-schedule) · [Log out](Your-first-day#log-out)

@@ -161,6 +161,10 @@ Check for a recent success and restore drill. The drill restores a database into
 
 > **OSCAR19 migration stops here.** Keep this target unused. Continue with [Migrate from OSCAR19](Migrating-from-OSCAR19) before anyone signs in.
 
+### Ready for the first browser session?
+
+If this is an unused OSCAR19 receiver, [continue with the import](Migrating-from-OSCAR19) now. For a fresh clinic or training system, [see the first administrator prompt and the empty schedule](After-installation). For a system already in use follow the [upgrade checks](Upgrades-and-migration#verify-before-reopening).
+
 ## Secure the first account
 
 **6. Hand over access.** On a new installation with randomized credentials, read `sudo cat /etc/carlos-emr/initial-admin.txt` in a private terminal. Never photograph or paste these values into a ticket.

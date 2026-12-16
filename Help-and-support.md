@@ -2,6 +2,8 @@
 
 [Home](Home) / [Contents](Contents)
 
+[Where is the build number?](Tip-build-number) · [Download a blank support note](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/examples/Support-note.pdf) · [Get back to sign-in](Tip-sign-in-returned)
+
 Your clinic’s support contact is usually the best place to start with an account or day-to-day problem. The links below cover other kinds of help.
 
 **On this page:** [Choose a support route](#choose-a-support-route) · [Prepare a report](#prepare-a-useful-problem-report) · [Clinic contacts](#find-your-clinics-support-details)

@@ -6,6 +6,21 @@
 
 This record describes a documentation review on a pre-release build. Check the tag, release artifacts and local configuration before relying on a procedure for a different installation. A task described in this manual may be based on a source review alone. The tables below identify what ran.
 
+## Sign-in and walkthrough review
+
+On 16 December 2026 we checked the path from a clinic address to **Log Out** on three [Ubuntu 26.04 training installations](Developer-training-install). All used the local Debian candidate `2026.08.0~beta11+wikidemo1` from the revision above. **About** showed `2026.08.0-beta11` and the local package suffix. The beta11 release tag was unavailable at review time. These installations used fictional data and had no connection to a live clinic.
+
+| Where we looked | What we saw |
+| --- | --- |
+| [New Ontario installation](After-installation), demo data off | The service check passed. We saw the first password change, completed it privately and signed in again. The day sheet opened, Patient Search found no Example-Robin record and Log Out returned to Sign in. The password pictures show empty fields. |
+| [First-session exercise](Demo-first-session) | An empty search could be closed without opening a record. On the empty installation a separate automated first-login check stopped later in the DrugRef patient search. The request returned HTTP 500 and the check timed out waiting for `#searchString`. That check remains incomplete. |
+| [Ontario and BC practice copies](Developer-screen-tests) | Both service checks passed. Four unmodified Playwright checks passed all 28 steps. Ontario covered appointment search history and note browser controls. BC covered invoice status filters and accounting reports. |
+| [Two-record exercise](Demo-local-pair) | We added the fictional pair on BC. Local numbers differed between installations. The built-in report on each returned two matches, then one when restricted to one number. |
+| [Template and CSV](Demo-template-search) | The existing Ontario training template produced a five-column CSV identical to the [practice file](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/examples/Desk-pair-source.csv), including Ari’s empty city. A separate XML upload returned HTTP 403 on both installations. No new title appeared. Use the built-in exercise if the upload is unavailable. |
+| [Print choices](Label-output) | We checked the page size, text and rendering of [four single-page PDF outputs](Developer-verify-downloads). The example general label printed `Dr. null` in the PDF. We did not test a physical printer. |
+
+These checks supplement the earlier installation, migration and upgrade rehearsals below. The server rehearsals were not repeated for this sign-in review. The [BC remittance discrepancy](Demo-bc-remittance) remains open. A published package, external services and site-specific settings require separate verification.
+
 ## December 16 walkthrough checks
 
 **Release status.** The CARLOS checkout was `6835fa59bad1d0febd437c206fd0ea4045b0a69a`. No public beta 11 tag was available at this check. The local application and DrugRef packages were `2026.08.0~beta11+wikidemo1`. The build differences below still apply.
@@ -22,7 +37,7 @@ This record describes a documentation review on a pre-release build. Check the t
 
 **Scope of the browser evidence.** Selected Playwright scenarios and extra capture steps used synthetic records. These results cover the named observations only. A clinic-default dashboard window, a later multisite window, a separate pharmacy preview route and a generic print scenario did not complete in the broader runs. A later pharmacy history step closed its page. Successful narrower comparisons are described on the relevant pages. The retired System Messages checks skipped. The current **Clinic Messages** editor was exercised directly. No external transmission or payer acceptance is implied.
 
-**Documentation check.** The [screenshot inventory](Developer-guide-screenshots#find-every-guide-using-a-screenshot) tracks 1,541 images. [Thirteen route checks](Wiki-design-review#include-readers-setting-up-a-server) cover the original clinic tasks plus install, migration and replacement host. Reader timings and final release verification remain separate checks.
+**Documentation check.** See the [illustrated index](Screenshot-capture-queue) and [screenshot inventory](Developer-guide-screenshots#find-every-guide-using-a-screenshot) for the current coverage. The [original thirteen routes](Wiki-design-review#include-readers-setting-up-a-server) and [twelve additional routes](Wiki-design-review#check-the-sign-in-routes) cover common starting points from Home. Reader timings and final release verification remain separate checks.
 
 ## Build and installation
 

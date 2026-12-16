@@ -2,7 +2,11 @@
 
 [Home](Home) / [Using CARLOS](Using-CARLOS) / [Getting started](Getting-started)
 
+**Starting here?** [Sign in with your own account](Your-first-day#sign-in), then check the name and date on the day sheet. [Try the route in pictures](Demo-first-session).
+
 Use this table when you need to find an appointment status, a result, or an open tickler. It points to the CARLOS view that holds the information and to a fuller guide for that screen.
+
+[Print the first-session card](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/examples/First-session.pdf) · [All one-page practice sheets](Practice-files#one-page-practice-sheets)
 
 ## Three places to look first
 
@@ -57,7 +61,7 @@ For a connected example of these screens, open [One patient, three windows](Pati
 
 ## Download and try
 
-- [34 guided demos for your practice clinic](Guided-demos)
+- [55 guided demos for your practice clinic](Guided-demos)
 - [Download the practice files](Practice-files)
 - [Twelve reports you can run in a practice clinic](Report-cookbook)
 - [Build and test your first eForms](eForm-workshop)

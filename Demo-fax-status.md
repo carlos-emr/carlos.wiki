@@ -2,7 +2,11 @@
 
 [Home](Home) / [All topics](Contents) / [Guided demos](Guided-demos)
 
-**Office staff and fax administrators · Ontario beta 11 candidate.** If you repeat the same search after a status change, a row can disappear. Start with the time, recipient and type of document.
+**Before you start** · Ontario beta 11 practice copy · Fax queue access, a local test job and its date.
+
+**[Sign in](Your-first-day#sign-in) to the [practice clinic](Practice-setup).** Open **Administration → Faxes → Manage Faxes**. There is no need to send a fax.
+
+If you repeat the same search after a status change, a row can disappear. Start with the time, recipient and type of document.
 
 > **Simulation only.** The test used an inactive fax account, a fictional recipient and one staged queue row. It changed the stored status between searches to show the screens. No gateway or recipient was contacted. **There is no delivery receipt for this job.**
 
@@ -62,3 +66,9 @@ A missing receipt leaves the outcome open. Before any retry, use the [reconcilia
 ![The separate incoming row under Received](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/trail-demo-fax-status-queueotherreceived.png)
 
 [Set up SRFax and reconcile delivery](Fax-setup-and-delivery) · [Find a missing sender and review failed emails](Outgoing-email) · [Help and support](Help-and-support)
+
+## Check the result and finish
+
+Check the same job with its current filter, then clear the filter. Queue status alone doesn’t confirm receipt at a destination.
+
+[Return to the day sheet](Tip-back-to-schedule) · [Log out](Your-first-day#log-out)

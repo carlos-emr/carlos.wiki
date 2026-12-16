@@ -2,9 +2,13 @@
 
 [Home](Home) / [All topics](Contents) / [Guided demos](Guided-demos)
 
+**Before you start** · Ontario beta 11 practice copy · Two separate accounts with access to the same training report.
+
+**[Sign in](Your-first-day#sign-in) to the [practice clinic](Practice-setup).** Open **Inbox** in each browser profile. Start with **New**.
+
 Your colleague can still see a report under **New**. You can’t. Start by comparing the **provider**, **filter** and **accession**.
 
-**Two training logins · Ontario beta 11 candidate.** The test placed one synthetic report in both Inboxes. We call the first account **A** (doctor carlosdoc) and the second **B** (Throwaway). Every picture here follows the same report with status **F** and accession **AKF10574B9**. Acknowledging it changes a stored record. Use the pictures for reference or a disposable training copy.
+The test placed one synthetic report in both Inboxes. We call the first account **A** (doctor carlosdoc) and the second **B** (Throwaway). Every picture here follows the same report with status **F** and accession **AKF10574B9**. Acknowledging it changes a stored record. Use the pictures for reference or a disposable training copy.
 
 ## Both accounts · start with New
 
@@ -55,3 +59,9 @@ Open it and read the names. A’s comment is still there. B has a time and no co
 If yours differs, check the actual account at the top of the schedule, the selected provider and the report version. Another version can share the accession. [Compare an original and a correction](Demo-report-versions).
 
 [File, Forward and Acknowledge in the Inbox](Inbox-item-status) · [Who receives a result?](Inbox-routing-and-coverage) · [Open the correction and go back to the original](Demo-report-versions)
+
+## Check the result and finish
+
+Compare both statuses before changing a second one. The first account’s action persists. Sign out in both profiles.
+
+[Return to the day sheet](Tip-back-to-schedule) · [Log out](Your-first-day#log-out)

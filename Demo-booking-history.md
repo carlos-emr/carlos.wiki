@@ -2,6 +2,10 @@
 
 [Home](Home) / [All topics](Contents) / [Guided demos](Guided-demos)
 
+**Before you start** · Scheduler access and four fictional appointments on one practice day.
+
+**[Sign in](Your-first-day#sign-in) to the [practice clinic](Practice-setup).** Open **Schedule** on that day. Write down each start time.
+
 The two rows are still on the screen. Why did the number beside the provider change? Follow **09:00** and **10:00** on one practice schedule.
 
 **Start on Schedule** with an account that can edit bookings and see Appointment History. We used the Ontario beta 11 candidate. The names beginning with FAKE are generated for the exercise. Two other bookings are already marked Billed. Leave those alone.
@@ -59,3 +63,9 @@ From the Master Record choose **Appointment History** again. If you left the old
 **A different count?** Check the provider column, date, group and site before repeating an edit. Compare the time in History with the time in the popup. A billed booking can add a confirmation window. In a separate check, dismissing it left the appointment unchanged.
 
 [Book, move and cancel appointments](Appointments-and-schedules) · [Where did my appointment go?](Tip-missing-appointment) · [Did CARLOS keep the last change?](Demo-save-check)
+
+## Check the result and finish
+
+Return to that provider and date. Compare the displayed count with each status in **Appointment History**.
+
+[Return to the day sheet](Tip-back-to-schedule) · [Log out](Your-first-day#log-out)

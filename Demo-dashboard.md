@@ -2,6 +2,10 @@
 
 [Home](Home) / [All topics](Contents) / [Guided demos](Guided-demos)
 
+**Before you start** · Dashboard access, an existing indicator and a practice provider with detail rows.
+
+**[Sign in](Your-first-day#sign-in) to the [practice clinic](Practice-setup).** Open **Dashboard** if enabled. Match the selected provider to your exercise.
+
 You'll need a training dashboard with **Drill Down** and **Export**. Our first example groups three fictional records by status. The second uses the same controls with a different column layout.
 
 ## 1. Read the chart
@@ -43,3 +47,9 @@ Here's a second run with names, email and address added to the indicator. Open *
 After exporting, check that **Zoë** keeps its accent, the quote inside the second name survives and the two address lines share one cell. Count records in the spreadsheet. Counting raw lines of text gives a different answer for this file.
 
 [Read the definition behind a dashboard number](Dashboard-indicators) · [Take a report into a spreadsheet](Report-exports) · [Name a dashboard and control its menu entry](Dashboard-manager)
+
+## Check the result and finish
+
+Read the downloaded file locally. Compare the data rows with the details, exclude the header and remove the training file when finished.
+
+[Return to the day sheet](Tip-back-to-schedule) · [Log out](Your-first-day#log-out)

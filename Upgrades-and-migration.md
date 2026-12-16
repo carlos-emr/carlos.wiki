@@ -113,6 +113,18 @@ The package stops the application and timers before unpacking. It replaces the w
 
 **If apt fails or a service stays down, keep access closed and use [Upgrade recovery](Upgrade-recovery).** Do not run a second install while the first is working.
 
+### Check the installed set on the receiving side
+
+Here’s the BC practice installation during a later review. We compared the installed versions with the expected build, checked the service rows, then checked the dates on the backup and recovery lines. A timer’s next run alone can’t establish that the previous job completed.
+
+![The packages, running services and enabled timers on the BC host](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/learn11-upgrades-and-migration-boxbcpackages.png)
+
+![Both BC backup timers active and the observed schedule](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/learn11-upgrades-and-migration-boxbctimer.png)
+
+![Last successful backup, last restore drill and local-only storage warning](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/learn11-upgrades-and-migration-boxbccheck.png)
+
+[Read each part of the service check](Read-the-service-check) · [Check the correct receiver](Receiver-checks)
+
 ## Verify before reopening
 
 **6. Compare the result to step 1.**

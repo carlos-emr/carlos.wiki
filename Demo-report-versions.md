@@ -2,7 +2,11 @@
 
 [Home](Home) / [All topics](Contents) / [Guided demos](Guided-demos)
 
-**Inbox and chart access · Ontario beta 11 candidate.** Two rows have the same patient and date. The clues are the time, the letter in **Report Status** and the version link inside the report.
+**Before you start** · Ontario beta 11 practice copy · A sample original and a correction linked to the same patient.
+
+**[Sign in](Your-first-day#sign-in) to the [practice clinic](Practice-setup).** Open **Inbox → Search**. Use the pictures unless you have a matching version fixture.
+
+Two rows have the same patient and date. The clues are the time, the letter in **Report Status** and the version link inside the report.
 
 We used two synthetic messages with one accession, **LUE9F9C033**. The second arrived after a training account had acknowledged the first. The exercise follows CARLOS’s links and display labels.
 
@@ -56,3 +60,9 @@ Open that entry. The check followed the chart link back to **v2**. Compare the a
 For a missing history link, record the screen you started from, the time and the selected version in the clinic’s secure support system. Keep the contents out of public issue reports.
 
 [Find an incoming report in the Inbox](Laboratory-results-and-reports) · [One report, two Inboxes](Demo-two-inboxes) · [Where is the previous version of an HRM report?](Tip-earlier-report)
+
+## Check the result and finish
+
+Reopen the history and compare both timestamps. Return to the list without changing routing.
+
+[Return to the day sheet](Tip-back-to-schedule) · [Log out](Your-first-day#log-out)

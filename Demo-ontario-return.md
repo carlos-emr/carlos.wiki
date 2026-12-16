@@ -2,7 +2,11 @@
 
 [Home](Home) / [All topics](Contents) / [Guided demos](Guided-demos)
 
-**Ontario billing staff · beta 11 practice installation.** The total on the return is **$34.70**. We invoiced **$56.40**. Where is the difference? Start with the two billing numbers.
+**Before you start** · Ontario beta 11 practice copy · Ontario billing report access and a previously loaded practice return.
+
+**[Sign in](Your-first-day#sign-in) to the [practice clinic](Practice-setup).** Find the local return under **Administration → Billing**. The number 25 belongs to this example.
+
+The total on the return is **$34.70**. We invoiced **$56.40**. Where is the difference? Start with the two billing numbers.
 
 This exercise uses a generated historical return, a separate error file and two disposable invoices. No claim was sent. Read along from **Billing Reconciliation** if your account only views returns. Upload, Settle and Save change stored records.
 
@@ -67,3 +71,9 @@ Reopen **Billing History**. Invoice **25** now shows **× 2** and **43.40**. Inv
 The original return describes the earlier claim. It still accounts for the **$21.70** gap in that file. We did not submit the changed invoice or import a later decision. If the amounts on your two screens differ, compare the invoice number, service date and last update before interpreting the total.
 
 [Where did the rejected claim go?](Ontario-returns) · [Correct a saved Ontario invoice](Ontario-invoice-correction) · [Find an Ontario invoice, payment or statement](Ontario-billing-reports)
+
+## Check the result and finish
+
+Match the invoice and the signed amounts. Leave Edit without saving. Keep real billing connections off.
+
+[Return to the day sheet](Tip-back-to-schedule) · [Log out](Your-first-day#log-out)

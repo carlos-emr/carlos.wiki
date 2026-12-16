@@ -4,6 +4,8 @@
 
 Choose the row that matches your starting point. If you’re new to managing a server, [learn the basics](Server-basics) or [compare the setup options](Installation-paths) first.
 
+**Finished a new installation?** [Check the first sign-in](After-installation) and [link each staff account](Staff-account-map). For a migration, complete [the receiving server checks](Receiver-checks) before opening access.
+
 ## Start here
 
 | What you have | Open first | Check the result |
@@ -68,3 +70,9 @@ For the full reference list, see [Technical reference](Technical-reference).
 - [Check the clinic screens after an install or upgrade](Workstation-checks)
 - [Where do I change that setting?](Clinic-settings)
 - [Find a missing sender and review failed emails](Outgoing-email)
+
+## Get from setup to a working day sheet
+
+- [From the last installer dialog to a working sign-in](After-installation)
+- [Read a service check before handing over the browser](Read-the-service-check)
+- [Which server am I checking after a move?](Receiver-checks)

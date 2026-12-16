@@ -2,7 +2,11 @@
 
 [Home](Home) / [All topics](Contents) / [Guided demos](Guided-demos)
 
-**Forms and office staff · Ontario beta 11 candidate.** You search for **E-21** and get two hits in Current eForms. Did someone save the receipt twice? Start with the first column.
+**Before you start** · Ontario beta 11 practice copy · Access to Current eForms and Documents after the [slip exercise](Demo-desk-slips).
+
+**[Sign in](Your-first-day#sign-in) to the [practice clinic](Practice-setup).** Use the same practice patient and reference throughout.
+
+You search for **E-21** and get two hits in Current eForms. Did someone save the receipt twice? Start with the first column.
 
 ## Use the same three details in every window
 
@@ -63,3 +67,9 @@ Open the description. You are now looking at a PDF. Check the name and the three
 If the form looks right but the output differs, record the **template, subject, button and output window**. That gives the person checking the template a specific route to reproduce.
 
 [My form looks right on screen. What about the PDF?](eForm-print-checks) · [Follow a reference from a blank slip to a filed PDF](Demo-desk-slips) · [File an eForm as a chart document](eForm-to-documents)
+
+## Check the result and finish
+
+Reopen the filed PDF, the saved form and the local copy separately. Remove the local test file after comparison.
+
+[Return to the day sheet](Tip-back-to-schedule) · [Log out](Your-first-day#log-out)

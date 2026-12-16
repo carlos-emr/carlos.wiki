@@ -2,6 +2,10 @@
 
 [Home](Home) / [All topics](Contents) / [Guided demos](Guided-demos)
 
+**Before you start** · An isolated mail test service, a dummy address and a practice form.
+
+**[Sign in](Your-first-day#sign-in) to the [practice clinic](Practice-setup).** Use **Add eForm** on the fictional chart. Follow pictures only if delivery is connected to a real service.
+
 Use an isolated training mailbox that can't deliver outside your practice system. With a live sender, stop before **Send**. You can still follow the example screenshots.
 
 ## 1. Open the draft
@@ -47,3 +51,9 @@ Match the subject, sender and time. The example below shows the action strip of 
 ![Successful email action strip with the time and Copy control](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/lesson-demo-email-viewmailboth.png)
 
 [What to check in the CARLOS email window](Email-from-an-eForm) · [Find a missing sender and review failed emails](Outgoing-email) · [Does SUCCESS mean the person read my email?](Tip-sent)
+
+## Check the result and finish
+
+Match the practice reference to the log. Keep test deliveries inside the test service. Don’t resend to check the first attempt.
+
+[Return to the day sheet](Tip-back-to-schedule) · [Log out](Your-first-day#log-out)

@@ -33,3 +33,19 @@ In this example **Office forms (2)** in Add eForm includes **Copy request** and 
 In **Provider Preferences → Lab, Prevention & Messaging**, find **Favourite eForm Group**. [See how to set the favourite](Tip-favourite-eforms). The favourite belongs to the account. The membership belongs to the group.
 
 ![Provider Preferences with the Favourite eForm Group list](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/walk-lab-prevention-and-messaging-settings-with-favourite-eform.png)
+
+## Search inside the group you’re viewing
+
+Look for the current group at the left. Here **Office forms** leaves three saved instances.
+
+![Three rows after choosing Office forms](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/learn11-eform-groups-groupofficetop.png)
+
+Choose **Show All** before searching for **Desk**. That term matches more than one title in the larger list. The small table filter still applies after the rows have loaded.
+
+![Eight saved instances match Desk across all groups](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/learn11-eform-groups-formdesk.png)
+
+When the text matches nothing, look for the original count underneath. Clear it before you choose another group.
+
+![No matches with the table filter filled in](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/learn11-eform-groups-formnone.png)
+
+[Try eleven rows, then three, then none](Demo-form-groups).
