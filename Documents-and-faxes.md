@@ -63,3 +63,11 @@ For a patient’s requested chart copy, [Print Notes and chart sections](Patient
 [Forms and eForms](Forms-and-eForms) · [Messages, tasks, and reminders](Messages-and-ticklers)
 
 [Print Notes and chart sections](Patient-record-requests)
+
+## Try these filing tasks
+
+- [Take the middle sheet out of a three-page scan](Demo-scan)
+- [Separate pages in Incoming Docs](Scan-and-separate)
+- [Use the shortcuts in Incoming Docs](Fast-document-entry)
+- [What does a macro do in the document viewer?](Document-macros)
+- [File an eForm as a chart document](eForm-to-documents)

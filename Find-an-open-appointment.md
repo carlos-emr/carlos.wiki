@@ -56,3 +56,8 @@ For a particular day, click the date on the day sheet. Pick the month in the cal
 | The opening has gone | Run the search again. The result list describes availability when you ran it. |
 
 [Repeat an appointment](Repeat-appointments) · [Day sheet report](Day-sheet-report) · [Personal schedule settings](Signing-in-and-navigation#change-a-personal-preference)
+
+## If there is a waiting list
+
+- [Keep an appointment waiting list](Appointment-waiting-list)
+- [Fill an opening from the waiting list](Demo-opening)

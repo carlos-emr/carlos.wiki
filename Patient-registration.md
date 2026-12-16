@@ -100,3 +100,8 @@ If another person edited the record while this window was open, compare the late
 - [I know the patient is in CARLOS. Why can’t I find them?](Tip-patient-search)
 - [What goes where on the Master Record?](Master-Record-fields)
 - [Why are there two status fields?](Patient-status-and-enrolment)
+
+## Use a card reader
+
+- [Use a card reader in patient search and registration](Health-card-reader)
+- [What does a valid card number message confirm?](Tip-card-check)

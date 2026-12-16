@@ -1,0 +1,6 @@
+<report title="Desk 03 - Form check" description="Training only. December demo bookings with no current eForm of the selected name that day" active="1">
+  <query>SELECT a.appointment_date AS booked,a.start_time AS starts,a.status AS booking_status
+FROM demographic d JOIN appointment a ON a.demographic_no=d.demographic_no
+WHERE d.last_name IN ('EXAMPLE-ROBIN','EXAMPLE-BROOK') AND d.first_name IN ('JO','ARI') AND a.appointment_date BETWEEN '2026-12-01' AND '2026-12-31' AND NOT EXISTS (SELECT 1 FROM eform_data f WHERE f.demographic_no=a.demographic_no AND f.status=1 AND f.form_date=a.appointment_date AND f.form_name='Copy request - training')
+ORDER BY 1,2</query>
+</report>

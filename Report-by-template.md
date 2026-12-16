@@ -55,3 +55,10 @@ For an existing template, **View Template XML**, **Edit Template** and **Delete 
 - [Make a small Report by Template report](Create-a-report-template)
 - [Take a report into a spreadsheet](Report-exports)
 - [Save a group of patients from a report](Patient-sets)
+
+## Try a downloadable report
+
+- [Twelve reports you can run in a practice clinic](Report-cookbook)
+- [Which bookings fall in December?](Bookings-by-date)
+- [Count saved copies of one eForm](Report-form-copies)
+- [Find blank phone or email fields](Report-contact-gaps)

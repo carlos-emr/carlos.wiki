@@ -119,3 +119,10 @@ Click the little printer beside **CPP**. Only that printer turns green. The circ
 ![Green CPP printer with All still selected and the other four printers grey](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/tour-print-cpp-after-all.png)
 
 [See the print output](Patient-record-requests) · [Quick reference](Training-and-quick-reference)
+
+## Ready for a longer example?
+
+- [Twelve things to try in a practice clinic](Guided-demos)
+- [Download the practice files](Practice-files)
+- [Follow a reference from a blank slip to a filed PDF](Demo-desk-slips)
+- [Take the middle sheet out of a three-page scan](Demo-scan)

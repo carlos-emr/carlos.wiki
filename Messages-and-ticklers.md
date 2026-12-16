@@ -56,3 +56,11 @@ Changing the status to completed takes the row out of **Active**. Use the status
 - [How do I find yesterday’s completed ticklers?](Tip-completed-ticklers)
 - [Attach a chart item to a message](Messenger-attachments)
 - [Put a group of names in Messenger](Messenger-groups)
+
+## Find a related entry
+
+- [See the ticklers attached to one lab](Lab-linked-ticklers)
+- [Where did that macro put the tickler?](Demo-macro)
+- [Put a linked message into the chart editor](Message-to-chart)
+- [Keep and recover a Scratch Pad draft](Scratch-pad)
+- [What to check in the CARLOS email window](Email-from-an-eForm)

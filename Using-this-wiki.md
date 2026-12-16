@@ -42,3 +42,9 @@ Use the version and review details to see whether a guide fits your clinic. Ask 
 ## Get help or suggest an improvement
 
 [Help and support](Help-and-support) explains who to contact. To suggest a clearer explanation, [contribute to the wiki](Contributing-to-the-wiki). You can describe what was confusing without writing the replacement guide yourself.
+
+## Try the downloadable examples
+
+- [Twelve things to try in a practice clinic](Guided-demos)
+- [Download the practice files](Practice-files)
+- [Twelve reports you can run in a practice clinic](Report-cookbook)

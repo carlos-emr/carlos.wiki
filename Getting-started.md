@@ -26,3 +26,8 @@ If you’ve just signed in, you’re probably looking at the schedule. That blue
 Browse the [screenshots by task](Screenshot-capture-queue). Click a description for the full-size picture, or the guide name to see the steps.
 
 [Five things to try in a training copy](Practice-clinic) · [Quick reference](Training-and-quick-reference) · [Common problems](Common-problems) · [Check your version](Release-notes)
+
+## Practise before your first day
+
+- [Download the practice files](Practice-files)
+- [Twelve things to try in a practice clinic](Guided-demos)

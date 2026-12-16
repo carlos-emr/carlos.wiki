@@ -139,3 +139,11 @@ We chose **Cancel Appt** and reopened **M → Appointment History**. The same ti
 - [What do the letters on the schedule mean?](Tip-schedule-letters)
 - [Set up a provider’s first week](Build-a-provider-schedule)
 - [Change one day, leave the rest of the week alone](Schedule-exceptions)
+
+## Other ways to use a slot
+
+- [Fill an opening from the waiting list](Demo-opening)
+- [What happens when I copy or cut a booking?](Move-or-copy)
+- [Book the same person with two providers](Group-appointments)
+- [Block a time on the schedule](Block-schedule-time)
+- [Follow one appointment between two clinic locations](Demo-sites)

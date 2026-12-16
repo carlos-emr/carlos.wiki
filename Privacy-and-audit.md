@@ -44,3 +44,8 @@ Read **Period**, then **Action** and **Content**. This example includes sign-ins
 **Purge Audit Log** affects retained evidence. Keep it out of troubleshooting. Technical staff can correlate [server logs](Server-security) under the same confidentiality controls. Restrict access to reports, exported files, downloaded PDFs and printouts as carefully as access to the chart.
 
 [Report filter behaviour in beta11](https://github.com/carlos-emr/carlos/blob/6835fa59bad1d0febd437c206fd0ea4045b0a69a/src/main/java/io/github/carlos_emr/carlos/admin/web/LogReport2Action.java) · [Account changes](Accounts-roles-and-access) · [Chart corrections](Chart-corrections) · [Patient record requests](Patient-record-requests)
+
+## Follow one activity record
+
+- [Find a provider's activity for one date](Activity-log-report)
+- [Look up activity on a single Master Record](Chart-audit-view)

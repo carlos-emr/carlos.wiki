@@ -45,3 +45,9 @@ We clicked **Sign & Save** again and reopened Jo’s eChart. The entry now has t
 This history belongs to one encounter entry. [Address changes](Master-Record-and-addresses), [prescriptions](Prescription-renewals) and [fax jobs](Fax-setup-and-delivery) have their own screens. An edit here won’t change a PDF that’s already been printed.
 
 [Chart layout](Chart-display-and-ChartSpace) · [Print Notes](Patient-record-requests) · [Audit events](Privacy-and-audit)
+
+## Find the original entry
+
+- [Find and print one encounter note](Browse-notes)
+- [What changes when I archive a summary item?](Tip-archive-summary)
+- [Look up activity on a single Master Record](Chart-audit-view)

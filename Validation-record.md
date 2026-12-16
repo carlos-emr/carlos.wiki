@@ -129,6 +129,26 @@ We reopened the Ubuntu 26.04 installation of the same beta11 candidate with exte
 
 The browser checks for draft recovery, switching notes with unsaved changes, and appointment cancellation and no-show passed. The new-patient booking check reported an aborted script request on two runs, including one without capture. A separate step-by-step walkthrough and a final standalone run of the unchanged check both reached the original booking with the new patient selected. The cause of the intermittent abort remains unconfirmed.
 
+## Additional beta11 guide checks
+
+The illustrated demos and practice downloads were checked on the same Ubuntu 26.04 demonstration packages and source revision listed above. The Ontario and BC containers were isolated from external services. The BC copy also ran with multiple sites enabled for the site exercises. The original setting was restored. No beta11 release tag was present at the last check.
+
+| Example | What the check established |
+| --- | --- |
+| [Waiting list](Demo-opening) and [site selection](Demo-sites) | Playwright exercised the waiting-list prompt, copying and moving appointments, site filters and the saved appointment location. A separate run checked status colours and type defaults. Card reader input was simulated. |
+| [Registry](Demo-registry) and [Health Tracker](Demo-tracker) | Chart rows were compared with stored statuses and report filters. Personal additions, revert, clinic visibility and a selected-item print preview were checked. These examples describe the interface only. |
+| [Training forms](eForm-workshop) | Three original HTML templates were uploaded. The saved field history, latest reference, empty measurement case and populated counter were checked. A receipt opened from Documents and its PDF text matched the practice reference. |
+| [Scan](Demo-scan) and [email](Demo-email) | A three-page PDF was split. Text from the resulting files identified pages 1 and 3 together and page 2 separately. A local mail receiver checked the training message and attached PDF. A refusal, resolution and uncertain delivery were tested locally. |
+| [Reports](Report-cookbook) | All twelve XML files were loaded into the template library and run in CARLOS. Displayed headings and training results were checked against database output. The dashboard exercises compared exported CSV content including accented, quoted and multiline fields. |
+| [HRM](Demo-HRM) and [Inbox](Demo-macro) | Local example reports were used to check description, category, routing, version choices, print, attachment retrieval and linked tasks. The lab macro check compared the comment and tickler with the saved data. |
+| [Clinic settings](Clinic-settings) | Selected Ontario form, fee and location steps, BC fees and associations, provider reassignment, consultation choices, measurement mapping and dashboard menus were checked with temporary data. |
+| [Workstation comparison](Workstation-checks) | The final beta11 demonstration copy was opened again in Chromium. Its sample chart, history, saved form and document rows were compared. The separate package upgrade rehearsal above has its own evidence. |
+
+### Scope of the browser checks
+
+These were selected Playwright workflows and individual steps. A passing step applies to the action described. Several checks were repeated after the services restarted. Wider runs had failures outside the illustrated steps, including a print variation after an additional flowsheet change, appointment-card phone formatting, a multi-site tickler popup, a group note, a lab-to-flowsheet example missing a configured item, and further dashboard, billing, audit, consultation and eForm print scenarios. Those cases remain unverified. The examples use a local mail service, simulated input and fictional data. No external deliveries, real claims or full release regression run are claimed.
+
+
 ## Documentation checks
 
 The manual’s page links and section anchors were checked locally, including reachability from Home, Contents and the sidebar. Source file links were compared with the pinned trees. A local Markdown preview in Chromium at 390 and 1,240 pixels checked the headings, collapsible navigation, link text, images and page widths. GitHub supplies its own styling.

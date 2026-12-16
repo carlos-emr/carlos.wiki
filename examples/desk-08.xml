@@ -1,0 +1,6 @@
+<report title="Desk 08 - Contact gaps" description="Training only. Show blank fields on demo records without returning phone numbers or addresses" active="1">
+  <query>SELECT d.demographic_no AS chart,IF(TRIM(COALESCE(d.phone,''))='','Blank','Present') AS phone_field,IF(TRIM(COALESCE(d.email,''))='','Blank','Present') AS email_field
+FROM demographic d
+WHERE d.last_name IN ('EXAMPLE-ROBIN','EXAMPLE-BROOK') AND d.first_name IN ('JO','ARI') AND (TRIM(COALESCE(d.phone,''))='' OR TRIM(COALESCE(d.email,''))='')
+ORDER BY 1</query>
+</report>

@@ -39,3 +39,9 @@ Open a new form on a fictional chart, enter a short example and reopen the saved
 ![Manage eForms showing the imported template above Rich Text Letter](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/walk-manage-eforms-showing-the-imported-template-above-rich.png)
 
 [ZIP error and size limits](Form-template-management) · [Missing from the chart](Tip-saved-eform)
+
+## After uploading
+
+- [Follow a reference from a blank slip to a filed PDF](Demo-desk-slips)
+- [Replace a template without losing track of older copies](eForm-library-maintenance)
+- [Track down a blank or unexpected field](eForm-troubleshooting)

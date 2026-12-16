@@ -1,0 +1,7 @@
+<report title="Desk 09 - Tickler matches" description="Training only. Demo ticklers containing Practice by assignee" active="1">
+  <query>SELECT t.task_assigned_to AS assignee,DATE(t.service_date) AS service_day,t.status AS task_status,COUNT(*) AS tasks
+FROM demographic d JOIN tickler t ON d.demographic_no=t.demographic_no
+WHERE d.last_name IN ('EXAMPLE-ROBIN','EXAMPLE-BROOK') AND d.first_name IN ('JO','ARI') AND t.message LIKE '%Practice%'
+GROUP BY 1,2,3
+ORDER BY 2</query>
+</report>

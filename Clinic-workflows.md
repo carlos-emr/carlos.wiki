@@ -57,3 +57,10 @@ For settings used by the whole team, see [Clinic administration](Clinic-administ
 - [Find your way around the Inbox](Inbox-controls)
 - [Change a document’s description or replace its file](Document-details)
 - [Save a group of patients from a report](Patient-sets)
+
+## Examples you can follow on screen
+
+- [Twelve things to try in a practice clinic](Guided-demos)
+- [Fill an opening from the waiting list](Demo-opening)
+- [Where did that macro put the tickler?](Demo-macro)
+- [Take a dashboard total apart and check its CSV](Demo-dashboard)

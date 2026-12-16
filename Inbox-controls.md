@@ -60,3 +60,11 @@ If a report appears more than once, compare its identifier and version. **All** 
 The controls in a preview, a lab popup and a document viewer differ. Open the item’s own link to see the available actions. [File, Forward and Acknowledge](Inbox-item-status) explains what changes on each list.
 
 [Document shortcuts](Document-description-templates) · [Inbox queues](Inbox-routing-and-coverage)
+
+## Open a result or scan
+
+- [Find a practice result three different ways](Demo-lab-views)
+- [Where did that macro put the tickler?](Demo-macro)
+- [See the ticklers attached to one lab](Lab-linked-ticklers)
+- [Separate pages in Incoming Docs](Scan-and-separate)
+- [Use the shortcuts in Incoming Docs](Fast-document-entry)

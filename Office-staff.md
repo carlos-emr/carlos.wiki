@@ -60,3 +60,15 @@ Start with [Billing and payments](Billing-and-payments). The menu labels differ 
 - [Print an envelope, label or appointment card](Print-labels-and-envelopes)
 - [Attach a chart item to a message](Messenger-attachments)
 - [Combine two PDFs or send a copy back to a queue](Combine-and-refile-documents)
+
+## Bookings and daily lists
+
+- [Keep an appointment waiting list](Appointment-waiting-list)
+- [Block a time on the schedule](Block-schedule-time)
+- [What happens when I copy or cut a booking?](Move-or-copy)
+- [Book the same person with two providers](Group-appointments)
+- [Which clinic is this window using?](Site-filters)
+- [Use a card reader in patient search and registration](Health-card-reader)
+- [Keep and recover a Scratch Pad draft](Scratch-pad)
+- [Read the status letters in Consultations](Consult-status)
+- [Find the date, appointment instructions and last update on a request](Consult-dates)

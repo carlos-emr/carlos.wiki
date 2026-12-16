@@ -42,3 +42,8 @@ Files you download exist outside the CARLOS chart. A new run doesn’t update an
 ***Show/Hide Query** helps you check which query produced these rows.*
 
 [Save a patient set](Patient-sets) · [Privacy and audit](Privacy-and-audit)
+
+## Check an export with a known result
+
+- [Take a dashboard total apart and check its CSV](Demo-dashboard)
+- [Export a Provider Service Report by month](Provider-service-report)

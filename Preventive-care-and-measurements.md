@@ -45,3 +45,9 @@ The fields vary by type and status. An immunization entry can have **Pick vaccin
 If the Ontario registry workflow explicitly reports that nothing was sent, resolve the ONE ID sign-in and review the same submission again. If the submission is **pending** after a timeout or gateway error, ask the responsible team to reconcile with the registry. Beta 11 has no screen to resolve this uncertain state. Avoid creating a duplicate event or attempting another submission.
 
 [Reminder settings](Recall-and-annual-review) · [Reporting](Reporting-and-data-quality) · [Charts and notes](Patient-chart-and-encounters)
+
+## Customize the display
+
+- [Add two cards to a personal Health Tracker and take one away](Demo-tracker)
+- [Read a flowsheet and preview a selection](Health-Tracker)
+- [Set up a flowsheet and see who gets each row](Flowsheet-settings)

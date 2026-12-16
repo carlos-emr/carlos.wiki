@@ -1,0 +1,7 @@
+<report title="Desk 05 - Saved copies" description="Training only. Current demo form copies by date and name" active="1">
+  <query>SELECT f.form_date AS saved_day,f.form_name AS template_name,COUNT(*) AS copies
+FROM demographic d JOIN eform_data f ON f.demographic_no=d.demographic_no
+WHERE d.last_name IN ('EXAMPLE-ROBIN','EXAMPLE-BROOK') AND d.first_name IN ('JO','ARI') AND f.status=1 AND f.form_name='Copy request - training'
+GROUP BY f.form_date,f.form_name
+ORDER BY 1</query>
+</report>

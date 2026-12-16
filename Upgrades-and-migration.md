@@ -53,6 +53,8 @@ Account for any deliberately absent package. Investigate an incomplete package, 
 
 ## Stage and rehearse
 
+Record [the screen comparison](Workstation-checks) on your isolated copy before upgrading. Include one existing attachment you can open, one booking with a time and status, and the exact report filters to repeat.
+
 **3. [Download, verify and simulate the complete release](Download-and-verify-packages).** Save both versions' verified packages and matching operator instructions. Ordinary `apt upgrade` cannot fetch a CARLOS release. A WAR swap skips package configuration and database work.
 
 On a separate, restricted host, restore a consistent copy using the original packages, configuration, documents and keys. Isolate all outbound delivery, paid services, scheduled integrations and duplicate feeds. Apply the upgrade there first. Run the checks below, test rollback and record elapsed times. Use synthetic data for training or screenshots. For a protected clinic copy follow the clinic's access and retention rules.
@@ -131,6 +133,8 @@ Look for a clean audit, healthy services, valid nginx configuration, a trusted c
 | Results and billing leads | Reconcile inbox queues, assigned ticklers, consultations, outstanding claims, incoming results and delivery acknowledgements. Check for duplicates before resuming any sender. |
 
 In rehearsal, also create and reopen a fictional appointment, encounter, PDF and follow-up. On a live system use authorized checks and prearranged test routes. Never transmit a test claim, prescription or fax to a real recipient.
+
+Compare [the same screens after the upgrade](Workstation-checks). Confirm the file behind the document row opens. Keep unresolved differences on the [recovery checklist](Upgrade-recovery).
 
 ## Return to service
 

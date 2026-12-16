@@ -39,3 +39,9 @@ Compare the report identifier, version, dates and status on the rows. The same a
 ![A list with several versions visible together](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/walk-a-list-with-several-versions-visible-together.png)
 
 [Find a missing count](Tip-inbox-count) · [Attach a report to a task](Follow-up-and-team-coverage)
+
+## Actions on an open item
+
+- [Make a lab macro and check its two results](Lab-macros)
+- [What does a macro do in the document viewer?](Document-macros)
+- [Read the HRM list and open a report](Hospital-reports)

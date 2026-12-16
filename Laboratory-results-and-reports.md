@@ -62,3 +62,13 @@ You can also [link a report to a tickler](Follow-up-and-team-coverage) from the 
 - [Find your way around the Inbox](Inbox-controls)
 - [File, Forward and Acknowledge in the Inbox](Inbox-item-status)
 - [Why doesn’t the Inbox count match my list?](Tip-inbox-count)
+
+## Try a report in the training system
+
+- [Where does a manually entered lab result go?](Create-a-lab-result)
+- [Find a practice result three different ways](Demo-lab-views)
+- [Look at one result across dates](Cumulative-results)
+- [Make a lab macro and check its two results](Lab-macros)
+- [See the ticklers attached to one lab](Lab-linked-ticklers)
+- [Read the HRM list and open a report](Hospital-reports)
+- [Give a hospital report a searchable description](Demo-HRM)

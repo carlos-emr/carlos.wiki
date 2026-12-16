@@ -69,3 +69,12 @@ BC billing CSV files use UTF-8. Import with a CSV reader that understands quoted
 - [Is a saved query the same as a patient set?](Tip-query-or-set)
 - [Take a report into a spreadsheet](Report-exports)
 - [Make a small Report by Template report](Create-a-report-template)
+
+## Choose a worked report
+
+- [Twelve reports you can run in a practice clinic](Report-cookbook)
+- [Read the Age-Sex Report and check one age band](Age-Sex-report)
+- [Read the two sets of columns on a Visit Report](Visit-report)
+- [Export a Provider Service Report by month](Provider-service-report)
+- [Find the same three codes in the chart and the registry report](Demo-registry)
+- [Take a dashboard total apart and check its CSV](Demo-dashboard)

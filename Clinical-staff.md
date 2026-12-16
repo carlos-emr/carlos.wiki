@@ -51,3 +51,14 @@ The [Inbox](Laboratory-results-and-reports) and [Tickler Manager](Follow-up-and-
 - [Which pharmacy appears first in Rx?](Preferred-pharmacies)
 - [File, Forward and Acknowledge in the Inbox](Inbox-item-status)
 - [See dated measurements on a graph](Measurement-plots)
+
+## Find the right part of the chart
+
+- [Put a chart summary in the order you want](Chart-summary-items)
+- [Find and print one encounter note](Browse-notes)
+- [Put a linked message into the chart editor](Message-to-chart)
+- [Find a registry entry and read its history](Disease-Registry)
+- [Read a flowsheet and preview a selection](Health-Tracker)
+- [Put Rx favourites into groups](Rx-favourite-groups)
+- [What does the asterisk on an Rx card open?](Rx-examples)
+- [Switch views in the Rx profile and leave an action unfinished](Rx-profile-views)

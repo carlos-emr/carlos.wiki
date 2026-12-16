@@ -45,3 +45,9 @@ Open **Measurements → Input Groups** on a fictional chart. Look for the group 
 ![Remap Identifier Code with an existing source code selected](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/walk-remap-identifier-code-with-an-existing-source-code.png)
 
 [Compare the two group lists](Measurement-groups) · [Find a saved value](Measurement-history)
+
+## Connect a type to other screens
+
+- [Find and change a measurement mapping](Lab-mapping)
+- [Set up a flowsheet and see who gets each row](Flowsheet-settings)
+- [Show a dated measurement on an eForm](eForm-measurements)

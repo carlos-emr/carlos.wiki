@@ -1,0 +1,6 @@
+<report title="Desk 01 - December bookings" description="Training only. Demo appointments by date, including cancellations" active="1">
+  <query>SELECT a.appointment_date AS day_booked,a.start_time AS starts,a.provider_no AS provider,a.status AS booking_status
+FROM demographic d JOIN appointment a ON a.demographic_no=d.demographic_no
+WHERE d.last_name IN ('EXAMPLE-ROBIN','EXAMPLE-BROOK') AND d.first_name IN ('JO','ARI') AND a.appointment_date BETWEEN '2026-12-01' AND '2026-12-31'
+ORDER BY 1,2</query>
+</report>

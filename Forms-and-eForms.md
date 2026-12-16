@@ -67,3 +67,10 @@ A signature-pad reference carried over from an older OSCAR19 installation may no
 [Documents and faxes](Documents-and-faxes) · [Clinic configuration](Clinic-configuration)
 
 [Maintain forms and templates](Form-template-management)
+
+## Working eForm examples
+
+- [Build and test your first eForms](eForm-workshop)
+- [Follow a reference from a blank slip to a filed PDF](Demo-desk-slips)
+- [What to check in the CARLOS email window](Email-from-an-eForm)
+- [Find and restore a deleted eForm](Recover-an-eForm)

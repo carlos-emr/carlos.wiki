@@ -78,3 +78,9 @@ CARLOS can match a stored class and also look up ingredients using the drug iden
 - [Add a branch or change a pharmacy’s contact details](Pharmacy-directory)
 - [Find Rx favourites and use the timeline](Rx-favourites-and-timeline)
 - [Check a prescription preview or an interrupted save](Rx-print-and-history)
+
+## A closer look at Rx
+
+- [Put Rx favourites into groups](Rx-favourite-groups)
+- [What does the asterisk on an Rx card open?](Rx-examples)
+- [Switch views in the Rx profile and leave an action unfinished](Rx-profile-views)

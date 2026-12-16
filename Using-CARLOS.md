@@ -42,3 +42,11 @@
 [Office staff](Office-staff) · [Clinical staff and doctors](Clinical-staff) · [Clinic administrators](Clinic-administration)
 
 [Quick reference](Training-and-quick-reference) · [How the screens connect](Clinic-workflows) · [Five things to try](Practice-clinic) · [What changed in beta11](Release-notes)
+
+## Learn by trying a task
+
+- [Twelve things to try in a practice clinic](Guided-demos)
+- [Download the practice files](Practice-files)
+- [Build and test your first eForms](eForm-workshop)
+- [Twelve reports you can run in a practice clinic](Report-cookbook)
+- [Where do I change that setting?](Clinic-settings)

@@ -1,0 +1,7 @@
+<report title="Desk 12 - Appointment mix" description="Training only. Demo appointment status counts by day" active="1">
+  <query>SELECT a.appointment_date AS booked,a.status AS booking_status,COUNT(*) AS bookings
+FROM demographic d JOIN appointment a ON a.demographic_no=d.demographic_no
+WHERE d.last_name IN ('EXAMPLE-ROBIN','EXAMPLE-BROOK') AND d.first_name IN ('JO','ARI') AND a.appointment_date BETWEEN '2026-12-01' AND '2026-12-31'
+GROUP BY 1,2
+ORDER BY 1,2</query>
+</report>

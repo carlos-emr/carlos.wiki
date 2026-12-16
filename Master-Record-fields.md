@@ -51,3 +51,9 @@ Where enabled, waiting list fields hold a list name, note and referral date. **S
 ![Health Care Team row with the provider selector](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/walk-health-care-team-row-with-the-provider-selector.png)
 
 ![Alerts and notes near the bottom of the editor](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/walk-alerts-and-notes-near-the-bottom-of-the.png)
+
+## Check a change
+
+- [Use a card reader in patient search and registration](Health-card-reader)
+- [Look up activity on a single Master Record](Chart-audit-view)
+- [Reassign charts to another provider by last name](Update-patient-provider)

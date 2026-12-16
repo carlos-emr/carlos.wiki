@@ -1,0 +1,6 @@
+<report title="Desk 02 - Provider totals" description="Training only. Count demo bookings and distinct charts by provider" active="1">
+  <query>SELECT a.provider_no AS provider,COUNT(*) AS bookings,COUNT(DISTINCT a.demographic_no) AS charts
+FROM demographic d JOIN appointment a ON a.demographic_no=d.demographic_no
+WHERE d.last_name IN ('EXAMPLE-ROBIN','EXAMPLE-BROOK') AND d.first_name IN ('JO','ARI') AND a.appointment_date BETWEEN '2026-12-01' AND '2026-12-31'
+GROUP BY a.provider_no</query>
+</report>

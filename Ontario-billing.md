@@ -56,3 +56,9 @@ A blank error list cannot establish full payment. Check totals and carry unresol
 - [Correct a saved Ontario invoice](Ontario-invoice-correction)
 - [Where did the rejected claim go?](Ontario-returns)
 - [See how a payment is split across an Ontario bill](Ontario-private-payments)
+
+## Edit the form and its lists
+
+- [Find private codes, premiums and billing locations in Ontario](Ontario-billing-setup)
+- [Build an Ontario billing form and check the result](Demo-billing)
+- [Read the two sets of columns on a Visit Report](Visit-report)

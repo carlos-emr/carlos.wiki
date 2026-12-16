@@ -81,3 +81,9 @@ Click your name at the far right of the schedule to open [personal preferences](
 ![Upper right of the schedule with the signed-in name beside the power symbol](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/tour-preferences-and-logout.png)
 
 [Find the next opening](Find-an-open-appointment) · [See one chart in several windows](Patient-visit-walkthrough) · [All illustrated guides](Screenshot-capture-queue)
+
+## What to try next
+
+- [Fill an opening from the waiting list](Demo-opening)
+- [Take the middle sheet out of a three-page scan](Demo-scan)
+- [Follow a reference from a blank slip to a filed PDF](Demo-desk-slips)

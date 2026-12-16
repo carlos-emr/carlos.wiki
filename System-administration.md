@@ -54,3 +54,9 @@ For the full reference list, see [Technical reference](Technical-reference).
 [Clinic administration](Clinic-administration) covers settings inside CARLOS, such as staff accounts and schedules. The [developer guide](Developer-guide) covers changing the software.
 
 [Get help](Help-and-support) · [Glossary](Glossary) · [All topics](Contents)
+
+## Check the result with clinic staff
+
+- [Check the clinic screens after an install or upgrade](Workstation-checks)
+- [Where do I change that setting?](Clinic-settings)
+- [Find a missing sender and review failed emails](Outgoing-email)

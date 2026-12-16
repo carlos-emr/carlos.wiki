@@ -49,3 +49,11 @@ If the problem continues, tell your clinic support person the time, the screen, 
 ## Related pages
 
 [Help and support](Help-and-support) · [Signing in and finding your way](Signing-in-and-navigation) · [When CARLOS is unavailable](Downtime-and-return-to-service)
+
+## When a list looks different
+
+- [Why does my colleague have a different button?](Tip-different-controls)
+- [Why is a booking visible only under all clinics?](Tip-which-site)
+- [Why can I see an older eForm in only one window?](Tip-older-form)
+- [Why is a value in history missing from my flowsheet?](Tip-missing-measurement)
+- [Why do I get three rows for one person?](Tip-report-counts)

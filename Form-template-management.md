@@ -54,3 +54,10 @@ These limits apply to eForm library imports. Patient [CDS transfers](CDS-import-
 - [Install a ZIP or update a library form](Install-and-update-eForms)
 - [Try an older eForm on a CARLOS training chart](Test-an-imported-eForm)
 - [Export an eForm package and test the import](eForm-package)
+
+## Maintain a shared form
+
+- [Build and test your first eForms](eForm-workshop)
+- [Replace a template without losing track of older copies](eForm-library-maintenance)
+- [Build a report table from completed eForms](eForm-reporting)
+- [Change the choices under Appointment Instructions](Consult-instruction-list)

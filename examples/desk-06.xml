@@ -1,0 +1,7 @@
+<report title="Desk 06 - Matching details" description="Training only. Count charts sharing a name and birth date in the example families" active="1">
+  <query>SELECT MIN(d.demographic_no) AS first_chart,COUNT(d.demographic_no) AS group_size
+FROM demographic d
+WHERE d.last_name IN ('EXAMPLE-ROBIN','EXAMPLE-BROOK') AND d.first_name IN ('JO','ARI') AND LENGTH(d.year_of_birth)=4 AND LENGTH(d.month_of_birth)=2 AND LENGTH(d.date_of_birth)=2
+GROUP BY d.last_name,d.first_name,d.year_of_birth,d.month_of_birth,d.date_of_birth
+ORDER BY 2 DESC</query>
+</report>

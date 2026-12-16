@@ -51,3 +51,9 @@ For an exception to this pattern, [open a date in the calendar](Schedule-excepti
 ![Wednesday day sheet with just the morning block available](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/walk-wednesday-day-sheet-with-just-the-morning-block.png)
 
 ![Code 1 from 09:00 through 09:45 and no code at 10:00](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/walk-code-1-from-09-00-through-09-45.png)
+
+## What staff see when booking
+
+- [Change an appointment status label or colour](Appointment-status-colours)
+- [Set the defaults for a booking type](Appointment-type-defaults)
+- [Which clinic is this window using?](Site-filters)

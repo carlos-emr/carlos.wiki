@@ -42,3 +42,28 @@ The letters in a patient row are a second set of shortcuts. This is a grey cance
 [Find a button in the eChart](eChart-controls) · [Look up a preference](Provider-preferences-reference) · [Find a field in the Master Record](Master-Record-fields)
 
 [Common problems](Common-problems) · [Where the settings live](Provider-preferences-reference) · [Help and support](Help-and-support)
+
+## Lists, bookings and cards
+
+- [Why is someone still waiting after I booked them?](Tip-still-waiting)
+- [Why is a booking visible only under all clinics?](Tip-which-site)
+- [What does a valid card number message confirm?](Tip-card-check)
+- [Why does my colleague have a different button?](Tip-different-controls)
+
+## Notes, reports and display settings
+
+- [Why are the dates beside a note different?](Tip-two-dates)
+- [What changes when I archive a summary item?](Tip-archive-summary)
+- [Why is a value in history missing from my flowsheet?](Tip-missing-measurement)
+- [Do I want Revert or the trash icon?](Tip-revert)
+- [Where is the previous version of an HRM report?](Tip-earlier-report)
+- [Why do I get three rows for one person?](Tip-report-counts)
+
+## Saved forms and messages
+
+- [Where did the Macros menu go?](Tip-missing-macro)
+- [Does SUCCESS mean the person read my email?](Tip-sent)
+- [Why can I see an older eForm in only one window?](Tip-older-form)
+- [Where did the PDF go after Add to Documents?](Tip-eForm-PDF)
+
+[Work through a full example](Guided-demos) · [Browse the pictures](Screenshot-capture-queue)

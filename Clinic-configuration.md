@@ -94,3 +94,9 @@ Make one change at a time and record who approved it, the prior value and where 
 - [Set up a provider’s first week](Build-a-provider-schedule)
 - [Change one day, leave the rest of the week alone](Schedule-exceptions)
 - [Put a group of names in Messenger](Messenger-groups)
+
+## Change the choices on the schedule
+
+- [Change an appointment status label or colour](Appointment-status-colours)
+- [Set the defaults for a booking type](Appointment-type-defaults)
+- [Add a clinic to the site list](Satellite-sites)

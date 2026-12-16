@@ -44,3 +44,9 @@ Looking for **Invoice Reports** or **Payment Received Report** instead? Open **A
 If the window closed unexpectedly, open the original invoice or batch again. Its current status and history show how far the operation got in CARLOS. External delivery can have a separate confirmation.
 
 [Patient search](Patient-registration) · [Billing defaults](Personal-preferences) · [Connected services](Integrations-and-services)
+
+## Find the right billing screen
+
+- [Find a billing setting in Ontario or BC](Billing-menus)
+- [Build an Ontario billing form and check the result](Demo-billing)
+- [Look up a BC fee code and edit its associations](BC-billing-associations)

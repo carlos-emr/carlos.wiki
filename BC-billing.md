@@ -66,3 +66,8 @@ The **Correction** screen includes the office claim number, patient information,
 If the window closes during an adjustment, reopen the same bill. Compare the office claim number, status and **Bill Transaction History** before repeating a change.
 
 [Record a payment and see the balance](BC-payments) · [Find a billing report](BC-billing-reports) · [Ontario billing](Ontario-billing)
+
+## Edit a fee or association
+
+- [Look up a BC fee code and edit its associations](BC-billing-associations)
+- [Create and reopen a private code in BC](BC-private-fees)

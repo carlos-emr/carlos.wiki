@@ -31,3 +31,8 @@ The graph uses products it can identify. A custom entry without a matching produ
 *Compare the row labels before and after changing the selection.*
 
 [Preferred pharmacies](Preferred-pharmacies) · [Print preview and interrupted saves](Rx-print-and-history)
+
+## Organize the sidebar
+
+- [Put Rx favourites into groups](Rx-favourite-groups)
+- [What does the asterisk on an Rx card open?](Rx-examples)

@@ -101,3 +101,9 @@ Review the clinic name, phone and fax printed on reminder cards. Use the correct
 - [Which preference changes this screen?](Provider-preferences-reference)
 - [How do I change my favourite eForms?](Tip-favourite-eforms)
 - [Why does my chart look different from my colleague’s?](Tip-different-chart)
+
+## Check who sees the change
+
+- [Keep and recover a Scratch Pad draft](Scratch-pad)
+- [Why does my colleague have a different button?](Tip-different-controls)
+- [Where do I change that setting?](Clinic-settings)

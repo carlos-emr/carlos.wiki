@@ -121,6 +121,8 @@ Check for a recent success and restore drill. The drill restores a database into
 2. Create [named accounts and roles](Accounts-roles-and-access). Test a named administrator in a separate browser session before disabling `carlosdoc` and securely removing the initial credentials file.
 3. Verify the server time zone, local appointment times and printed dates. Confirm [clinic settings](Clinic-configuration), named staff access and [a practice visit](Practice-clinic) in the training environment. Record package versions, province, site URL, TLS owner, backup destination, last drill and any open issue in the handover.
 
+**Finish at a workstation.** After the initial setup, open the [illustrated workstation checks](Workstation-checks) with a named training account on the demo installation. For a new empty installation check the expected menus and settings, then complete [clinic readiness](Preparing-your-clinic).
+
 ## If a check fails
 
 | Symptom | First action |

@@ -40,3 +40,9 @@ On a saved note, **Edit** reopens the text and the number beside **Rev** opens [
 The cumulative patient profile, or **CPP**, contains summary headings. On sections such as Family History, the heading opens existing information and the **+** opens an entry control. **Documents** can show type folders. Expand a folder to reveal the rows inside it.
 
 The patient’s name opens the [Master Record](Master-Record-and-addresses). If the title, phone number or sections differ from your colleague’s, compare [the two display settings](Tip-different-chart).
+
+## Change what appears in the chart
+
+- [Put a chart summary in the order you want](Chart-summary-items)
+- [Choose which copies appear in the eChart](eForm-latest-only)
+- [Find and print one encounter note](Browse-notes)

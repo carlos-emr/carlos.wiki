@@ -1,0 +1,6 @@
+<report title="Desk 11 - Ontario invoices" description="Training only. December Ontario demo invoice count by assigned provider, including charts with none" active="1">
+  <query>SELECT COALESCE(NULLIF(TRIM(d.provider_no),''),'Unassigned') AS chart_provider,COUNT(b.id) AS invoices
+FROM demographic d LEFT JOIN billing_on_cheader1 b ON b.demographic_no=d.demographic_no AND b.billing_date BETWEEN '2026-12-01' AND '2026-12-31'
+WHERE d.last_name IN ('EXAMPLE-ROBIN','EXAMPLE-BROOK') AND d.first_name IN ('JO','ARI')
+GROUP BY 1</query>
+</report>

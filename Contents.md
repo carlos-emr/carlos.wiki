@@ -10,6 +10,10 @@ Use the [validation record](Validation-record) to see which beta11 workflows wer
 
 ## Using CARLOS
 
+[Guided demos](Guided-demos) · [Practice files](Practice-files) · [eForm workshop](eForm-workshop) · [Report cookbook](Report-cookbook) · [Clinic settings](Clinic-settings)
+
+[Browse the illustrated walkthroughs and task guides](#walkthroughs-and-task-guides)
+
 [Open the everyday clinic guides](Using-CARLOS).
 
 ### Getting started
@@ -161,6 +165,129 @@ Use the [validation record](Validation-record) to see which beta11 workflows wer
 - [Correct a saved Ontario invoice](Ontario-invoice-correction)
 - [Where did the rejected claim go?](Ontario-returns)
 - [See how a payment is split across an Ontario bill](Ontario-private-payments)
+
+## Walkthroughs and task guides
+
+[Guided demos](Guided-demos) · [Practice files](Practice-files) · [eForm workshop](eForm-workshop) · [Report cookbook](Report-cookbook) · [Clinic settings](Clinic-settings)
+
+### Guided demonstrations
+
+- [Fill an opening from the waiting list](Demo-opening)
+- [Find a practice result three different ways](Demo-lab-views)
+- [Where did that macro put the tickler?](Demo-macro)
+- [Take the middle sheet out of a three-page scan](Demo-scan)
+- [Follow a reference from a blank slip to a filed PDF](Demo-desk-slips)
+- [Give a hospital report a searchable description](Demo-HRM)
+- [Add two cards to a personal Health Tracker and take one away](Demo-tracker)
+- [Find the same three codes in the chart and the registry report](Demo-registry)
+- [Follow one appointment between two clinic locations](Demo-sites)
+- [Follow a test email from the form to the delivery log](Demo-email)
+- [Take a dashboard total apart and check its CSV](Demo-dashboard)
+- [Build an Ontario billing form and check the result](Demo-billing)
+
+### Appointments, sites and consultations
+
+- [Keep an appointment waiting list](Appointment-waiting-list)
+- [Block a time on the schedule](Block-schedule-time)
+- [Book the same person with two providers](Group-appointments)
+- [What happens when I copy or cut a booking?](Move-or-copy)
+- [Use a card reader in patient search and registration](Health-card-reader)
+- [Keep and recover a Scratch Pad draft](Scratch-pad)
+- [Which clinic is this window using?](Site-filters)
+- [Read the status letters in Consultations](Consult-status)
+- [Find the date, appointment instructions and last update on a request](Consult-dates)
+
+### Notes, flowsheets, registry and Rx
+
+- [Put a chart summary in the order you want](Chart-summary-items)
+- [Put a linked message into the chart editor](Message-to-chart)
+- [Find and print one encounter note](Browse-notes)
+- [Read a flowsheet and preview a selection](Health-Tracker)
+- [Find a registry entry and read its history](Disease-Registry)
+- [Put Rx favourites into groups](Rx-favourite-groups)
+- [What does the asterisk on an Rx card open?](Rx-examples)
+- [Switch views in the Rx profile and leave an action unfinished](Rx-profile-views)
+
+### Reports, documents and email
+
+- [Where does a manually entered lab result go?](Create-a-lab-result)
+- [Look at one result across dates](Cumulative-results)
+- [Make a lab macro and check its two results](Lab-macros)
+- [Separate pages in Incoming Docs](Scan-and-separate)
+- [Use the shortcuts in Incoming Docs](Fast-document-entry)
+- [What does a macro do in the document viewer?](Document-macros)
+- [Read the HRM list and open a report](Hospital-reports)
+- [What to check in the CARLOS email window](Email-from-an-eForm)
+- [See the ticklers attached to one lab](Lab-linked-ticklers)
+
+### Build and maintain eForms
+
+- [Build a small eForm from an empty file](Build-a-small-eForm)
+- [What connects a field to its saved value?](eForm-field-names)
+- [Show a dated measurement on an eForm](eForm-measurements)
+- [Bring a value over from a different eForm](eForm-linked-values)
+- [File an eForm as a chart document](eForm-to-documents)
+- [Choose which copies appear in the eChart](eForm-latest-only)
+- [Build a report table from completed eForms](eForm-reporting)
+- [Track down a blank or unexpected field](eForm-troubleshooting)
+- [Replace a template without losing track of older copies](eForm-library-maintenance)
+- [Find and restore a deleted eForm](Recover-an-eForm)
+
+### Report examples and exports
+
+- [Which bookings fall in December?](Bookings-by-date)
+- [How many bookings and how many charts?](Count-bookings)
+- [Which bookings have no same-day copy of a form?](Report-form-check)
+- [Find documents by part of the description](Report-document-search)
+- [Count saved copies of one eForm](Report-form-copies)
+- [Look for records with matching details](Report-possible-duplicates)
+- [Count charts by assigned provider](Report-provider-list)
+- [Find blank phone or email fields](Report-contact-gaps)
+- [Find ticklers by message and assignee](Report-tickler-search)
+- [Search for a word in saved notes](Report-note-matches)
+- [Compare Ontario invoice counts by chart provider](Report-invoice-count)
+- [Count appointment statuses by day](Report-appointment-mix)
+- [Read the Age-Sex Report and check one age band](Age-Sex-report)
+- [Read the two sets of columns on a Visit Report](Visit-report)
+- [Export a Provider Service Report by month](Provider-service-report)
+- [Find a provider's activity for one date](Activity-log-report)
+- [Read the definition behind a dashboard number](Dashboard-indicators)
+
+### Shared settings and workstation checks
+
+- [Set up a flowsheet and see who gets each row](Flowsheet-settings)
+- [Find and change a measurement mapping](Lab-mapping)
+- [Make a reusable Disease Registry quick list](Registry-quick-lists)
+- [Add a clinic to the site list](Satellite-sites)
+- [Find a missing sender and review failed emails](Outgoing-email)
+- [Name a dashboard and control its menu entry](Dashboard-manager)
+- [Reassign charts to another provider by last name](Update-patient-provider)
+- [Change an appointment status label or colour](Appointment-status-colours)
+- [Set the defaults for a booking type](Appointment-type-defaults)
+- [Find private codes, premiums and billing locations in Ontario](Ontario-billing-setup)
+- [Look up a BC fee code and edit its associations](BC-billing-associations)
+- [Create and reopen a private code in BC](BC-private-fees)
+- [Find a billing setting in Ontario or BC](Billing-menus)
+- [Change the choices under Appointment Instructions](Consult-instruction-list)
+- [Look up activity on a single Master Record](Chart-audit-view)
+- [Check the clinic screens after an install or upgrade](Workstation-checks)
+
+### More quick answers
+
+- [Why is someone still waiting after I booked them?](Tip-still-waiting)
+- [What changes when I archive a summary item?](Tip-archive-summary)
+- [Where did the Macros menu go?](Tip-missing-macro)
+- [Where did the PDF go after Add to Documents?](Tip-eForm-PDF)
+- [Why can I see an older eForm in only one window?](Tip-older-form)
+- [Why are the dates beside a note different?](Tip-two-dates)
+- [Where is the previous version of an HRM report?](Tip-earlier-report)
+- [Do I want Revert or the trash icon?](Tip-revert)
+- [Why is a value in history missing from my flowsheet?](Tip-missing-measurement)
+- [Why do I get three rows for one person?](Tip-report-counts)
+- [Why is a booking visible only under all clinics?](Tip-which-site)
+- [Does SUCCESS mean the person read my email?](Tip-sent)
+- [What does a valid card number message confirm?](Tip-card-check)
+- [Why does my colleague have a different button?](Tip-different-controls)
 
 ## Technical documentation
 

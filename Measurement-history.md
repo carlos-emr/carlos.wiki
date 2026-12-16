@@ -40,3 +40,9 @@ Missing a row from the input screen? The [clinic’s measurement groups](Measure
 
 - [See dated measurements on a graph](Measurement-plots)
 - [Create a field for a measurement group](Custom-measurement-types)
+
+## Related displays
+
+- [Look at one result across dates](Cumulative-results)
+- [Add two cards to a personal Health Tracker and take one away](Demo-tracker)
+- [Why is a value in history missing from my flowsheet?](Tip-missing-measurement)

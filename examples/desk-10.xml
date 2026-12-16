@@ -1,0 +1,7 @@
+<report title="Desk 10 - Note matches" description="Training only. Count demo note rows containing Practice without printing note text" active="1">
+  <query>SELECT DATE(n.observation_date) AS observed,n.provider_no AS author,COUNT(n.note_id) AS matching_rows
+FROM demographic d JOIN casemgmt_note n ON n.demographic_no=d.demographic_no
+WHERE d.last_name IN ('EXAMPLE-ROBIN','EXAMPLE-BROOK') AND d.first_name IN ('JO','ARI') AND n.note LIKE '%practice%' AND COALESCE(n.archived,0)=0
+GROUP BY 1,2
+ORDER BY 1</query>
+</report>

@@ -61,3 +61,11 @@ A signed note shows a signature line and a number beside **Rev**. [See the same 
 - [What do the little buttons in the eChart do?](eChart-controls)
 - [Insert reusable text with Quick Open](Encounter-templates)
 - [Why does my chart look different from my colleague’s?](Tip-different-chart)
+
+## Read or arrange existing entries
+
+- [Find and print one encounter note](Browse-notes)
+- [Put a chart summary in the order you want](Chart-summary-items)
+- [Put a linked message into the chart editor](Message-to-chart)
+- [Read a flowsheet and preview a selection](Health-Tracker)
+- [Find a registry entry and read its history](Disease-Registry)

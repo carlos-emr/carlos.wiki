@@ -60,3 +60,10 @@ Open **Consultations** on the schedule. Check the date basis before widening the
 Open the row to find **Appointment Date**, **Appointment Time**, **Appointment Notes** and **Last Follow Up Date**. **Status** is on the left. A date, a file attachment and the **Completed** status are separate fields. To see a linked document, go back into **Manage Attachments**.
 
 [Consultation preferences](Personal-preferences) · [Programs and waitlists](Clinical-programs-and-waitlists) · [Documents](Documents-and-faxes)
+
+## Find a saved request
+
+- [Read the status letters in Consultations](Consult-status)
+- [Find the date, appointment instructions and last update on a request](Consult-dates)
+- [Change the choices under Appointment Instructions](Consult-instruction-list)
+- [Which clinic is this window using?](Site-filters)

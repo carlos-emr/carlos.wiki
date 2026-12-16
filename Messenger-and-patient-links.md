@@ -54,3 +54,7 @@ Looking for a message you’ve already sent? Use **Back To Inbox → Sent Messag
 
 - [Attach a chart item to a message](Messenger-attachments)
 - [Put a group of names in Messenger](Messenger-groups)
+
+## Carry text into a chart
+
+- [Put a linked message into the chart editor](Message-to-chart)

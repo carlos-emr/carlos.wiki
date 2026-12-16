@@ -46,3 +46,11 @@ Here’s the same form after someone filled it in. The second page shows **Train
 Before replacing a template, look at its name, group and current version in [Manage eForms](Form-template-management). Keep the existing package and linked files together. Compare a new instance with one saved before the change. A favourite group or personal display setting can affect which users see the revised form.
 
 [Personal settings](Provider-preferences-reference) · [Accounts and permissions](Accounts-roles-and-access)
+
+## Start with a working example
+
+- [Build and test your first eForms](eForm-workshop)
+- [Where do I change that setting?](Clinic-settings)
+- [Set up a flowsheet and see who gets each row](Flowsheet-settings)
+- [Find and change a measurement mapping](Lab-mapping)
+- [Twelve reports you can run in a practice clinic](Report-cookbook)

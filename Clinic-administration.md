@@ -62,3 +62,10 @@ For outage planning, see [When CARLOS is unavailable](Downtime-and-return-to-ser
 [All documentation](Contents) · [Help and support](Help-and-support) · [Glossary](Glossary)
 
 [Clinical programs and waitlists](Clinical-programs-and-waitlists)
+
+## Manage shared choices
+
+- [Where do I change that setting?](Clinic-settings)
+- [Twelve reports you can run in a practice clinic](Report-cookbook)
+- [Reassign charts to another provider by last name](Update-patient-provider)
+- [Check the clinic screens after an install or upgrade](Workstation-checks)

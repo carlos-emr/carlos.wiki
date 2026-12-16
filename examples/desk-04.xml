@@ -1,0 +1,6 @@
+<report title="Desk 04 - Document matches" description="Training only. Demo document descriptions containing Office" active="1">
+  <query>SELECT p.document_no AS document_id,p.doctype AS kind,p.observationdate AS observed
+FROM demographic d JOIN ctl_document c ON c.module='demographic' AND c.module_id=d.demographic_no JOIN document p ON p.document_no=c.document_no
+WHERE d.last_name IN ('EXAMPLE-ROBIN','EXAMPLE-BROOK') AND d.first_name IN ('JO','ARI') AND c.status='A' AND p.status='A' AND p.docdesc LIKE '%Office%'
+ORDER BY 1</query>
+</report>
