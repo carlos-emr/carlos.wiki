@@ -6,6 +6,8 @@
 
 A spinning window after **Save**, **Send** or **Submit** leaves a question open. The server may have completed the action before the browser lost its connection. Check the saved list or history before repeating it.
 
+**At the server?** [Find where the upgrade stopped](Upgrade-recovery) or [plan the return from a backup](Recovery-checkpoints#when-the-original-host-is-unavailable). Use one agreed writable system.
+
 ## While a window is stuck
 
 Keep an editor with unsaved text open. A second tab can trigger a [note lock](Note-locks-and-recovery). Note the time, the screen name, the button you used and the error wording for support. Leave patient details out of public issue reports.

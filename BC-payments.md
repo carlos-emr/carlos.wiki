@@ -10,7 +10,7 @@ On a BC installation, choose **Master Record → Billing → Invoice List**. Cli
 
 ![Example private invoice before payment with 23.00 billed, zero payments and a 23.00 balance](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/bc-before.png)
 
-*This fictional bill was set up for the walkthrough. The values demonstrate the software’s arithmetic.*
+*Earlier example with a positive payment. For a negative entry, [compare the invoice with the account report](BC-report-balances).*
 
 ## 2. Enter a partial payment
 

@@ -12,11 +12,33 @@ This procedure is for the **Debian package installation on Ubuntu**, with a fres
 
 > **Experimental feature:** `carlos-ctl import-o19` is labelled experimental. Rehearse the complete import and recovery on a separate, protected copy before the final cutover. A successful command needs both technical and clinic review before the migrated system is used for care.
 
-**Version checked:** CARLOS `2026.08.0-beta11` and `carlos-ctl` `1.5.2`, reviewed against source and a [fictional Ontario import](Demo-migration-check) on **December 15–16, 2026**. Run a new rehearsal with your own protected backups before cutover. The [release operator procedure](https://github.com/carlos-emr/carlos/blob/6835fa59bad1d0febd437c206fd0ea4045b0a69a/docs/o19-import-deb.md) and the installed `man carlos-ctl` are the detailed references. Podman installations have different paths and host commands; use their deployment's migration instructions.
+**Version checked:** CARLOS `2026.08.0-beta11` and `carlos-ctl` `1.5.2`, reviewed against source and a [fictional Ontario import](Demo-migration-check). Run a new rehearsal with your own protected backups before cutover. The [release operator procedure](https://github.com/carlos-emr/carlos/blob/6835fa59bad1d0febd437c206fd0ea4045b0a69a/docs/o19-import-deb.md) and the installed `man carlos-ctl` are the detailed references. Podman installations have different paths and host commands; use their deployment's migration instructions.
 
-**On this page:** [What the tools do](#what-the-tools-do) · [Prepare the server](#1-prepare-the-new-server) · [Check the backups](#2-check-the-three-backups) · [Source digests](#3-decide-how-to-verify-the-source-backup) · [Assessment](#4-assess-the-backup) · [Dry run](#5-preview-the-import-and-settings) · [Import](#6-run-the-import) · [Settings](#7-review-and-apply-the-translated-settings) · [Validation](#8-start-carlos-and-check-the-migrated-clinic) · [Cutover and cleanup](#9-back-up-complete-cutover-and-clean-up) · [Resume and rollback](#resume-or-roll-back-a-migration) · [Troubleshooting](#troubleshooting)
+**Start with [the nine checkpoints](#the-short-route-through-an-import).** [What the tools do](#what-the-tools-do) · [Prepare the server](#1-prepare-the-new-server) · [Check the backups](#2-check-the-three-backups) · [Source digests](#3-decide-how-to-verify-the-source-backup) · [Assessment](#4-assess-the-backup) · [Dry run](#5-preview-the-import-and-settings) · [Import](#6-run-the-import) · [Settings](#7-review-and-apply-the-translated-settings) · [Validation](#8-start-carlos-and-check-the-migrated-clinic) · [Cutover and cleanup](#9-back-up-complete-cutover-and-clean-up) · [Resume and rollback](#resume-or-roll-back-a-migration) · [Troubleshooting](#troubleshooting)
 
 [Check what staff will be able to open](Move-decision) and what will need a separate archive lookup before accepting the rehearsal.
+
+## The short route through an import
+
+Use this list to find the next decision in the full procedure. The importer is **experimental**. Rehearse on an isolated, unused receiver with the right province and no demonstration data. Leave the first-login screen alone.
+
+| Where you are | What lets you continue |
+|---|---|
+| 1 · [Receive the set](Migration-handover) | The database, documents, settings and source evidence belong together. Name the source, receiver and last permitted write. Confirm the recovery copy can be read. |
+| 2 · [Assess](#4-assess-the-backup) | Read both verdicts. Stop at a no-go. Resolve conditional findings individually with the responsible reviewer. |
+| 3 · [Preview](#5-preview-the-import-and-settings) | Check the dry run against the same inputs. Confirm the empty target is still unused. Record known missing files and expected transformations. |
+| 4 · [Import once](#6-run-the-import) | Keep the pre-import backup and the workspace. Wait for verification and reconcile the report. A partial run goes to [resume or rollback](#resume-or-roll-back-a-migration). |
+| 5 · [Compare settings](#7-review-and-apply-the-translated-settings) | Approve each translated choice for this receiver. Confirm ownership, paths and service checks before allowing the first login. |
+| 6 · [Open the imported clinic](#8-start-carlos-and-check-the-migrated-clinic) | Use the importer’s account. Check held administrative roles, sites, reset requirements and consent differences with the appropriate reviewers. A working administrator account alone is insufficient. |
+| 7 · [Match files](#check-representative-clinic-work) | Open a sample original through CARLOS. Compare it with the source. Account for missing files, orphans, archived material and old signature pads. |
+| 8 · [Preserve the archive](#retain-archived-material) | Locate the separate export, verify the copy and demonstrate retrieval of a known archived item. Include the export in protected storage. |
+| 9 · [Decide whether to switch](#9-back-up-complete-cutover-and-clean-up) | Reconcile activity since the cutoff. Record owners for exceptions, acceptance, the new backup and the return path. Leave cleanup until those checks pass. |
+
+**What does a stop look like?** Our first source didn’t pass. [Read the decision and compare the second result](#read-the-decision-before-the-next-command). The [illustrated rehearsal](Demo-migration-check) follows a different, eligible set through the remaining steps.
+
+**What counts as evidence?** Here the receiver verified file contents separately from the row totals. Keep detailed reports and identifiers in the protected workspace.
+
+![Two independent archive-to-file comparisons and the resulting checksums](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/guide11-demo-migration-check-o19bytes.png)
 
 ## What the tools do
 
@@ -426,6 +448,8 @@ Check held administrative assignments before granting staff access. Resolve ever
 Reconcile the four clinic settings calculated from enabled facilities. A single enabled facility using digital signatures, group notes or encounter time enables that feature. The lowest interaction warning level wins, with an invalid level treated as zero. Review those results, phone conversion exceptions and billing file ownership with the clinic before accepting the import.
 
 ### Check representative clinic work
+
+**An imported signature can be missing even after a successful save.** An OSCAR19 signature pad can leave a reference to the old server. Beta 11 can save that reference without prompting for another signature. It can’t display or print the old mark. PDF generation and faxing stop with an error in this case. A new drawing or a provider stamp is a different test. In an isolated copy, compare an affected original with its reopened form and [test PDF output](eForm-print-checks) locally. Keep the original available and record the exception for the migration lead before acceptance. Don’t replace the original mark.
 
 Use authorized reviewers and known source records, keeping identifiers in a protected reconciliation record. Include older and newer data, accented text, complex charts, and records affected by assessment findings.
 

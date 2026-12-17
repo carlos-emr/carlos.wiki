@@ -2,7 +2,9 @@
 
 [Home](Home) / [Clinical staff](Clinical-staff) / [Tickler Manager](Follow-up-and-team-coverage)
 
-**Starting here?** [Sign in with your own account](Your-first-day#sign-in), then choose **Inbox** above the day sheet. [Try the route in pictures](Demo-first-session).
+**Starting here?** [Sign in with your own account](Your-first-day#sign-in), then choose **Inbox** above the day sheet. [Find the Inbox controls](Inbox-controls).
+
+**No practice records yet?** [Try a first session with an empty search](Demo-first-session).
 
 [One report in two Inboxes](Demo-two-inboxes) · [Open v1 and v2](Demo-report-versions) · [Check a paperclip](Demo-tickler-file)
 

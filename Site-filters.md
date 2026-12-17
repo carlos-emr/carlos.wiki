@@ -41,3 +41,5 @@ Look for **Referring Site** on the request. In the test a request opened from a 
 ![Updated selection in the request editor](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/lesson-site-filters-mc14.png)
 
 [Follow one appointment between two clinic locations](Demo-sites) · [Add a clinic to the site list](Satellite-sites) · [Read the status letters in Consultations](Consult-status)
+
+[See which clinic filters passed and where a separate routing check stopped](Validation-record#browser-checks-that-need-context).

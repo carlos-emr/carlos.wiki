@@ -35,4 +35,4 @@ For a first look, read any demo from top to bottom. To try it yourself, ask the 
 
 Reopen the same record or list to verify the result. Write down only fictional references. Close the windows, sign out and remove any local training downloads you no longer need. A record, history entry or filed PDF can remain after logout. To start from an identical database, have the operator restore a **separate training copy** from the agreed baseline. Include its matching document store. [Compare the recovered file](Restore-rehearsal).
 
-[Download the practice files](Practice-files) · [Five things to try in a training copy](Practice-clinic) · [66 guided demos for your practice clinic](Guided-demos)
+[Download the practice files](Practice-files) · [Five things to try in a training copy](Practice-clinic) · [72 guided demos for your practice clinic](Guided-demos)

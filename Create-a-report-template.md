@@ -18,7 +18,11 @@ The **title** and **description** appear in the Template Library. The **query** 
 
 ## Add and run
 
+Look for **Office example** under **All Templates** first. If it’s present, compare **View Template XML** with the definition above before using it. Skip the upload for a matching copy.
+
 Open **Administration → Reports → Report by Template → Add Template**. Choose the XML file and **Upload & Add**. If your installation offers a text editor, you can enter the complete XML there and use **Save**. Use one route for the example.
+
+> **Did the upload stop?** We saw **403 Forbidden** with a different XML file on both the Ontario and BC practice systems. A shorter search found an older report. That didn’t mean the upload succeeded. Check **All Templates** for the exact title, then try a few words from it. If you can’t confirm the new definition, leave the existing copies alone. [Check the message with your administrator](Tip-report-upload) and [try a built-in report](Demo-local-pair) while you wait.
 
 ![Selected XML file and Upload and Add on the Add Template page](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/walk-selected-xml-file-and-upload-and-add-on.png)
 
@@ -70,6 +74,8 @@ The source returned two records in identifier order. Both match flags were **Yes
 
 ![Two results on the first system with the second city empty](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/guide11-create-a-report-template-srccsv.png)
 
+Keep the first clinic’s result for comparison. The next example follows a successful upload. If the receiving server refuses the file, [check whether a title was added](Tip-report-upload) before continuing.
+
 ### At the second clinic
 
 1. Use an account permitted to manage templates. Review the query first. This practice report is restricted to the two invented records.
@@ -85,7 +91,7 @@ The source returned two records in identifier order. Both match flags were **Yes
 
 4. Open it and read the description again. We used the same definition with no changes to the query.
 
-![Same definition ready to run at the receiving clinic](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/trail-demo-saved-set-setrun.png)
+The query controls look the same as in the first picture. Check the receiving clinic’s name and **View Template XML** before you click **Run Query**. Here the result file is the useful comparison.
 
 ![Report returning no results in the new library](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/guide11-create-a-report-template-trancsv.png)
 

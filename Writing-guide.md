@@ -70,11 +70,11 @@ Before documenting behaviour, verify that the feature exists in the relevant CAR
 
 Start with a descriptive title, links back to its section, the audience, and the outcome. Keep prerequisites and essential cautions visible. Use numbered steps for a procedure and bullets for independent items.
 
-Add an **On this page** list to longer guides. Finish with expected results, troubleshooting, and the next useful task. Completed guides record the verified CARLOS version, relevant configuration, and review date. Only update the review date after checking the instructions again.
+Add an **On this page** list to longer guides. Finish with expected results, troubleshooting, and the next useful task. Completed guides record the verified CARLOS version and relevant configuration.
 
 ## Page templates
 
-Choose the shape that fits the reader’s work, then replace every drafting note with useful prose. A short procedure needs steps; a screen explanation may need headings and a labelled image instead. Record the exact build and review date when you verify the page on a running installation. Expand a template below to view it.
+Choose the shape that fits the reader’s work, then replace every drafting note with useful prose. A short procedure needs steps; a screen explanation may need headings and a labelled image instead. Record the exact build when you verify the page on a running installation. Expand a template below to view it.
 
 <details>
 <summary>Template: everyday clinic task</summary>

@@ -1,4 +1,6 @@
-# 66 guided demos for your practice clinic
+# 72 guided demos for your practice clinic
+
+<a name="66-guided-demos-for-your-practice-clinic"></a>
 
 [Home](Home) / [All topics](Contents)
 
@@ -25,6 +27,7 @@ Choose one window you know and follow the example into the next one. Every name,
 | Try this | Look for |
 | --- | --- |
 | [From the sign-in page back to Sign in](Demo-first-session) | Check your name, open Search and return to the sign-in screen. No patient record needed. |
+| [The schedule returned to Sign in. What about my other windows?](Demo-session-ends) | Find the same booking after Log Out and compare a service interruption. |
 | [What does the clinic notice look like before sign-in?](Demo-agreement) | Show and hide the clinic notice below Sign in. |
 | [Find the same Search button in English and French](Demo-language) | Open Search and Recherche in two browser profiles. |
 | [Try five shortcuts without changing a booking](Demo-keyboard) | Try the shortcuts and return to the starting date. |
@@ -35,6 +38,10 @@ Choose one window you know and follow the example into the next one. Every name,
 
 | Try this | Look for |
 | --- | --- |
+| [Someone changed the record while I was editing](Demo-two-edits) | Keep a new phone number while reapplying a city change. |
+| [I clicked twice. How many records did CARLOS save?](Demo-repeat-save) | Check the saved booking or registration and read Submission status. |
+| [Why did Add Appointment disappear?](Demo-held-slot) | Compare what two bookers can see at 09:00. |
+| [Two numbers on the Master Record, one result in Search](Demo-linked-records) | Find the source numbers before and after an administrative link. |
 | [Whose name is on this booking?](Demo-provider-columns) | Compare the booking, MRP and Enrolled To. |
 | [Where did the 09:00 appointment go?](Demo-day-sheet-filter) | Make one row disappear and bring it back without editing it. |
 | [Jump two weeks and find your way back](Demo-calendar-hop) | Read the date before and after changing the number of weeks. |
@@ -45,6 +52,7 @@ Choose one window you know and follow the example into the next one. Every name,
 | [I closed the window after Cut. Where did my booking go?](Demo-cut-recovery) | Compare an abandoned Paste with a move that was saved. |
 | [Does an edit change the whole series?](Demo-repeat-exception) | Open three dates after changing the middle booking. |
 | [A staff change on the schedule. What else changed?](Demo-staff-change) | Check provider associations, bookings, ticklers and the log separately. |
+| [A staff member changes desks. What happens to their access?](Demo-staff-handover) | Check role rows, a login expiry and the original assignee. |
 | [Why four bookings became two](Demo-booking-history) | Compare No Show and Cancelled in Appointment History. |
 | [Did my last change stick?](Demo-save-check) | A booking closed before saving and a draft available after a browser interruption. |
 | [Fill an opening from a waiting list](Demo-opening) | The appointment on the schedule and the separate entry on the list. |

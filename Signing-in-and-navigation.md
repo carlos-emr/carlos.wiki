@@ -8,7 +8,7 @@
 
 ![CARLOS sign-in panel with empty Username, Password and PIN fields](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/signin.png)
 
-*Use the address supplied by the clinic. · Beta11 demo*
+*Use the address supplied by the clinic. · Earlier beta 11 example*
 
 Open the clinic’s usual CARLOS address. A new workstation may have both a training shortcut and a live one. Check the address with your clinic if you’re in doubt. Stop at an unexpected site or certificate warning.
 
@@ -54,7 +54,7 @@ Click a menu label such as **Search**. In this run it opened a second window. Cl
 
 ![Daily schedule with the patient search, Inbox, Tickler and Msg links above the provider and date controls](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/schedule.png)
 
-*Check whose schedule is open before choosing a slot. · Beta11 demo*
+*Check whose schedule is open before choosing a slot. · Earlier beta 11 example*
 
 The English day sheet offers these shortcuts when the browser passes the key combination to CARLOS. Move focus out of a text field first. If a shortcut is unavailable, use the menu. Permissions still apply.
 
@@ -87,7 +87,7 @@ Choose your name (**Edit your personal setting**). In **Schedule & Appointments*
 
 ![Provider Preferences showing Schedule and Appointments, group, hours and Save All Preferences](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/preferences.png)
 
-*Personal schedule preferences affect your view. · Beta11 demo*
+*Personal schedule preferences affect your view. · Earlier beta 11 example*
 
 [Personal preferences in pictures](Personal-preferences) covers how to open charts in tabs, choose the display, review consultation defaults and check printing options.
 
@@ -100,3 +100,5 @@ Confirm any outstanding saves, close patient windows and use **Log Out** at the 
 ![Sign in is visible again and the day sheet has gone](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/learn11-your-first-day-welcomeend.png)
 
 [Common problems](Common-problems) · [Privacy and audit](Privacy-and-audit) · [Help](Help-and-support)
+
+[See what happens to Search and the Master Record when a session ends](Demo-session-ends).

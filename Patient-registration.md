@@ -10,7 +10,7 @@ Start with **Search**, even when the caller believes this will be their first vi
 
 ![Patient Search showing the name selector, search box and Inactive and All options](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/search.png)
 
-*Check the search scope before creating a new record. · Beta11 demo*
+*Check the search scope before creating a new record. · Earlier beta 11 example*
 
 1. Choose the search method that matches your information, such as name or **Chart No**. Search and compare possible matches. Broaden the name search if punctuation, spacing or a recent change could affect the match.
 2. Check at least two independent identifiers using your clinic's procedure. A shared phone or address is a poor way to tell relatives apart. Confirm the health number's issuing authority when applicable.
@@ -32,6 +32,8 @@ Yes. Select **DOB yyyy-mm-dd** and enter the year and month. We tried `1990-01` 
 ![The full date 1990-01-15 leaves a single result for Jo Example-Robin](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/date-of-birth.png)
 
 *Adding the day narrowed this list to one name. Other patients can share a birthday.*
+
+**Did you already submit the registration?** [Find the saved number before trying again](Demo-repeat-save#check-a-registration).
 
 ## Register someone new
 
@@ -96,6 +98,8 @@ Choose **Edit** on the primary Master Record. Change only the intended fields an
 If another person edited the record while this window was open, compare the latest details before reapplying any changes. For an unintended wrong-patient edit, preserve the time and action privately and follow [chart correction](Chart-corrections) and privacy procedures.
 
 [Change phone or fax](Patient-contact-and-follow-up) · [Appointments](Appointments-and-schedules) · [Record requests](Patient-record-requests)
+
+**Patient record not saved?** [Compare the two versions](Demo-two-edits) before replacing another person’s change.
 
 ## More illustrated guides
 

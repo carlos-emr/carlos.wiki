@@ -42,7 +42,7 @@ Choose **PDF Address Label** on the same record. Look at how closely the page fi
 
 ![Chart label from the same record with the phone first](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/learn11-label-output-realchart.png)
 
-[See the two same-size labels and their extracted text](Demo-label-text). The general label still contained `Dr. null` on the repeat check.
+[See the two same-size labels and their extracted text](Demo-label-text). The general label showed `Dr. null` with the provider blank. It printed a name when a provider was present in the same test record.
 
 ## Compare sizes before choosing paper
 
@@ -60,3 +60,5 @@ We checked the downloaded pages. Physical stock, tray alignment and printer scal
 Close the previews and confirm the same Master Record is still open. [Print the workstation check sheet](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/examples/Print-check.pdf).
 
 [Print an envelope, label or appointment card](Print-labels-and-envelopes) · [Why did I get a setup screen instead of a PDF?](Tip-print-view)
+
+[Compare the same label with a blank and a populated provider field](Demo-label-text#what-changes-the-provider-line).

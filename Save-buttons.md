@@ -45,3 +45,5 @@ The writing area, save controls and revision list have different jobs. Pause ove
 [Print a reminder of which screen to reopen](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/examples/Save-checks.pdf).
 
 [Did CARLOS keep the last change?](Demo-save-check) · [I clicked a button. How do I check what changed?](Tip-check-a-save)
+
+[Read the three Submission status messages](Demo-repeat-save#if-the-heading-says-submission-status) · [Resolve two Master Record edits](Demo-two-edits)

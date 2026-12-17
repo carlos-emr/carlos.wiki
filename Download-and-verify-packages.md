@@ -4,7 +4,7 @@
 
 Use these checks on the destination server **before** installing anything. A successful simulation leaves the installed software unchanged. For older installations read [upgrade exceptions](Upgrade-compatibility) first.
 
-**Availability at review.** The [reviewed revision](Validation-record) identified beta 11. The tag and published package set were absent. The download and attestation steps below apply once the full release is available. The `+wikidemo1` suffix in the screenshots belongs to a local build.
+**Can I install beta 11 from GitHub?** Check [CARLOS releases](https://github.com/carlos-emr/carlos/releases) for the complete application set and [carlos-ctl releases](https://github.com/carlos-emr/carlos-ctl/releases) for the matching tool. The latest published pair we found was **beta 10** and **1.5.1**. The [beta 11 candidate](Validation-record) pictured here uses **1.5.2** and locally built application packages ending in `+wikidemo1`. If the required files or their verification evidence are missing, stop before changing the server.
 
 ## 1. Collect one release
 

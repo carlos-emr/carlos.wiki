@@ -42,7 +42,7 @@ Use a disposable Ubuntu 26.04 amd64 machine isolated from clinic data, external 
 
 ![Demonstration data prompt with No as the default](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/prompt-demo.png)
 
-After [first sign-in](Installation-and-deployment#secure-the-first-account), [prepare the practice clinic](Practice-clinic). Jo, Ari and the Desk forms are extra examples. A new demonstration database will have different names and numbers.
+After [checks at the server](After-installation#at-the-server) and [first sign-in](Installation-and-deployment#secure-the-first-account), [prepare the practice clinic](Practice-clinic). Jo, Ari and the Desk forms are extra examples. A new demonstration database will have different names and numbers.
 
 ## I want an empty clinic
 
@@ -50,7 +50,7 @@ Have the final DNS name, intended network address, certificate plan and billing 
 
 ![Host name question in the installer](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/prompt-hostname.png)
 
-Use **No** for demonstration data. Keep the initial administrator details private. Verify the certificate, backups and named accounts before handover. Confirm the time zone by looking at a known time from the workstation.
+Use **No** for demonstration data. Keep the initial administrator details private. Verify the certificate, backups and named accounts before handover. Confirm the time zone by looking at a known time from the workstation. [Check the empty installation in a browser](After-installation#at-the-browser) if no import or restore is planned.
 
 ![Service states and the nginx configuration check on the test installation](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/services.png)
 

@@ -32,7 +32,7 @@ Shortening the search to **Desk pair** found **Desk pair - check membership**, w
 
 We repeated the same check on the BC practice copy. The upload was also refused. The longer title again had no result, while the shorter search found the existing report.
 
-![No match for the intended new title on the BC copy](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/field11-tip-report-upload-onlibraryagain.png)
+The blank list above illustrates both searches. The next picture shows the shorter search on BC.
 
 ![The existing report returned by a shorter search on BC](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/field11-tip-report-upload-bclibraryonly.png)
 

@@ -2,7 +2,9 @@
 
 [Home](Home) / [Using CARLOS](Using-CARLOS) / [Quick reference](Training-and-quick-reference)
 
-**Starting here?** [Sign in with your own account](Your-first-day#sign-in), then choose **Search** in the menu to find a fictional record. [Try the route in pictures](Demo-first-session).
+**Starting here?** [Sign in with your own account](Your-first-day#sign-in), then choose **Search** in the menu to find a fictional record. [Find a record in the full search window](Search-criteria).
+
+**No practice records yet?** [Try a first session with an empty search](Demo-first-session).
 
 [Find a missing appointment](Tip-missing-appointment) · [Check the clinic filter](Tip-which-site) · [Try the two-site demo](Demo-sites)
 

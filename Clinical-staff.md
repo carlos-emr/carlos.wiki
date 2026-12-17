@@ -2,7 +2,9 @@
 
 [Home](Home) / [Using CARLOS](Using-CARLOS) / [Screenshots by task](Screenshot-capture-queue)
 
-**Starting here?** [Sign in with your own account](Your-first-day#sign-in), then find a fictional record and choose **E** for the eChart. [Try the route in pictures](Demo-first-session).
+**Starting here?** [Sign in with your own account](Your-first-day#sign-in), then find a fictional record and choose **E** for the eChart. [Open the eChart from the E link](Patient-visit-walkthrough#e-opens-the-echart).
+
+**No practice records yet?** [Try a first session with an empty search](Demo-first-session).
 
 [Compare two dates](Tip-two-dates) · [Find an older form](Tip-older-form) · [Try the tracker](Demo-tracker)
 

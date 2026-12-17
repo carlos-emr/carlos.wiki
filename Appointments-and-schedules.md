@@ -27,11 +27,13 @@ Click the asterisk beside the provider to show the reason alongside the booking.
 
 </details>
 
+[Why is Add Appointment missing?](Demo-held-slot) · [Check a booking after a repeated click](Demo-repeat-save#check-a-booking)
+
 ## Make a booking
 
 ![Make an Appointment showing start time, duration, patient search, status and Add Appointment](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/appointment.png)
 
-*The selected slot supplies the initial date and time. · Beta11 demo*
+*The selected slot supplies the initial date and time. · Earlier beta 11 example*
 
 1. Choose an available time. In **Make an Appointment**, verify the prefilled date, start time and provider before searching for the patient.
 2. Type the name and use the matching suggestion or the search results. Compare identifiers, choose the correct patient and verify the patient now shown in the editor. If uncertain, [search the Master Record](Patient-registration) first.

@@ -35,3 +35,19 @@ If CARLOS reports **The measurement save could not be confirmed**, check the his
 ![The measurement save could not be confirmed message above the input row](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/walk-the-measurement-save-could-not-be-confirmed-message.png)
 
 [Display groups](Measurement-groups) · [Print Notes](Patient-record-requests)
+
+## Did the new count reach history?
+
+We repeated the entry on the same fictional **Training** group with the original three examples still present. The code is **ZDC**. Here the number **5** is a practice counter.
+
+![Count 5, Practice count and the observation date in the Training form](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/task11-countbefore.png)
+
+After **Submit** the window closed. We reopened the group. **Last Value** now showed the new entry. Use the little clock to open **Detail Results**.
+
+![Training group reopened with the new value below the input row](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/task11-countafter.png)
+
+Compare the number and the comment. The list now has **four** rows. The new observation date was December 14 and the entry date was December 17. That’s why the two dates need their own columns.
+
+![Detail Results with the new Practice count above the three original rows](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/task11-countrows.png)
+
+The saved row was also present in the training database. We didn’t reproduce the earlier unconfirmed message on this attempt. If it appears, check the history before trying again.

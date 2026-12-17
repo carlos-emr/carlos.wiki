@@ -32,6 +32,8 @@ The first command writes a backup. `verify` restores its newest database dump in
 
 Use the [final backup checklist](Upgrades-and-migration#freeze-writes-and-back-up) after the last write. Retain the verified package set, original configuration, keys, database, documents and binary log sequence together with a protected record of the snapshot IDs and cut-off time. Preserve any separate storage and import archives. A post-upgrade backup can become the newest snapshot before you decide to recover.
 
+**Could you do this without the source computer?** [Time an independent-host exercise](Recovery-checkpoints#when-the-original-host-is-unavailable) from the first failed check through an attachment opened on a workstation.
+
 ## Recover after an incident
 
 First agree with the clinic what point in time to restore and what newer work would be lost. Preserve the failed system for investigation. Use the point-in-time restore procedure in the installed `/usr/share/doc/carlos-emr/README.Debian`, also [available in the source](https://github.com/carlos-emr/carlos/blob/6835fa59bad1d0febd437c206fd0ea4045b0a69a/debian/carlos-emr.README.Debian); it covers the package's repository and document layout. `backup verify` alone does not prove that you can recover the whole application and its files. Restore a copy in an isolated environment when possible, then check sign-in, charts, documents, reports, and local connections before reopening service.

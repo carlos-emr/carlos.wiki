@@ -2,7 +2,7 @@
 
 [Customization handbook](Customization-handbook) / [Personal preferences](Personal-preferences)
 
-**If a group won’t select**, first check whether you’re in group administration or the saved forms list. [Our repeat check stopped in administration](Validation-record#other-browser-results). [Try the list filter separately](Demo-form-groups).
+**If a group won’t select**, first check whether you’re in group administration or the saved forms list. [Match the heading to the selected group](#did-the-group-selection-finish) in administration. [Try the list filter separately](Demo-form-groups).
 
 A group gives you a shorter list in the chart. You can put a letter and a request form together without renaming either template.
 
@@ -19,6 +19,14 @@ Removing a member changes what this group includes. Deleting the group changes t
 ![Copy request selected in the Add a form to group window](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/walk-copy-request-selected-in-the-add-a-form.png)
 
 ![Two members visible on the right and a count of two on the left](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/walk-two-members-visible-on-the-right-and-a.png)
+
+### Did the group selection finish?
+
+Give the right panel time to update. Compare its heading with the highlighted group on the left. Then check one member by name. A number beside the group alone won’t tell you which list is open.
+
+![Highlighted practice group containing one eForm and its name repeated over the right panel](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/task11-grouppanel.png)
+
+The first browser check stopped while testing the selected row. In a focused repeat we waited two seconds after selecting the group. The heading, one expected member and the absence of the ungrouped form agreed. Use the visible names to decide when the page is ready. The delay in this test isn’t a recommended waiting time.
 
 ## Why are the two group lists different?
 

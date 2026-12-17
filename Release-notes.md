@@ -26,3 +26,5 @@ Preserve the external configuration and original encryption key, back up the cli
 The candidate pins **carlos-ctl 1.5.2** and **DrugRef 1.0.2**. DrugRef's component version differs from the Debian package version. Use the exact package set for the chosen build and compare the [technical release notes](https://github.com/carlos-emr/carlos/blob/6835fa59bad1d0febd437c206fd0ea4045b0a69a/docs/release-notes-2026.08.md) with your local configuration.
 
 [Validation record](Validation-record) · [Installation](Installation-and-deployment) · [Upgrades](Upgrades-and-migration) · [Report a problem](Help-and-support)
+
+[Current candidate results and open questions](Validation-record#current-results-and-open-questions) · [What changes when the packages are published](Package-build-and-validation#when-the-release-appears)

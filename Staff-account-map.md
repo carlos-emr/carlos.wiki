@@ -51,3 +51,5 @@ Sign out. Let the person enter their own details and open one intended area. If 
 [Set up, change or close a staff account](Accounts-roles-and-access) · [Set up a provider’s first week](Build-a-provider-schedule) · [From the last installer dialog to a working sign-in](After-installation)
 
 [See what happens when MFA is enabled](Sign-in-settings) · [Change the clinic notice](Account-agreement)
+
+[What changes when someone moves desks?](Demo-staff-handover) Follow the assigned roles and compare them with a saved login expiry and an existing tickler.

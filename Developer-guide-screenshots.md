@@ -47,9 +47,9 @@ Try a change to the province menu. Filter **Topic** for `Billing province`. Comp
 1. Check **Source revision**, **Build**, **Role** and **Province**. Earlier images retain an earlier wiki reference when their exact capture details are unknown. Fill in missing evidence from the original session or recapture it.
 2. Compare the **SHA-256** with the image under review. A changed digest identifies different bytes. It can't tell you whether the instructions are still correct.
 3. Open every guide listed in **Inline pages**. Check the step before the image, its alternative text and the result below. Refresh the [installer PDF and ZIP](Installer-questions) as well if a dialog changed.
-4. Keep the previous review, make a row for the new build and enter a review date and outcome. Keep an older row when the release differs. Never change a candidate label just because the release number looks similar.
+4. Record the build, role, province and observed result. Use the file history to compare earlier versions. Never change a candidate label just because the release number looks similar.
 
-The sheet records a link and file check separately from the next screen review. Open it as UTF-8 and keep revision and hash columns as text.
+The sheet identifies the source and build when known. A matching file hash alone says nothing about the screen. **Earlier example** means the original capture context is retained. Check that control in your build before relying on its exact appearance. Open it as UTF-8 and keep revision and hash columns as text.
 
 ## Publish the smallest useful sequence
 
@@ -58,6 +58,14 @@ The sheet records a link and file check separately from the next screen review. 
 3. Record the province, role, revision, optional feature and result. A simulated queue, an intercepted request and a confirmed stored row support different claims.
 4. Link the guide from its topic and [Contents](Contents). Add each new file once to [screenshots by task](Screenshot-capture-queue). Reuse an existing file for repeat appearances.
 5. Check the published page in a narrow window and at increased zoom. Open the full image and every download. Check the older guide’s anchors as well.
+
+### Which earlier pictures come first?
+
+Filter **Review result** for **Earlier example** and use **Inline pages** to find every place the picture appears. Start with screens where a different choice changes access, writes a record, takes a payment or changes a server.
+
+**Earlier example (action inspected)** identifies the 65 pictures we examined first in the sign-in, account, registration, scheduling, billing, installation and upgrade guides. We checked the visible actions against the captions. The original capture details remain incomplete. The [migration checkpoints](Migrating-from-OSCAR19#the-short-route-through-an-import) use separate images from a documented candidate rehearsal.
+
+When you confirm a picture on a new build, record the exact control and reopened result in the guide. Update the build and role in the sheet only when you can establish them. If the action changed, show the new screen and keep a link to the previous example wherever it explains a different outcome.
 
 ## Test the navigation with readers
 

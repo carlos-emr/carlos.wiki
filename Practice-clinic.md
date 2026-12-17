@@ -128,7 +128,7 @@ Click the little printer beside **CPP**. Only that printer turns green. The circ
 
 ## Ready for a longer example?
 
-- [66 guided demos for your practice clinic](Guided-demos)
+- [72 guided demos for your practice clinic](Guided-demos)
 - [Download the practice files](Practice-files)
 - [Follow a reference from a blank slip to a filed PDF](Demo-desk-slips)
 - [Take the middle sheet out of a three-page scan](Demo-scan)

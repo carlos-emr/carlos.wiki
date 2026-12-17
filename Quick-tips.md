@@ -84,6 +84,8 @@ The letters in a patient row are a second set of shortcuts. This is a grey cance
 
 [Work through a full example](Guided-demos) · [Browse the pictures](Screenshot-capture-queue)
 
+**If the buttons changed** · [Add Appointment disappeared](Demo-held-slot) · [Sign in returned](Demo-session-ends) · [Two people edited one record](Demo-two-edits) · [I clicked twice](Demo-repeat-save)
+
 ## Search and save
 
 - [Why can’t I find Jo from the pictures?](Tip-missing-Jo)

@@ -52,3 +52,5 @@ List archive members before writing upload instructions. These three downloads l
 Confirm which file the [reader will select](Practice-downloads). A ZIP of examples may contain several independent files.
 
 [Follow one report from the screen into a CSV](Developer-report-export) · [Which PDF did the label menu make?](Label-output) · [Find the existing template and check the CSV](Demo-template-search)
+
+[Read the matched label comparison](Demo-label-text#what-changes-the-provider-line) · [Check a downloaded receipt against the filed copy](Demo-receipt-check#what-did-download-add)

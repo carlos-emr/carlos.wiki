@@ -37,3 +37,5 @@ Look at a wide and narrow rendering, tab through the links and check the publish
 [Print the guide review sheet](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/examples/Guide-review.pdf) · [Record the four selected tests](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/examples/Screen-tests.pdf)
 
 [Capture a walkthrough readers can check](Developer-guide-screenshots) · [Review navigation, readability and images](Wiki-design-review) · [Writing guide and page templates](Writing-guide)
+
+[Check the full route list](Wiki-design-review#check-the-task-at-the-destination) for the starting conditions and expected result of each exercise.

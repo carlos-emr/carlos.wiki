@@ -40,7 +40,7 @@ Browse the [screenshots by task](Screenshot-capture-queue). Click a description 
 ## Practise before your first day
 
 - [Download the practice files](Practice-files)
-- [66 guided demos for your practice clinic](Guided-demos)
+- [72 guided demos for your practice clinic](Guided-demos)
 
 ## Find a screen, term or setting
 

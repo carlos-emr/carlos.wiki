@@ -94,3 +94,15 @@ Follow the [package validation runbook](https://github.com/carlos-emr/carlos/blo
 Run `sudo carlos-ctl check`. Compare installed versions with the package inventory and **About**. Exercise first sign-in, a scheduled visit, an unsigned note, drug search, a PDF, a result and a task. Confirm selected tests actually ran and check for application restarts. Run a [backup drill](Backups-and-recovery), then separately test upgrade, migration and recovery where the change affects them.
 
 For documentation, record exactly what was built and where behaviour differed. For publication, follow the [release process](Release-and-maintenance-process) and its required evidence. [This manual’s beta11 checks](Validation-record) illustrate the narrower scope of a documentation run.
+
+## When the release appears
+
+Use [the published package checks](Download-and-verify-packages) and compare the tag with [the candidate source](Validation-record). Record the exact revisions, provenance, package headers and any changes to installer wording. The candidate’s one-address index can only show that lookup works for that example.
+
+| Isolated Ubuntu 26.04 amd64 host | What to repeat with the official set |
+|---|---|
+| New Ontario and BC installs | Check the province, prompts, service status, first password change, fresh login and the expected empty or practice search. |
+| Ontario and BC beta 10 upgrades | Keep the original package list and a tested recovery set. Compare the [before and after samples](Upgrade-comparison), including a file read from the chart and a new sign-in. |
+| Both provinces with the complete index | Look up known public addresses from different regions and an invented address that should return no match. Compare the selected street, city, province and postal code. Check a record after reopening. |
+
+Record each result separately. Retain the local build labels on candidate screenshots. Replace an illustration only when the control or result differs. If an asset is missing or its origin cannot be verified, keep the release check open.

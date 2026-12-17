@@ -4,6 +4,8 @@
 
 Two records with the same name? **Patient Search** finds the records. A separate administration screen shows which records are linked by a merge. The electronic communication consent field lives on the individual Master Record.
 
+[Follow two fictional numbers before and after linking](Demo-linked-records). Compare the ordinary search with the two administration searches.
+
 ## See the two record searches
 
 Open **Administration → Data Management → Merge Patient Records** with an authorized account. The screen offers **Name**, **Phone**, **DOB**, **Address** and **HIN**. These examples are searches only. We left every record unchanged.

@@ -8,6 +8,8 @@ An OSCAR19 transfer needs a database **and** its files **and** the settings that
 
 [Compare the two servers](Receiver-checks) · [Print the comparison sheet](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/examples/Receiver-checks.pdf)
 
+**Have the files already arrived?** [Use the nine import checkpoints](Migrating-from-OSCAR19#the-short-route-through-an-import) to go from the delivery to an acceptance decision.
+
 ## At the sending end
 
 Record the source version, province, bundle reference, freeze time and time zone. Use one consistent point for the dump, its documents and the source comparison. Agree on a protected transfer and where the source will be retained.

@@ -34,7 +34,7 @@ We used **Download** on this saved instance. Chromium received a one-page PDF. N
 
 ![Downloaded one-page PDF with Maple 12, the subject and the printed footer](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/guide11-eform-print-checks-actual.png)
 
-When we looked up the subject again, one editable instance matched.
+In that run, one editable instance matched when we searched again. With a different template, [Download added a Current eForms row](Demo-receipt-check#what-did-download-add). Check your own list before repeating the action.
 
 ![One matching form in Current eForms after the download](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/guide11-eform-print-checks-dlafterlist.png)
 
@@ -44,9 +44,9 @@ We reopened the entry and chose **Add to Documents**. The master record's **Docu
 
 ![Document Manager showing the filed eForm above the two training letters](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/guide11-eform-print-checks-filelist.png)
 
-This is the PDF read from that stored document. We checked the same header, value, subject and final line in both outputs. Keep the subject handy if a window closes before you see a confirmation.
+We opened the filed PDF separately and checked the same header, value, subject and final line in both outputs. Keep the subject handy if a window closes before you see a confirmation.
 
-![Stored document PDF with the same Desk code and printed footer](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/guide11-eform-print-checks-actual.png)
+The PDF pictured under **Did Download work?** illustrates both views. To verify filing, open the row in **Documents** and compare the subject, **Maple 12** and the footer. A file in Downloads alone tells you nothing about the chart copy.
 
 A previous [Desk receipt test](Demo-receipt-check) didn't capture a browser download. Here we received and opened the file. The form name and the exact button matter when reporting a difference.
 

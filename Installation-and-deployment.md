@@ -9,9 +9,10 @@ Start here with a **new, dedicated Ubuntu 26.04 LTS amd64 server** and a termina
 | I want to practise with fictional patients | Use an isolated, disposable machine. Choose **Yes** for demonstration data. |
 | I want an empty database | Choose **No** for demonstration data. Follow all six steps. |
 | I am moving an OSCAR19 clinic | Choose the matching province and **No** for demonstration data. Complete steps 1–5, then [import before first sign-in](Migrating-from-OSCAR19). |
+| I am replacing a CARLOS server | [Check the restore path](Installation-paths#i-am-replacing-a-server) before selecting any packages. You’ll need the matching versions and a recoverable backup. |
 | CARLOS is already installed | Follow [Upgrade CARLOS](Upgrades-and-migration). Keep the existing database and configuration. |
 
-> **2026.08.0-beta11 is a pre-release target.** Use the published files only when the complete set is available. [What we tested](Validation-record) describes the local build shown here. Use fictional data for evaluation. Patient use requires the clinic's own clinical, operational, privacy and regulatory reviews.
+**Can I install beta 11 from GitHub?** Check [CARLOS releases](https://github.com/carlos-emr/carlos/releases) for the complete application set and [carlos-ctl releases](https://github.com/carlos-emr/carlos-ctl/releases) for the matching tool. The latest published pair we found was **beta 10** and **1.5.1**. The [beta 11 candidate](Validation-record) pictured here uses **1.5.2** and locally built application packages ending in `+wikidemo1`. If the required files or their verification evidence are missing, stop before changing the server. [Check the package set](Download-and-verify-packages#1-collect-one-release).
 
 [1. Host](#before-you-download) · [2. Files](#download-and-check-one-release) · [3. Install](#install-the-packages-together) · [4. Verify](#check-the-running-system) · [5. Backups](#set-up-backups-and-the-certificate) · [6. Access](#secure-the-first-account) · [Help](#if-a-check-fails)
 
@@ -30,7 +31,7 @@ sudo ss -ltnp '( sport = :80 or sport = :443 )'
 
 ![Example host reports Ubuntu 26.04.1 LTS, amd64, five CPUs and 17 GiB of memory](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/ubuntu.png)
 
-*Read the version, architecture and available resources on your host. The terminal examples use an isolated root console. Use the commands printed in this guide.*
+*This earlier example shows one host. Read the version, architecture and available resources on yours. The terminal examples use an isolated root console. Use the commands printed in this guide.*
 
 On a fresh host, expect no listener on 80 or 443. If either is occupied, identify its owner before continuing. Arrange HTTPS access on port 443 from the intended workstations. Let's Encrypt also needs public DNS and inbound port 80 for renewal.
 
@@ -163,7 +164,15 @@ Check for a recent success and restore drill. The drill restores a database into
 
 ### Ready for the first browser session?
 
-If this is an unused OSCAR19 receiver, [continue with the import](Migrating-from-OSCAR19) now. For a fresh clinic or training system, [see the first administrator prompt and the empty schedule](After-installation). For a system already in use follow the [upgrade checks](Upgrades-and-migration#verify-before-reopening).
+**Go back to the choice you made at the top.** Step 6 is for a new database.
+
+| You chose | What to check now | Which account |
+|---|---|---|
+| Practice data | [Open the training schedule](Practice-setup) after securing the initial account. Confirm you see fictional names. | The new installation’s initial administrator, then a practice account |
+| Empty clinic | [Check the first sign-in](After-installation#at-the-browser). An empty search is expected. | The new installation’s initial administrator |
+| OSCAR19 | **Stop here.** Leave the database unused. [Check the delivery and import](Migrating-from-OSCAR19#the-short-route-through-an-import) before any browser session. | The importer’s new administrator after verification |
+| Restored CARLOS | Check the [receiving machine and restored file](Recovery-checkpoints). | An approved account from the restored clinic |
+| Upgrade | [Compare the same records and settings](Upgrades-and-migration#verify-before-reopening). | An existing clinic account |
 
 ## Secure the first account
 

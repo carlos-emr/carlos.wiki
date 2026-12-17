@@ -37,3 +37,5 @@ A saved response can have a subject in **Additional Information**. A filed copy 
 ![The eForm row above the two Desk memos in Document Manager](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/learn11-eform-to-documents-formline.png)
 
 [Compare the four saved responses with the one filed document](Demo-find-a-form).
+
+[Did Download also add an editable form?](Demo-receipt-check#what-did-download-add) Compare the number of form rows with the number of chart documents.

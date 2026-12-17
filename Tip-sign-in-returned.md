@@ -13,3 +13,5 @@ Check the site, sign back in with your own account and reopen the original recor
 If you can’t confirm the result, stop before sending or entering the same item twice. Tell support the screen, action and time. Keep the content private.
 
 [I clicked a button. How do I check what changed?](Tip-check-a-save) · [Recover an interrupted note without losing text](Note-locks-and-recovery)
+
+[Compare Log Out, idle windows and a service restart](Demo-session-ends) · [Check a repeated submission](Demo-repeat-save#if-the-heading-says-submission-status)

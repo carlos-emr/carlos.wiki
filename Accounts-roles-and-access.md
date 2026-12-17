@@ -12,7 +12,7 @@ A **provider record** identifies a person in CARLOS. A **login record** lets the
 
 ![Administration Panel with User Management expanded and separate links for provider, login and role](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/administration.png)
 
-*Provider identity, login and roles are managed separately. · Beta11 demo*
+*Provider identity, login and roles are managed separately. · Earlier beta 11 example*
 
 1. Ask the manager to confirm the person’s duties, sites, supervisor and start date. List the actions they need, such as booking an appointment, assigning a document or signing a note.
 2. Open **Administration → User Management → Search/Edit Provider Records**. Check for an existing person, including inactive staff. Select their provider number to edit and choose **Update Record**. For a genuinely new person, use **Add a Provider Record**. Verify identity, professional identifiers where relevant and site membership.
@@ -54,6 +54,8 @@ Click **Search**. Check the name and the **Status** column. Click the **ID** at 
 Verify the person’s identity first. Check **User Management → Search/Edit/Delete Security Records** for the login’s status and associated provider. For an account lock, use **Unlock Account**, select the correct account and choose **Unlock**. A second-factor retry delay is separate. After five wrong codes allow five minutes from the last failure, then use a fresh code. Each valid code is accepted once.
 
 If the person can sign in but cannot see a menu, inspect role, site and feature availability. A password reset can interrupt active sessions and connected applications. Avoid resetting credentials to troubleshoot a missing menu.
+
+[Follow a staff transfer in pictures](Demo-staff-handover) to see the difference between a role, an expiry date and an outstanding task.
 
 ## Leave, transfer or departure
 

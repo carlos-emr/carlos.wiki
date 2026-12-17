@@ -2,7 +2,9 @@
 
 [Home](Home) / [Your first five minutes](Your-first-day) / [Quick reference](Training-and-quick-reference)
 
-**Starting here?** [Sign in with your own account](Your-first-day#sign-in), then look for the small patient search box under **Schedule**. [Try the route in pictures](Demo-first-session).
+**Starting here?** [Sign in with your own account](Your-first-day#sign-in), then look for the small patient search box under **Schedule**. [Try the small box with two similar names](Demo-two-names#start-with-the-little-box).
+
+**No practice records yet?** [Try a first session with an empty search](Demo-first-session).
 
 Jo has a record in our training clinic. You can get to three different places from the same search result without booking an appointment. Type the surname in the little search box on the schedule, then look beside Jo’s name.
 

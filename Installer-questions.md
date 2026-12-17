@@ -112,6 +112,8 @@ After apt finishes, run `sudo carlos-ctl cert status`. Check mode, name and vali
 
 *If you loaded examples accidentally, stop before adding any real information. Start with a clean target.*
 
+**That was the last setup question.** If the installer finished, [check the services and backups](Installation-and-deployment#check-the-running-system). Then [choose the right first account](Installation-and-deployment#ready-for-the-first-browser-session). If you see another dialog, match its heading below before continuing.
+
 ## If another service uses port 80 or 443
 
 **9 · Port conflict.** Read the service list before answering. This example names Apache. **No** is highlighted.

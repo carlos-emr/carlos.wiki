@@ -52,6 +52,8 @@ Changing only **Priority** and saving kept that assignee. Look at **Assigned To*
 
 ![Changed priority with the inactive name still selected](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/guide11-demo-staff-change-sttask08.png)
 
+[Compare a role change, login expiry and an inactive assignee in pictures](Demo-staff-handover).
+
 ## What can the administrator confirm?
 
 In **System Reports**, use the log report for the relevant provider and date range. Our test compared the login rows for one provider and then all providers with the corresponding activity records.

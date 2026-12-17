@@ -14,6 +14,8 @@ Open **Provider Preferences → Signature Stamp**. **Current Signature** shows t
 
 ## Add a drawing field
 
+**An imported signature can be missing even after a successful save.** An OSCAR19 signature pad can leave a reference to the old server. Beta 11 can save that reference without prompting for another signature. It can’t display or print the old mark. PDF generation and faxing stop with an error in this case. A new drawing or a provider stamp is a different test. [Compare the reopened form and its PDF](eForm-print-checks) on a training copy. Keep the original intact and report the missing output to the migration lead.
+
 In the Visual eForm Editor open **Form Building → Signature**. Put a signature pad on the page and make room around the edges. Save the template as a new eForm. In a new training instance, draw a small test mark, save and reopen the form. The drawing belongs to this copy.
 
 ![Signature tab and the signature pad control beside the page](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/walk-signature-tab-and-the-signature-pad-control-beside.png)

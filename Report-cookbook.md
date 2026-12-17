@@ -9,8 +9,11 @@ What counts as one row? Sometimes it's a booking, sometimes a person and sometim
 ## Try one report
 
 1. Use an isolated training installation. Download [Desk 01](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/examples/desk-01.xml), or unzip the collection. Open the XML as text and read the query. These examples contain read-only selections.
-2. Choose **Administration → Reports → Report by Template → Add Template**. Pick the XML file. Click **Upload & Add** once.
-3. Look for **Saved Successfully**. Open **Template Library** and find the title beginning with **Desk 01**. If it's already there, open the existing copy and compare **View Template XML** first.
+2. Open **Administration → Reports → Report by Template → Template Library**. Select **All Templates**. Search for **Desk 01**. If the full title is present, compare **View Template XML** and use the existing copy. Leave a different definition alone.
+3. If the title is missing, choose **Add Template**, pick the XML file and click **Upload & Add** once.
+4. If **Saved Successfully** appears, return to **Template Library** and check the full title and definition before running it.
+
+> **Did the upload stop?** We saw **403 Forbidden** with a different XML file on both the Ontario and BC practice systems. A shorter search found an older report. That didn’t mean the upload succeeded. Check **All Templates** for the exact title, then try a few words from it. If you can’t confirm the new definition, leave the existing copies alone. [Check the message with your administrator](Tip-report-upload) and [try a built-in report](Demo-local-pair) while you wait.
 
 ![Add Template with desk-01.xml selected](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/lesson-report-cookbook-rep01upload.png)
 

@@ -8,7 +8,7 @@ Use one sheet on the rehearsal copy and a fresh one for the actual change. Keep 
 
 ## The BC rehearsal at a glance
 
-We upgraded the BC demo on Ubuntu 26.04 amd64 from the published beta 10 packages to a locally built beta 11 candidate. The earlier [Ontario rehearsal](Validation-record#upgrade-rehearsal) used a separate installation. Use your own counts for comparison.
+In this earlier rehearsal we upgraded the BC demo on Ubuntu 26.04 amd64 from the published beta 10 packages to a locally built beta 11 candidate. The earlier [Ontario rehearsal](Validation-record#upgrade-rehearsal) used a separate installation. Use your own counts for comparison.
 
 | Compared | Before | After |
 | --- | --- | --- |

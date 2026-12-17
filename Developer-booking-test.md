@@ -4,6 +4,8 @@
 
 What should happen to **Paste** when another user’s booking lock is released? The existing test helper can model a layout where Paste is the only button. This small exercise adds coverage without changing the appointment screen.
 
+[New to the project? Build and sign in locally first](Development-environment). The test itself runs from the repository root with Node.js.
+
 ## Reproduce the starting point
 
 Work in a clean local checkout. We used [6835fa59bad1](https://github.com/carlos-emr/carlos/tree/6835fa59bad1d0febd437c206fd0ea4045b0a69a) with Node 24.19.0.

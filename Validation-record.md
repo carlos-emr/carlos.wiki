@@ -2,13 +2,66 @@
 
 [Home](Home) / [Release notes](Release-notes) / [Maintenance checklist](Documentation-roadmap)
 
-**Review dates** 15–17 December 2026 · **Target** CARLOS 2026.08.0-beta11 · **Source** [6835fa59bad](https://github.com/carlos-emr/carlos/commit/6835fa59bad1d0febd437c206fd0ea4045b0a69a)
+**Target** CARLOS 2026.08.0-beta11 · **Source** [6835fa59bad](https://github.com/carlos-emr/carlos/commit/6835fa59bad1d0febd437c206fd0ea4045b0a69a)
 
 This record describes a documentation review on a pre-release build. Check the tag, release artifacts and local configuration before relying on a procedure for a different installation. A task described in this manual may be based on a source review alone. The tables below identify what ran.
 
+## Current results and open questions
+
+Start here if an earlier example differs from your screen. The latest checks used **Ubuntu 26.04.1**, **2026.08.0~beta11+wikidemo1**, **carlos-ctl 1.5.2**, Chromium and fictional records. We repeated selected actions on the two isolated installations. We left the original application and test sources unchanged. A result for one template, province or permission set has a limited scope.
+
+**Who can check this?** The last column suggests a reviewer and the next comparison to make on a matching copy.
+
+### Differences to keep visible
+
+| Where | What we could repeat | What still needs checking |
+|---|---|---|
+| [Invoice List, BC](Demo-bc-sequences#can-i-see-the-difference-again) | Twice the first invoice linked **0000101** with one visible line. The fixture contained two and expected **0000102**. The other invoice matched. | **BC billing maintainer** · Confirm the intended sequence and detail selection before interpreting the count. |
+| [Accounting Reports, BC](BC-report-balances#does-the-spreadsheet-show-the-same-balance) | The same signed adjustment led to **11.24** in Invoice and A/R, both PDF and CSV. The test expects **8.78**. | **BC billing maintainer** · Review the sign convention with the maintainer. We kept capturing after the original failed assertion to compare all four outputs. |
+| [PDF Label, Ontario](Demo-label-text#what-changes-the-provider-line) | On two fictional records, a blank provider gave **Dr. null**. With a provider, the same layout gave a name on both records. | **Label maintainer** · Establish the intended blank-field presentation. The comparison used a PDF viewer and text extraction. |
+| [Upload & Add, both](Tip-report-upload) | Desk pair XML returned **403** again on both. The exact new title was absent. A shorter search found the existing membership report. | **Report administrator** · Identify the reason for that file’s refusal before retrying. Older successful imports used other files or conditions. |
+| [Desk receipt, Ontario](Demo-receipt-check#what-did-download-add) | Choosing **Download** twice returned two PDFs. The matching form count went 2 → 3 → 4 while the chart document count stayed at one. | **eForm maintainer** · Check the template’s save behaviour. Don’t assume a download leaves every list unchanged. |
+| [Imported signatures](Tip-missing-signature) | Source and release note review. Some older pad references can survive a save but cannot render. | **Migration lead** · Include a known original and generated output in a protected migration rehearsal. |
+
+### Browser checks that need context
+
+| Check | Last observed result | Limit or next comparison |
+|---|---|---|
+| [First sign-in on an empty target](Demo-first-session) | Sign-in and empty Search worked. A separate test stopped later at a DrugRef patient search with HTTP 500. | **Application maintainer** · Repeat the later search on an empty receiver. The demonstration data and upgrade checks used different databases. |
+| [Verification code](Verification-code) | An immediate attempt was refused. Setup and a later sign-in succeeded on the disposable profile. | **Account administrator** · Check the actual verification prompt. Device replacement still requires authorized help. |
+| [Idle windows](Demo-session-ends#what-if-i-just-stop-working) | We set `INACTIVITY_LIMIT_MINS` to 5 on the isolated Ontario copy. After 321 seconds without user input we refreshed the schedule. At 330 seconds Search, Appointment History and the schedule were still open. | **Application maintainer** · Check the effective setting and background activity before drawing a conclusion about the timeout. The original configuration was restored. |
+| [Staff handover](Demo-staff-handover#verify-the-login-separately) | A past expiry date persisted. In a separate example an inactive provider still owned an active task. | **Account administrator** · Verify access has ended on the affected account, including any open session. The saved date alone doesn’t show that. |
+| [Messenger attachments](Messenger-attachments) | Seven functional steps passed again. The full run still reported an aborted script request. | **Messenger maintainer** · Keep the browser failure open separately from the stored attachment check. |
+| [Dashboard](Demo-dashboard#why-did-the-second-dashboard-check-stop) | The original second-window wait timed out. Closing the earlier window exposed a text comparison of 3.0 against 3. | **Test maintainer** · A focused repeat comparing numeric values passed both defaults, the five-row export and provider switching. Retain both differences in the original test. |
+| [eForm group](eForm-groups#did-the-group-selection-finish) | Immediate selection check failed. Waiting for the panel gave one correct selected group and member. | **Test maintainer** · Repeat with a check for the expected heading and contents. |
+| [Template selection](Demo-receipt-check#what-about-print-and-download) | Automatic selection opened a blank page again. Selecting the Desk receipt explicitly passed the toolbar checks. | **eForm maintainer** · The toolbar test intercepts printing and saving. The actual Download comparison is separate. |
+| [Practice counter](Measurement-plots#did-the-new-count-reach-history) | A later submission closed the window. History and the stored row showed the fourth value. | **Measurement maintainer** · The earlier unconfirmed response didn’t recur. Its cause remains unknown. |
+| [Group selection, BC](Validation-record#what-needs-another-check) | Save-first guidance passed. The two-window test again stopped because the selection did not match the expected program, entry and window context together. | **Program administrator** · Isolate the three comparisons. No claim about saving a group entry follows from this check. |
+| [Custom print, BC](Flowsheet-settings) | Seven selected customization steps passed, including the print list and preview. | **Forms administrator** · This doesn’t cover the separate missing configured item or physical output. |
+| [Clinic filters, BC](Site-filters#tickler-manager) | All three filtering steps passed with multiple sites enabled. The wider routing test still timed out waiting for a Master Record window. | **Site administrator** · Keep the later window check separate from the earlier, successful recipient comparisons. |
+| [Earlier observations](#what-needs-another-check) | Phone punctuation, a missing configured item and wider billing setup still require separate comparisons. | **Application maintainer** · See the original exercise for the affected configuration. No new conclusion about those cases. |
+
+### Repeated checks that passed
+
+- [Two edits](Demo-two-edits) preserved the new phone after reopening the current record. Cancelling the overwrite left the stored values alone. Accepting it on the disposable copy cleared the phone.
+- [Repeated submissions](Demo-repeat-save) created one stored item per test case. [Overlapping appointment windows](Demo-held-slot) hid and restored the booking controls. We restored the original locking setting afterwards.
+- [Linked records](Demo-linked-records) showed both numbers in the header, one in schedule Search and both selectable after unlinking. [Staff access](Demo-staff-handover) checks covered a role added and removed, a saved expiry setting and a task retaining an inactive assignee.
+- [Log Out and service interruption](Demo-session-ends) both returned the schedule to Sign in. Search closed along with Appointment History on logout and the Master Record on restart. Forty automated tests passed using simulated elapsed times. The [timed browser check](Demo-session-ends#what-if-i-just-stop-working) still needs investigation.
+
+![Inactivity policy test output with forty passes and no failures or skipped cases](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/task11-inactivity.png)
+
+- The three Node test files for booking visibility, recurrence and eForm print decisions passed **31 tests**. [Repeat the six-test starting point](Development-environment#run-a-focused-test).
+- We reread the five Debian headers and hashes and ran **carlos-ctl check** successfully on both installed candidates. AppArmor and local-only backup notes still apply. The [original build and upgrade evidence](#build-and-installation) describes the installation runs.
+
+### What awaits a release
+
+The public release lists still stopped at **CARLOS beta 10** and **carlos-ctl 1.5.1**. The beta 11 tag and matching download set weren’t available. [Repeat the release matrix](Package-build-and-validation#when-the-release-appears) with the complete national address index before release sign-off. A [timed recovery without the source computer](Recovery-checkpoints#when-the-original-host-is-unavailable) is a separate exercise.
+
+The sections below retain the earlier results, including attempts that later succeeded under different conditions.
+
 ## Office and recovery checks
 
-On **17 December 2026** we used the Ubuntu 26.04.1 installations and the local Debian build `2026.08.0~beta11+wikidemo1` from the revision above. We checked both Ontario and BC and installed a fresh Ontario receiver on an isolated network. All examples used fictional data. These are **candidate checks**. The release tag and published packages still need their own comparison.
+We used the Ubuntu 26.04.1 installations and the local Debian build `2026.08.0~beta11+wikidemo1` from the revision above. We checked both Ontario and BC and installed a fresh Ontario receiver on an isolated network. All examples used fictional data. These are **candidate checks**. The release tag and published packages still need their own comparison.
 
 | Area | What was checked | Result or limit |
 |---|---|---|
@@ -26,7 +79,7 @@ On **17 December 2026** we used the Ubuntu 26.04.1 installations and the local D
 | [Recovery](Recovery-checkpoints) | Checked source backup, restored matching database and files, compared four row counts and 14 PDFs and reopened one letter. | All counts and file comparisons agreed. A repeated startup check passed. The receiver’s later backup drill passed. No live switch or off-site test. |
 | [Developer exercise](Developer-booking-test) | Read one booking and one document against the restored database and opened the PDF. Ran two Node test files. | 12 passed on the pinned revision. 13 passed with one additional local test in a separate checkout. |
 
-The later guides use these observations. The dated sections below describe earlier exercises on other copies. A passed step in one exercise doesn’t close a failure in another. No external service or live payer was part of this round.
+The guides use these observations alongside [the latest repeats](#current-results-and-open-questions). The sections below describe earlier exercises on other copies. A passed step in one exercise doesn’t close a failure in another. No external service or live payer was part of this round.
 
 ### Other browser results
 
@@ -40,7 +93,7 @@ The eForm group administration check displayed the group but didn’t confirm se
 
 ## Sign-in and walkthrough review
 
-On 16 December 2026 we checked the path from a clinic address to **Log Out** on three [Ubuntu 26.04 training installations](Developer-training-install). All used the local Debian candidate `2026.08.0~beta11+wikidemo1` from the revision above. **About** showed `2026.08.0-beta11` and the local package suffix. The beta11 release tag was unavailable at review time. These installations used fictional data and had no connection to a live clinic.
+We checked the path from a clinic address to **Log Out** on three [Ubuntu 26.04 training installations](Developer-training-install). All used the local Debian candidate `2026.08.0~beta11+wikidemo1` from the revision above. **About** showed `2026.08.0-beta11` and the local package suffix. The beta11 release tag was unavailable at review time. These installations used fictional data and had no connection to a live clinic.
 
 | Where we looked | What we saw |
 | --- | --- |
@@ -53,7 +106,9 @@ On 16 December 2026 we checked the path from a clinic address to **Log Out** on 
 
 These checks supplement the earlier installation, migration and upgrade rehearsals below. The server rehearsals were not repeated for this sign-in review. The [BC remittance discrepancy](Demo-bc-remittance) remains open. A published package, external services and site-specific settings require separate verification.
 
-## December 16 walkthrough checks
+<a name="december-16-walkthrough-checks"></a>
+
+## Installation and walkthrough checks
 
 **Release status.** The CARLOS checkout was `6835fa59bad1d0febd437c206fd0ea4045b0a69a`. No public beta 11 tag was available at this check. The local application and DrugRef packages were `2026.08.0~beta11+wikidemo1`. The build differences below still apply.
 
@@ -174,7 +229,7 @@ Playwright opened the real screens in packaged Chromium. Some pictures focus on 
 
 - **PDF import and printing.** Text recognition was unavailable in this offline example. Embedded PDF controls were detected. The importer also proposed unwanted fields. Both systems printed the end of the footer on a third page for the two-page example. The pictures show that result. Physical printers and label stock were not tested.
 - **Messenger.** The automated attachment check stopped on `net::ERR_ABORTED` while returning from Attach, including a retry without screenshots. Download of a pre-existing PDF, transferred items and Preview had already passed. A separate browser walkthrough reached the received message and both download buttons. The full automated check remains unresolved.
-- **eForm groups.** A scripted selection check failed twice. In a separate browser walkthrough we created Office forms, selected it, added two templates and saw the different counts in Add eForm and Current eForms. The selection failure remains open.
+- **eForm groups.** A scripted selection check failed twice. In a separate browser walkthrough we created Office forms, selected it, added two templates and saw the different counts in Add eForm and Current eForms. [The selected group matched in a later check after waiting for the panel](eForm-groups#did-the-group-selection-finish). The original timing issue remains open.
 - **Measurements.** One entry attempt for the new counter returned an unconfirmed save. No row was present when we checked. We loaded three fictional observations directly to check the table and native graph separately. The automated graph test required Tesseract, which was absent. We compared the dates and points visually. This does not validate saving that custom entry.
 - **Scope.** These are selected application checks and walkthroughs. Some automation captured only the steps relevant to the guides. They do not constitute a complete test suite or a release sign-off. Screens can differ with the role, province, clinic settings and available integrations.
 
@@ -216,7 +271,7 @@ These were selected Playwright workflows and individual steps. The reruns below 
 
 ## Expanded walkthroughs and second-host checks
 
-**16 December 2026 · revision `6835fa59bad`.** We checked the upstream revision again. The beta 11 tag was still absent. The following checks used the locally built Ubuntu 26.04 amd64 packages identified above and fictional data. The browsers ran against the isolated installations. Some scenarios extended CARLOS test fixtures to capture intermediate screens, compare two accounts or reopen the saved row. The results cover the selected steps.
+**Source revision `6835fa59bad`.** We checked the upstream revision again. The beta 11 tag was still absent. The following checks used the locally built Ubuntu 26.04 amd64 packages identified above and fictional data. The browsers ran against the isolated installations. Some scenarios extended CARLOS test fixtures to capture intermediate screens, compare two accounts or reopen the saved row. The results cover the selected steps.
 
 | Area | Evidence from the additional run |
 | --- | --- |
@@ -233,10 +288,12 @@ These were selected Playwright workflows and individual steps. The reruns below 
 | [BC upgrade](Upgrade-comparison) | Separate from Ontario. The first beta 10 start needed more build-host space and an application restart. After the baseline checks passed, the five-package upgrade, migrations, service checks, six PDF hashes and three row counts agreed. |
 | [Restore](Restore-rehearsal) | A fresh backup and database drill ran on the BC source. Restored files and dump were transferred to another isolated Ubuntu host. The scratch database had 3,000 demographic, 11 appointment and 24 provider rows. The settings file was present and six PDF digests agreed. This did not test an application cutover, key-dependent integrations, off-site recovery or binary-log replay. |
 
+**Looking for the latest results?** [Start with the current comparisons](#current-results-and-open-questions). The list below records the exceptions from this earlier run.
+
 ### What needs another check
 
 - **BC sequence link.** A separate Invoice List check showed `0000101` instead of the expected `0000102`. That assertion failed. Check the actual return details.
-- **eForm output.** Automatic template selection still opened a blank page. We did not capture a Download event on the reopened Desk receipt. The saved PDF check and the print decision tests have narrower scopes.
+- **eForm output.** Automatic template selection still opened a blank page. This earlier test did not capture a Download event. [A later repeat retrieved the file and found a new editable row](Demo-receipt-check#what-did-download-add). The saved PDF check and the print decision tests have narrower scopes.
 - **Selected BC checks.** Consultation follow-up date changes and the audit report read checks passed. We did not test audit purging. The card preference check found a normalized phone number instead of the expected punctuation. A flowsheet print assertion, a missing configured item in another flowsheet and the group note selection check remained unresolved.
 - **Other scenarios.** The Ontario dashboard opened and matched the indicator counts, but a further drilldown did not open the expected popup. Earlier multi-site tickler routing and wider billing configuration checks remain open. A pictured task elsewhere does not establish that these cases passed.
 - **Release and delivery.** Recheck the published artifacts and address dataset. External services, independent delivery receipts and live payer decisions remain outside the test. The [navigation worksheet](Wiki-design-review) is for future reader trials. No timed user study was conducted.

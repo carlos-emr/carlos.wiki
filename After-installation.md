@@ -9,7 +9,10 @@ Just finished the [DEB questions](Installer-questions)? Before opening a browser
 | An OSCAR19 import | **Stop before the first sign-in.** Keep the receiver unused. Follow [migration handover](Migration-handover) and [import and verification](Migrating-from-OSCAR19). |
 | A restored CARLOS clinic | Follow the [restore rehearsal](Restore-rehearsal). Compare an existing file and account on the receiver before cutover. |
 | An upgrade on the same host | Use the [upgrade comparison](Upgrade-comparison) and existing accounts. |
-| A new, empty or demonstration installation | Continue below with the installer operator. |
+| A new, empty clinic | Continue below with the installer operator. The practice records won’t appear. |
+| A demonstration copy | Continue below on the isolated machine. After the first login, [check the practice data](Practice-setup). |
+
+**Which login will work?** The credentials from a fresh install apply to its original database. After a restore, use an approved account from the restored clinic. After an import, use the [new import administrator](Migrating-from-OSCAR19#8-start-carlos-and-check-the-migrated-clinic). On an upgrade, keep using the existing accounts.
 
 ## At the server
 

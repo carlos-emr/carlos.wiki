@@ -33,6 +33,29 @@ sudo carlos-ctl db-info
 | Service active but HTTPS unavailable | Verify DNS, certificate, listener, nginx and application logs. A short 502 during deployment can clear when startup completes. Persistent errors need [service troubleshooting](Monitoring-and-troubleshooting). |
 | A recent note, reminder, PDF or contact appears wrong | Stop reopening. Compare with the protected baseline and [clinical configuration checklist](Upgrade-compatibility#preserve-clinical-configuration). Have the clinic lead assess missing or changed information. |
 
+### The preview refused the package list
+
+A simulation can stop before it installs a single file. In this [BC example](Demo-upgrade-stop), the missing companions made the proposed transaction impossible. Compare the installed versions with the starting list, correct the set and simulate again. Don’t run database recovery on the strength of this message.
+
+![Incomplete simulation refused because the package requirements conflict](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/guide11-demo-upgrade-stop-resmissing.png)
+
+### New version, unfinished configuration
+
+Look at the two letters beside the version. **iU** means selected for installation and unpacked. In this example the operator had paused between unpacking and configuration. The service was inactive. Don’t open the clinic or start another installer while the first transaction is running.
+
+![New versions alongside iU, an absent marker and an inactive service](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/guide11-demo-upgrade-stop-reswait.png)
+
+When the original process has ended, work from its first error. If the audit lists pending configuration, resolve that cause before following the [package recovery instructions](Installation-and-deployment#if-a-check-fails). Confirm a clear audit, a working service and matching records before reopening.
+
+### Rehearse two decisions without damaging a database
+
+Use a disposable copy and the original comparison sheet. These are discussion exercises. Leave the migration history and clinic data untouched.
+
+1. **The schema check is unresolved.** Give the operator a successful package list and a migration result they cannot reconcile with the installed revision. Have them locate the last confirmed migration and the first error using the commands above. The correct stopping point is before a retry. Record the evidence needed from the release maintainer, the person deciding recovery and the time limit.
+2. **The backup is good but the cutoff is unknown.** Give the operator a backup time and one later, fictional booking with no confirmed stop time. Protect both copies. Identify who can account for that booking, how to compare it on [the receiver](Recovery-checkpoints), and which system can accept writes. Keep access paused until the gap is accounted for and the decision is approved.
+
+A successful exercise ends with the team naming the next safe action and the evidence it needs. There’s no reason to create a partial migration to practise either decision.
+
 ## Retry a failed migration
 
 Use this path only after identifying and correcting the cause, confirming the intended package set and database, and securing a usable pre-change recovery point. If a migration partially wrote data or a checksum differs, get a migration review before retrying. Keep the original evidence.

@@ -17,7 +17,7 @@ Looking at the patient’s record and can’t find **Billing History**? On a BC 
 
 ## What the patient’s list tells you
 
-On the Ontario training copy we opened **M** and found **Billing History** directly below the **Billing** heading. **Create Invoice** opens a different window.
+In this earlier Ontario example we opened **M** and found **Billing History** directly below the **Billing** heading. **Create Invoice** opens a different window.
 
 ![Billing History highlighted in the Master Record above Create Invoice and Hospital Billing](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/tour-ontario-patient-links.png)
 

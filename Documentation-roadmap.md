@@ -2,11 +2,11 @@
 
 [Home](Home) / [Contribute](Contributing-to-the-wiki) / [Validation record](Validation-record)
 
-[Run the navigation review](Wiki-design-review) · [Capture a task](Developer-guide-screenshots) · [Check outstanding exceptions](Validation-record#what-needs-another-check)
+[Run the navigation review](Wiki-design-review) · [Capture a task](Developer-guide-screenshots) · [Check current results and open questions](Validation-record#current-results-and-open-questions)
 
 ## At release time
 
-1. Compare the published tag with the [reviewed source](Release-notes). If they differ, check the changed procedures and screenshots against the tag. Retain the old review identity until replacement evidence exists.
+1. Compare the published tag with the [candidate source](Release-notes). If they differ, check the changed procedures and screenshots against the tag. Retain the old review identity until replacement evidence exists.
 2. Check the published package inventory, digests, CLI pin and operator commands. Install a verified release on a fresh target and record any difference from [the demonstration build](Validation-record).
 3. Compare the active property names and defaults with [the settings reference](Carlos-properties-reference). For each new setting identify who owns it, when it takes effect and how the clinic can verify it. Keep credentials and real destinations private.
 4. Rehearse the [clinic exercises](Practice-clinic) using the roles that perform the work. Ask a second person to locate a saved record and describe the outstanding action without seeing the first person’s screen.

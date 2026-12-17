@@ -465,6 +465,12 @@ Use fictional records, follow a walkthrough or download a training file.
 **From sign-in to the last check**
 
 - [From the sign-in page back to Sign in](Demo-first-session)
+- [The schedule returned to Sign in. What about my other windows?](Demo-session-ends)
+- [Someone changed the record while I was editing](Demo-two-edits)
+- [I clicked twice. How many records did CARLOS save?](Demo-repeat-save)
+- [Why did Add Appointment disappear?](Demo-held-slot)
+- [Two numbers on the Master Record, one result in Search](Demo-linked-records)
+- [A staff member changes desks. What happens to their access?](Demo-staff-handover)
 - [Add Jo and Ari to an empty practice list](Demo-practice-pair)
 - [One birthday, two names and a single number](Demo-two-names)
 - [Jump two weeks and find your way back](Demo-calendar-hop)

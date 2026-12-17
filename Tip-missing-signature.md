@@ -11,6 +11,8 @@ Open the saved form from **Current eForms**. Compare the signature area there wi
 | Only the generated PDF | Check page breaks, margins and whether the signature depends on an image the server can load. |
 | Only an older imported form | Check its original image references and signature control in a training copy. Older pads can behave differently. |
 
+**An imported signature can be missing even after a successful save.** An OSCAR19 signature pad can leave a reference to the old server. Beta 11 can save that reference without prompting for another signature. It can’t display or print the old mark. PDF generation and faxing stop with an error in this case. A new drawing or a provider stamp is a different test. [Compare the reopened form and its PDF](eForm-print-checks) on a training copy. Keep the original intact and report the missing output to the migration lead.
+
 A text signature under **Account & Advanced** is separate from the stamp image. [Print checks](eForm-print-checks) shows how to compare the pages without sending anything.
 
 ![Current Signature and the image upload and drawing controls](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/walk-signature-stamp-settings-with-an-example-image-and.png)

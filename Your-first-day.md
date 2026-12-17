@@ -140,6 +140,8 @@ Check that you’re back at **Sign in**. This is the end of the exercise. Lock t
 
 [Print the first session card](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/examples/First-session.pdf) · [Try a whole session without opening a chart](Demo-first-session)
 
+[See what closed when we signed out with several windows open](Demo-session-ends). Check the saved appointment again after a new sign-in.
+
 ## What to try next
 
 - [Fill an opening from the waiting list](Demo-opening)

@@ -2,6 +2,8 @@
 
 [Home](Home) / [All topics](Contents) / [Quick answers](Quick-tips)
 
+**Which message appeared?** [Patient record not saved](Demo-two-edits) shows two versions of a Master Record. [Submission status](Demo-repeat-save#if-the-heading-says-submission-status) tells you what happened to a repeated submission.
+
 **Reopen the saved item.** The words still visible in an editor can be newer than the saved copy.
 
 ![A different reason typed into the still-open appointment](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/trail-demo-save-check-bkbefore.png)

@@ -10,6 +10,7 @@ Start with a clinic task, then follow it into the code. The guides here help you
 
 | Follow a feature | What you’ll check |
 | --- | --- |
+| [Start with a clean checkout](Development-environment) | Build locally, find a fictional record and run the six booking tests. |
 | [From the folder switch to Java](Developer-document-folders) | Find the visible label, provider property and action that builds the list. |
 | [Reproduce a guide with Playwright](Developer-playwright-walkthrough) | Run a focused check and see exactly what it asserts. |
 | [Capture a walkthrough](Developer-guide-screenshots) | Show a saved result, add an image and check the published page. |

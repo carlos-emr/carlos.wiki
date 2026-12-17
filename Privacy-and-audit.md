@@ -12,7 +12,7 @@ An authorized reviewer should define the question before searching. For example,
 2. Choose the provider and the start and end dates. The end date is included. **Content Type → Admin** covers all content types in beta11. **Log in** narrows the report to sign-in events. Select **Run Report**. Record the selected filters, clinic time zone and time the report was generated.
 3. Compare the event time, account, action, content, keyword, IP address and demographic number where populated. Confirm the patient using the internal record identifier. Several staff may share a workstation or network address.
 4. Compare the sequence with the appointment, coverage assignment, chart history or [fax status](Fax-setup-and-delivery). Separate what the log shows from any explanation supplied later.
-5. Preserve only the required evidence in restricted storage. Record who reviewed it, decisions, follow-up owner and review date. Keep the original events intact.
+5. Preserve only the required evidence in restricted storage. Record who reviewed it, the decisions and who owns the follow-up. Keep the original events intact.
 
 ![Log Admin Report with provider, content type and date filters above empty results](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/audit.png)
 

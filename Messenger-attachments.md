@@ -44,3 +44,5 @@ An attached PDF opens as a file. Some messages carry transferred chart items and
 ![Reply window with Send and Archive beside Send Message](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/walk-reply-window-with-send-and-archive-beside-send.png)
 
 [Recipient groups](Messenger-groups) · [Tickler attachments](Follow-up-and-team-coverage)
+
+**Testing this route?** The practice attachment opened with the expected bytes. A separate script request was interrupted on the return trip. [See what the browser check covered](Validation-record#browser-checks-that-need-context) before treating that message as a failed attachment.

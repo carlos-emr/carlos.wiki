@@ -6,6 +6,8 @@
 
 Use this runbook for an **existing CARLOS Debian installation on Ubuntu 26.04 amd64**. The worked example moves from 2026.08.0-beta10 to a local build of 2026.08.0-beta11. [See exactly what passed](Validation-record#upgrade-rehearsal). For a published upgrade, wait for the complete release assets, checksums and attestations and review the [release notes](Release-notes).
 
+**Can I install beta 11 from GitHub?** Check [CARLOS releases](https://github.com/carlos-emr/carlos/releases) for the complete application set and [carlos-ctl releases](https://github.com/carlos-emr/carlos-ctl/releases) for the matching tool. The latest published pair we found was **beta 10** and **1.5.1**. The [beta 11 candidate](Validation-record) pictured here uses **1.5.2** and locally built application packages ending in `+wikidemo1`. If the required files or their verification evidence are missing, stop before changing the server. [Check the package set](Download-and-verify-packages#1-collect-one-release).
+
 **[Print the comparison sheet](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/examples/Upgrade-comparison.pdf)** · [BC worked example](Upgrade-comparison) · [Second-host restore](Restore-rehearsal)
 
 **Before the window** · [Inventory](#record-the-starting-point) · [Exceptions](#preserve-clinic-settings-and-the-chart) · [Rehearse](#stage-and-rehearse)

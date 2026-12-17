@@ -26,6 +26,12 @@ Use the current code for this account. Follow the screen as you enter it. Check 
 
 If your phone has been replaced, you no longer have the entry, or the prompt is unexpected, stop and contact the clinic administrator. Give the screen heading and time. Leave the QR image, PIN and codes out of support requests.
 
+## My authenticator was on my old phone
+
+If you no longer have the correct entry, stop at the verification prompt. Contact the clinic’s authorized account support through the usual verified channel. Give them the screen heading and whether you still have the old device. Keep passwords, PINs, setup images and verification codes private.
+
+After support confirms recovery, start a new sign-in at the clinic address. If **Sync Authenticator App** appears, follow [the setup screen](#does-it-say-sync-authenticator-app). Check your own name on the schedule. Device replacement itself wasn’t exercised on these accounts.
+
 ## Check the result
 
 Find your name beside **Log Out**. The provider above the times can be somebody else. [Finish on the sign-in page](Your-first-day#log-out) when you’re done.

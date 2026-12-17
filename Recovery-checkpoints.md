@@ -85,3 +85,24 @@ We started CARLOS on the isolated receiver. The [first service check ran too ear
 **Elapsed time was 6 minutes 3 seconds**, including pauses for the operator. Package installation and preparing the source example happened earlier. The containers shared one physical host. This is a measurement of one small exercise, with no off-site recovery, log replay, live cutover or printer test. Keep the source protected and the receiver isolated until the responsible operator accepts the result.
 
 [Check a backup on a second host](Restore-rehearsal) · [Open the same letter before and after a restore](Demo-recovery-letter) · [The service is active. Can staff sign in yet?](Service-startup) · [How much room does a recovery need?](Backup-sizes)
+
+## When the original host is unavailable
+
+A restore drill on the source can show that a database loads there. A second container can show that the files travel. Both containers in our exercise depended on one computer. Losing that computer would take both away.
+
+For a timed outage exercise, start on an independent host using the protected copy and keys available away from the source. Keep it isolated from clinic traffic. Give one person responsibility for recording elapsed time and another for authorizing a switch.
+
+| Mark the time when | Keep this evidence |
+|---|---|
+| The failed check is reported | First failure, last known successful save and the decision to suspend writes |
+| The original is isolated | Who confirmed it can’t accept new activity and who authorized recovery |
+| The receiving system is ready | Host identity, matched software and backup set, recovery point and uncovered interval |
+| The operator can read the data | Counts, a known file’s digest and a read as the application user |
+| An authorized workstation can open the file | A fresh login on the receiver, the expected record, a known appointment and the actual attachment |
+| The clinic can return | Accounted-for changes, one approved write destination, named approvers and confirmation of the next backup |
+
+![Browser PDF viewer opened from the restored training chart](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/guide11-restore-rehearsal-moveopened.png)
+
+Stop if the source can still take writes, the recovered file won’t open or the cutoff is uncertain. Resolve the discrepancy before authorizing re-entry. Record elapsed time to a usable workstation separately from the interval of data that still needs reconciliation. Our container timings cannot predict an independent-host recovery.
+
+[Check work after a disruption](Downtime-and-return-to-service) · [Compare the receiving server](Receiver-checks)

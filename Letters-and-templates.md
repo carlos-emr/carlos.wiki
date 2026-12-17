@@ -33,7 +33,7 @@ If the list has a different description later, see [how a document can be rename
 
 ## Compose a Rich Text Letter
 
-Open **eForms → +** and choose the letter. Enter the recipient and purpose. Insert only relevant patient details. Review dates and source values for any imported results, prescriptions, allergies or measurements. Remove unrelated material and check that copied text is still accurate.
+Open **eForms → +** and choose the letter. Enter the recipient and purpose. Insert only relevant patient details. Check the dates and source values for any imported results, prescriptions, allergies or measurements. Remove unrelated material and check that copied text is still accurate.
 
 Try typing **Letter** in **Search** on the template list. Click **Rich Text Letter**.
 

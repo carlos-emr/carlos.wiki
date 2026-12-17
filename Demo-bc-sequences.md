@@ -33,6 +33,24 @@ Compare **Office No** and the amount with the other window. Here the office numb
 | 52 | 0000101 | 0000101 and 0000102 | 1 of 2 |
 | 53 | 0000201 | 0000201 | 1 of 1 |
 
+## Can I see the difference again?
+
+We repeated the two-invoice check with the same line values on a fresh pair. CARLOS assigned new invoice numbers. Use **59** and **60** for these pictures.
+
+![Invoice List showing sequences 0000101 and 0000201 for the second pair](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/task11-rseqall.png)
+
+**Invoice 59.** The link still read **0000101**. The test expected **0000102**. Opening the link showed office number **0000059** and a single line with **00100**, **33.70** billed, **33.70** paid and explanation **AA**.
+
+![Office number 0000059, explanation AA and one record found](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/task11-rseqfirst.png)
+
+The practice data also included **00110**, **15.00** billed, **0.00** paid and **BG**. That second line wasn’t visible in the window. We checked the row count as well as the link.
+
+**Invoice 60.** The link read **0000201**. Office number **0000060** showed **45.00** billed and paid, explanation **AB** and one line. Those values agreed with the test.
+
+![Office number 0000060 with one matching line for 45.00 and AB](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/task11-rseqsecond.png)
+
+Both runs used local practice entries. The first result is still open. Confirm the intended rule for multiple sequences before using the visible line count as a total.
+
 If you need to report the discrepancy, preserve the leading zeroes and describe the two screens separately using a practice example. Close the detail window and [sign out](Your-first-day#log-out). No payment or submission was made.
 
 [Read a BC invoice row from left to right](BC-invoice-columns) · [How did one BC invoice become three?](Demo-bc-filters) · [Compare three BC reports for the same day](Demo-bc-report-pdfs)

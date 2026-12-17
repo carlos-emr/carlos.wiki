@@ -58,7 +58,7 @@ Open the description. You are now looking at a PDF. Check the name and the three
 | --- | --- |
 | **Add to Documents** | One saved receipt in Current eForms and one corresponding PDF in Documents. |
 | **Print** on this template | The toolbar check passed for edited, unchanged and preview cases. The test intercepted the print and save requests. It did not exercise a printer or write a chart entry. With the library’s default choice the same check opened a blank page. |
-| **Download** on the reopened receipt | The browser test did not capture a download event. When we opened the lists again each still contained one receipt. Check the browser’s downloads before repeating an action. |
+| **Download** on the reopened receipt | The first test saw no download event and both lists still showed one receipt. A [later run](#what-did-download-add) received a PDF and found an additional row in Current eForms. Check both lists before trying again. |
 
 ![One receipt in Current eForms after the Download check](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/trail-demo-receipt-check-eagain.png)
 
@@ -67,6 +67,44 @@ Open the description. You are now looking at a PDF. Check the name and the three
 If the form looks right but the output differs, record the **template, subject, button and output window**. That gives the person checking the template a specific route to reproduce.
 
 [My form looks right on screen. What about the PDF?](eForm-print-checks) · [Follow a reference from a blank slip to a filed PDF](Demo-desk-slips) · [File an eForm as a chart document](eForm-to-documents)
+
+## What did Download add?
+
+**One local PDF, another editable row and no extra filed document.** That’s what happened with the training **Desk receipt** on this copy. Different templates can behave differently.
+
+### Count before you click
+
+After earlier exercises we had two matches for **receipt E-21**. A successful **Download** from a reopened receipt brought that count to three. Here’s how we checked it again, starting with those three rows.
+
+![Three matching Desk receipt entries before the second download](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/task11-checklist.png)
+
+We opened the first match. The saved reference was **E-21**, the desk was **East desk** and the last field said **Practice desk**. The local form number in this check was **57**. You can match the fields and subject without looking up an internal number.
+
+![Desk receipt opened from the first row with the three test values and Download](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/task11-checkopen.png)
+
+Compare the browser’s print layout. The controls have disappeared. We hadn’t clicked **Print** or added another document.
+
+![Print layout with the three saved values and no toolbar](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/task11-checkprint.png)
+
+### Check the file and both lists
+
+1. Choose **Download** once. Check the browser’s download list and open the file. Here the download was a one-page PDF, **36,550 bytes**. Look at the last line as well as the fields.
+
+![Downloaded Desk receipt PDF with East desk, E-21 and Practice desk](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/task11-checkpdf.png)
+
+2. Refresh **Current eForms**. Search for **receipt E-21** again. There were now **four** rows. We opened them individually and confirmed four separate form numbers, **58, 57, 47 and 27**. The new row had the same subject as the others.
+
+![Current eForms with four results for receipt E-21 after Download](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/task11-recount.png)
+
+3. Return to the same Master Record and open **Documents**. Only **one** line had the description **Training receipt E-21**. We didn’t click **Add to Documents** again.
+
+![Document Manager with a single Training receipt E-21 among other files](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/task11-checkdocs.png)
+
+The existing filed PDF and the download had the same byte count and rendered identically. Their file hashes differed. The comparison below reads the downloaded file first and the stored file second. Matching text alone doesn’t establish that two files are identical.
+
+![Different SHA-256 digests and the same three values extracted from both PDFs](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/task11-receiptcheck.png)
+
+If a repeated subject appears, check the modification details and open the matching entries before acting. Leave extra rows intact for review. An additional form row doesn’t tell you whether a PDF was filed.
 
 ## Check the result and finish
 

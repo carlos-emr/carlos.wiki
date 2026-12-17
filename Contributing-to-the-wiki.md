@@ -21,7 +21,7 @@ Use the [writing guide and audience-specific templates](Writing-guide). There ar
 3. List what the reader needs before starting.
 4. Write numbered steps using the labels people see in the application.
 5. Describe the expected result and common problems.
-6. Link related tasks and record the review date.
+6. Link related tasks and identify the build and configuration you used.
 
 Use plain language and explain unfamiliar terms. Clinic guides should describe CARLOS screens and records in the context of real work, while server commands stay in the technical section.
 
@@ -62,7 +62,7 @@ Review the Markdown and new image files together. Stage only intended files and 
 
 ## Review before marking a guide ready
 
-Have someone familiar with the task check it against the stated CARLOS version and configuration. Verify links, steps, terminology, and examples. For an illustration, follow the [capture queue](Screenshot-capture-queue) and check the guide text against the screen before adding the image. Record the exact version and review date.
+Have someone familiar with the task check it against the stated CARLOS version and configuration. Verify links, steps, terminology, and examples. For an illustration, follow the [capture queue](Screenshot-capture-queue) and check the guide text against the screen before adding the image. Record the exact version and observed result.
 
 ## Related pages
 
