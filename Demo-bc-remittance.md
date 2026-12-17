@@ -10,6 +10,8 @@ This return has a **$54.50** billed amount and a **$23.00** cheque. We’ll foll
 
 The example uses a fictional remittance and a simulated transferred line. No file went to a payer. If the return is already in CARLOS, start at the reconciliation list.
 
+**Looking at a Seq # link in Invoice List?** [Compare the link with its lines](Demo-bc-sequences). That separate two-invoice example still showed the earlier number on one link.
+
 ## Find the right row
 
 Open **Administration → Billing**. **Upload Remittance Files** opens **Teleplan Billing Report Generator**. Our test selected a synthetic file in **Select diskette**. Uploading a return changes billing records.

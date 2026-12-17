@@ -2,6 +2,8 @@
 
 [Customization handbook](Customization-handbook) / [Personal preferences](Personal-preferences)
 
+**If a group won’t select**, first check whether you’re in group administration or the saved forms list. [Our repeat check stopped in administration](Validation-record#other-browser-results). [Try the list filter separately](Demo-form-groups).
+
 A group gives you a shorter list in the chart. You can put a letter and a request form together without renaming either template.
 
 ## Create the group

@@ -83,4 +83,4 @@ Each link opens a separate PDF. Keep real names, addresses, credentials and reco
 
 Keep the practice clinic separate from live work. Record which examples you added before retiring a template or resetting a disposable training installation. A saved eForm, a filed document and a template each have their own list.
 
-[55 guided demos for your practice clinic](Guided-demos) · [Build and test your first eForms](eForm-workshop) · [Twelve reports you can run in a practice clinic](Report-cookbook)
+[Guided demos for your practice clinic](Guided-demos) · [Build and test your first eForms](eForm-workshop) · [Twelve reports you can run in a practice clinic](Report-cookbook)

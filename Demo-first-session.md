@@ -16,6 +16,8 @@ Enter your **Username**, press Tab and enter your **Password**. Press Tab once m
 
 If you see **Change your password**, [finish that step](Signing-in-and-navigation#what-appears-after-sign-in) privately. You may go straight to the schedule.
 
+If you see **Sync Authenticator App** or a row of empty code boxes, [check which prompt you have](Verification-code). [The notice below Sign in](Demo-agreement) can also vary from clinic to clinic.
+
 ## Find two names
 
 One belongs to the account, up beside the power button. The other heads the schedule. On this new installation they happen to be the same person.

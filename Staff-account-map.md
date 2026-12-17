@@ -49,3 +49,5 @@ Use [the clinic’s access guide](Accounts-roles-and-access) for changes. Do not
 Sign out. Let the person enter their own details and open one intended area. If the account works but no calendar hours appear, [check the schedule](Tip-empty-day). If only one menu is missing, [compare the view and role](Tip-missing-menu). Record the outcome on the [staff check sheet](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/examples/Account-handover.pdf). Keep credentials off the sheet.
 
 [Set up, change or close a staff account](Accounts-roles-and-access) · [Set up a provider’s first week](Build-a-provider-schedule) · [From the last installer dialog to a working sign-in](After-installation)
+
+[See what happens when MFA is enabled](Sign-in-settings) · [Change the clinic notice](Account-agreement)

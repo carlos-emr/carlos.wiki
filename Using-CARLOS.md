@@ -47,7 +47,7 @@
 
 ## Learn by trying a task
 
-- [55 guided demos for your practice clinic](Guided-demos)
+- [66 guided demos for your practice clinic](Guided-demos)
 - [Download the practice files](Practice-files)
 - [Build and test your first eForms](eForm-workshop)
 - [Twelve reports you can run in a practice clinic](Report-cookbook)

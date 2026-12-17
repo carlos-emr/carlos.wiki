@@ -2,6 +2,8 @@
 
 [Messenger](Messenger-and-patient-links) / [Documents](Documents-and-faxes)
 
+**Looking for a file in another person’s Inbox?** [Check which button sent it](Document-destination). The practice attachment checks included a successful PDF comparison, although the wider browser run [ended with an interrupted request](Validation-record#office-and-recovery-checks).
+
 A name in the **Patient** column tells you the message is linked to that chart. To open a file sent with the message, look for a paperclip beside the subject and **Attachments** inside the message.
 
 ## See what’s going into the message

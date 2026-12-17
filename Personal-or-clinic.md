@@ -44,3 +44,5 @@ In **Display & UI**, look at **Schedule Navigation**. This installation offers P
 Make one change at a time on the training account. Choose **Save All Preferences**, reopen the affected window and compare it with the original. Changing a printed heading here won’t rename the clinic across the system.
 
 [Set up your own CARLOS workspace](Personal-preferences) · [Which preference changes this screen?](Provider-preferences-reference)
+
+[Compare menu labels in five languages](Browser-language) · [Compare two provincial copies](Clinic-screen-differences)

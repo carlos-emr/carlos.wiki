@@ -59,3 +59,9 @@ These guides cover a change from local setup through review and release.
 - [Writing guide and page templates](Writing-guide)
 - [Review navigation, readability and images](Wiki-design-review)
 - [Keep the manual current](Documentation-roadmap)
+
+## Follow a record and repeat a test
+
+- [Trace one booking and one PDF from the screen to the database](Developer-record-map)
+- [Follow a translated button from the browser to the JSP](Developer-label-check)
+- [Add a focused test for the Paste button](Developer-booking-test)

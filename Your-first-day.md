@@ -16,6 +16,8 @@ Enter your **Username**, **Password** and **PIN** in that order. The PIN goes in
 
 If CARLOS asks you to change your password or enter a verification code, [finish the prompt](Signing-in-and-navigation#what-appears-after-sign-in) in private. [Missing one of the three details?](Tip-sign-in-details)
 
+**Does your sign-in page look different?** [Read the clinic notice](Demo-agreement), [recognize the second code screen](Verification-code) or [compare menu languages](Browser-language).
+
 ## Find your name and the date
 
 Look up to the right. The name beside the power button tells you who’s signed in. If that isn’t you, stop and [log out](#log-out).

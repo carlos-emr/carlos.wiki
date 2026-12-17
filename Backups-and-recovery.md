@@ -47,3 +47,5 @@ Practise the restore with a copy in an isolated environment and write down what 
 [Monitoring and troubleshooting](Monitoring-and-troubleshooting) · [Upgrades and migration](Upgrades-and-migration)
 
 [Routine server maintenance](Routine-maintenance) · [When CARLOS is unavailable](Downtime-and-return-to-service)
+
+[Allow room for the working copy](Backup-sizes) · [Follow a complete practice restore](Recovery-checkpoints) · [Compare the PDFs](Demo-recovery-letter)

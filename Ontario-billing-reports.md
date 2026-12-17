@@ -82,3 +82,5 @@ These screenshots demonstrate the controls with fictional data. No claim was sen
 - [Correct a saved Ontario invoice](Ontario-invoice-correction)
 - [Where did the rejected claim go?](Ontario-returns)
 - [See how a payment is split across an Ontario bill](Ontario-private-payments)
+
+[Read the shorter Report Center list](Ontario-report-centre) · [Check a settled invoice across three windows](Demo-ontario-history)

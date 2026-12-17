@@ -45,3 +45,5 @@ Return to **Invoice List** and refresh the report. The same arithmetic appears a
 **Print** and **Print With Notes** are separate buttons at the foot of the invoice. **Edit Invoice** returns to the editing controls. A CARLOS payment entry updates the billing record. This example used no bank or payer connection.
 
 [BC invoice controls](BC-billing) · [Payments and Refunds report](BC-billing-reports#accounting-reports)
+
+[Compare the amount and balance in a separate practice PDF](BC-report-balances). One line differed from the test expectation.

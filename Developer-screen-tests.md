@@ -82,3 +82,5 @@ node scripts/billing-bc-account-reports-playwright-checks.js
 A passing filter test says nothing about how the [multi-line return link](Demo-bc-remittance) chooses its row. Keep that discrepancy on the release checklist.
 
 [Testing and quality](Testing-and-quality) · [Reproduce a guide with Playwright](Developer-playwright-walkthrough)
+
+[Repeat a focused Node test](Developer-booking-test) · [Check a translated button](Developer-label-check)

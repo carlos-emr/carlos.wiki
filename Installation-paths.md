@@ -61,3 +61,5 @@ Use **No** for demonstration data. Keep the initial administrator details privat
 Start with the installed version, matching configuration, backup identifiers and original documents. Keep the old installation available for recovery and prevent both copies accepting writes. [Rehearse the data restore](Restore-rehearsal) and validate the application with [workstation checks](Workstation-checks) before a cutover. If you also need to change versions, plan and verify the [upgrade](Upgrades-and-migration) separately.
 
 [Server basics](Server-basics) · [Answer the CARLOS installer questions](Installer-questions) · [Download and verify the Debian packages](Download-and-verify-packages)
+
+[Bringing existing records? Choose an import, an upgrade or a restore](Move-decision).

@@ -106,3 +106,7 @@ You can also [link a report to a tickler](Follow-up-and-team-coverage) from the 
 ## Find the right list
 
 - [What did the Inbox search include?](Inbox-search-panel)
+
+## Check who received a document
+
+- [I have a PDF. Which window should I check?](Document-destination)

@@ -16,6 +16,8 @@ This procedure is for the **Debian package installation on Ubuntu**, with a fres
 
 **On this page:** [What the tools do](#what-the-tools-do) · [Prepare the server](#1-prepare-the-new-server) · [Check the backups](#2-check-the-three-backups) · [Source digests](#3-decide-how-to-verify-the-source-backup) · [Assessment](#4-assess-the-backup) · [Dry run](#5-preview-the-import-and-settings) · [Import](#6-run-the-import) · [Settings](#7-review-and-apply-the-translated-settings) · [Validation](#8-start-carlos-and-check-the-migrated-clinic) · [Cutover and cleanup](#9-back-up-complete-cutover-and-clean-up) · [Resume and rollback](#resume-or-roll-back-a-migration) · [Troubleshooting](#troubleshooting)
 
+[Check what staff will be able to open](Move-decision) and what will need a separate archive lookup before accepting the rehearsal.
+
 ## What the tools do
 
 The importer restores the old database into a temporary database called `o19_import`, checks it, and copies and transforms its data into the database configured for CARLOS. It restores the documents into CARLOS's document store and generates a proposed configuration fragment. You do not manually load the O19 dump into the live CARLOS database or replace CARLOS's configuration with the old file.

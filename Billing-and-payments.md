@@ -74,3 +74,8 @@ If the window closed unexpectedly, open the original invoice or batch again. Its
 - [An invoice number, a payment period or a patient statement?](Ontario-report-chooser)
 - [Read a BC invoice row from left to right](BC-invoice-columns)
 - [Which BC screen will create this report?](BC-report-chooser)
+
+## Compare a report with the original rows
+
+- [Find a bill from the schedule’s Report menu](Ontario-report-centre)
+- [When Amount and Balance differ on a BC report](BC-report-balances)

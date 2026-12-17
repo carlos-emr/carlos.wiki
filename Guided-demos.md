@@ -1,6 +1,8 @@
-# 55 guided demos for your practice clinic
+# 66 guided demos for your practice clinic
 
 [Home](Home) / [All topics](Contents)
+
+<a name="55-guided-demos-for-your-practice-clinic"></a>
 
 <a name="34-guided-demos-for-your-practice-clinic"></a>
 
@@ -23,6 +25,9 @@ Choose one window you know and follow the example into the next one. Every name,
 | Try this | Look for |
 | --- | --- |
 | [From the sign-in page back to Sign in](Demo-first-session) | Check your name, open Search and return to the sign-in screen. No patient record needed. |
+| [What does the clinic notice look like before sign-in?](Demo-agreement) | Show and hide the clinic notice below Sign in. |
+| [Find the same Search button in English and French](Demo-language) | Open Search and Recherche in two browser profiles. |
+| [Try five shortcuts without changing a booking](Demo-keyboard) | Try the shortcuts and return to the starting date. |
 | [Add Jo and Ari to an empty practice list](Demo-practice-pair) | Create two fictional records and keep their local numbers for the other demos. |
 | [One birthday, two names and a single number](Demo-two-names) | Try a date of birth and then a demographic number. Compare the matches. |
 
@@ -30,6 +35,8 @@ Choose one window you know and follow the example into the next one. Every name,
 
 | Try this | Look for |
 | --- | --- |
+| [Whose name is on this booking?](Demo-provider-columns) | Compare the booking, MRP and Enrolled To. |
+| [Where did the 09:00 appointment go?](Demo-day-sheet-filter) | Make one row disappear and bring it back without editing it. |
 | [Jump two weeks and find your way back](Demo-calendar-hop) | Read the date before and after changing the number of weeks. |
 | [Why are two names showing under a count of one?](Demo-cancelled-row) | Toggle the cancelled row and compare the count over the column. |
 | [Block a practice slot, then open it again](Demo-time-block) | Reopen a blocked time and check whether the slot is available again. |
@@ -50,6 +57,7 @@ Choose one window you know and follow the example into the next one. Every name,
 
 | Try this | Look for |
 | --- | --- |
+| [Send one practice PDF and find it in another Inbox](Demo-document-handoff) | Compare a sender’s zero with a recipient’s one and reopen the page. |
 | [An empty document list and three notes underneath](Demo-note-lists) | Change a document filter and check which rows stay in the note list. |
 | [Inbox, Msg or Tickler? Open all three from one schedule](Demo-three-lists) | Compare the headings and search boxes in the three windows. |
 | [Find a message and count its attachments](Demo-message-search) | Match a subject to the files in that message. |
@@ -75,6 +83,7 @@ Choose one window you know and follow the example into the next one. Every name,
 
 | Try this | Look for |
 | --- | --- |
+| [The labels are the same size. Why is the text different?](Demo-label-text) | Read the actual text in two equal-size PDFs. |
 | [Four saved forms, one filed document](Demo-find-a-form) | Compare a saved instance with its copy under Documents. |
 | [From eleven saved forms to three and back](Demo-form-groups) | Follow the group selection as the number of visible forms changes. |
 | [Make a row disappear and bring it back](Demo-filter-rows) | Clear a table filter and recover the rows that disappeared. |
@@ -96,6 +105,9 @@ Choose one window you know and follow the example into the next one. Every name,
 
 | Try this | Look for |
 | --- | --- |
+| [Follow one Ontario invoice through three windows](Demo-ontario-history) | Compare service and payment dates on one Ontario invoice. |
+| [Does the number on a BC invoice tell the whole story?](Demo-bc-sequences) | Open two BC links and compare the line numbers inside. |
+| [Compare three BC reports for the same day](Demo-bc-report-pdfs) | Follow the same invoice into three local reports. |
 | [Two ways to check an empty Ontario invoice list](Demo-ontario-filters) | Compare Billing History with an invoice report for the same person. |
 | [How did one BC invoice become three?](Demo-bc-filters) | Compare the invoice list before and after changing the filters. |
 | [Follow Ontario invoice 25](Demo-ontario-return) | Find the unpaid amount and the saved local edit. |
@@ -112,10 +124,11 @@ No training login yet? [Start with the pictures](Screenshot-capture-queue) or [s
 
 ## At the server
 
-Use a disposable training machine and fictional backups for these two exercises.
+Use a disposable training machine and fictional backups for these exercises.
 
 | Walkthrough | What to compare |
 |---|---|
+| [Open the same letter before and after a restore](Demo-recovery-letter) | Check a practice letter on both sides of a restore. |
 | [Rehearse an OSCAR19 import](Demo-migration-check) | Bundle, verdict, counts, missing file and first sign-in. |
 | [Where did the upgrade stop?](Demo-upgrade-stop) | A refused plan and a configuration waiting to finish. |
 

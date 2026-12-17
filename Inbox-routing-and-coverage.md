@@ -61,3 +61,5 @@ Open **Administration → Labs/Inbox → Add New Queue**. Despite the name, it a
 Check which identifier that source supplies. MEDITECH and ExcellerisON use the college number, IHAPOI uses the HSO number and ordinary HL7 matching uses the OHIP number. Ask the interface administrator to verify the mapping with a fictional test message. Do not substitute one number for another just to force a match.
 
 [Find a tickler](Follow-up-and-team-coverage) · [Document intake](Documents-and-faxes) · [Routing specification](https://github.com/carlos-emr/carlos/blob/6835fa59bad1d0febd437c206fd0ea4045b0a69a/docs/provider-linking-rules.md)
+
+[Check the recipient separately from the patient assignment](Demo-document-handoff).

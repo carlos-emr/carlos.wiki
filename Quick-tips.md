@@ -102,3 +102,5 @@ The letters in a patient row are a second set of shortcuts. This is a grey cance
 - [My report upload stopped. Was anything added?](Tip-report-upload)
 - [How can one form name appear four times?](Tip-forms-one-title)
 - [Where do I find the build number for support?](Tip-build-number)
+
+[Why another code?](Verification-code) · [Where did the row go?](Demo-day-sheet-filter) · [Which Inbox?](Document-destination) · [Why is the amount different?](BC-report-balances)

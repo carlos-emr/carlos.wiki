@@ -2,6 +2,8 @@
 
 [Home](Home) / [BC billing](BC-billing) / Reports
 
+**Checking a local report?** [Compare three PDFs for one day](Demo-bc-report-pdfs). The [balance on one practice row differed from the automated expectation](BC-report-balances).
+
 [Choose between the six report types](BC-report-chooser) · [Compare two MSP entries with a private entry](Demo-bc-filters) · [Follow the amount columns](BC-invoice-columns)
 
 **Practice demo** · [Find the $31.50 difference in a BC return](Demo-bc-remittance)

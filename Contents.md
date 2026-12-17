@@ -45,6 +45,12 @@ Find the right window, learn the labels and set up a personal workspace.
 
 <a name="office-staff"></a><a name="schedule-and-registration"></a><a name="appointments-sites-and-consultations"></a>
 
+**When sign-in or navigation looks different**
+
+- [Why am I being asked for another code?](Verification-code)
+- [Why does my colleague see different menu labels?](Browser-language)
+- [Which keys open which window on the schedule?](Keyboard-on-schedule)
+
 ## [Front desk](Office-staff)
 
 Find a person, change a booking or check what appears on the schedule.
@@ -88,6 +94,10 @@ Find a person, change a booking or check what appears on the schedule.
 [Back to contents](#documentation-contents)
 
 <a name="clinical-staff-and-doctors"></a><a name="charts-and-prescriptions"></a><a name="notes-flowsheets-registry-and-rx"></a>
+
+**Check the record behind a booking**
+
+- [Why is my Billing link called something else?](Clinic-screen-differences)
 
 ## [Chart and Rx](Clinical-staff)
 
@@ -180,6 +190,10 @@ Trace a result, a task, a consultation request or an outgoing message.
 [Back to contents](#documentation-contents)
 
 <a name="messages-and-document-handling"></a><a name="forms-and-customization"></a><a name="build-and-maintain-eforms"></a>
+
+**Check who received a document**
+
+- [I have a PDF. Which window should I check?](Document-destination)
 
 ## [Documents and forms](Forms-and-eForms)
 
@@ -278,6 +292,11 @@ Choose Ontario or British Columbia before opening a billing task.
 
 <a name="searches-and-exports"></a><a name="reports-documents-and-email"></a><a name="report-examples-and-exports"></a>
 
+**Compare a report with the original rows**
+
+- [Find a bill from the schedule’s Report menu](Ontario-report-centre)
+- [When Amount and Balance differ on a BC report](BC-report-balances)
+
 ## [Reports and data](Reporting-and-data-quality)
 
 Run a report, check the rows, export a file or compare a transfer.
@@ -371,6 +390,11 @@ Identify which setting belongs to a provider, a site or the whole clinic.
 
 <a name="install-and-upgrade"></a>
 
+**Access and clinic settings**
+
+- [What will this person see at the next login?](Sign-in-settings)
+- [Put a clinic notice below the sign-in button](Account-agreement)
+
 ## [Install, migrate or upgrade](System-administration)
 
 Choose a fresh install, an upgrade, a migration or recovery.
@@ -426,6 +450,13 @@ Choose a fresh install, an upgrade, a migration or recovery.
 [Back to contents](#documentation-contents)
 
 <a name="walkthroughs-and-task-guides"></a><a name="guided-demonstrations"></a><a name="shared-resources"></a>
+
+**Check the handover and recovery point**
+
+- [What will staff be able to open after a move?](Move-decision)
+- [Check a CARLOS restore from the backup to the browser](Recovery-checkpoints)
+- [How much room does a recovery need?](Backup-sizes)
+- [The service is active. Can staff sign in yet?](Service-startup)
 
 ## [Demos and practice](Guided-demos)
 
@@ -515,6 +546,20 @@ Use fictional records, follow a walkthrough or download a training file.
 [Back to contents](#documentation-contents)
 
 <a name="more-quick-answers"></a>
+
+**Try a short comparison**
+
+- [What does the clinic notice look like before sign-in?](Demo-agreement)
+- [Find the same Search button in English and French](Demo-language)
+- [Try five shortcuts without changing a booking](Demo-keyboard)
+- [Whose name is on this booking?](Demo-provider-columns)
+- [Where did the 09:00 appointment go?](Demo-day-sheet-filter)
+- [Send one practice PDF and find it in another Inbox](Demo-document-handoff)
+- [Does the number on a BC invoice tell the whole story?](Demo-bc-sequences)
+- [Compare three BC reports for the same day](Demo-bc-report-pdfs)
+- [Follow one Ontario invoice through three windows](Demo-ontario-history)
+- [The labels are the same size. Why is the text different?](Demo-label-text)
+- [Open the same letter before and after a restore](Demo-recovery-letter)
 
 ## [Quick answers](Quick-tips)
 
@@ -645,3 +690,9 @@ Trace an implementation, test a change or maintain the wiki.
 - [Capture a walkthrough readers can check](Developer-guide-screenshots)
 
 [Back to contents](#documentation-contents)
+
+**Follow a record and repeat a test**
+
+- [Trace one booking and one PDF from the screen to the database](Developer-record-map)
+- [Follow a translated button from the browser to the JSP](Developer-label-check)
+- [Add a focused test for the Paste button](Developer-booking-test)

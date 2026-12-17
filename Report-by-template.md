@@ -52,6 +52,8 @@ For an existing template, **View Template XML**, **Edit Template** and **Delete 
 
 [Day sheet report](Day-sheet-report) · [Program activity](Clinical-programs-and-waitlists) · [Privacy and audit](Privacy-and-audit)
 
+**Check that the title really appeared.** On both practice installations a repeat upload returned **403 Forbidden**. A shorter search found an older report with a similar name. [Compare the two searches](Tip-report-upload#what-we-saw-on-two-practice-copies) before attempting another upload.
+
 ## More illustrated guides
 
 - [Make a small Report by Template report](Create-a-report-template)

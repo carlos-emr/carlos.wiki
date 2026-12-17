@@ -52,3 +52,5 @@ Choose **Administration → Billing** for the wider view. Check the heading care
 These examples stop before upload, settlement, file creation or submission. [Print a comparison sheet](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/examples/Billing-windows.pdf).
 
 [Find a billing setting in Ontario or BC](Billing-menus) · [Ontario claims, returns and reconciliation](Ontario-billing) · [BC billing in CARLOS](BC-billing)
+
+[Compare the Billing menus](Clinic-screen-differences) · [Track one Ontario invoice](Demo-ontario-history) · [Compare the BC PDF reports](Demo-bc-report-pdfs)

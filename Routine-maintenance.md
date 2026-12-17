@@ -47,3 +47,5 @@ This updates installed Ubuntu libraries. For a CARLOS release, use the [package 
 [Monitoring and troubleshooting](Monitoring-and-troubleshooting) · [Backups and recovery](Backups-and-recovery) · [Upgrades and migration](Upgrades-and-migration)
 
 [Administration commands](Administration-command-reference) · [Performance and capacity](Performance-and-capacity)
+
+[Compare three snapshots and check available space](Backup-sizes) · [Read the last backup and drill times](Service-startup)

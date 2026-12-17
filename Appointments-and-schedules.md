@@ -169,3 +169,5 @@ When you’re back, compare the date, provider and reason text. Here we opened t
 ![The day sheet with the reasons visible beside both rows](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/learn11-appointments-and-schedules-deskexpand.png)
 
 [Try the controls one at a time](Schedule-controls).
+
+[Compare the booking provider with the MRP](Demo-provider-columns) · [Check which report filter hid a row](Demo-day-sheet-filter)

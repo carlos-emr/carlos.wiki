@@ -17,3 +17,5 @@ Test the migration with representative fictional data and inspect the result, no
 ## Related pages
 
 [Testing and quality](Testing-and-quality) · [Upgrades and migration](Upgrades-and-migration)
+
+[Check the Flyway version and trace a read-only join](Developer-record-map).

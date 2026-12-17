@@ -10,7 +10,11 @@ Start with a reported clinic task or a small defect, and read the related guide 
 
 Make the smallest change that fixes the problem. Add a test that fails for the old behavior and passes for the new one, using fictional data. Run the relevant test and build commands in your own development environment, and check the workflow in the browser when it changes what staff see. Review the diff for patient data, accidental files, and unrelated edits.
 
-Write a pull request that states the clinical trigger, changed behavior, test result, and any release or migration effect. Follow the project's [contribution guide](https://github.com/carlos-emr/carlos/blob/6835fa59bad1d0febd437c206fd0ea4045b0a69a/CONTRIBUTING.md) for sign-off and review.
+Write a pull request that states the action that starts the behaviour, changed behavior, test result, and any release or migration effect. Follow the project's [contribution guide](https://github.com/carlos-emr/carlos/blob/6835fa59bad1d0febd437c206fd0ea4045b0a69a/CONTRIBUTING.md) for sign-off and review.
+
+## Try a local example
+
+[Add a seven-line booking test](Developer-booking-test). Compare the original and changed test counts, then review the one-file diff. [Trace the same area of CARLOS to a practice record](Developer-record-map).
 
 ## Related pages
 

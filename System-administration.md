@@ -76,3 +76,10 @@ For the full reference list, see [Technical reference](Technical-reference).
 - [From the last installer dialog to a working sign-in](After-installation)
 - [Read a service check before handing over the browser](Read-the-service-check)
 - [Which server am I checking after a move?](Receiver-checks)
+
+## Check the handover and recovery point
+
+- [What will staff be able to open after a move?](Move-decision)
+- [Check a CARLOS restore from the backup to the browser](Recovery-checkpoints)
+- [How much room does a recovery need?](Backup-sizes)
+- [The service is active. Can staff sign in yet?](Service-startup)

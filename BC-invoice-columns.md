@@ -16,6 +16,8 @@ The four type boxes are near the top. Provider, service dates and demographic he
 
 ![Service filters, status buttons and the heading row](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/learn11-bc-invoice-columns-bcrow.png)
 
+If **Seq #** is a link, [compare the invoice, office number and line count](Demo-bc-sequences). On the practice copy the first link displayed the earlier number and the window showed one of two expected lines.
+
 ## Then read the amounts
 
 Here the row is marked **Pri** and the status column says **BP**. The three amounts in the practice row tell a useful story.

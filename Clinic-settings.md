@@ -64,3 +64,8 @@ For an installation or upgrade, finish with the [workstation comparison](Worksta
 ## From account setup to a working schedule
 
 - [A provider, a sign-in and a role for the same person](Staff-account-map)
+
+## Access and clinic settings
+
+- [What will this person see at the next login?](Sign-in-settings)
+- [Put a clinic notice below the sign-in button](Account-agreement)

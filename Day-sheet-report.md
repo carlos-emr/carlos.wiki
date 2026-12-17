@@ -49,3 +49,5 @@ After cancelling Jo’s booking we ran **All appointments** again for the same m
 ![Fresh report after the cancellation showing only the earlier 09:00 row](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/tour-day-sheet-rerun.png)
 
 [Find an open appointment](Find-an-open-appointment) · [Search by patient](Patient-registration) · [More reports](Reporting-and-data-quality)
+
+[Try the self-booked filter in both directions](Demo-day-sheet-filter). Watch the 09:00 row reappear.

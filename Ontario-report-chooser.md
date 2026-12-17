@@ -35,3 +35,5 @@ Open **End Year Statement**. Start with **Patient Name**, then the start and end
 Close the report when finished. A generated statement and a provincial return come from different screens.
 
 [Find an Ontario invoice, payment or statement](Ontario-billing-reports) · [Where did the rejected claim go?](Ontario-returns) · [Two ways to check an empty Ontario invoice list](Demo-ontario-filters)
+
+[Use a login with billing read access](Ontario-report-centre) · [Trace an invoice to its payment date](Demo-ontario-history)

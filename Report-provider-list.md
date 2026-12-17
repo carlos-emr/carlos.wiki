@@ -28,3 +28,5 @@ Choose **View Template XML** on the report’s opening screen. Compare the field
 </details>
 
 [How many bookings and how many charts?](Count-bookings) · [Reassign charts to another provider by last name](Update-patient-provider) · [Run a report and explain the total](Reporting-and-data-quality)
+
+[See the booking and saved MRP on the same record](Demo-provider-columns).

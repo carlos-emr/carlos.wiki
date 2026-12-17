@@ -28,3 +28,5 @@ Before editing a shared component, look for its other callers and tests. A chang
 [Database and migrations](Database-and-migrations) · [APIs and interfaces](APIs-and-interfaces)
 
 [Authentication and permissions](Authentication-and-permissions)
+
+[Follow an appointment and a PDF to the database and back](Developer-record-map) · [Find the source of a button label](Developer-label-check)

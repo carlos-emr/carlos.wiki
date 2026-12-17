@@ -39,3 +39,5 @@ Our three test names all started with F. Using **A** through **E** changed none.
 In this isolated test reversing the MRP selection restored the three assignments. On a working system the receiving provider may already have names in that range. Compare individual records with the saved list before correcting anything.
 
 [Count charts by assigned provider](Report-provider-list) · [What goes where on the Master Record?](Master-Record-fields) · [Clinic administration](Clinic-administration)
+
+[Check one record’s MRP and Enrolled To first](Demo-provider-columns).

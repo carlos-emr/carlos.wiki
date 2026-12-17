@@ -40,7 +40,7 @@ Browse the [screenshots by task](Screenshot-capture-queue). Click a description 
 ## Practise before your first day
 
 - [Download the practice files](Practice-files)
-- [55 guided demos for your practice clinic](Guided-demos)
+- [66 guided demos for your practice clinic](Guided-demos)
 
 ## Find a screen, term or setting
 
@@ -68,3 +68,9 @@ Browse the [screenshots by task](Screenshot-capture-queue). Click a description 
 - [Where did CARLOS open that screen?](Window-map)
 - [What will this button save?](Save-buttons)
 - [Which settings change my own view?](Personal-or-clinic)
+
+## When sign-in or navigation looks different
+
+- [Why am I being asked for another code?](Verification-code)
+- [Why does my colleague see different menu labels?](Browser-language)
+- [Which keys open which window on the schedule?](Keyboard-on-schedule)

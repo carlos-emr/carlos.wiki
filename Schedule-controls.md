@@ -56,3 +56,5 @@ Choose the provider name to narrow the day sheet. Look for **All** on the date b
 The number above the grid can differ from the number of coloured rows. [Check which entries are cancelled](Demo-cancelled-row).
 
 [Jump two weeks and find your way back](Demo-calendar-hop) · [Book, move and cancel appointments](Appointments-and-schedules) · [What do the letters on the schedule mean?](Tip-schedule-letters)
+
+[Keyboard reference](Keyboard-on-schedule) · [Try the calendar and report shortcuts](Demo-keyboard)

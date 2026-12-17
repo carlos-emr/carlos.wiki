@@ -65,3 +65,5 @@ Keep the source assessment, target preview, exception references and an owner fo
 **Ready for preview** means the inputs and target are identified. A real import still needs a review of the preview and a tested way back. [See the experimental importer instructions](Migrating-from-OSCAR19).
 
 [Migrate from OSCAR19 to CARLOS](Migrating-from-OSCAR19) · [Rehearse an OSCAR19 import from receipt to first sign-in](Demo-migration-check) · [Check a backup on a second host](Restore-rehearsal)
+
+[What can staff open, and what will be archived?](Move-decision)

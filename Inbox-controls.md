@@ -70,3 +70,5 @@ The controls in a preview, a lab popup and a document viewer differ. Open the it
 - [See the ticklers attached to one lab](Lab-linked-ticklers)
 - [Separate pages in Incoming Docs](Scan-and-separate)
 - [Use the shortcuts in Incoming Docs](Fast-document-entry)
+
+[Watch the sender’s and recipient’s lists side by side](Demo-document-handoff).

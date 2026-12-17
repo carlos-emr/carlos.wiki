@@ -33,3 +33,5 @@ Choose **Add Link** to see the link fields. Check the destination and whether it
 When you’re finished looking, close the unchanged editor or use **Cancel**. If you saved a practice item, reopen **Documents**, find the description and check that the expected content opens. [Clear any old filters first](Demo-document-filters).
 
 [Documents and faxes](Documents-and-faxes) · [Use the shortcuts in Incoming Docs](Fast-document-entry) · [Change a document’s description or replace its file](Document-details)
+
+[Compare Doc Upload, Msg and the record’s Documents list](Document-destination).

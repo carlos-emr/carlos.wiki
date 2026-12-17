@@ -35,3 +35,5 @@ Cancelling the confirmation leaves the original form unchanged. **Confirm** copi
 ![The saved Master Record after the simulated swipe](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/lesson-health-card-reader-hsw13.png)
 
 [What goes where on the Master Record?](Master-Record-fields) · [Find, register or update a patient](Patient-registration) · [Find possible duplicates and the consent fields](Duplicate-records-and-consent)
+
+[Compare the local card fields and menus on Ontario and BC records](Clinic-screen-differences).

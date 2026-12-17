@@ -16,6 +16,8 @@ Use this runbook for an **existing CARLOS Debian installation on Ubuntu 26.04 am
 
 Moving from OSCAR19 is a separate [import and reconciliation](Migrating-from-OSCAR19) into an unused target. Choose the matching province, decline demo records and complete the import **before first sign-in**. For a server move, a province change or another data source, start with [data transfer planning](Data-import-and-export). Keep those changes separate from a package upgrade.
 
+[Choose between an import, an upgrade and a restore](Move-decision) · [Measure working space](Backup-sizes) · [Pick a document to compare](Demo-recovery-letter)
+
 ## Record the starting point
 
 **1. Agree on the window and recovery cutoff.** Name the operator and the person making the reopen decision. Record the time zone, the last permitted write, how work will be recorded during downtime and the latest time to start recovery.

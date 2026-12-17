@@ -30,6 +30,8 @@ Check the application response, DrugRef and database lines. Here’s the databas
 
 A successful lookup here still leaves [browser checks](Workstation-checks) to do. In particular, opening a patient screen needs a suitable training record.
 
+[See the initial listener failure and the successful repeat](Service-startup) on a replacement training server.
+
 ## Check the backup dates
 
 ```bash

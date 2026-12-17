@@ -35,3 +35,5 @@ There are two options with almost the same name at the bottom of the list. Look 
 These pictures show selections. To compare a generated report, keep the selected dates, provider and type with the output. See [the accounting report guide](BC-billing-reports#accounting-reports) for the next step.
 
 [BC billing reports and Teleplan screens](BC-billing-reports) · [Read a BC invoice row from left to right](BC-invoice-columns)
+
+[Compare the same day in three PDFs](Demo-bc-report-pdfs) · [Check the unresolved balance difference](BC-report-balances)

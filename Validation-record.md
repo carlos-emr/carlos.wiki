@@ -2,9 +2,41 @@
 
 [Home](Home) / [Release notes](Release-notes) / [Maintenance checklist](Documentation-roadmap)
 
-**Review dates** 15–16 December 2026 · **Target** CARLOS 2026.08.0-beta11 · **Source** [6835fa59bad](https://github.com/carlos-emr/carlos/commit/6835fa59bad1d0febd437c206fd0ea4045b0a69a)
+**Review dates** 15–17 December 2026 · **Target** CARLOS 2026.08.0-beta11 · **Source** [6835fa59bad](https://github.com/carlos-emr/carlos/commit/6835fa59bad1d0febd437c206fd0ea4045b0a69a)
 
 This record describes a documentation review on a pre-release build. Check the tag, release artifacts and local configuration before relying on a procedure for a different installation. A task described in this manual may be based on a source review alone. The tables below identify what ran.
+
+## Office and recovery checks
+
+On **17 December 2026** we used the Ubuntu 26.04.1 installations and the local Debian build `2026.08.0~beta11+wikidemo1` from the revision above. We checked both Ontario and BC and installed a fresh Ontario receiver on an isolated network. All examples used fictional data. These are **candidate checks**. The release tag and published packages still need their own comparison.
+
+| Area | What was checked | Result or limit |
+|---|---|---|
+| [Sign-in](Verification-code) | Enabled MFA on a disposable account, completed setup and signed in again. | A separate immediate verification attempt was refused. A later sign-in succeeded. We didn’t test device replacement. No private values or setup codes are pictured. |
+| [Clinic notice](Account-agreement) | Saved two weeks, reopened the settings and toggled the agreement before login. | The wording and setting persisted. Expiry wasn’t timed. |
+| [Language](Browser-language) and [keys](Keyboard-on-schedule) | Opened sign-in, schedule and search in five browser language profiles. Ran the stock schedule keyboard check. | All 13 keyboard steps passed in Chromium. Some labels stayed in English. |
+| [Clinic differences](Clinic-screen-differences) | Opened Master Record and history on both copies with the initial login and with a second doctor-only login. | Different billing links persisted across both logins. Local records and menus only. |
+| [Inbox](Demo-document-handoff) | Uploaded one practice PDF from a second staff profile. Reopened it with the receiving account. | Sender 0, recipient 1. Document still unassigned. |
+| [Messenger](Messenger-attachments) | The seven functional steps passed, including a stored-file byte check. | The full run **failed** on a browser script request with `net::ERR_ABORTED`. |
+| [Ontario reports](Demo-ontario-history) | Three report-centre steps and seven payment-status steps with screenshots. Repeated payment check on the restored practice copy. | Status, invoice number and payment agreed across the local views. |
+| [BC reports](Demo-bc-report-pdfs) | Five spreadsheet checks passed. Five report-type steps passed before the balance check failed. | The [PDF showed 11.24](BC-report-balances) where the test expected 8.78. The [separate sequence check](Demo-bc-sequences) again showed 0000101 where the test expected 0000102. In a follow-up the first detail window displayed one of two expected lines. These results remain unresolved. |
+| [Label files](Demo-label-text) | Seven available outputs generated. One optional layout was unavailable. Compared text, size and appearance of four PDFs. | The general label still contained `Dr. null`. No physical printing. |
+| [Report upload](Tip-report-upload#what-we-saw-on-two-practice-copies) | Repeated a local XML upload on each installation. Searched for the new title and an existing one. | Both showed **403 Forbidden**. Neither list showed the proposed new title. |
+| [Other browser checks](#other-browser-results) | Six steps passed for an existing measurement group. Ran selected dashboard and eForm group checks. | The existing group check doesn’t cover custom measurement creation. Two browser paths stopped as detailed below. |
+| [Recovery](Recovery-checkpoints) | Checked source backup, restored matching database and files, compared four row counts and 14 PDFs and reopened one letter. | All counts and file comparisons agreed. A repeated startup check passed. The receiver’s later backup drill passed. No live switch or off-site test. |
+| [Developer exercise](Developer-booking-test) | Read one booking and one document against the restored database and opened the PDF. Ran two Node test files. | 12 passed on the pinned revision. 13 passed with one additional local test in a separate checkout. |
+
+The later guides use these observations. The dated sections below describe earlier exercises on other copies. A passed step in one exercise doesn’t close a failure in another. No external service or live payer was part of this round.
+
+### Other browser results
+
+The dashboard opened and its plotted counts matched the local query. A later drill-down check expected another window and timed out at 20 seconds. The picture shows the graph we reached.
+
+![Practice indicator panel with three graphs before the later window check](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/field11-validation-record-zdash04.png)
+
+The eForm group administration check displayed the group but didn’t confirm selection after clicking it. We stopped there. [Filtering saved forms](Demo-form-groups) is a different exercise.
+
+![Practice group listed on the administration screen before selection could be confirmed](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/field11-validation-record-zgrp03.png)
 
 ## Sign-in and walkthrough review
 

@@ -73,3 +73,5 @@ For a patient’s requested chart copy, [Print Notes and chart sections](Patient
 - [Use the shortcuts in Incoming Docs](Fast-document-entry)
 - [What does a macro do in the document viewer?](Document-macros)
 - [File an eForm as a chart document](eForm-to-documents)
+
+[Where will a PDF appear?](Document-destination) · [Send one practice PDF and reopen it from a second account](Demo-document-handoff)

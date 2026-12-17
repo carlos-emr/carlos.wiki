@@ -42,6 +42,8 @@ Choose **PDF Address Label** on the same record. Look at how closely the page fi
 
 ![Chart label from the same record with the phone first](https://raw.githubusercontent.com/wiki/carlos-emr/carlos/images/learn11-label-output-realchart.png)
 
+[See the two same-size labels and their extracted text](Demo-label-text). The general label still contained `Dr. null` on the repeat check.
+
 ## Compare sizes before choosing paper
 
 | Output from this installation | Page width × height in PDF points |

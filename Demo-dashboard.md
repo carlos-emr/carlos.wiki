@@ -2,6 +2,8 @@
 
 [Home](Home) / [All topics](Contents) / [Guided demos](Guided-demos)
 
+**A repeat check stopped after the graphs.** The chart counts agreed, then a later drill-down window didn’t open in the automated check. [See where the repeat stopped](Validation-record#other-browser-results).
+
 **Before you start** · Dashboard access, an existing indicator and a practice provider with detail rows.
 
 **[Sign in](Your-first-day#sign-in) to the [practice clinic](Practice-setup).** Open **Dashboard** if enabled. Match the selected provider to your exercise.

@@ -85,3 +85,7 @@ Start with [Billing and payments](Billing-and-payments). The menu labels differ 
 
 - [Which PDF did the label menu make?](Label-output)
 - [Five searches for one fictional record](Search-criteria)
+
+## Check the record behind a booking
+
+- [Why is my Billing link called something else?](Clinic-screen-differences)

@@ -32,6 +32,8 @@ If Sign in returns, use the new password. If the change doesn’t complete, leav
 
 Some sites ask for a verification code. Use the method set up for your own account. The temporary code belongs on that prompt. Keep the original PIN field for your CARLOS PIN.
 
+[Compare the setup and verification screens](Verification-code) · [Read the clinic agreement](Demo-agreement) · [Find Search in another language](Browser-language)
+
 ## Check the workspace
 
 Read the name beside the power symbol, then **Group** below it.
@@ -70,6 +72,8 @@ The English day sheet offers these shortcuts when the browser passes the key com
 | Date, Today, Month | Alt+C, Alt+T, Alt+N | Calendar, today’s schedule and month view |
 
 Some installations open a window while others keep the section in the current workspace. If a click appears to do nothing, check for another window and your browser’s site-specific popup notice before repeating an action. For an absent menu, check access and clinic configuration.
+
+[Look up a schedule shortcut](Keyboard-on-schedule) or [try five with a practice login](Demo-keyboard).
 
 ## Does the menu stay on the screen?
 

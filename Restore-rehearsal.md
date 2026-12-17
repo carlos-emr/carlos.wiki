@@ -6,6 +6,8 @@ A successful **backup verify** is a useful first check. Can another machine read
 
 **Two exercises.** Steps 1–3 check the database and files. [The application check](#open-the-restored-chart-on-the-receiving-server) follows a chart document through a second restore and a file ownership correction. In the first exercise we tested the components separately. We loaded the recovered SQL into an empty, separately named schema and staged the files away from the running application. We did not switch CARLOS to that schema, restore live service, replay later binary logs or test an off-site outage. For a replacement server use the [packaged recovery procedure](https://github.com/carlos-emr/carlos/blob/6835fa59bad1d0febd437c206fd0ea4045b0a69a/debian/carlos-emr.README.Debian) for the exact version being recovered.
 
+**For a full Ontario example** follow [the recovery timeline and comparisons](Recovery-checkpoints), then [reopen a letter on the receiving installation](Demo-recovery-letter).
+
 ## 1 · Identify one backup set
 
 On the test source we stopped application writes, ran a full backup and verified it. In a private terminal use the following to find the matching snapshots.
